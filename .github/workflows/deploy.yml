@@ -1,0 +1,87 @@
+name: Build and deploy Metro Studio
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: VITE_BASE=/metro/ npm run build
+      - run: npm run build-storybook
+
+  deploy:
+    needs: build
+    if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
+    runs-on: ubuntu-latest
+    concurrency:
+      group: deploy-metro-vps
+      cancel-in-progress: false
+    steps:
+      - id: check_secrets
+        env:
+          VPS_HOST: ${{ secrets.VPS_HOST }}
+          VPS_SSH_KEY: ${{ secrets.VPS_SSH_KEY }}
+          VPS_HOST_KEY: ${{ secrets.VPS_HOST_KEY }}
+        run: |
+          if [ -z "$VPS_HOST" ] || [ -z "$VPS_SSH_KEY" ] || [ -z "$VPS_HOST_KEY" ]; then
+            echo "::notice::VPS secrets not configured; skipping deploy."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.check_secrets.outputs.ready == 'true'
+
+      - uses: actions/setup-node@v4
+        if: steps.check_secrets.outputs.ready == 'true'
+        with:
+          node-version: '22'
+          cache: npm
+
+      - if: steps.check_secrets.outputs.ready == 'true'
+        run: |
+          npm ci
+          VITE_BASE=/metro/ npm run build
+          npm run build-storybook
+
+      - name: Deploy dist, Storybook & API to VPS
+        if: steps.check_secrets.outputs.ready == 'true'
+        env:
+          VPS_HOST: ${{ secrets.VPS_HOST }}
+          VPS_USER: ${{ secrets.VPS_USER || 'root' }}
+          VPS_PORT: ${{ secrets.VPS_PORT || '22' }}
+          VPS_HOST_KEY: ${{ secrets.VPS_HOST_KEY }}
+          VPS_SSH_KEY: ${{ secrets.VPS_SSH_KEY }}
+        run: |
+          install -d -m 700 ~/.ssh
+          printf '%s\n' "$VPS_SSH_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          printf '%s\n' "$VPS_HOST_KEY" > ~/.ssh/known_hosts
+          chmod 644 ~/.ssh/known_hosts
+
+          SSH_OPTS="-i ~/.ssh/deploy_key -p ${VPS_PORT} -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=~/.ssh/known_hosts -o ConnectTimeout=15"
+          ssh $SSH_OPTS "${VPS_USER}@${VPS_HOST}" 'install -d -m 0755 /srv/metro/dist /srv/metro/storybook /srv/metro/server /var/lib/metro-studio/shares'
+
+          rsync -az --delete -e "ssh $SSH_OPTS" dist/ "${VPS_USER}@${VPS_HOST}:/srv/metro/dist/"
+          rsync -az --delete -e "ssh $SSH_OPTS" storybook-static/ "${VPS_USER}@${VPS_HOST}:/srv/metro/storybook/"
+          rsync -az -e "ssh $SSH_OPTS" server/metro-api.mjs "${VPS_USER}@${VPS_HOST}:/srv/metro/server/metro-api.mjs"
+
+          ssh $SSH_OPTS "${VPS_USER}@${VPS_HOST}" 'systemctl restart metro-api || true'
+
+      - name: Clean up deploy key
+        if: always()
+        run: rm -f ~/.ssh/deploy_key

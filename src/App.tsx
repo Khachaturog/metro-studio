@@ -22,6 +22,7 @@ import {
   RotateCcw,
   Save,
   Send,
+  Share2,
   Spline,
   Trash2,
   Undo2,
@@ -50,6 +51,7 @@ import {
   getZoneTypes,
 } from './utils/zoneTypes';
 import { assetUrl } from './utils/assetUrl';
+import { createSharedMapLink, fetchSharedMap } from './utils/shareApi';
 import {
   CustomBadgeDef,
   CustomLineTypeDef,
@@ -289,10 +291,57 @@ export function App() {
   const [accountModalOpen, setAccountModalOpen] = useState(false);
   const [svgBucketOpen, setSvgBucketOpen] = useState(false);
   const [ioMenuOpen, setIoMenuOpen] = useState(false);
+  const [sharingLink, setSharingLink] = useState(false);
+  const [sharedThemeOverride, setSharedThemeOverride] = useState<MetroTheme | null>(null);
   const [profileMenuOpen, setProfileMenuOpen] = useState(false);
   const [aboutSubmenuOpen, setAboutSubmenuOpen] = useState(true);
   const [authorModalOpen, setAuthorModalOpen] = useState(false);
   const profileMenuRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const shareId = params.get('share');
+    if (!shareId) return;
+    fetchSharedMap(shareId)
+      .then((rec) => {
+        if (!rec?.map) return;
+        if (rec.theme) setSharedThemeOverride(rec.theme);
+        setActiveProjectId(null);
+        setMap(rec.map);
+        setHasUnsavedChanges(false);
+        showToast(
+          uiLang === 'ru'
+            ? `Открыта схема по ссылке: ${rec.title}`
+            : `Opened shared map: ${rec.title}`
+        );
+      })
+      .catch(() => {});
+  }, []);
+
+  const handleShareLink = async () => {
+    if (sharingLink) return;
+    setSharingLink(true);
+    try {
+      const isCustom = !METRO_THEMES[theme.id];
+      const { url } = await createSharedMapLink(map, isCustom ? theme : null);
+      if (navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(url);
+      }
+      showToast(
+        uiLang === 'ru'
+          ? `Ссылка скопирована: ${url}`
+          : `Link copied: ${url}`
+      );
+    } catch {
+      showToast(
+        uiLang === 'ru'
+          ? 'Не удалось создать ссылку'
+          : 'Failed to create share link'
+      );
+    } finally {
+      setSharingLink(false);
+    }
+  };
 
   useEffect(() => {
     if (!profileMenuOpen) return;
@@ -385,6 +434,7 @@ export function App() {
 
   const allThemesMap: Record<string, MetroTheme> = {
     ...METRO_THEMES,
+    ...(sharedThemeOverride ? { [sharedThemeOverride.id]: sharedThemeOverride } : {}),
     ...Object.fromEntries(customThemes.map((ct) => [ct.id, ct])),
   };
   const theme = allThemesMap[map.themeId] || METRO_THEMES['moscow-2026'];
@@ -2397,6 +2447,30 @@ export function App() {
                 >
                   <ImageIcon size={13} /> PNG 2×
                 </button>
+                <div style={{ height: 1, background: '#E2E8F0', margin: '4px 4px' }} />
+                <button
+                  className="btn"
+                  style={{
+                    border: 'none',
+                    justifyContent: 'flex-start',
+                    height: 30,
+                    fontSize: 12,
+                    color: '#E42313',
+                    fontWeight: 600,
+                  }}
+                  disabled={sharingLink}
+                  onClick={() => {
+                    setIoMenuOpen(false);
+                    handleShareLink();
+                  }}
+                >
+                  <Share2 size={13} />{' '}
+                  {uiLang === 'ru'
+                    ? 'Поделиться ссылкой'
+                    : uiLang === 'fr'
+                    ? 'Partager le lien'
+                    : 'Share link'}
+                </button>
               </div>
             )}
           </div>
@@ -2528,7 +2602,7 @@ export function App() {
                     }}
                   >
                     <a
-                      href="https://t.me/metro_studio"
+                      href="https://t.me/productorial"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="btn"
@@ -3364,7 +3438,7 @@ export function App() {
               </p>
               <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
                 <a
-                  href="https://t.me/metro_studio"
+                  href="https://t.me/productorial"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn btn-primary"
