@@ -1,0 +1,102 @@
+[
+  {
+    "fromQid": "Q2002989",
+    "toQid": "Q746678",
+    "fromName": "Райымбек батыра",
+    "toName": "Жибек Жолы",
+    "lineQid": "Q1473986",
+    "lineName": "Первая линия",
+    "lineColor": "#CC0000",
+    "distanceMeters": 931
+  },
+  {
+    "fromQid": "Q2072127",
+    "toQid": "Q638963",
+    "fromName": "Алмалы",
+    "toName": "Абая",
+    "lineQid": "Q1473986",
+    "lineName": "Первая линия",
+    "lineColor": "#CC0000",
+    "distanceMeters": 1024
+  },
+  {
+    "fromQid": "Q2072127",
+    "toQid": "Q746678",
+    "fromName": "Алмалы",
+    "toName": "Жибек Жолы",
+    "lineQid": "Q1473986",
+    "lineName": "Первая линия",
+    "lineColor": "#CC0000",
+    "distanceMeters": 1146
+  },
+  {
+    "fromQid": "Q2072183",
+    "toQid": "Q420603",
+    "fromName": "Театр имени Мухтара Ауэзова",
+    "toName": "Байконур",
+    "lineQid": "Q1473986",
+    "lineName": "Первая линия",
+    "lineColor": "#CC0000",
+    "distanceMeters": 815
+  },
+  {
+    "fromQid": "Q2072183",
+    "toQid": "Q2072205",
+    "fromName": "Театр имени Мухтара Ауэзова",
+    "toName": "Алатау",
+    "lineQid": "Q1473986",
+    "lineName": "Первая линия",
+    "lineColor": "#CC0000",
+    "distanceMeters": 1675
+  },
+  {
+    "fromQid": "Q2072205",
+    "toQid": "Q3024359",
+    "fromName": "Алатау",
+    "toName": "Сайран",
+    "lineQid": "Q1473986",
+    "lineName": "Первая линия",
+    "lineColor": "#CC0000",
+    "distanceMeters": 1500
+  },
+  {
+    "fromQid": "Q3024359",
+    "toQid": "Q3024377",
+    "fromName": "Сайран",
+    "toName": "Москва",
+    "lineQid": "Q1473986",
+    "lineName": "Первая линия",
+    "lineColor": "#CC0000",
+    "distanceMeters": 1300
+  },
+  {
+    "fromQid": "Q3024377",
+    "toQid": "Q4408837",
+    "fromName": "Москва",
+    "toName": "Сары-Арка (станция метро)",
+    "lineQid": "Q1473986",
+    "lineName": "Первая линия",
+    "lineColor": "#CC0000",
+    "distanceMeters": 891
+  },
+  {
+    "fromQid": "Q30897698",
+    "toQid": "Q4408837",
+    "fromName": "Бауыржана Момышулы",
+    "toName": "Сары-Арка (станция метро)",
+    "lineQid": "Q1473986",
+    "lineName": "Первая линия",
+    "lineColor": "#CC0000",
+    "distanceMeters": 1846
+  },
+  {
+    "fromQid": "Q420603",
+    "toQid": "Q638963",
+    "fromName": "Байконур",
+    "toName": "Абая",
+    "lineQid": "Q1473986",
+    "lineName": "Первая линия",
+    "lineColor": "#CC0000",
+    "distanceMeters": 1724
+  }
+]

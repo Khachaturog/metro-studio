@@ -1,0 +1,98 @@
+[
+  {
+    "wikidataId": "Q1826683",
+    "nameRu": "Линия 7 (Мадридский метрополитен)",
+    "nameEn": "Madrid Metro Line 7",
+    "color": "#FAA64A"
+  },
+  {
+    "wikidataId": "Q1826675",
+    "nameRu": "Линия 1",
+    "nameEn": "Madrid Metro Line 1",
+    "color": "#30A3DC"
+  },
+  {
+    "wikidataId": "Q1826679",
+    "nameRu": "Линия 2",
+    "nameEn": "Madrid Metro Line 2",
+    "color": "#CD031D"
+  },
+  {
+    "wikidataId": "Q1826677",
+    "nameRu": "Линия 4",
+    "nameEn": "Madrid Metro Line 4",
+    "color": "#944248"
+  },
+  {
+    "wikidataId": "Q1826673",
+    "nameRu": "Линия 3",
+    "nameEn": "Madrid Metro Line 3",
+    "color": "#FFE114"
+  },
+  {
+    "wikidataId": "Q1760090",
+    "nameRu": "Madrid Metro Line 10",
+    "nameEn": "Madrid Metro Line 10",
+    "color": "#084594"
+  },
+  {
+    "wikidataId": "Q514227",
+    "nameRu": "Линия 6 (Мадридский метрополитен)",
+    "nameEn": "Madrid Metro Line 6",
+    "color": "#A0A5A7"
+  },
+  {
+    "wikidataId": "Q1475527",
+    "nameRu": "Линия 8",
+    "nameEn": "Madrid Metro Line 8",
+    "color": "#F27CA2"
+  },
+  {
+    "wikidataId": "Q1496137",
+    "nameRu": "Ramal",
+    "nameEn": "Ramal",
+    "color": "#0E4A97"
+  },
+  {
+    "wikidataId": "Q1558864",
+    "nameRu": "Madrid Metro Line 12",
+    "nameEn": "Madrid Metro Line 12",
+    "color": "#A49A00"
+  },
+  {
+    "wikidataId": "Q608251",
+    "nameRu": "Madrid Metro Line 11",
+    "nameEn": "Madrid Metro Line 11",
+    "color": "#008B43"
+  },
+  {
+    "wikidataId": "Q1568028",
+    "nameRu": "Линия 5 (Мадридский метрополитен)",
+    "nameEn": "Madrid Metro Line 5",
+    "color": "#96BF0D"
+  },
+  {
+    "wikidataId": "Q1759707",
+    "nameRu": "Madrid Metro Line 9",
+    "nameEn": "Madrid Metro Line 9",
+    "color": "#A93094"
+  },
+  {
+    "wikidataId": "Q3832709",
+    "nameRu": "Metro Ligero Line 3",
+    "nameEn": "Metro Ligero Line 3",
+    "color": "#FF0000"
+  },
+  {
+    "wikidataId": "Q3832710",
+    "nameRu": "Metro Ligero Line 2",
+    "nameEn": "Metro Ligero Line 2",
+    "color": "#892CA0"
+  },
+  {
+    "wikidataId": "Q2058921",
+    "nameRu": "Metro Ligero Line 1",
+    "nameEn": "Metro Ligero Line 1",
+    "color": "#0066FF"
+  }
+]

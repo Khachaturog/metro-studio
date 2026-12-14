@@ -1,0 +1,20 @@
+[
+  {
+    "wikidataId": "Q2889805",
+    "nameRu": "Зеленолужская линия",
+    "nameEn": "Zelenaluzhskaya line",
+    "color": "#32CD32"
+  },
+  {
+    "wikidataId": "Q28604",
+    "nameRu": "Московская линия",
+    "nameEn": "Maskowskaya line",
+    "color": "#000080"
+  },
+  {
+    "wikidataId": "Q2638932",
+    "nameRu": "Автозаводская линия",
+    "nameEn": "Awtazavodskaya line",
+    "color": "#EE1E26"
+  }
+]

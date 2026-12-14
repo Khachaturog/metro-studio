@@ -1,0 +1,716 @@
+[
+  {
+    "wikidataId": "Q2368263",
+    "nameRu": "Институт культуры",
+    "nameEn": "Instytut Kultury",
+    "lat": 53.885239,
+    "lng": 27.539858,
+    "openedYear": 1984,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Maskowskaya line",
+      "Московская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%82_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D1%8B_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Instytut_Kultury_(Minsk_Metro)",
+    "nameLocal": "Інстытут Культуры"
+  },
+  {
+    "wikidataId": "Q2625749",
+    "nameRu": "Октябрьская",
+    "nameEn": "Kastrychnitskaya",
+    "lat": 53.90211,
+    "lng": 27.56215,
+    "openedYear": 1984,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Maskowskaya line",
+      "Московская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%9C%D0%B8%D0%BD%D1%81%D0%BA)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kastrychnitskaya_(Minsk_Metro)",
+    "nameLocal": "Кастрычніцкая"
+  },
+  {
+    "wikidataId": "Q2625698",
+    "nameRu": "Парк Челюскинцев",
+    "nameEn": "Park Chalyuskintsaw",
+    "lat": 53.9244,
+    "lng": 27.613886,
+    "openedYear": 1984,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Maskowskaya line",
+      "Московская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%BA_%D0%A7%D0%B5%D0%BB%D1%8E%D1%81%D0%BA%D0%B8%D0%BD%D1%86%D0%B5%D0%B2_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Park_%C4%8Caliuskinca%C5%AD_(Minsk_Metro)",
+    "nameLocal": "Парк Чалюскінцаў"
+  },
+  {
+    "wikidataId": "Q2368186",
+    "nameRu": "Площадь Ленина",
+    "nameEn": "Ploshcha Lyenina",
+    "lat": 53.891667,
+    "lng": 27.547967,
+    "openedYear": 1984,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Maskowskaya line",
+      "Московская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%9C%D0%B8%D0%BD%D1%81%D0%BA)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ploshcha_Lyenina_(Minsk_Metro)",
+    "nameLocal": "Плошча Леніна"
+  },
+  {
+    "wikidataId": "Q2445504",
+    "nameRu": "Фрунзенская",
+    "nameEn": "Frunzyenskaya",
+    "lat": 53.905278,
+    "lng": 27.539444,
+    "openedYear": 1990,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Awtazavodskaya line",
+      "Автозаводская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A4%D1%80%D1%83%D0%BD%D0%B7%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%9C%D0%B8%D0%BD%D1%81%D0%BA)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Frunzyenskaya_(Minsk_Metro)",
+    "nameLocal": "Фрунзенская"
+  },
+  {
+    "wikidataId": "Q2368178",
+    "nameRu": "Купаловская",
+    "nameEn": "Kupalawskaya",
+    "lat": 53.90094,
+    "lng": 27.5618,
+    "openedYear": 1990,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Awtazavodskaya line",
+      "Автозаводская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%BF%D0%B0%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kupalawskaya_(Minsk_Metro)",
+    "nameLocal": "Купалаўская"
+  },
+  {
+    "wikidataId": "Q2446367",
+    "nameRu": "Первомайская",
+    "nameEn": "Pyershamayskaya",
+    "lat": 53.893889,
+    "lng": 27.570278,
+    "openedYear": 1991,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Awtazavodskaya line",
+      "Автозаводская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D0%B2%D0%BE%D0%BC%D0%B0%D0%B9%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%9C%D0%B8%D0%BD%D1%81%D0%BA)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Pyershamayskaya_(Minsk_Metro)",
+    "nameLocal": "Першамайская"
+  },
+  {
+    "wikidataId": "Q2442805",
+    "nameRu": "Молодёжная",
+    "nameEn": "Maladzyozhnaya",
+    "lat": 53.906389,
+    "lng": 27.521111,
+    "openedYear": 1995,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Awtazavodskaya line",
+      "Автозаводская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D0%BB%D0%BE%D0%B4%D1%91%D0%B6%D0%BD%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%9C%D0%B8%D0%BD%D1%81%D0%BA)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Maladzyozhnaya_(Minsk_Metro)",
+    "nameLocal": "Маладзёжная"
+  },
+  {
+    "wikidataId": "Q2444858",
+    "nameRu": "Каменная горка",
+    "nameEn": "Kamyennaya Horka",
+    "lat": 53.906944,
+    "lng": 27.435278,
+    "openedYear": 2005,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Awtazavodskaya line",
+      "Автозаводская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D0%93%D0%BE%D1%80%D0%BA%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kamyennaya_Horka",
+    "nameLocal": "Каменная Горка"
+  },
+  {
+    "wikidataId": "Q2442831",
+    "nameRu": "Кунцевщина",
+    "nameEn": "Kuntsawshchyna",
+    "lat": 53.906389,
+    "lng": 27.455556,
+    "openedYear": 2005,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Awtazavodskaya line",
+      "Автозаводская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%BD%D1%86%D0%B5%D0%B2%D1%89%D0%B8%D0%BD%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kuntsawshchyna_(Minsk_Metro)",
+    "nameLocal": "Кунцаўшчына"
+  },
+  {
+    "wikidataId": "Q2444837",
+    "nameRu": "Спортивная",
+    "nameEn": "Spartywnaya",
+    "lat": 53.908333,
+    "lng": 27.479167,
+    "openedYear": 2005,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Awtazavodskaya line",
+      "Автозаводская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%BE%D1%80%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%9C%D0%B8%D0%BD%D1%81%D0%BA)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Spartywnaya",
+    "nameLocal": "Спартыўная"
+  },
+  {
+    "wikidataId": "Q743932",
+    "nameRu": "Уручье",
+    "nameEn": "Uruchcha",
+    "lat": 53.945833,
+    "lng": 27.689722,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Maskowskaya line",
+      "Московская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A3%D1%80%D1%83%D1%87%D1%8C%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Uru%C4%8D%C4%8Da_(Minsk_Metro)",
+    "nameLocal": "Уручча"
+  },
+  {
+    "wikidataId": "Q1988573",
+    "nameRu": "Грушевка",
+    "nameEn": "Hrushauka",
+    "lat": 53.886667,
+    "lng": 27.514722,
+    "openedYear": 2012,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Maskowskaya line",
+      "Московская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D1%83%D1%88%D0%B5%D0%B2%D0%BA%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hrushawka_(Minsk_Metro)",
+    "nameLocal": "Грушаўка"
+  },
+  {
+    "wikidataId": "Q1988673",
+    "nameRu": "Михалово",
+    "nameEn": "Mikhalova",
+    "lat": 53.876667,
+    "lng": 27.496944,
+    "openedYear": 2012,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Maskowskaya line",
+      "Московская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D1%85%D0%B0%D0%BB%D0%BE%D0%B2%D0%BE_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Mikhalova_(Minsk_Metro)",
+    "nameLocal": "Міхалова"
+  },
+  {
+    "wikidataId": "Q1988702",
+    "nameRu": "Петровщина",
+    "nameEn": "Piatroushchyna",
+    "lat": 53.864722,
+    "lng": 27.486111,
+    "openedYear": 2012,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Maskowskaya line",
+      "Московская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%89%D0%B8%D0%BD%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Pyatrowshchyna_(Minsk_Metro)",
+    "nameLocal": "Пятроўшчына"
+  },
+  {
+    "wikidataId": "Q1992961",
+    "nameRu": "Малиновка",
+    "nameEn": "Malinauka",
+    "lat": 53.849722,
+    "lng": 27.474722,
+    "openedYear": 2014,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Maskowskaya line",
+      "Московская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BB%D0%B8%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Malinawka_(Minsk_Metro)",
+    "nameLocal": "Малінаўка"
+  },
+  {
+    "wikidataId": "Q4365831",
+    "nameRu": "Юбилейная площадь",
+    "nameEn": "Jubiliejnaja Plošča",
+    "lat": 53.905,
+    "lng": 27.5405,
+    "openedYear": 2020,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Zelenaluzhskaya line",
+      "Зеленолужская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%AE%D0%B1%D0%B8%D0%BB%D0%B5%D0%B9%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Jubiliejnaja_plo%C5%A1%C4%8Da_(Minsk_Metro)",
+    "nameLocal": "Юбілейная плошча"
+  },
+  {
+    "wikidataId": "Q13032785",
+    "nameRu": "Площадь Франтишка Богушевича",
+    "nameEn": "Plošča Franciška Bahuševiča",
+    "lat": 53.8966,
+    "lng": 27.5384,
+    "openedYear": 2020,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Zelenaluzhskaya line",
+      "Зеленолужская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_%D0%A4%D1%80%D0%B0%D0%BD%D1%82%D0%B8%D1%88%D0%BA%D0%B0_%D0%91%D0%BE%D0%B3%D1%83%D1%88%D0%B5%D0%B2%D0%B8%D1%87%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Plo%C5%A1%C4%8Da_Franci%C5%A1ka_Bahu%C5%A1evi%C4%8Da_(Minsk_Metro)",
+    "nameLocal": "Плошча Францішка Багушэвіча"
+  },
+  {
+    "wikidataId": "Q3179335",
+    "nameRu": "Вокзальная",
+    "nameEn": "Vakzaĺnaja",
+    "lat": 53.889722,
+    "lng": 27.546944,
+    "openedYear": 2020,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Zelenaluzhskaya line",
+      "Зеленолужская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%9C%D0%B8%D0%BD%D1%81%D0%BA)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Vakza%C4%BAnaja_(Minsk_Metro)",
+    "nameLocal": "Вакзальная"
+  },
+  {
+    "wikidataId": "Q13032782",
+    "nameRu": "Аэродромная",
+    "nameEn": "Aeradromnaja",
+    "lat": 53.868131,
+    "lng": 27.545847,
+    "openedYear": 2024,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Zelenaluzhskaya line",
+      "Зеленолужская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D1%8D%D1%80%D0%BE%D0%B4%D1%80%D0%BE%D0%BC%D0%BD%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Aeradromnaya_(Minsk_Metro)",
+    "nameLocal": "Аэрадромная"
+  },
+  {
+    "wikidataId": "Q4317004",
+    "nameRu": "Неморшанский сад",
+    "nameEn": "Niemaršanski Sad",
+    "lat": 53.849812,
+    "lng": 27.537236,
+    "openedYear": 2024,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Zelenaluzhskaya line",
+      "Зеленолужская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BC%D0%BE%D1%80%D1%88%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%B0%D0%B4_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Nemarshanski_Sad",
+    "nameLocal": "Немаршанскі Сад"
+  },
+  {
+    "wikidataId": "Q4424074",
+    "nameRu": "Слуцкий Гостинец",
+    "nameEn": "Slucki Hasciniec",
+    "lat": 53.842,
+    "lng": 27.5337,
+    "openedYear": 2024,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Zelenaluzhskaya line",
+      "Зеленолужская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BB%D1%83%D1%86%D0%BA%D0%B8%D0%B9_%D0%B3%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D0%B5%D1%86_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Slutski_Hastsinets",
+    "nameLocal": "Слуцкі Гасцінец"
+  },
+  {
+    "wikidataId": "Q30049551",
+    "nameRu": "Aĺšeŭskaja",
+    "nameEn": "Aĺšeŭskaja",
+    "lat": null,
+    "lng": null,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Ring line",
+      "Кольцевая линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "Альшэўская"
+  },
+  {
+    "wikidataId": "Q30109014",
+    "nameRu": "Bataničny sad",
+    "nameEn": "Bataničny sad",
+    "lat": null,
+    "lng": null,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Ring line",
+      "Кольцевая линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "Батанічны сад"
+  },
+  {
+    "wikidataId": "Q30109022",
+    "nameRu": "Bierasciejskaja",
+    "nameEn": "Bierasciejskaja",
+    "lat": null,
+    "lng": null,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Ring line",
+      "Кольцевая линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "Берасцейская"
+  },
+  {
+    "wikidataId": "Q30109016",
+    "nameRu": "Daŭhabrodskaja",
+    "nameEn": "Daŭhabrodskaja",
+    "lat": null,
+    "lng": null,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Ring line",
+      "Кольцевая линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "Даўгабродская"
+  },
+  {
+    "wikidataId": "Q30049554",
+    "nameRu": "Kijeŭski skvier",
+    "nameEn": "Kijeŭski skvier",
+    "lat": null,
+    "lng": null,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Ring line",
+      "Кольцевая линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "Кіеўскі сквер"
+  },
+  {
+    "wikidataId": "Q30109019",
+    "nameRu": "Kozyrava",
+    "nameEn": "Kozyrava",
+    "lat": null,
+    "lng": null,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Ring line",
+      "Кольцевая линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "Козырава"
+  },
+  {
+    "wikidataId": "Q30109021",
+    "nameRu": "Lakamatyŭnaja",
+    "nameEn": "Lakamatyŭnaja",
+    "lat": null,
+    "lng": null,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Ring line",
+      "Кольцевая линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "Лакаматыўная"
+  },
+  {
+    "wikidataId": "Q30049557",
+    "nameRu": "Politekhnichnaya",
+    "nameEn": "Politekhnichnaya",
+    "lat": null,
+    "lng": null,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Ring line",
+      "Кольцевая линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "Станцыя метро Політэхнічная, Мінск"
+  },
+  {
+    "wikidataId": "Q30109020",
+    "nameRu": "Praspiekt Miru",
+    "nameEn": "Praspiekt Miru",
+    "lat": null,
+    "lng": null,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Ring line",
+      "Кольцевая линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "Праспект Міру"
+  },
+  {
+    "wikidataId": "Q29899113",
+    "nameRu": "Профсоюзная",
+    "nameEn": "Profsoyuznaya",
+    "lat": 53.911599,
+    "lng": 27.544445,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Zelenaluzhskaya line",
+      "Зеленолужская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%84%D1%81%D0%BE%D1%8E%D0%B7%D0%BD%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%9C%D0%B8%D0%BD%D1%81%D0%BA)",
+    "wikipediaEn": null,
+    "nameLocal": "Прафсаюзная"
+  },
+  {
+    "wikidataId": "Q30601128",
+    "nameRu": "Шабаны",
+    "nameEn": "Shabans",
+    "lat": 53.848,
+    "lng": 27.704,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Awtazavodskaya line",
+      "Автозаводская линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "Шабаны"
+  },
+  {
+    "wikidataId": "Q30109018",
+    "nameRu": "Sierabranka",
+    "nameEn": "Sierabranka",
+    "lat": null,
+    "lng": null,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Ring line",
+      "Кольцевая линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "Серабранка"
+  },
+  {
+    "wikidataId": "Q30109015",
+    "nameRu": "Sliapianka",
+    "nameEn": "Sliapianka",
+    "lat": null,
+    "lng": null,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Ring line",
+      "Кольцевая линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "Сляпянка"
+  },
+  {
+    "wikidataId": "Q30049553",
+    "nameRu": "Staravilienski šliach",
+    "nameEn": "Staravilienski šliach",
+    "lat": null,
+    "lng": null,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Ring line",
+      "Кольцевая линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "Старавіленскі шлях"
+  },
+  {
+    "wikidataId": "Q30049547",
+    "nameRu": "Tučynka",
+    "nameEn": "Tučynka",
+    "lat": null,
+    "lng": null,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Ring line",
+      "Кольцевая линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "Тучынка"
+  },
+  {
+    "wikidataId": "Q30049552",
+    "nameRu": "Viasnianka",
+    "nameEn": "Viasnianka",
+    "lat": 53.9283,
+    "lng": 27.50891,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Ring line",
+      "Кольцевая линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "Вяснянка"
+  },
+  {
+    "wikidataId": "Q27156748",
+    "nameRu": "Комаровская",
+    "nameEn": "Комаровская",
+    "lat": 53.921312,
+    "lng": 27.56759,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Zelenaluzhskaya line",
+      "Зеленолужская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%B0%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": null,
+    "nameLocal": "Камароўская"
+  },
+  {
+    "wikidataId": "Q29959612",
+    "nameRu": "Красный Бор",
+    "nameEn": "Красный Бор",
+    "lat": 53.908156,
+    "lng": 27.424329,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Awtazavodskaya line",
+      "Автозаводская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D0%B9_%D0%91%D0%BE%D1%80_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": null,
+    "nameLocal": "Красны Бор"
+  },
+  {
+    "wikidataId": "Q27156764",
+    "nameRu": "Парк Дружбы Народов (станция метро)",
+    "nameEn": "Парк Дружбы Народов (станция метро)",
+    "lat": 53.931278,
+    "lng": 27.576944,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Zelenaluzhskaya line",
+      "Зеленолужская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%BA_%D0%94%D1%80%D1%83%D0%B6%D0%B1%D1%8B_%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BE%D0%B2_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": null,
+    "nameLocal": "Парк Дружбы Народаў"
+  },
+  {
+    "wikidataId": "Q27156738",
+    "nameRu": "Переспа",
+    "nameEn": "Переспа",
+    "lat": 53.917453,
+    "lng": 27.558097,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Zelenaluzhskaya line",
+      "Зеленолужская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D1%81%D0%BF%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": null,
+    "nameLocal": "Пярэспа"
+  }
+]

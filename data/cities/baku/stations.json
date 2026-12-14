@@ -1,0 +1,466 @@
+[
+  {
+    "wikidataId": "Q3025367",
+    "nameRu": "28 Май",
+    "nameEn": "28 May",
+    "lat": 40.379986,
+    "lng": 49.848967,
+    "openedYear": 1967,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Green line",
+      "Red line",
+      "Зелёная линия",
+      "Красная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/28_%D0%9C%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/28_May_(Baku_Metro)",
+    "nameLocal": "28 May metrostansiyası"
+  },
+  {
+    "wikidataId": "Q616786",
+    "nameRu": "Гянджлик",
+    "nameEn": "Ganjlik",
+    "lat": 40.39981,
+    "lng": 49.851145,
+    "openedYear": 1967,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Green line",
+      "Red line",
+      "Зелёная линия",
+      "Красная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%93%D1%8F%D0%BD%D0%B4%D0%B6%D0%BB%D0%B8%D0%BA_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ganjlik_(Baku_Metro)",
+    "nameLocal": "Gənclik metrostansiyası"
+  },
+  {
+    "wikidataId": "Q2427287",
+    "nameRu": "Ичери-Шехер",
+    "nameEn": "Icheri Sheher",
+    "lat": 40.365963,
+    "lng": 49.83173,
+    "openedYear": 1967,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Red line",
+      "Красная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%98%D1%87%D0%B5%D1%80%D0%B8-%D0%A8%D0%B5%D1%85%D0%B5%D1%80_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Icheri_Sheher_(Baku_Metro)",
+    "nameLocal": "İçərişəhər metrostansiyası"
+  },
+  {
+    "wikidataId": "Q1125310",
+    "nameRu": "Нариман Нариманов",
+    "nameEn": "Nariman Narimanov",
+    "lat": 40.402778,
+    "lng": 49.870556,
+    "openedYear": 1967,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Green line",
+      "Red line",
+      "Зелёная линия",
+      "Красная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%80%D0%B8%D0%BC%D0%B0%D0%BD_%D0%9D%D0%B0%D1%80%D0%B8%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Nariman_Narimanov_(Baku_Metro)",
+    "nameLocal": "Nəriman Nərimanov metrostansiyası"
+  },
+  {
+    "wikidataId": "Q3025366",
+    "nameRu": "Сахил",
+    "nameEn": "Sahil",
+    "lat": 40.371739,
+    "lng": 49.844539,
+    "openedYear": 1967,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Red line",
+      "Красная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D1%85%D0%B8%D0%BB_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Sahil_(Baku_Metro)",
+    "nameLocal": "Sahil metrostansiyası"
+  },
+  {
+    "wikidataId": "Q3025592",
+    "nameRu": "Шах Исмаил Хатаи",
+    "nameEn": "Şah İsmail Xətai",
+    "lat": 40.382778,
+    "lng": 49.871944,
+    "openedYear": 1968,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Green line",
+      "Зелёная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D1%85_%D0%98%D1%81%D0%BC%D0%B0%D0%B8%D0%BB_%D0%A5%D0%B0%D1%82%D0%B0%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Shah_Ismail_Khatai_(Baku_Metro)",
+    "nameLocal": "Xətai metrostansiyası"
+  },
+  {
+    "wikidataId": "Q2008806",
+    "nameRu": "Нефтчиляр",
+    "nameEn": "Neftchilar",
+    "lat": 40.4112,
+    "lng": 49.9429,
+    "openedYear": 1970,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Green line",
+      "Red line",
+      "Зелёная линия",
+      "Красная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D1%84%D1%82%D1%87%D0%B8%D0%BB%D1%8F%D1%80",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Neftchilar_(Baku_Metro)",
+    "nameLocal": "Neftçilər metrostansiyası"
+  },
+  {
+    "wikidataId": "Q1109176",
+    "nameRu": "Улдуз",
+    "nameEn": "Ulduz",
+    "lat": 40.414722,
+    "lng": 49.892222,
+    "openedYear": 1970,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Green line",
+      "Red line",
+      "Зелёная линия",
+      "Красная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A3%D0%BB%D0%B4%D1%83%D0%B7_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ulduz_(Baku_Metro)",
+    "nameLocal": "Ulduz metrostansiyası"
+  },
+  {
+    "wikidataId": "Q3024716",
+    "nameRu": "Кероглу",
+    "nameEn": "Koroğlu",
+    "lat": 40.420917,
+    "lng": 49.918222,
+    "openedYear": 1972,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Green line",
+      "Red line",
+      "Зелёная линия",
+      "Красная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D1%91%D1%80%D0%BE%D0%B3%D0%BB%D1%83_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Koro%C4%9Flu_(Baku_Metro)",
+    "nameLocal": "Koroğlu metrostansiyası"
+  },
+  {
+    "wikidataId": "Q3024692",
+    "nameRu": "Кара Караев",
+    "nameEn": "Qara Qarayev",
+    "lat": 40.4177,
+    "lng": 49.9342,
+    "openedYear": 1972,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Green line",
+      "Red line",
+      "Зелёная линия",
+      "Красная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%B0_%D0%9A%D0%B0%D1%80%D0%B0%D0%B5%D0%B2_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Gara_Garayev_(Baku_Metro)",
+    "nameLocal": "Qara Qarayev metrostansiyası"
+  },
+  {
+    "wikidataId": "Q3025411",
+    "nameRu": "Низами Гянджеви",
+    "nameEn": "Nizami Gəncəvi",
+    "lat": 40.379444,
+    "lng": 49.829722,
+    "openedYear": 1976,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Green line",
+      "Зелёная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D0%B7%D0%B0%D0%BC%D0%B8_%D0%93%D1%8F%D0%BD%D0%B4%D0%B6%D0%B5%D0%B2%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Nizami_G%C9%99nc%C9%99vi_(Baku_Metro)",
+    "nameLocal": "Nizami metrostansiyası"
+  },
+  {
+    "wikidataId": "Q3025343",
+    "nameRu": "Бакмил",
+    "nameEn": "Bakmil",
+    "lat": 40.4137,
+    "lng": 49.8791,
+    "openedYear": 1979,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Green line",
+      "Red line",
+      "Зелёная линия",
+      "Красная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%BA%D0%BC%D0%B8%D0%BB_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Bakmil",
+    "nameLocal": "Bakmil metrostansiyası"
+  },
+  {
+    "wikidataId": "Q3025472",
+    "nameRu": "20 Января",
+    "nameEn": "20 Yanvar",
+    "lat": 40.404078,
+    "lng": 49.807569,
+    "openedYear": 1985,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Green line",
+      "Зелёная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/20_%D0%AF%D0%BD%D0%B2%D0%B0%D1%80%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/20_Yanvar_(Baku_Metro)",
+    "nameLocal": "20 yanvar metrostansiyası"
+  },
+  {
+    "wikidataId": "Q3025421",
+    "nameRu": "Элмляр Академиясы",
+    "nameEn": "Elmlər Akademiyası",
+    "lat": 40.375,
+    "lng": 49.815278,
+    "openedYear": 1985,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Green line",
+      "Зелёная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%BC%D0%BB%D1%8F%D1%80_%D0%90%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B8%D1%8F%D1%81%D1%8B_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Elmler_Akademiyasi_(Baku_Metro)",
+    "nameLocal": "Elmlər Akademiyası metrostansiyası"
+  },
+  {
+    "wikidataId": "Q3025490",
+    "nameRu": "Мемар Аджеми",
+    "nameEn": "Memar Ajami",
+    "lat": 40.41058,
+    "lng": 49.81411,
+    "openedYear": 1985,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Green line",
+      "Зелёная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%BC%D0%B0%D1%80_%D0%90%D0%B4%D0%B6%D0%B5%D0%BC%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Memar_Ajami_(Baku_Metro)",
+    "nameLocal": "Memar Əcəmi metrostansiyası"
+  },
+  {
+    "wikidataId": "Q3025436",
+    "nameRu": "Иншаатчылар",
+    "nameEn": "İnşaatçılar",
+    "lat": 40.388889,
+    "lng": 49.8025,
+    "openedYear": 1985,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Green line",
+      "Зелёная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D1%88%D0%B0%D0%B0%D1%82%D1%87%D1%8B%D0%BB%D0%B0%D1%80_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Inshaatchilar_(Baku_Metro)",
+    "nameLocal": "İnşaatçılar metrostansiyası"
+  },
+  {
+    "wikidataId": "Q3024552",
+    "nameRu": "Ахмедли",
+    "nameEn": "Ahmedli",
+    "lat": 40.385648,
+    "lng": 49.953918,
+    "openedYear": 1989,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Green line",
+      "Red line",
+      "Зелёная линия",
+      "Красная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D1%85%D0%BC%D0%B5%D0%B4%D0%BB%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ahmedli_(Baku_Metro)",
+    "nameLocal": "Əhmədli metrostansiyası"
+  },
+  {
+    "wikidataId": "Q3024561",
+    "nameRu": "Халглар достлугу",
+    "nameEn": "Halglar Dostlugu (Baku Metro)",
+    "lat": 40.39693,
+    "lng": 49.952922,
+    "openedYear": 1989,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Green line",
+      "Red line",
+      "Зелёная линия",
+      "Красная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D0%BB%D0%B3%D0%BB%D0%B0%D1%80_%D0%94%D0%BE%D1%81%D1%82%D0%BB%D1%83%D0%B3%D1%83_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%91%D0%B0%D0%BA%D1%83)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Halglar_Dostlugu_(Baku_Metro)",
+    "nameLocal": "Xalqlar Dostluğu metrostansiyası"
+  },
+  {
+    "wikidataId": "Q3025580",
+    "nameRu": "Джафар Джаббарлы",
+    "nameEn": "Cəfər Cabbarlı",
+    "lat": 40.379444,
+    "lng": 49.848889,
+    "openedYear": 1993,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Green line",
+      "Зелёная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%94%D0%B6%D0%B0%D1%84%D0%B0%D1%80_%D0%94%D0%B6%D0%B0%D0%B1%D0%B1%D0%B0%D1%80%D0%BB%D1%8B_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Jafar_Jabbarly_(Baku_Metro)",
+    "nameLocal": "Cəfər Cabbarlı metrostansiyası"
+  },
+  {
+    "wikidataId": "Q2020145",
+    "nameRu": "Ази Асланов",
+    "nameEn": "Həzi Aslanov",
+    "lat": 40.373611,
+    "lng": 49.953889,
+    "openedYear": 2002,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Green line",
+      "Red line",
+      "Зелёная линия",
+      "Красная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D0%B7%D0%B8_%D0%90%D1%81%D0%BB%D0%B0%D0%BD%D0%BE%D0%B2_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hazi_Aslanov_(Baku_Metro)",
+    "nameLocal": "Həzi Aslanov metrostansiyası"
+  },
+  {
+    "wikidataId": "Q3025513",
+    "nameRu": "Насими",
+    "nameEn": "Nəsimi",
+    "lat": 40.424675,
+    "lng": 49.824297,
+    "openedYear": 2008,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Green line",
+      "Зелёная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%81%D0%B8%D0%BC%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Nasimi_(Baku_Metro)",
+    "nameLocal": "Nəsimi metrostansiyası"
+  },
+  {
+    "wikidataId": "Q3025522",
+    "nameRu": "Азадлыг проспекти",
+    "nameEn": "Azadlig Avenue",
+    "lat": 40.42596,
+    "lng": 49.84293,
+    "openedYear": 2009,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Green line",
+      "Зелёная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D0%B7%D0%B0%D0%B4%D0%BB%D1%8B%D0%B3_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Azadliq_prospekti_(Baku_Metro)",
+    "nameLocal": "Azadlıq prospekti metrostansiyası"
+  },
+  {
+    "wikidataId": "Q3025554",
+    "nameRu": "Дарнагюль",
+    "nameEn": "Dərnəgül (Baku Metro)",
+    "lat": 40.425556,
+    "lng": 49.860556,
+    "openedYear": 2011,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Green line",
+      "Зелёная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%94%D0%B0%D1%80%D0%BD%D0%B0%D0%B3%D1%8E%D0%BB%D1%8C_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Darnagul_(Baku_Metro)",
+    "nameLocal": "Dərnəgül metrostansiyası"
+  },
+  {
+    "wikidataId": "Q12836192",
+    "nameRu": "Автовокзал",
+    "nameEn": "Avtovaghzal",
+    "lat": 40.421389,
+    "lng": 49.794722,
+    "openedYear": 2016,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Purple line",
+      "Фиолетовая линия Бакинского метрополитена"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D0%B2%D1%82%D0%BE%D0%B2%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Avtova%C4%9Fzal_(Baku_Metro)",
+    "nameLocal": "Avtovağzal metrostansiyası"
+  },
+  {
+    "wikidataId": "Q16413570",
+    "nameRu": "8 Ноября",
+    "nameEn": "8 November (Baku Metro)",
+    "lat": 40.401111,
+    "lng": 49.821667,
+    "openedYear": 2021,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Purple line",
+      "Фиолетовая линия Бакинского метрополитена"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/8_%D0%9D%D0%BE%D1%8F%D0%B1%D1%80%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/8_Noyabr_(Baku_Metro)",
+    "nameLocal": "8 Noyabr"
+  },
+  {
+    "wikidataId": "Q114472656",
+    "nameRu": "Ходжасан",
+    "nameEn": "Khojasan",
+    "lat": 40.421152,
+    "lng": 49.779066,
+    "openedYear": 2022,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Purple line",
+      "Фиолетовая линия Бакинского метрополитена"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A5%D0%BE%D0%B4%D0%B6%D0%B0%D1%81%D0%B0%D0%BD_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Khojasan_(Baku_Metro)",
+    "nameLocal": "Xocəsən metrostansiyası"
+  }
+]

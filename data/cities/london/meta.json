@@ -1,0 +1,45 @@
+{
+  "slug": "london",
+  "nameRu": "Лондон",
+  "nameEn": "London",
+  "country": "United Kingdom",
+  "region": "world",
+  "networkQid": "Q20075",
+  "systemNameRu": "Лондонский метрополитен",
+  "systemNameEn": "London Underground",
+  "openedYear": 1863,
+  "officialMapUrl": "https://tfl.gov.uk/maps/track/tube",
+  "wikiUrl": "https://en.wikipedia.org/wiki/List_of_London_Underground_stations",
+  "commonsQuery": "filetype:svg London Underground map",
+  "style": {
+    "grid": "octolinear (Harry Beck)",
+    "font": "Johnston 100",
+    "stationMarker": "tick",
+    "transferMarker": "black-ring-roundel"
+  },
+  "stats": {
+    "stationsCollected": 317,
+    "withCoordinates": 310,
+    "withOpenedYear": 296,
+    "withRidership": 271,
+    "edgesCollected": 398,
+    "linesCollected": 23
+  },
+  "referenceMap": {
+    "file": "data/references/london.png",
+    "commonsTitle": "File:London Underground Overground DLR Crossrail map.svg",
+    "originalSvgUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/London_Underground_Overground_DLR_Crossrail_map.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sizeKb": 2444
+  },
+  "error": null,
+  "systemRidership": {
+    "annualMillions": 1180,
+    "dailyThousands": 3250,
+    "source": "Transport for London (TfL)"
+  },
+  "ridershipDataset": {
+    "source": "Transport for London (TfL) Annual Entry & Exit",
+    "year": 2023,
+    "matchedStations": 271
+  }
+}

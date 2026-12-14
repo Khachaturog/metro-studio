@@ -1,0 +1,110 @@
+[
+  {
+    "wikidataId": "Q626941",
+    "nameRu": "Арбатско-Покровская линия",
+    "nameEn": "Arbatsko-Pokrovskaya Line",
+    "color": "#2C75C4"
+  },
+  {
+    "wikidataId": "Q175271",
+    "nameRu": "Калужско-Рижская линия",
+    "nameEn": "Kaluzhsko-Rizhskaya Line",
+    "color": "#F07025"
+  },
+  {
+    "wikidataId": "Q617574",
+    "nameRu": "Большая кольцевая линия",
+    "nameEn": "Bolshaya Koltsevaya Line",
+    "color": "#79CDCD"
+  },
+  {
+    "wikidataId": "Q924028",
+    "nameRu": "Таганско-Краснопресненская линия",
+    "nameEn": "Tagansko-Krasnopresnenskaya Line",
+    "color": "#89339E"
+  },
+  {
+    "wikidataId": "Q55653111",
+    "nameRu": "Калининская линия",
+    "nameEn": "Kalininskaya Line",
+    "color": "#FBC81E"
+  },
+  {
+    "wikidataId": "Q834482",
+    "nameRu": "Замоскворецкая линия",
+    "nameEn": "Zamoskvoretskaya Line",
+    "color": "#4DBE52"
+  },
+  {
+    "wikidataId": "Q831673",
+    "nameRu": "Кольцевая линия",
+    "nameEn": "Koltsevaya line",
+    "color": "#85412E"
+  },
+  {
+    "wikidataId": "Q834540",
+    "nameRu": "Филёвская линия",
+    "nameEn": "Filyovskaya Line",
+    "color": "#00BFFF"
+  },
+  {
+    "wikidataId": "Q729631",
+    "nameRu": "Сокольническая линия",
+    "nameEn": "Sokolnicheskaya line",
+    "color": "#D92B2C"
+  },
+  {
+    "wikidataId": "Q739170",
+    "nameRu": "Серпуховско-Тимирязевская линия",
+    "nameEn": "Serpukhovsko-Timiryazevskaya Line",
+    "color": "#9F9F9F"
+  },
+  {
+    "wikidataId": "Q582194",
+    "nameRu": "Люблинско-Дмитровская линия",
+    "nameEn": "Lyublinsko-Dmitrovskaya Line",
+    "color": "#A8D92D"
+  },
+  {
+    "wikidataId": "Q585986",
+    "nameRu": "Калининско-Солнцевская линия",
+    "nameEn": "Kalininsko-Solntsevskaya line",
+    "color": "#FBC81E"
+  },
+  {
+    "wikidataId": "Q678759",
+    "nameRu": "Бутовская линия",
+    "nameEn": "Butovskaya Line",
+    "color": "#A1B3D4"
+  },
+  {
+    "wikidataId": "Q1978532",
+    "nameRu": "Солнцевская линия",
+    "nameEn": "Solntsevskaya Line",
+    "color": "#FBC81E"
+  },
+  {
+    "wikidataId": "Q30890098",
+    "nameRu": "Рублёво-Архангельская линия",
+    "nameEn": "Rublyovo-Arkhangelskaya line",
+    "color": "#27303F"
+  },
+  {
+    "wikidataId": "Q4226438",
+    "nameRu": "Некрасовская линия",
+    "nameEn": "Nekrasovskaya Line",
+    "color": "#DE64A1"
+  },
+  {
+    "wikidataId": "Q48952251",
+    "nameRu": "Бирюлёвская линия",
+    "nameEn": "Biryulyovskaya Line",
+    "color": "#AC1753"
+  },
+  {
+    "wikidataId": "Q18239278",
+    "nameRu": "Троицкая линия",
+    "nameEn": "Troitskaya line",
+    "color": "#03795F"
+  }
+]

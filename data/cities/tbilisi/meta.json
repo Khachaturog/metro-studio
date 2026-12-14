@@ -1,0 +1,40 @@
+{
+  "slug": "tbilisi",
+  "nameRu": "Тбилиси",
+  "nameEn": "Tbilisi",
+  "country": "Georgia",
+  "region": "cis",
+  "networkQid": "Q37006",
+  "systemNameRu": "Тбилисский метрополитен",
+  "systemNameEn": "Tbilisi Metro",
+  "openedYear": 1966,
+  "officialMapUrl": "https://ttc.com.ge/",
+  "wikiUrl": "https://ru.wikipedia.org/wiki/Список_станций_Тбилисского_метрополитена",
+  "commonsQuery": "filetype:svg Tbilisi Metro map",
+  "style": {
+    "grid": "octolinear",
+    "font": "Georgian Sans",
+    "stationMarker": "circle",
+    "transferMarker": "connected-circles"
+  },
+  "stats": {
+    "stationsCollected": 24,
+    "withCoordinates": 24,
+    "withOpenedYear": 24,
+    "withRidership": 0,
+    "edgesCollected": 24,
+    "linesCollected": 2
+  },
+  "referenceMap": {
+    "file": "data/references/tbilisi.png",
+    "commonsTitle": "File:Map of Tbilisi Metro - თბილისის მეტროს რუკა.svg",
+    "originalSvgUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Map_of_Tbilisi_Metro_-_%E1%83%97%E1%83%91%E1%83%98%E1%83%9A%E1%83%98%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%94%E1%83%A2%E1%83%A0%E1%83%9D%E1%83%A1_%E1%83%A0%E1%83%A3%E1%83%99%E1%83%90.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sizeKb": 2091
+  },
+  "error": null,
+  "systemRidership": {
+    "annualMillions": 140,
+    "dailyThousands": 385,
+    "source": "Tbilisi Transport Company"
+  }
+}

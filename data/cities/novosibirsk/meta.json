@@ -1,0 +1,45 @@
+{
+  "slug": "novosibirsk",
+  "nameRu": "Новосибирск",
+  "nameEn": "Novosibirsk",
+  "country": "Russia",
+  "region": "russia",
+  "networkQid": "Q271574",
+  "systemNameRu": "Новосибирский метрополитен",
+  "systemNameEn": "Novosibirsk Metro",
+  "openedYear": 1986,
+  "officialMapUrl": "https://www.nsk-metro.ru/",
+  "wikiUrl": "https://ru.wikipedia.org/wiki/Список_станций_Новосибирского_метрополитена",
+  "commonsQuery": "filetype:svg Novosibirsk Metro map",
+  "style": {
+    "grid": "octolinear",
+    "font": "Sans-serif",
+    "stationMarker": "circle",
+    "transferMarker": "connected-circles"
+  },
+  "stats": {
+    "stationsCollected": 17,
+    "withCoordinates": 17,
+    "withOpenedYear": 14,
+    "withRidership": 1,
+    "edgesCollected": 13,
+    "linesCollected": 2
+  },
+  "referenceMap": {
+    "file": "data/references/novosibirsk.png",
+    "commonsTitle": "File:Novosibirsk-subway-map.svg",
+    "originalSvgUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Novosibirsk-subway-map.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sizeKb": 940
+  },
+  "error": null,
+  "cityQid": "Q883",
+  "systemRidership": {
+    "annualMillions": 84,
+    "dailyThousands": 230,
+    "source": "МУП Новосибирский метрополитен"
+  },
+  "ridershipDataset": {
+    "source": "Official operator stats (via en.wikipedia.org Infobox)",
+    "matchedStations": 1
+  }
+}

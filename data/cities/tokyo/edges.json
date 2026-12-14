@@ -1,0 +1,862 @@
+[
+  {
+    "fromQid": "Q1038919",
+    "toQid": "Q1040904",
+    "fromName": "Ниси-Магомэ",
+    "toName": "Магомэ",
+    "lineQid": "Q720653",
+    "lineName": "Линия Асакуса (Toei)",
+    "lineColor": "#EF5BA1",
+    "distanceMeters": 1180
+  },
+  {
+    "fromQid": "Q1040875",
+    "toQid": "Q1040884",
+    "fromName": "Наканобу",
+    "toName": "Тогоси",
+    "lineQid": "Q720653",
+    "lineName": "Линия Асакуса (Toei)",
+    "lineColor": "#EF5BA1",
+    "distanceMeters": 1042
+  },
+  {
+    "fromQid": "Q1040875",
+    "toQid": "Q1040904",
+    "fromName": "Наканобу",
+    "toName": "Магомэ",
+    "lineQid": "Q720653",
+    "lineName": "Линия Асакуса (Toei)",
+    "lineColor": "#EF5BA1",
+    "distanceMeters": 1063
+  },
+  {
+    "fromQid": "Q1063299",
+    "toQid": "Q246180",
+    "fromName": "Сиодомэ",
+    "toName": "Цукидзисидзё",
+    "lineQid": "Q384862",
+    "lineName": "Линия Оэдо (Toei)",
+    "lineColor": "#CF035A",
+    "distanceMeters": 697
+  },
+  {
+    "fromQid": "Q1073411",
+    "toQid": "Q1156432",
+    "fromName": "Тодаймаэ",
+    "toName": "Коракуэн",
+    "lineQid": "Q520772",
+    "lineName": "Линия Намбоку",
+    "lineColor": "#00AD9C",
+    "distanceMeters": 1291
+  },
+  {
+    "fromQid": "Q1073411",
+    "toQid": "Q151419",
+    "fromName": "Тодаймаэ",
+    "toName": "Хон-Комагомэ",
+    "lineQid": "Q520772",
+    "lineName": "Линия Намбоку",
+    "lineColor": "#00AD9C",
+    "distanceMeters": 866
+  },
+  {
+    "fromQid": "Q1073717",
+    "toQid": "Q112382",
+    "fromName": "Роппонги-Иттёмэ",
+    "toName": "Адзабу-Дзюбан",
+    "lineQid": "Q520772",
+    "lineName": "Линия Намбоку",
+    "lineColor": "#00AD9C",
+    "distanceMeters": 1142
+  },
+  {
+    "fromQid": "Q112323",
+    "toQid": "Q112382",
+    "fromName": "Сироканэ-Таканава",
+    "toName": "Адзабу-Дзюбан",
+    "lineQid": "Q520772",
+    "lineName": "Линия Намбоку",
+    "lineColor": "#00AD9C",
+    "distanceMeters": 1311
+  },
+  {
+    "fromQid": "Q112323",
+    "toQid": "Q112357",
+    "fromName": "Сироканэ-Таканава",
+    "toName": "Сироканэдай",
+    "lineQid": "Q520772",
+    "lineName": "Линия Намбоку",
+    "lineColor": "#00AD9C",
+    "distanceMeters": 911
+  },
+  {
+    "fromQid": "Q112337",
+    "toQid": "Q246191",
+    "fromName": "Цукисима",
+    "toName": "Катидоки",
+    "lineQid": "Q384862",
+    "lineName": "Линия Оэдо (Toei)",
+    "lineColor": "#CF035A",
+    "distanceMeters": 983
+  },
+  {
+    "fromQid": "Q112348",
+    "toQid": "Q801389",
+    "fromName": "Курамаэ",
+    "toName": "Рёгоку (станция)",
+    "lineQid": "Q384862",
+    "lineName": "Линия Оэдо (Toei)",
+    "lineColor": "#CF035A",
+    "distanceMeters": 848
+  },
+  {
+    "fromQid": "Q112348",
+    "toQid": "Q80540",
+    "fromName": "Курамаэ",
+    "toName": "Син-Окатимати",
+    "lineQid": "Q384862",
+    "lineName": "Линия Оэдо (Toei)",
+    "lineColor": "#CF035A",
+    "distanceMeters": 961
+  },
+  {
+    "fromQid": "Q112348",
+    "toQid": "Q800404",
+    "fromName": "Курамаэ",
+    "toName": "Асакусабаси (станция)",
+    "lineQid": "Q720653",
+    "lineName": "Линия Асакуса (Toei)",
+    "lineColor": "#EF5BA1",
+    "distanceMeters": 811
+  },
+  {
+    "fromQid": "Q112348",
+    "toQid": "Q800405",
+    "fromName": "Курамаэ",
+    "toName": "Асакуса",
+    "lineQid": "Q720653",
+    "lineName": "Линия Асакуса (Toei)",
+    "lineColor": "#EF5BA1",
+    "distanceMeters": 1190
+  },
+  {
+    "fromQid": "Q112382",
+    "toQid": "Q246176",
+    "fromName": "Адзабу-Дзюбан",
+    "toName": "Акабанэбаси",
+    "lineQid": "Q384862",
+    "lineName": "Линия Оэдо (Toei)",
+    "lineColor": "#CF035A",
+    "distanceMeters": 598
+  },
+  {
+    "fromQid": "Q112503",
+    "toQid": "Q246198",
+    "fromName": "Хигаси-Синдзюку",
+    "toName": "Синдзюку-Нисигути",
+    "lineQid": "Q384862",
+    "lineName": "Линия Оэдо (Toei)",
+    "lineColor": "#CF035A",
+    "distanceMeters": 954
+  },
+  {
+    "fromQid": "Q112503",
+    "toQid": "Q246173",
+    "fromName": "Хигаси-Синдзюку",
+    "toName": "Вакамацу-Кавада",
+    "lineQid": "Q384862",
+    "lineName": "Линия Оэдо (Toei)",
+    "lineColor": "#CF035A",
+    "distanceMeters": 933
+  },
+  {
+    "fromQid": "Q1132210",
+    "toQid": "Q275521",
+    "fromName": "Хикаригаока",
+    "toName": "Нэрима-Касугатё",
+    "lineQid": "Q384862",
+    "lineName": "Линия Оэдо (Toei)",
+    "lineColor": "#CF035A",
+    "distanceMeters": 1272
+  },
+  {
+    "fromQid": "Q121986442",
+    "toQid": "Q801654",
+    "fromName": "Ichigaya Station",
+    "toName": "Ёцуя (станция)",
+    "lineQid": "Q520772",
+    "lineName": "Линия Намбоку",
+    "lineColor": "#00AD9C",
+    "distanceMeters": 962
+  },
+  {
+    "fromQid": "Q110471043",
+    "toQid": "Q131627715",
+    "fromName": "Toshimaen Station",
+    "toName": "Nerima Station",
+    "lineQid": "Q384862",
+    "lineName": "Линия Оэдо (Toei)",
+    "lineColor": "#CF035A",
+    "distanceMeters": 723
+  },
+  {
+    "fromQid": "Q131627715",
+    "toQid": "Q275527",
+    "fromName": "Nerima Station",
+    "toName": "Син-Эгота",
+    "lineQid": "Q384862",
+    "lineName": "Линия Оэдо (Toei)",
+    "lineColor": "#CF035A",
+    "distanceMeters": 1576
+  },
+  {
+    "fromQid": "Q131632447",
+    "toQid": "Q275113",
+    "fromName": "Yoyogi",
+    "toName": "Кокурицу-Кёгидзё",
+    "lineQid": "Q384862",
+    "lineName": "Линия Оэдо (Toei)",
+    "lineColor": "#CF035A",
+    "distanceMeters": 1193
+  },
+  {
+    "fromQid": "Q131836850",
+    "toQid": "Q151419",
+    "fromName": "Komagome",
+    "toName": "Хон-Комагомэ",
+    "lineQid": "Q520772",
+    "lineName": "Линия Намбоку",
+    "lineColor": "#00AD9C",
+    "distanceMeters": 1421
+  },
+  {
+    "fromQid": "Q131836850",
+    "toQid": "Q151561",
+    "fromName": "Komagome",
+    "toName": "Нисигахара",
+    "lineQid": "Q520772",
+    "lineName": "Линия Намбоку",
+    "lineColor": "#00AD9C",
+    "distanceMeters": 1169
+  },
+  {
+    "fromQid": "Q151406",
+    "toQid": "Q151416",
+    "fromName": "Одзи-Камия",
+    "toName": "Симо",
+    "lineQid": "Q520772",
+    "lineName": "Линия Намбоку",
+    "lineColor": "#00AD9C",
+    "distanceMeters": 1453
+  },
+  {
+    "fromQid": "Q246173",
+    "toQid": "Q247099",
+    "fromName": "Вакамацу-Кавада",
+    "toName": "Усигомэ-Янагитё",
+    "lineQid": "Q384862",
+    "lineName": "Линия Оэдо (Toei)",
+    "lineColor": "#CF035A",
+    "distanceMeters": 618
+  },
+  {
+    "fromQid": "Q246180",
+    "toQid": "Q246191",
+    "fromName": "Цукидзисидзё",
+    "toName": "Катидоки",
+    "lineQid": "Q384862",
+    "lineName": "Линия Оэдо (Toei)",
+    "lineColor": "#CF035A",
+    "distanceMeters": 1094
+  },
+  {
+    "fromQid": "Q246186",
+    "toQid": "Q275541",
+    "fromName": "Тотёмаэ",
+    "toName": "Ниси-Синдзюку-Готёмэ",
+    "lineQid": "Q384862",
+    "lineName": "Линия Оэдо (Toei)",
+    "lineColor": "#CF035A",
+    "distanceMeters": 749
+  },
+  {
+    "fromQid": "Q246186",
+    "toQid": "Q246198",
+    "fromName": "Тотёмаэ",
+    "toName": "Синдзюку-Нисигути",
+    "lineQid": "Q384862",
+    "lineName": "Линия Оэдо (Toei)",
+    "lineColor": "#CF035A",
+    "distanceMeters": 651
+  },
+  {
+    "fromQid": "Q246195",
+    "toQid": "Q247099",
+    "fromName": "Усигомэ-Кагурадзака",
+    "toName": "Усигомэ-Янагитё",
+    "lineQid": "Q384862",
+    "lineName": "Линия Оэдо (Toei)",
+    "lineColor": "#CF035A",
+    "distanceMeters": 982
+  },
+  {
+    "fromQid": "Q275510",
+    "toQid": "Q275527",
+    "fromName": "Отиай-Минами-Нагасаки",
+    "toName": "Син-Эгота",
+    "lineQid": "Q384862",
+    "lineName": "Линия Оэдо (Toei)",
+    "lineColor": "#CF035A",
+    "distanceMeters": 1505
+  },
+  {
+    "fromQid": "Q110471043",
+    "toQid": "Q275521",
+    "fromName": "Toshimaen Station",
+    "toName": "Нэрима-Касугатё",
+    "lineQid": "Q384862",
+    "lineName": "Линия Оэдо (Toei)",
+    "lineColor": "#CF035A",
+    "distanceMeters": 1341
+  },
+  {
+    "fromQid": "Q800404",
+    "toQid": "Q906172",
+    "fromName": "Асакусабаси (станция)",
+    "toName": "Хигаси-Нихонбаси",
+    "lineQid": "Q720653",
+    "lineName": "Линия Асакуса (Toei)",
+    "lineColor": "#EF5BA1",
+    "distanceMeters": 568
+  },
+  {
+    "fromQid": "Q800405",
+    "toQid": "Q910813",
+    "fromName": "Асакуса",
+    "toName": "Хондзё-Адзумабаси",
+    "lineQid": "Q720653",
+    "lineName": "Линия Асакуса (Toei)",
+    "lineColor": "#EF5BA1",
+    "distanceMeters": 681
+  },
+  {
+    "fromQid": "Q80540",
+    "toQid": "Q80555",
+    "fromName": "Син-Окатимати",
+    "toName": "Уэно-Окатимати",
+    "lineQid": "Q384862",
+    "lineName": "Линия Оэдо (Toei)",
+    "lineColor": "#CF035A",
+    "distanceMeters": 709
+  },
+  {
+    "fromQid": "Q80545",
+    "toQid": "Q910813",
+    "fromName": "Осиагэ",
+    "toName": "Хондзё-Адзумабаси",
+    "lineQid": "Q720653",
+    "lineName": "Линия Асакуса (Toei)",
+    "lineColor": "#EF5BA1",
+    "distanceMeters": 781
+  },
+  {
+    "fromQid": "Q109577534",
+    "toQid": "Q331948",
+    "fromName": "Ichigaya Station",
+    "toName": "Кодзимати",
+    "lineQid": "Q787305",
+    "lineName": "Линия Юракутё",
+    "lineColor": "#BB8B38",
+    "distanceMeters": 839
+  },
+  {
+    "fromQid": "Q112337",
+    "toQid": "Q332002",
+    "fromName": "Цукисима",
+    "toName": "Синтомитё",
+    "lineQid": "Q787305",
+    "lineName": "Линия Юракутё",
+    "lineColor": "#BB8B38",
+    "distanceMeters": 1214
+  },
+  {
+    "fromQid": "Q112337",
+    "toQid": "Q1141968",
+    "fromName": "Цукисима",
+    "toName": "Тоёсу",
+    "lineQid": "Q787305",
+    "lineName": "Линия Юракутё",
+    "lineColor": "#BB8B38",
+    "distanceMeters": 1453
+  },
+  {
+    "fromQid": "Q1141968",
+    "toQid": "Q331177",
+    "fromName": "Тоёсу",
+    "toName": "Тацуми",
+    "lineQid": "Q787305",
+    "lineName": "Линия Юракутё",
+    "lineColor": "#BB8B38",
+    "distanceMeters": 1677
+  },
+  {
+    "fromQid": "Q128296",
+    "toQid": "Q128304",
+    "fromName": "Канамэтё",
+    "toName": "Сэнкава",
+    "lineQid": "Q787305",
+    "lineName": "Линия Юракутё",
+    "lineColor": "#BB8B38",
+    "distanceMeters": 1038
+  },
+  {
+    "fromQid": "Q128304",
+    "toQid": "Q93684",
+    "fromName": "Сэнкава",
+    "toName": "Котакэ-Мукаихара",
+    "lineQid": "Q787305",
+    "lineName": "Линия Юракутё",
+    "lineColor": "#BB8B38",
+    "distanceMeters": 1030
+  },
+  {
+    "fromQid": "Q1376066",
+    "toQid": "Q331177",
+    "fromName": "Син-Киба",
+    "toName": "Тацуми",
+    "lineQid": "Q787305",
+    "lineName": "Линия Юракутё",
+    "lineColor": "#BB8B38",
+    "distanceMeters": 1520
+  },
+  {
+    "fromQid": "Q331185",
+    "toQid": "Q332002",
+    "fromName": "Гиндза-Иттёмэ",
+    "toName": "Синтомитё",
+    "lineQid": "Q787305",
+    "lineName": "Линия Юракутё",
+    "lineColor": "#BB8B38",
+    "distanceMeters": 742
+  },
+  {
+    "fromQid": "Q331193",
+    "toQid": "Q331941",
+    "fromName": "Хигаси-Икэбукуро",
+    "toName": "Гококудзи",
+    "lineQid": "Q787305",
+    "lineName": "Линия Юракутё",
+    "lineColor": "#BB8B38",
+    "distanceMeters": 961
+  },
+  {
+    "fromQid": "Q331929",
+    "toQid": "Q331941",
+    "fromName": "Эдогавабаси",
+    "toName": "Гококудзи",
+    "lineQid": "Q787305",
+    "lineName": "Линия Юракутё",
+    "lineColor": "#BB8B38",
+    "distanceMeters": 1187
+  },
+  {
+    "fromQid": "Q80412",
+    "toQid": "Q80506",
+    "fromName": "Тикатэцу-Акацука",
+    "toName": "Тикатэцу-Наримасу",
+    "lineQid": "Q787305",
+    "lineName": "Линия Юракутё",
+    "lineColor": "#BB8B38",
+    "distanceMeters": 1346
+  },
+  {
+    "fromQid": "Q80412",
+    "toQid": "Q80427",
+    "fromName": "Тикатэцу-Акацука",
+    "toName": "Хэйвадай",
+    "lineQid": "Q787305",
+    "lineName": "Линия Юракутё",
+    "lineColor": "#BB8B38",
+    "distanceMeters": 1605
+  },
+  {
+    "fromQid": "Q80427",
+    "toQid": "Q93680",
+    "fromName": "Хэйвадай",
+    "toName": "Хикавадай",
+    "lineQid": "Q787305",
+    "lineName": "Линия Юракутё",
+    "lineColor": "#BB8B38",
+    "distanceMeters": 1352
+  },
+  {
+    "fromQid": "Q93680",
+    "toQid": "Q93684",
+    "fromName": "Хикавадай",
+    "toName": "Котакэ-Мукаихара",
+    "lineQid": "Q787305",
+    "lineName": "Линия Юракутё",
+    "lineColor": "#BB8B38",
+    "distanceMeters": 1493
+  },
+  {
+    "fromQid": "Q117461488",
+    "toQid": "Q246191",
+    "fromName": "Harumi",
+    "toName": "Катидоки",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 614
+  },
+  {
+    "fromQid": "Q1038786",
+    "toQid": "Q1039896",
+    "fromName": "Хасунэ",
+    "toName": "Нисидай",
+    "lineQid": "Q1374506",
+    "lineName": "Линия Мита",
+    "lineColor": "#0080C6",
+    "distanceMeters": 551
+  },
+  {
+    "fromQid": "Q1038786",
+    "toQid": "Q1039149",
+    "fromName": "Хасунэ",
+    "toName": "Симура-Сантёмэ",
+    "lineQid": "Q1374506",
+    "lineName": "Линия Мита",
+    "lineColor": "#0080C6",
+    "distanceMeters": 966
+  },
+  {
+    "fromQid": "Q1038948",
+    "toQid": "Q1039085",
+    "fromName": "Утисайваитё",
+    "toName": "Онаримон",
+    "lineQid": "Q1374506",
+    "lineName": "Линия Мита",
+    "lineColor": "#0080C6",
+    "distanceMeters": 998
+  },
+  {
+    "fromQid": "Q1038971",
+    "toQid": "Q1039896",
+    "fromName": "Такасимадайра",
+    "toName": "Нисидай",
+    "lineQid": "Q1374506",
+    "lineName": "Линия Мита",
+    "lineColor": "#0080C6",
+    "distanceMeters": 1170
+  },
+  {
+    "fromQid": "Q1038971",
+    "toQid": "Q1039572",
+    "fromName": "Такасимадайра",
+    "toName": "Син-Такасимадайра",
+    "lineQid": "Q1374506",
+    "lineName": "Линия Мита",
+    "lineColor": "#0080C6",
+    "distanceMeters": 651
+  },
+  {
+    "fromQid": "Q1039085",
+    "toQid": "Q905609",
+    "fromName": "Онаримон",
+    "toName": "Сиба-Коэн",
+    "lineQid": "Q1374506",
+    "lineName": "Линия Мита",
+    "lineColor": "#0080C6",
+    "distanceMeters": 803
+  },
+  {
+    "fromQid": "Q1039142",
+    "toQid": "Q1039879",
+    "fromName": "Сэнгоку",
+    "toName": "Хакусан",
+    "lineQid": "Q1374506",
+    "lineName": "Линия Мита",
+    "lineColor": "#0080C6",
+    "distanceMeters": 987
+  },
+  {
+    "fromQid": "Q1039149",
+    "toQid": "Q1039780",
+    "fromName": "Симура-Сантёмэ",
+    "toName": "Симура-Сакауэ",
+    "lineQid": "Q1374506",
+    "lineName": "Линия Мита",
+    "lineColor": "#0080C6",
+    "distanceMeters": 881
+  },
+  {
+    "fromQid": "Q1039257",
+    "toQid": "Q1039780",
+    "fromName": "Мотохасунума",
+    "toName": "Симура-Сакауэ",
+    "lineQid": "Q1374506",
+    "lineName": "Линия Мита",
+    "lineColor": "#0080C6",
+    "distanceMeters": 997
+  },
+  {
+    "fromQid": "Q1039257",
+    "toQid": "Q1073933",
+    "fromName": "Мотохасунума",
+    "toName": "Итабаси-Хонтё",
+    "lineQid": "Q1374506",
+    "lineName": "Линия Мита",
+    "lineColor": "#0080C6",
+    "distanceMeters": 876
+  },
+  {
+    "fromQid": "Q1039288",
+    "toQid": "Q1039572",
+    "fromName": "Ниси-Такасимадайра",
+    "toName": "Син-Такасимадайра",
+    "lineQid": "Q1374506",
+    "lineName": "Линия Мита",
+    "lineColor": "#0080C6",
+    "distanceMeters": 775
+  },
+  {
+    "fromQid": "Q1039760",
+    "toQid": "Q1073933",
+    "fromName": "Итабаси-Куякусёмаэ",
+    "toName": "Итабаси-Хонтё",
+    "lineQid": "Q1374506",
+    "lineName": "Линия Мита",
+    "lineColor": "#0080C6",
+    "distanceMeters": 1179
+  },
+  {
+    "fromQid": "Q1039760",
+    "toQid": "Q1039904",
+    "fromName": "Итабаси-Куякусёмаэ",
+    "toName": "Син-Итабаси",
+    "lineQid": "Q1374506",
+    "lineName": "Линия Мита",
+    "lineColor": "#0080C6",
+    "distanceMeters": 908
+  },
+  {
+    "fromQid": "Q1039887",
+    "toQid": "Q1039904",
+    "fromName": "Ниси-Сугамо",
+    "toName": "Син-Итабаси",
+    "lineQid": "Q1374506",
+    "lineName": "Линия Мита",
+    "lineColor": "#0080C6",
+    "distanceMeters": 1031
+  },
+  {
+    "fromQid": "Q112323",
+    "toQid": "Q905732",
+    "fromName": "Сироканэ-Таканава",
+    "toName": "Мита",
+    "lineQid": "Q1374506",
+    "lineName": "Линия Мита",
+    "lineColor": "#0080C6",
+    "distanceMeters": 1438
+  },
+  {
+    "fromQid": "Q112323",
+    "toQid": "Q112357",
+    "fromName": "Сироканэ-Таканава",
+    "toName": "Сироканэдай",
+    "lineQid": "Q1374506",
+    "lineName": "Линия Мита",
+    "lineColor": "#0080C6",
+    "distanceMeters": 911
+  },
+  {
+    "fromQid": "Q126762",
+    "toQid": "Q126768",
+    "fromName": "Касай",
+    "toName": "Ниси-Касай",
+    "lineQid": "Q1147054",
+    "lineName": "Линия Тодзай",
+    "lineColor": "#019BBF",
+    "distanceMeters": 1209
+  },
+  {
+    "fromQid": "Q800404",
+    "toQid": "Q801389",
+    "fromName": "Асакусабаси (станция)",
+    "toName": "Рёгоку (станция)",
+    "lineQid": "Q1191364",
+    "lineName": "Линия Собу",
+    "lineColor": "#FFC20D",
+    "distanceMeters": 732
+  },
+  {
+    "fromQid": "Q801017",
+    "toQid": "Q80545",
+    "fromName": "Кинситё (станция)",
+    "toName": "Осиагэ",
+    "lineQid": "Q1376030",
+    "lineName": "Линия Хандзомон",
+    "lineColor": "#8F75D6",
+    "distanceMeters": 1643
+  },
+  {
+    "fromQid": "Q801017",
+    "toQid": "Q801389",
+    "fromName": "Кинситё (станция)",
+    "toName": "Рёгоку (станция)",
+    "lineQid": "Q1191364",
+    "lineName": "Линия Собу",
+    "lineColor": "#FFC20D",
+    "distanceMeters": 1810
+  },
+  {
+    "fromQid": "Q80542",
+    "toQid": "Q80546",
+    "fromName": "Киёсуми-Сиракава",
+    "toName": "Суйтэнгумаэ",
+    "lineQid": "Q1376030",
+    "lineName": "Линия Хандзомон",
+    "lineColor": "#8F75D6",
+    "distanceMeters": 1220
+  },
+  {
+    "fromQid": "Q905609",
+    "toQid": "Q905732",
+    "fromName": "Сиба-Коэн",
+    "toName": "Мита",
+    "lineQid": "Q1374506",
+    "lineName": "Линия Мита",
+    "lineColor": "#0080C6",
+    "distanceMeters": 689
+  },
+  {
+    "fromQid": "Q1040951",
+    "toQid": "Q390691",
+    "fromName": "Кита-Аясэ",
+    "toName": "Аясэ",
+    "lineQid": "Q1075089",
+    "lineName": "Линия Тиёда (Tokyo Metro)",
+    "lineColor": "#00A650",
+    "distanceMeters": 1757
+  },
+  {
+    "fromQid": "Q1042002",
+    "toQid": "Q347791",
+    "fromName": "Акасака",
+    "toName": "Ногидзака",
+    "lineQid": "Q1075089",
+    "lineName": "Линия Тиёда (Tokyo Metro)",
+    "lineColor": "#00A650",
+    "distanceMeters": 1137
+  },
+  {
+    "fromQid": "Q1078367",
+    "toQid": "Q1156432",
+    "fromName": "Мёгадани",
+    "toName": "Коракуэн",
+    "lineQid": "Q1147028",
+    "lineName": "Линия Маруноути",
+    "lineColor": "#F62F36",
+    "distanceMeters": 1706
+  },
+  {
+    "fromQid": "Q1131825",
+    "toQid": "Q347796",
+    "fromName": "Ёёги-Уэхара",
+    "toName": "Ёёги-Коэн",
+    "lineQid": "Q1075089",
+    "lineName": "Линия Тиёда (Tokyo Metro)",
+    "lineColor": "#00A650",
+    "distanceMeters": 1048
+  },
+  {
+    "fromQid": "Q1041252",
+    "toQid": "Q908010",
+    "fromName": "Фунабори",
+    "toName": "Хигаси-Одзима",
+    "lineQid": "Q1374502",
+    "lineName": "Линия Синдзюку",
+    "lineColor": "#B0BF1E",
+    "distanceMeters": 1629
+  },
+  {
+    "fromQid": "Q112503",
+    "toQid": "Q128305",
+    "fromName": "Хигаси-Синдзюку",
+    "toName": "Ниси-Васэда",
+    "lineQid": "Q1332908",
+    "lineName": "Линия Фукутосин",
+    "lineColor": "#9C5D31",
+    "distanceMeters": 1042
+  },
+  {
+    "fromQid": "Q128296",
+    "toQid": "Q128304",
+    "fromName": "Канамэтё",
+    "toName": "Сэнкава",
+    "lineQid": "Q1332908",
+    "lineName": "Линия Фукутосин",
+    "lineColor": "#9C5D31",
+    "distanceMeters": 1038
+  },
+  {
+    "fromQid": "Q128304",
+    "toQid": "Q93684",
+    "fromName": "Сэнкава",
+    "toName": "Котакэ-Мукаихара",
+    "lineQid": "Q1332908",
+    "lineName": "Линия Фукутосин",
+    "lineColor": "#9C5D31",
+    "distanceMeters": 1030
+  },
+  {
+    "fromQid": "Q128305",
+    "toQid": "Q128312",
+    "fromName": "Ниси-Васэда",
+    "toName": "Дзосигая",
+    "lineQid": "Q1332908",
+    "lineName": "Линия Фукутосин",
+    "lineColor": "#9C5D31",
+    "distanceMeters": 1579
+  },
+  {
+    "fromQid": "Q80412",
+    "toQid": "Q80506",
+    "fromName": "Тикатэцу-Акацука",
+    "toName": "Тикатэцу-Наримасу",
+    "lineQid": "Q1332908",
+    "lineName": "Линия Фукутосин",
+    "lineColor": "#9C5D31",
+    "distanceMeters": 1346
+  },
+  {
+    "fromQid": "Q80412",
+    "toQid": "Q80427",
+    "fromName": "Тикатэцу-Акацука",
+    "toName": "Хэйвадай",
+    "lineQid": "Q1332908",
+    "lineName": "Линия Фукутосин",
+    "lineColor": "#9C5D31",
+    "distanceMeters": 1605
+  },
+  {
+    "fromQid": "Q80427",
+    "toQid": "Q93680",
+    "fromName": "Хэйвадай",
+    "toName": "Хикавадай",
+    "lineQid": "Q1332908",
+    "lineName": "Линия Фукутосин",
+    "lineColor": "#9C5D31",
+    "distanceMeters": 1352
+  },
+  {
+    "fromQid": "Q93680",
+    "toQid": "Q93684",
+    "fromName": "Хикавадай",
+    "toName": "Котакэ-Мукаихара",
+    "lineQid": "Q1332908",
+    "lineName": "Линия Фукутосин",
+    "lineColor": "#9C5D31",
+    "distanceMeters": 1493
+  }
+]

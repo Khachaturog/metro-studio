@@ -1,0 +1,41 @@
+{
+  "slug": "nizhny-novgorod",
+  "nameRu": "Нижний Новгород",
+  "nameEn": "Nizhny Novgorod",
+  "country": "Russia",
+  "region": "russia",
+  "networkQid": "Q332631",
+  "systemNameRu": "Нижегородский метрополитен",
+  "systemNameEn": "Nizhny Novgorod Metro",
+  "openedYear": 1985,
+  "officialMapUrl": "https://metronn.ru/",
+  "wikiUrl": "https://ru.wikipedia.org/wiki/Список_станций_Нижегородского_метрополитена",
+  "commonsQuery": "filetype:svg Nizhny Novgorod Metro map",
+  "style": {
+    "grid": "octolinear",
+    "font": "Sans-serif",
+    "stationMarker": "circle",
+    "transferMarker": "shared-node"
+  },
+  "stats": {
+    "stationsCollected": 23,
+    "withCoordinates": 23,
+    "withOpenedYear": 15,
+    "withRidership": 0,
+    "edgesCollected": 24,
+    "linesCollected": 2
+  },
+  "referenceMap": {
+    "file": "data/references/nizhny-novgorod.png",
+    "commonsTitle": "File:Central Nizhny Novgorod metro lines.svg",
+    "originalSvgUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Central_Nizhny_Novgorod_metro_lines.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sizeKb": 70
+  },
+  "error": null,
+  "cityQid": "Q891",
+  "systemRidership": {
+    "annualMillions": 36,
+    "dailyThousands": 98,
+    "source": "МП Нижегородское метро"
+  }
+}

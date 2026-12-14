@@ -1,0 +1,46 @@
+{
+  "slug": "moscow",
+  "nameRu": "Москва",
+  "nameEn": "Moscow",
+  "country": "Russia",
+  "region": "russia",
+  "networkQid": "Q5499",
+  "systemNameRu": "Московский метрополитен",
+  "systemNameEn": "Moscow Metro",
+  "openedYear": 1935,
+  "officialMapUrl": "https://transport.mos.ru/metro/map",
+  "wikiUrl": "https://ru.wikipedia.org/wiki/Список_станций_Московского_метрополитена",
+  "commonsQuery": "filetype:svg Moscow Metro map",
+  "style": {
+    "grid": "octolinear + concentric rings",
+    "font": "Moscow Sans",
+    "stationMarker": "perpendicular-tick",
+    "transferMarker": "white-core-rings-capsule"
+  },
+  "stats": {
+    "stationsCollected": 319,
+    "withCoordinates": 314,
+    "withOpenedYear": 276,
+    "withRidership": 275,
+    "edgesCollected": 305,
+    "linesCollected": 18
+  },
+  "referenceMap": {
+    "file": "data/references/moscow.png",
+    "commonsTitle": "File:Map of 2010 Moscow Metro bombings.svg",
+    "originalSvgUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Map_of_2010_Moscow_Metro_bombings.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sizeKb": 952
+  },
+  "error": null,
+  "systemRidership": {
+    "annualMillions": 2500,
+    "dailyThousands": 7200,
+    "source": "ГУП Московский метрополитен / ДТ Москвы"
+  },
+  "ridershipDataset": {
+    "source": "Портал открытых данных Москвы (data.mos.ru #62743, Дептранс Москвы)",
+    "year": 2026,
+    "matchedStations": 275,
+    "totalWithRidership": 275
+  }
+}

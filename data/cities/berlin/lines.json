@@ -1,0 +1,62 @@
+[
+  {
+    "wikidataId": "Q99702",
+    "nameRu": "линия U3",
+    "nameEn": "U3",
+    "color": "#00A991"
+  },
+  {
+    "wikidataId": "Q99725",
+    "nameRu": "линия U7",
+    "nameEn": "U7",
+    "color": "#34A0D2"
+  },
+  {
+    "wikidataId": "Q99729",
+    "nameRu": "линия U8",
+    "nameEn": "U8",
+    "color": "#00609E"
+  },
+  {
+    "wikidataId": "Q99744",
+    "nameRu": "линия U9",
+    "nameEn": "U9",
+    "color": "#F38901"
+  },
+  {
+    "wikidataId": "Q648121",
+    "nameRu": "M-Bahn",
+    "nameEn": "M-Bahn",
+    "color": "#FFDE80"
+  },
+  {
+    "wikidataId": "Q99691",
+    "nameRu": "линия U1",
+    "nameEn": "U1",
+    "color": "#65BD00"
+  },
+  {
+    "wikidataId": "Q99697",
+    "nameRu": "линия U2",
+    "nameEn": "U2",
+    "color": "#EA5006"
+  },
+  {
+    "wikidataId": "Q99708",
+    "nameRu": "линия U4",
+    "nameEn": "U4",
+    "color": "#FFD900"
+  },
+  {
+    "wikidataId": "Q99711",
+    "nameRu": "линия U5",
+    "nameEn": "U5",
+    "color": "#672F17"
+  },
+  {
+    "wikidataId": "Q99720",
+    "nameRu": "линия U6",
+    "nameEn": "U6",
+    "color": "#9070C1"
+  }
+]

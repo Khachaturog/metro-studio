@@ -1,0 +1,140 @@
+[
+  {
+    "wikidataId": "Q205355",
+    "nameRu": "Центральная линия",
+    "nameEn": "Central line",
+    "color": "#DC241F"
+  },
+  {
+    "wikidataId": "Q203030",
+    "nameRu": "линия Виктория",
+    "nameEn": "Victoria line",
+    "color": "#0098D8"
+  },
+  {
+    "wikidataId": "Q19892",
+    "nameRu": "линия Бейкерлоо",
+    "nameEn": "Bakerloo line",
+    "color": "#894E25"
+  },
+  {
+    "wikidataId": "Q19891",
+    "nameRu": "линия Метрополитэн",
+    "nameEn": "Metropolitan line",
+    "color": "#9B0058"
+  },
+  {
+    "wikidataId": "Q207699",
+    "nameRu": "линия Ватерлоо-энд-Сити",
+    "nameEn": "Waterloo & City line",
+    "color": "#93CEBA"
+  },
+  {
+    "wikidataId": "Q207689",
+    "nameRu": "линия Пикадилли",
+    "nameEn": "Piccadilly line",
+    "color": "#0019A8"
+  },
+  {
+    "wikidataId": "Q211270",
+    "nameRu": "линия Хаммерсмит-энд-Сити",
+    "nameEn": "Hammersmith & City line",
+    "color": "#F4A9BE"
+  },
+  {
+    "wikidataId": "Q211265",
+    "nameRu": "линия Дистрикт",
+    "nameEn": "District line",
+    "color": "#007D32"
+  },
+  {
+    "wikidataId": "Q210321",
+    "nameRu": "Кольцевая линия",
+    "nameEn": "Circle line",
+    "color": "#FFCE00"
+  },
+  {
+    "wikidataId": "Q214793",
+    "nameRu": "Северная линия",
+    "nameEn": "Northern line",
+    "color": "#000000"
+  },
+  {
+    "wikidataId": "Q1099856",
+    "nameRu": "Epping Ongar Railway",
+    "nameEn": "Epping Ongar Railway",
+    "color": null
+  },
+  {
+    "wikidataId": "Q6671156",
+    "nameRu": "London–Aylesbury line",
+    "nameEn": "London–Aylesbury line",
+    "color": null
+  },
+  {
+    "wikidataId": "Q1194990",
+    "nameRu": "Thameslink",
+    "nameEn": "Thameslink",
+    "color": null
+  },
+  {
+    "wikidataId": "Q6265162",
+    "nameRu": "Waterloo–Reading Line",
+    "nameEn": "Waterloo–Reading Line",
+    "color": null
+  },
+  {
+    "wikidataId": "Q106104076",
+    "nameRu": "London, Tilbury and Southend line",
+    "nameEn": "London, Tilbury and Southend line",
+    "color": null
+  },
+  {
+    "wikidataId": "Q961290",
+    "nameRu": "Юбилейная линия",
+    "nameEn": "Jubilee line",
+    "color": "#A1A5A7"
+  },
+  {
+    "wikidataId": "Q831794",
+    "nameRu": "Линия Восточного Лондона",
+    "nameEn": "East London Line",
+    "color": "#EF7B10"
+  },
+  {
+    "wikidataId": "Q19889",
+    "nameRu": "Железная дорога Западного побережья",
+    "nameEn": "West Coast Main Line",
+    "color": null
+  },
+  {
+    "wikidataId": "Q17019258",
+    "nameRu": "Tottenham and Forest Gate Railway",
+    "nameEn": "Tottenham and Forest Gate Railway",
+    "color": null
+  },
+  {
+    "wikidataId": "Q5604040",
+    "nameRu": "West Ealing Loop, West Ealing Junction to Greenford West Junction",
+    "nameEn": "West Ealing Loop, West Ealing Junction to Greenford West Junction",
+    "color": null
+  },
+  {
+    "wikidataId": "Q110199220",
+    "nameRu": "London Liverpool Street to Enfield Town",
+    "nameEn": "London Liverpool Street to Enfield Town",
+    "color": "#E87722"
+  },
+  {
+    "wikidataId": "Q110199223",
+    "nameRu": "London Liverpool Street to Cheshunt",
+    "nameEn": "London Liverpool Street to Cheshunt",
+    "color": "#E87722"
+  },
+  {
+    "wikidataId": "Q1540080",
+    "nameRu": "Хитроу Экспресс",
+    "nameEn": "Heathrow Express",
+    "color": "#532E63"
+  }
+]

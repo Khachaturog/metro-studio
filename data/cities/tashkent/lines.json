@@ -1,0 +1,26 @@
+[
+  {
+    "wikidataId": "Q4534678",
+    "nameRu": "Юнусабадская линия",
+    "nameEn": "Yunusobod Line",
+    "color": "#009900"
+  },
+  {
+    "wikidataId": "Q55663681",
+    "nameRu": "Линия Тридцатилетия независимости Узбекистана",
+    "nameEn": "The thirtieth anniversary of Uzbekistan's independence Line",
+    "color": "#FFD702"
+  },
+  {
+    "wikidataId": "Q4515924",
+    "nameRu": "Чиланзарская линия",
+    "nameEn": "Chilonzor Line",
+    "color": "#FF0000"
+  },
+  {
+    "wikidataId": "Q2001449",
+    "nameRu": "Узбекистанская линия",
+    "nameEn": "Oʻzbekiston Line",
+    "color": "#000099"
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "slug": "tashkent",
+  "nameRu": "Ташкент",
+  "nameEn": "Tashkent",
+  "country": "Uzbekistan",
+  "region": "cis",
+  "networkQid": "Q491885",
+  "systemNameRu": "Ташкентский метрополитен",
+  "systemNameEn": "Tashkent Metro",
+  "openedYear": 1977,
+  "officialMapUrl": "https://tashtrans.uz/",
+  "wikiUrl": "https://ru.wikipedia.org/wiki/Список_станций_Ташкентского_метрополитена",
+  "commonsQuery": "filetype:svg Tashkent Metro map",
+  "style": {
+    "grid": "octolinear",
+    "font": "Sans-serif",
+    "stationMarker": "circle",
+    "transferMarker": "connected-circles"
+  },
+  "stats": {
+    "stationsCollected": 33,
+    "withCoordinates": 33,
+    "withOpenedYear": 33,
+    "withRidership": 0,
+    "edgesCollected": 23,
+    "linesCollected": 4
+  },
+  "referenceMap": {
+    "file": "data/references/tashkent.png",
+    "commonsTitle": "File:Tashkent metro logo.svg",
+    "originalSvgUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Tashkent_metro_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sizeKb": 161
+  },
+  "error": null,
+  "cityQid": "Q269",
+  "systemRidership": {
+    "annualMillions": 172,
+    "dailyThousands": 470,
+    "source": "Тошкент метрополитени"
+  }
+}

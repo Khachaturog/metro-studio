@@ -1,0 +1,40 @@
+{
+  "slug": "berlin",
+  "nameRu": "Берлин",
+  "nameEn": "Berlin",
+  "country": "Germany",
+  "region": "world",
+  "networkQid": "Q68646",
+  "systemNameRu": "Берлинский метрополитен (U-Bahn)",
+  "systemNameEn": "Berlin U-Bahn",
+  "openedYear": 1902,
+  "officialMapUrl": "https://www.bvg.de/en/connections/network-maps-and-routes",
+  "wikiUrl": "https://en.wikipedia.org/wiki/List_of_Berlin_U-Bahn_stations",
+  "commonsQuery": "filetype:svg Berlin U-Bahn S-Bahn map",
+  "style": {
+    "grid": "octolinear + S-Bahn ring",
+    "font": "FF Transit",
+    "stationMarker": "white-circle",
+    "transferMarker": "capsule"
+  },
+  "stats": {
+    "stationsCollected": 179,
+    "withCoordinates": 179,
+    "withOpenedYear": 179,
+    "withRidership": 0,
+    "edgesCollected": 204,
+    "linesCollected": 10
+  },
+  "referenceMap": {
+    "file": "data/references/berlin.png",
+    "commonsTitle": "File:Berlin U-bahn und S-bahn.svg",
+    "originalSvgUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Berlin_U-bahn_und_S-bahn.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sizeKb": 814
+  },
+  "error": null,
+  "systemRidership": {
+    "annualMillions": 550,
+    "dailyThousands": 1500,
+    "source": "BVG Berlin"
+  }
+}

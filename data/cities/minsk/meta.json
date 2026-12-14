@@ -1,0 +1,41 @@
+{
+  "slug": "minsk",
+  "nameRu": "Минск",
+  "nameEn": "Minsk",
+  "country": "Belarus",
+  "region": "cis",
+  "networkQid": "Q232177",
+  "systemNameRu": "Минский метрополитен",
+  "systemNameEn": "Minsk Metro",
+  "openedYear": 1984,
+  "officialMapUrl": "https://metropoliten.by/schem/",
+  "wikiUrl": "https://ru.wikipedia.org/wiki/Список_станций_Минского_метрополитена",
+  "commonsQuery": "filetype:svg Minsk Metro map",
+  "style": {
+    "grid": "octolinear",
+    "font": "Sans-serif",
+    "stationMarker": "tick",
+    "transferMarker": "capsule"
+  },
+  "stats": {
+    "stationsCollected": 42,
+    "withCoordinates": 29,
+    "withOpenedYear": 22,
+    "withRidership": 0,
+    "edgesCollected": 18,
+    "linesCollected": 3
+  },
+  "referenceMap": {
+    "file": "data/references/minsk.png",
+    "commonsTitle": "File:Minsk Metro Map.svg",
+    "originalSvgUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Minsk_Metro_Map.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sizeKb": 1111
+  },
+  "error": null,
+  "cityQid": "Q2280",
+  "systemRidership": {
+    "annualMillions": 234,
+    "dailyThousands": 640,
+    "source": "ГП Минский метрополитен"
+  }
+}

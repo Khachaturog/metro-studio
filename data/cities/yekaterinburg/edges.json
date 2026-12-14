@@ -1,0 +1,82 @@
+[
+  {
+    "fromQid": "Q1872446",
+    "toQid": "Q2389715",
+    "fromName": "Площадь 1905 года",
+    "toName": "Динамо",
+    "lineQid": "Q2287047",
+    "lineName": "Уральская линия",
+    "lineColor": "#007A3D",
+    "distanceMeters": 1328
+  },
+  {
+    "fromQid": "Q1872446",
+    "toQid": "Q1980487",
+    "fromName": "Площадь 1905 года",
+    "toName": "Геологическая",
+    "lineQid": "Q2287047",
+    "lineName": "Уральская линия",
+    "lineColor": "#007A3D",
+    "distanceMeters": 982
+  },
+  {
+    "fromQid": "Q1980487",
+    "toQid": "Q3663002",
+    "fromName": "Геологическая",
+    "toName": "Чкаловская",
+    "lineQid": "Q2287047",
+    "lineName": "Уральская линия",
+    "lineColor": "#007A3D",
+    "distanceMeters": 2142
+  },
+  {
+    "fromQid": "Q2389654",
+    "toQid": "Q2389706",
+    "fromName": "Уралмаш",
+    "toName": "Проспект Космонавтов",
+    "lineQid": "Q2287047",
+    "lineName": "Уральская линия",
+    "lineColor": "#007A3D",
+    "distanceMeters": 1545
+  },
+  {
+    "fromQid": "Q2389654",
+    "toQid": "Q2389760",
+    "fromName": "Уралмаш",
+    "toName": "Машиностроителей",
+    "lineQid": "Q2287047",
+    "lineName": "Уральская линия",
+    "lineColor": "#007A3D",
+    "distanceMeters": 1118
+  },
+  {
+    "fromQid": "Q2389715",
+    "toQid": "Q2389728",
+    "fromName": "Динамо",
+    "toName": "Уральская",
+    "lineQid": "Q2287047",
+    "lineName": "Уральская линия",
+    "lineColor": "#007A3D",
+    "distanceMeters": 1146
+  },
+  {
+    "fromQid": "Q2389728",
+    "toQid": "Q2389760",
+    "fromName": "Уральская",
+    "toName": "Машиностроителей",
+    "lineQid": "Q2287047",
+    "lineName": "Уральская линия",
+    "lineColor": "#007A3D",
+    "distanceMeters": 2280
+  },
+  {
+    "fromQid": "Q3663002",
+    "toQid": "Q4095097",
+    "fromName": "Чкаловская",
+    "toName": "Ботаническая",
+    "lineQid": "Q2287047",
+    "lineName": "Уральская линия",
+    "lineColor": "#007A3D",
+    "distanceMeters": 1716
+  }
+]

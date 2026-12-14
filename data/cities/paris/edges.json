@@ -1,0 +1,4732 @@
+[
+  {
+    "fromQid": "Q1061527",
+    "toQid": "Q970075",
+    "fromName": "Шанз-Элизе — Клемансо",
+    "toName": "Конкорд",
+    "lineQid": "Q13224",
+    "lineName": "Линия 1",
+    "lineColor": "#FFBE00",
+    "distanceMeters": 697
+  },
+  {
+    "fromQid": "Q1061527",
+    "toQid": "Q1445234",
+    "fromName": "Шанз-Элизе — Клемансо",
+    "toName": "Франклин Д. Рузвельт",
+    "lineQid": "Q13224",
+    "lineName": "Линия 1",
+    "lineColor": "#FFBE00",
+    "distanceMeters": 464
+  },
+  {
+    "fromQid": "Q1110656",
+    "toQid": "Q568195",
+    "fromName": "Колонель-Фабьен",
+    "toName": "Жорес",
+    "lineQid": "Q50718",
+    "lineName": "Линия 2",
+    "lineColor": "#0055C8",
+    "distanceMeters": 539
+  },
+  {
+    "fromQid": "Q1110656",
+    "toQid": "Q815946",
+    "fromName": "Колонель-Фабьен",
+    "toName": "Бельвиль",
+    "lineQid": "Q50718",
+    "lineName": "Линия 2",
+    "lineColor": "#0055C8",
+    "distanceMeters": 841
+  },
+  {
+    "fromQid": "Q1137705",
+    "toQid": "Q119911",
+    "fromName": "Куронь",
+    "toName": "Менильмонтан",
+    "lineQid": "Q50718",
+    "lineName": "Линия 2",
+    "lineColor": "#0055C8",
+    "distanceMeters": 425
+  },
+  {
+    "fromQid": "Q1137705",
+    "toQid": "Q815946",
+    "fromName": "Куронь",
+    "toName": "Бельвиль",
+    "lineQid": "Q50718",
+    "lineName": "Линия 2",
+    "lineColor": "#0055C8",
+    "distanceMeters": 371
+  },
+  {
+    "fromQid": "Q119911",
+    "toQid": "Q176582",
+    "fromName": "Менильмонтан",
+    "toName": "Пер-Лашез",
+    "lineQid": "Q50718",
+    "lineName": "Линия 2",
+    "lineColor": "#0055C8",
+    "distanceMeters": 451
+  },
+  {
+    "fromQid": "Q1344536",
+    "toQid": "Q649160",
+    "fromName": "Порт-Майо",
+    "toName": "Ле-Саблон",
+    "lineQid": "Q13224",
+    "lineName": "Линия 1",
+    "lineColor": "#FFBE00",
+    "distanceMeters": 754
+  },
+  {
+    "fromQid": "Q1344536",
+    "toQid": "Q645400",
+    "fromName": "Порт-Майо",
+    "toName": "Аржантин",
+    "lineQid": "Q13224",
+    "lineName": "Линия 1",
+    "lineColor": "#FFBE00",
+    "distanceMeters": 611
+  },
+  {
+    "fromQid": "Q1418711",
+    "toQid": "Q1576928",
+    "fromName": "Насьон",
+    "toName": "Порт-де-Венсен",
+    "lineQid": "Q13224",
+    "lineName": "Линия 1",
+    "lineColor": "#FFBE00",
+    "distanceMeters": 962
+  },
+  {
+    "fromQid": "Q1418711",
+    "toQid": "Q517844",
+    "fromName": "Насьон",
+    "toName": "Аврон",
+    "lineQid": "Q50718",
+    "lineName": "Линия 2",
+    "lineColor": "#0055C8",
+    "distanceMeters": 396
+  },
+  {
+    "fromQid": "Q1418711",
+    "toQid": "Q647271",
+    "fromName": "Насьон",
+    "toName": "Рёйи — Дидро",
+    "lineQid": "Q13224",
+    "lineName": "Линия 1",
+    "lineColor": "#FFBE00",
+    "distanceMeters": 720
+  },
+  {
+    "fromQid": "Q1418821",
+    "toQid": "Q1577103",
+    "fromName": "Сталинград",
+    "toName": "Ля-Шапель",
+    "lineQid": "Q50718",
+    "lineName": "Линия 2",
+    "lineColor": "#0055C8",
+    "distanceMeters": 437
+  },
+  {
+    "fromQid": "Q1418821",
+    "toQid": "Q568195",
+    "fromName": "Сталинград",
+    "toName": "Жорес",
+    "lineQid": "Q50718",
+    "lineName": "Линия 2",
+    "lineColor": "#0055C8",
+    "distanceMeters": 393
+  },
+  {
+    "fromQid": "Q1445234",
+    "toQid": "Q690975",
+    "fromName": "Франклин Д. Рузвельт",
+    "toName": "Георг V",
+    "lineQid": "Q13224",
+    "lineName": "Линия 1",
+    "lineColor": "#FFBE00",
+    "distanceMeters": 647
+  },
+  {
+    "fromQid": "Q1459231",
+    "toQid": "Q800624",
+    "fromName": "Виктор Гюго",
+    "toName": "Шарль де Голль — Этуаль",
+    "lineQid": "Q50718",
+    "lineName": "Линия 2",
+    "lineColor": "#0055C8",
+    "distanceMeters": 944
+  },
+  {
+    "fromQid": "Q1459231",
+    "toQid": "Q1459245",
+    "fromName": "Виктор Гюго",
+    "toName": "Порт-Дофин",
+    "lineQid": "Q50718",
+    "lineName": "Линия 2",
+    "lineColor": "#0055C8",
+    "distanceMeters": 637
+  },
+  {
+    "fromQid": "Q1461794",
+    "toQid": "Q1467113",
+    "fromName": "Лувр — Риволи",
+    "toName": "Пале-Руаяль — Мюзе-дю-Лувр",
+    "lineQid": "Q13224",
+    "lineName": "Линия 1",
+    "lineColor": "#FFBE00",
+    "distanceMeters": 458
+  },
+  {
+    "fromQid": "Q1461794",
+    "toQid": "Q601484",
+    "fromName": "Лувр — Риволи",
+    "toName": "Шатле",
+    "lineQid": "Q13224",
+    "lineName": "Линия 1",
+    "lineColor": "#FFBE00",
+    "distanceMeters": 501
+  },
+  {
+    "fromQid": "Q1467113",
+    "toQid": "Q666009",
+    "fromName": "Пале-Руаяль — Мюзе-дю-Лувр",
+    "toName": "Тюильри",
+    "lineQid": "Q13224",
+    "lineName": "Линия 1",
+    "lineColor": "#FFBE00",
+    "distanceMeters": 442
+  },
+  {
+    "fromQid": "Q1511335",
+    "toQid": "Q1717241",
+    "fromName": "Вилье",
+    "toName": "Монсо",
+    "lineQid": "Q50718",
+    "lineName": "Линия 2",
+    "lineColor": "#0055C8",
+    "distanceMeters": 483
+  },
+  {
+    "fromQid": "Q1511335",
+    "toQid": "Q567806",
+    "fromName": "Вилье",
+    "toName": "Ром",
+    "lineQid": "Q50718",
+    "lineName": "Линия 2",
+    "lineColor": "#0055C8",
+    "distanceMeters": 550
+  },
+  {
+    "fromQid": "Q1535005",
+    "toQid": "Q508256",
+    "fromName": "Сен-Поль",
+    "toName": "Бастий",
+    "lineQid": "Q13224",
+    "lineName": "Линия 1",
+    "lineColor": "#FFBE00",
+    "distanceMeters": 674
+  },
+  {
+    "fromQid": "Q1535005",
+    "toQid": "Q968939",
+    "fromName": "Сен-Поль",
+    "toName": "Отель-де-Виль",
+    "lineQid": "Q13224",
+    "lineName": "Линия 1",
+    "lineColor": "#FFBE00",
+    "distanceMeters": 717
+  },
+  {
+    "fromQid": "Q1576928",
+    "toQid": "Q1784678",
+    "fromName": "Порт-де-Венсен",
+    "toName": "Сен-Манде",
+    "lineQid": "Q13224",
+    "lineName": "Линия 1",
+    "lineColor": "#FFBE00",
+    "distanceMeters": 724
+  },
+  {
+    "fromQid": "Q1577103",
+    "toQid": "Q807893",
+    "fromName": "Ля-Шапель",
+    "toName": "Барбес — Рошуар",
+    "lineQid": "Q50718",
+    "lineName": "Линия 2",
+    "lineColor": "#0055C8",
+    "distanceMeters": 756
+  },
+  {
+    "fromQid": "Q1577219",
+    "toQid": "Q1785459",
+    "fromName": "Александр Дюма",
+    "toName": "Филип-Огюст",
+    "lineQid": "Q50718",
+    "lineName": "Линия 2",
+    "lineColor": "#0055C8",
+    "distanceMeters": 423
+  },
+  {
+    "fromQid": "Q1577219",
+    "toQid": "Q517844",
+    "fromName": "Александр Дюма",
+    "toName": "Аврон",
+    "lineQid": "Q50718",
+    "lineName": "Линия 2",
+    "lineColor": "#0055C8",
+    "distanceMeters": 546
+  },
+  {
+    "fromQid": "Q1717241",
+    "toQid": "Q646583",
+    "fromName": "Монсо",
+    "toName": "Курсель",
+    "lineQid": "Q50718",
+    "lineName": "Линия 2",
+    "lineColor": "#0055C8",
+    "distanceMeters": 318
+  },
+  {
+    "fromQid": "Q176582",
+    "toQid": "Q1785459",
+    "fromName": "Пер-Лашез",
+    "toName": "Филип-Огюст",
+    "lineQid": "Q50718",
+    "lineName": "Линия 2",
+    "lineColor": "#0055C8",
+    "distanceMeters": 571
+  },
+  {
+    "fromQid": "Q338898",
+    "toQid": "Q612971",
+    "fromName": "Пигаль",
+    "toName": "Анвер",
+    "lineQid": "Q50718",
+    "lineName": "Линия 2",
+    "lineColor": "#0055C8",
+    "distanceMeters": 532
+  },
+  {
+    "fromQid": "Q338898",
+    "toQid": "Q881406",
+    "fromName": "Пигаль",
+    "toName": "Бланш",
+    "lineQid": "Q50718",
+    "lineName": "Линия 2",
+    "lineColor": "#0055C8",
+    "distanceMeters": 324
+  },
+  {
+    "fromQid": "Q508256",
+    "toQid": "Q614049",
+    "fromName": "Бастий",
+    "toName": "Гар-де-Льйон",
+    "lineQid": "Q13224",
+    "lineName": "Линия 1",
+    "lineColor": "#FFBE00",
+    "distanceMeters": 973
+  },
+  {
+    "fromQid": "Q567806",
+    "toQid": "Q610012",
+    "fromName": "Ром",
+    "toName": "Пляс-де-Клиши",
+    "lineQid": "Q50718",
+    "lineName": "Линия 2",
+    "lineColor": "#0055C8",
+    "distanceMeters": 435
+  },
+  {
+    "fromQid": "Q601484",
+    "toQid": "Q968939",
+    "fromName": "Шатле",
+    "toName": "Отель-де-Виль",
+    "lineQid": "Q13224",
+    "lineName": "Линия 1",
+    "lineColor": "#FFBE00",
+    "distanceMeters": 343
+  },
+  {
+    "fromQid": "Q610012",
+    "toQid": "Q881406",
+    "fromName": "Пляс-де-Клиши",
+    "toName": "Бланш",
+    "lineQid": "Q50718",
+    "lineName": "Линия 2",
+    "lineColor": "#0055C8",
+    "distanceMeters": 448
+  },
+  {
+    "fromQid": "Q612971",
+    "toQid": "Q807893",
+    "fromName": "Анвер",
+    "toName": "Барбес — Рошуар",
+    "lineQid": "Q50718",
+    "lineName": "Линия 2",
+    "lineColor": "#0055C8",
+    "distanceMeters": 379
+  },
+  {
+    "fromQid": "Q614049",
+    "toQid": "Q647271",
+    "fromName": "Гар-де-Льйон",
+    "toName": "Рёйи — Дидро",
+    "lineQid": "Q13224",
+    "lineName": "Линия 1",
+    "lineColor": "#FFBE00",
+    "distanceMeters": 926
+  },
+  {
+    "fromQid": "Q635744",
+    "toQid": "Q800624",
+    "fromName": "Терн",
+    "toName": "Шарль де Голль — Этуаль",
+    "lineQid": "Q50718",
+    "lineName": "Линия 2",
+    "lineColor": "#0055C8",
+    "distanceMeters": 429
+  },
+  {
+    "fromQid": "Q635744",
+    "toQid": "Q646583",
+    "fromName": "Терн",
+    "toName": "Курсель",
+    "lineQid": "Q50718",
+    "lineName": "Линия 2",
+    "lineColor": "#0055C8",
+    "distanceMeters": 435
+  },
+  {
+    "fromQid": "Q645400",
+    "toQid": "Q800624",
+    "fromName": "Аржантин",
+    "toName": "Шарль де Голль — Этуаль",
+    "lineQid": "Q13224",
+    "lineName": "Линия 1",
+    "lineColor": "#FFBE00",
+    "distanceMeters": 487
+  },
+  {
+    "fromQid": "Q666009",
+    "toQid": "Q970075",
+    "fromName": "Тюильри",
+    "toName": "Конкорд",
+    "lineQid": "Q13224",
+    "lineName": "Линия 1",
+    "lineColor": "#FFBE00",
+    "distanceMeters": 546
+  },
+  {
+    "fromQid": "Q690975",
+    "toQid": "Q800624",
+    "fromName": "Георг V",
+    "toName": "Шарль де Голль — Этуаль",
+    "lineQid": "Q13224",
+    "lineName": "Линия 1",
+    "lineColor": "#FFBE00",
+    "distanceMeters": 437
+  },
+  {
+    "fromQid": "Q1237945",
+    "toQid": "Q1272925",
+    "fromName": "Йена",
+    "toName": "Трокадеро",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 515
+  },
+  {
+    "fromQid": "Q1272925",
+    "toQid": "Q771548",
+    "fromName": "Трокадеро",
+    "toName": "Рю-де-ля-Помп",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 661
+  },
+  {
+    "fromQid": "Q1341849",
+    "toQid": "Q713944",
+    "fromName": "Репюблик",
+    "toName": "Ар-э-Метье",
+    "lineQid": "Q50756",
+    "lineName": "Линия 11",
+    "lineColor": "#6E491E",
+    "distanceMeters": 529
+  },
+  {
+    "fromQid": "Q1341849",
+    "toQid": "Q1403165",
+    "fromName": "Репюблик",
+    "toName": "Страсбур — Сен-Дени",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 701
+  },
+  {
+    "fromQid": "Q1341849",
+    "toQid": "Q1536969",
+    "fromName": "Репюблик",
+    "toName": "Гонкур",
+    "lineQid": "Q50756",
+    "lineName": "Линия 11",
+    "lineColor": "#6E491E",
+    "distanceMeters": 626
+  },
+  {
+    "fromQid": "Q1341849",
+    "toQid": "Q1578030",
+    "fromName": "Репюблик",
+    "toName": "Оберкампф",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 530
+  },
+  {
+    "fromQid": "Q1403165",
+    "toQid": "Q892720",
+    "fromName": "Страсбур — Сен-Дени",
+    "toName": "Бон-Нувель",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 421
+  },
+  {
+    "fromQid": "Q1415143",
+    "toQid": "Q1511392",
+    "fromName": "Ла Мотт-Пике — Гренель",
+    "toName": "Сегюр",
+    "lineQid": "Q50754",
+    "lineName": "Линия 10",
+    "lineColor": "#DC9600",
+    "distanceMeters": 714
+  },
+  {
+    "fromQid": "Q1415143",
+    "toQid": "Q790593",
+    "fromName": "Ла Мотт-Пике — Гренель",
+    "toName": "Авеню Эмиль Золя",
+    "lineQid": "Q50754",
+    "lineName": "Линия 10",
+    "lineColor": "#DC9600",
+    "distanceMeters": 304
+  },
+  {
+    "fromQid": "Q1018331",
+    "toQid": "Q1418711",
+    "fromName": "Бузенваль",
+    "toName": "Насьон",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 560
+  },
+  {
+    "fromQid": "Q1418711",
+    "toQid": "Q1969472",
+    "fromName": "Насьон",
+    "toName": "Рю-де-Буле",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 570
+  },
+  {
+    "fromQid": "Q1445234",
+    "toQid": "Q1768692",
+    "fromName": "Франклин Д. Рузвельт",
+    "toName": "Альма — Марсо",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 740
+  },
+  {
+    "fromQid": "Q1445234",
+    "toQid": "Q1784247",
+    "fromName": "Франклин Д. Рузвельт",
+    "toName": "Сен-Филипп-дю-Руль",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 360
+  },
+  {
+    "fromQid": "Q1494179",
+    "toQid": "Q937680",
+    "fromName": "Гар д'Остерлиц",
+    "toName": "Шевальре",
+    "lineQid": "Q50754",
+    "lineName": "Линия 10",
+    "lineColor": "#DC9600",
+    "distanceMeters": 874
+  },
+  {
+    "fromQid": "Q1463644",
+    "toQid": "Q1494179",
+    "fromName": "Жюссьё",
+    "toName": "Гар д'Остерлиц",
+    "lineQid": "Q50754",
+    "lineName": "Линия 10",
+    "lineColor": "#DC9600",
+    "distanceMeters": 767
+  },
+  {
+    "fromQid": "Q1103432",
+    "toQid": "Q1511318",
+    "fromName": "Клюни — Ля-Сорбонн",
+    "toName": "Одеон",
+    "lineQid": "Q50754",
+    "lineName": "Линия 10",
+    "lineColor": "#DC9600",
+    "distanceMeters": 439
+  },
+  {
+    "fromQid": "Q1511318",
+    "toQid": "Q974510",
+    "fromName": "Одеон",
+    "toName": "Мабильон",
+    "lineQid": "Q50754",
+    "lineName": "Линия 10",
+    "lineColor": "#DC9600",
+    "distanceMeters": 247
+  },
+  {
+    "fromQid": "Q1511406",
+    "toQid": "Q649273",
+    "fromName": "Гавр — Комартен",
+    "toName": "Сент-Огюстен",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 397
+  },
+  {
+    "fromQid": "Q1511406",
+    "toQid": "Q951466",
+    "fromName": "Гавр — Комартен",
+    "toName": "Шоссе-д’Антен — Лафайет",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 471
+  },
+  {
+    "fromQid": "Q1450538",
+    "toQid": "Q1578030",
+    "fromName": "Сент-Амбруаз",
+    "toName": "Оберкампф",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 499
+  },
+  {
+    "fromQid": "Q601484",
+    "toQid": "Q968939",
+    "fromName": "Шатле",
+    "toName": "Отель-де-Виль",
+    "lineQid": "Q50756",
+    "lineName": "Линия 11",
+    "lineColor": "#6E491E",
+    "distanceMeters": 343
+  },
+  {
+    "fromQid": "Q646376",
+    "toQid": "Q713944",
+    "fromName": "Рамбюто",
+    "toName": "Ар-э-Метье",
+    "lineQid": "Q50756",
+    "lineName": "Линия 11",
+    "lineColor": "#6E491E",
+    "distanceMeters": 452
+  },
+  {
+    "fromQid": "Q1969303",
+    "toQid": "Q815946",
+    "fromName": "Пирене",
+    "toName": "Бельвиль",
+    "lineQid": "Q50756",
+    "lineName": "Линия 11",
+    "lineColor": "#6E491E",
+    "distanceMeters": 577
+  },
+  {
+    "fromQid": "Q1536969",
+    "toQid": "Q815946",
+    "fromName": "Гонкур",
+    "toName": "Бельвиль",
+    "lineQid": "Q50756",
+    "lineName": "Линия 11",
+    "lineColor": "#6E491E",
+    "distanceMeters": 554
+  },
+  {
+    "fromQid": "Q571159",
+    "toQid": "Q937680",
+    "fromName": "Библиотека Миттерана",
+    "toName": "Шевальре",
+    "lineQid": "Q50754",
+    "lineName": "Линия 10",
+    "lineColor": "#DC9600",
+    "distanceMeters": 851
+  },
+  {
+    "fromQid": "Q1412692",
+    "toQid": "Q951466",
+    "fromName": "Ришельё — Друо",
+    "toName": "Шоссе-д’Антен — Лафайет",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 377
+  },
+  {
+    "fromQid": "Q646376",
+    "toQid": "Q968939",
+    "fromName": "Рамбюто",
+    "toName": "Отель-де-Виль",
+    "lineQid": "Q50756",
+    "lineName": "Линия 11",
+    "lineColor": "#6E491E",
+    "distanceMeters": 494
+  },
+  {
+    "fromQid": "Q1061527",
+    "toQid": "Q1578045",
+    "fromName": "Шанз-Элизе — Клемансо",
+    "toName": "Миромениль",
+    "lineQid": "Q50759",
+    "lineName": "Линия 13",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 700
+  },
+  {
+    "fromQid": "Q1061527",
+    "toQid": "Q1528456",
+    "fromName": "Шанз-Элизе — Клемансо",
+    "toName": "Энвалид",
+    "lineQid": "Q50759",
+    "lineName": "Линия 13",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 734
+  },
+  {
+    "fromQid": "Q1417199",
+    "toQid": "Q1519529",
+    "fromName": "Мадлен",
+    "toName": "Сен-Лазар",
+    "lineQid": "Q50761",
+    "lineName": "Линия 14",
+    "lineColor": "#640082",
+    "distanceMeters": 660
+  },
+  {
+    "fromQid": "Q1417199",
+    "toQid": "Q1519529",
+    "fromName": "Мадлен",
+    "toName": "Сен-Лазар",
+    "lineQid": "Q50757",
+    "lineName": "Линия 12",
+    "lineColor": "#00643C",
+    "distanceMeters": 660
+  },
+  {
+    "fromQid": "Q1417199",
+    "toQid": "Q1501462",
+    "fromName": "Мадлен",
+    "toName": "Пирамид",
+    "lineQid": "Q50761",
+    "lineName": "Линия 14",
+    "lineColor": "#640082",
+    "distanceMeters": 867
+  },
+  {
+    "fromQid": "Q1417199",
+    "toQid": "Q970075",
+    "fromName": "Мадлен",
+    "toName": "Конкорд",
+    "lineQid": "Q50757",
+    "lineName": "Линия 12",
+    "lineColor": "#00643C",
+    "distanceMeters": 402
+  },
+  {
+    "fromQid": "Q1519529",
+    "toQid": "Q1866688",
+    "fromName": "Сен-Лазар",
+    "toName": "Льеж",
+    "lineQid": "Q50759",
+    "lineName": "Линия 13",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 467
+  },
+  {
+    "fromQid": "Q1519529",
+    "toQid": "Q1578045",
+    "fromName": "Сен-Лазар",
+    "toName": "Миромениль",
+    "lineQid": "Q50759",
+    "lineName": "Линия 13",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 873
+  },
+  {
+    "fromQid": "Q1519529",
+    "toQid": "Q3396323",
+    "fromName": "Сен-Лазар",
+    "toName": "Пон-Кардинет",
+    "lineQid": "Q50761",
+    "lineName": "Линия 14",
+    "lineColor": "#640082",
+    "distanceMeters": 1647
+  },
+  {
+    "fromQid": "Q1316395",
+    "toQid": "Q1519529",
+    "fromName": "Трините — д’Эстьен д’Орв",
+    "toName": "Сен-Лазар",
+    "lineQid": "Q50757",
+    "lineName": "Линия 12",
+    "lineColor": "#00643C",
+    "distanceMeters": 485
+  },
+  {
+    "fromQid": "Q1578103",
+    "toQid": "Q238902",
+    "fromName": "Пастер",
+    "toName": "Волонтер",
+    "lineQid": "Q50757",
+    "lineName": "Линия 12",
+    "lineColor": "#00643C",
+    "distanceMeters": 416
+  },
+  {
+    "fromQid": "Q1578103",
+    "toQid": "Q568013",
+    "fromName": "Пастер",
+    "toName": "Фальгьер",
+    "lineQid": "Q50757",
+    "lineName": "Линия 12",
+    "lineColor": "#00643C",
+    "distanceMeters": 428
+  },
+  {
+    "fromQid": "Q1622759",
+    "toQid": "Q1892927",
+    "fromName": "Маркс Дормуа",
+    "toName": "Маркаде — Пуассонье",
+    "lineQid": "Q50757",
+    "lineName": "Линия 12",
+    "lineColor": "#00643C",
+    "distanceMeters": 744
+  },
+  {
+    "fromQid": "Q1892927",
+    "toQid": "Q617430",
+    "fromName": "Маркаде — Пуассонье",
+    "toName": "Жюль Жоффрен",
+    "lineQid": "Q50757",
+    "lineName": "Линия 12",
+    "lineColor": "#00643C",
+    "distanceMeters": 415
+  },
+  {
+    "fromQid": "Q1969677",
+    "toQid": "Q1970325",
+    "fromName": "Ренн",
+    "toName": "Нотр-Дам-де-Шан",
+    "lineQid": "Q50757",
+    "lineName": "Линия 12",
+    "lineColor": "#00643C",
+    "distanceMeters": 410
+  },
+  {
+    "fromQid": "Q1970325",
+    "toQid": "Q764465",
+    "fromName": "Нотр-Дам-де-Шан",
+    "toName": "Монпарнас — Бьенвеню",
+    "lineQid": "Q50757",
+    "lineName": "Линия 12",
+    "lineColor": "#00643C",
+    "distanceMeters": 483
+  },
+  {
+    "fromQid": "Q306256",
+    "toQid": "Q338898",
+    "fromName": "Аббес",
+    "toName": "Пигаль",
+    "lineQid": "Q50757",
+    "lineName": "Линия 12",
+    "lineColor": "#00643C",
+    "distanceMeters": 260
+  },
+  {
+    "fromQid": "Q1937499",
+    "toQid": "Q338898",
+    "fromName": "Сен-Жорж",
+    "toName": "Пигаль",
+    "lineQid": "Q50757",
+    "lineName": "Линия 12",
+    "lineColor": "#00643C",
+    "distanceMeters": 432
+  },
+  {
+    "fromQid": "Q568013",
+    "toQid": "Q764465",
+    "fromName": "Фальгьер",
+    "toName": "Монпарнас — Бьенвеню",
+    "lineQid": "Q50757",
+    "lineName": "Линия 12",
+    "lineColor": "#00643C",
+    "distanceMeters": 370
+  },
+  {
+    "fromQid": "Q1316395",
+    "toQid": "Q575604",
+    "fromName": "Трините — д’Эстьен д’Орв",
+    "toName": "Нотр-Дам-де-Лорет",
+    "lineQid": "Q50757",
+    "lineName": "Линия 12",
+    "lineColor": "#00643C",
+    "distanceMeters": 437
+  },
+  {
+    "fromQid": "Q1937499",
+    "toQid": "Q575604",
+    "fromName": "Сен-Жорж",
+    "toName": "Нотр-Дам-де-Лорет",
+    "lineQid": "Q50757",
+    "lineName": "Линия 12",
+    "lineColor": "#00643C",
+    "distanceMeters": 260
+  },
+  {
+    "fromQid": "Q601484",
+    "toQid": "Q614049",
+    "fromName": "Шатле",
+    "toName": "Гар-де-Льйон",
+    "lineQid": "Q50761",
+    "lineName": "Линия 14",
+    "lineColor": "#640082",
+    "distanceMeters": 2499
+  },
+  {
+    "fromQid": "Q1501462",
+    "toQid": "Q601484",
+    "fromName": "Пирамид",
+    "toName": "Шатле",
+    "lineQid": "Q50761",
+    "lineName": "Линия 14",
+    "lineColor": "#640082",
+    "distanceMeters": 1218
+  },
+  {
+    "fromQid": "Q1866688",
+    "toQid": "Q610012",
+    "fromName": "Льеж",
+    "toName": "Пляс-де-Клиши",
+    "lineQid": "Q50759",
+    "lineName": "Линия 13",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 465
+  },
+  {
+    "fromQid": "Q610012",
+    "toQid": "Q780625",
+    "fromName": "Пляс-де-Клиши",
+    "toName": "Ля-Фурш",
+    "lineQid": "Q50759",
+    "lineName": "Линия 13",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 361
+  },
+  {
+    "fromQid": "Q614049",
+    "toQid": "Q818853",
+    "fromName": "Гар-де-Льйон",
+    "toName": "Берси",
+    "lineQid": "Q50761",
+    "lineName": "Линия 14",
+    "lineColor": "#640082",
+    "distanceMeters": 717
+  },
+  {
+    "fromQid": "Q1969289",
+    "toQid": "Q630642",
+    "fromName": "Порт-де-Версай",
+    "toName": "Конвансьон",
+    "lineQid": "Q50757",
+    "lineName": "Линия 12",
+    "lineColor": "#00643C",
+    "distanceMeters": 876
+  },
+  {
+    "fromQid": "Q630642",
+    "toQid": "Q769848",
+    "fromName": "Конвансьон",
+    "toName": "Вожирар",
+    "lineQid": "Q50757",
+    "lineName": "Линия 12",
+    "lineColor": "#00643C",
+    "distanceMeters": 425
+  },
+  {
+    "fromQid": "Q740744",
+    "toQid": "Q970075",
+    "fromName": "Ассамбле-Насьональ",
+    "toName": "Конкорд",
+    "lineQid": "Q50757",
+    "lineName": "Линия 12",
+    "lineColor": "#00643C",
+    "distanceMeters": 646
+  },
+  {
+    "fromQid": "Q1368640",
+    "toQid": "Q740744",
+    "fromName": "Сольферино",
+    "toName": "Ассамбле-Насьональ",
+    "lineQid": "Q50757",
+    "lineName": "Линия 12",
+    "lineColor": "#00643C",
+    "distanceMeters": 296
+  },
+  {
+    "fromQid": "Q1267446",
+    "toQid": "Q764465",
+    "fromName": "Дюрок",
+    "toName": "Монпарнас — Бьенвеню",
+    "lineQid": "Q50759",
+    "lineName": "Линия 13",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 630
+  },
+  {
+    "fromQid": "Q377782",
+    "toQid": "Q764465",
+    "fromName": "Гаите",
+    "toName": "Монпарнас — Бьенвеню",
+    "lineQid": "Q50759",
+    "lineName": "Линия 13",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 462
+  },
+  {
+    "fromQid": "Q1137613",
+    "toQid": "Q818853",
+    "fromName": "Кур-Сент-Эмильон",
+    "toName": "Берси",
+    "lineQid": "Q50761",
+    "lineName": "Линия 14",
+    "lineColor": "#640082",
+    "distanceMeters": 802
+  },
+  {
+    "fromQid": "Q1091392",
+    "toQid": "Q1341849",
+    "fromName": "Saint-Martin",
+    "toName": "Репюблик",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 356
+  },
+  {
+    "fromQid": "Q1091392",
+    "toQid": "Q1403165",
+    "fromName": "Saint-Martin",
+    "toName": "Страсбур — Сен-Дени",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 345
+  },
+  {
+    "fromQid": "Q1415143",
+    "toQid": "Q2687093",
+    "fromName": "Ла Мотт-Пике — Гренель",
+    "toName": "Champ de Mars",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 332
+  },
+  {
+    "fromQid": "Q1459245",
+    "toQid": "Q28866840",
+    "fromName": "Порт-Дофин",
+    "toName": "Suresnes",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": null
+  },
+  {
+    "fromQid": "Q1025135",
+    "toQid": "Q764106",
+    "fromName": "Каде",
+    "toName": "Пуассоньер",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 301
+  },
+  {
+    "fromQid": "Q1025135",
+    "toQid": "Q1784008",
+    "fromName": "Каде",
+    "toName": "Ле Пеллетье",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 395
+  },
+  {
+    "fromQid": "Q1090315",
+    "toQid": "Q1537255",
+    "fromName": "Шато-Ландон",
+    "toName": "Луи Блан",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 370
+  },
+  {
+    "fromQid": "Q1090315",
+    "toQid": "Q1494172",
+    "fromName": "Шато-Ландон",
+    "toName": "Гар-де-л’Эст",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 387
+  },
+  {
+    "fromQid": "Q1172977",
+    "toQid": "Q616619",
+    "fromName": "Домениль",
+    "toName": "Мишель Бизо",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 563
+  },
+  {
+    "fromQid": "Q1172977",
+    "toQid": "Q999159",
+    "fromName": "Домениль",
+    "toName": "Монгале",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 651
+  },
+  {
+    "fromQid": "Q120303",
+    "toQid": "Q571446",
+    "fromName": "Корентен-Кариу",
+    "toName": "Порт-де-ля-Вийет",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 436
+  },
+  {
+    "fromQid": "Q120303",
+    "toQid": "Q746288",
+    "fromName": "Корентен-Кариу",
+    "toName": "Криме",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 512
+  },
+  {
+    "fromQid": "Q1341849",
+    "toQid": "Q1403165",
+    "fromName": "Репюблик",
+    "toName": "Страсбур — Сен-Дени",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 701
+  },
+  {
+    "fromQid": "Q1341849",
+    "toQid": "Q1414178",
+    "fromName": "Репюблик",
+    "toName": "Фий-дю-Кальвер",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 432
+  },
+  {
+    "fromQid": "Q1392037",
+    "toQid": "Q1501462",
+    "fromName": "Опера",
+    "toName": "Пирамид",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 585
+  },
+  {
+    "fromQid": "Q1392037",
+    "toQid": "Q1417199",
+    "fromName": "Опера",
+    "toName": "Мадлен",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 582
+  },
+  {
+    "fromQid": "Q1392037",
+    "toQid": "Q951466",
+    "fromName": "Опера",
+    "toName": "Шоссе-д’Антен — Лафайет",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 239
+  },
+  {
+    "fromQid": "Q1392037",
+    "toQid": "Q1412692",
+    "fromName": "Опера",
+    "toName": "Ришельё — Друо",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 483
+  },
+  {
+    "fromQid": "Q1403165",
+    "toQid": "Q892720",
+    "fromName": "Страсбур — Сен-Дени",
+    "toName": "Бон-Нувель",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 421
+  },
+  {
+    "fromQid": "Q1415143",
+    "toQid": "Q608305",
+    "fromName": "Ла Мотт-Пике — Гренель",
+    "toName": "Коммерс",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 579
+  },
+  {
+    "fromQid": "Q1415143",
+    "toQid": "Q273476",
+    "fromName": "Ла Мотт-Пике — Гренель",
+    "toName": "Эколь Милитер",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 912
+  },
+  {
+    "fromQid": "Q1417199",
+    "toQid": "Q970075",
+    "fromName": "Мадлен",
+    "toName": "Конкорд",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 402
+  },
+  {
+    "fromQid": "Q1418821",
+    "toQid": "Q1772478",
+    "fromName": "Сталинград",
+    "toName": "Рике",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 663
+  },
+  {
+    "fromQid": "Q1418821",
+    "toQid": "Q1537255",
+    "fromName": "Сталинград",
+    "toName": "Луи Блан",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 366
+  },
+  {
+    "fromQid": "Q1467113",
+    "toQid": "Q1501462",
+    "fromName": "Пале-Руаяль — Мюзе-дю-Лувр",
+    "toName": "Пирамид",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 342
+  },
+  {
+    "fromQid": "Q1458421",
+    "toQid": "Q1467113",
+    "fromName": "Пон-Нёф",
+    "toName": "Пале-Руаяль — Мюзе-дю-Лувр",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 667
+  },
+  {
+    "fromQid": "Q1494172",
+    "toQid": "Q764106",
+    "fromName": "Гар-де-л’Эст",
+    "toName": "Пуассоньер",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 708
+  },
+  {
+    "fromQid": "Q1537246",
+    "toQid": "Q1783617",
+    "fromName": "Пляс д’Итали",
+    "toName": "Ле-Гобелен",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 542
+  },
+  {
+    "fromQid": "Q1537246",
+    "toQid": "Q1576648",
+    "fromName": "Пляс д’Итали",
+    "toName": "Толбиак",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 568
+  },
+  {
+    "fromQid": "Q1537255",
+    "toQid": "Q568195",
+    "fromName": "Луи Блан",
+    "toName": "Жорес",
+    "lineQid": "Q50749",
+    "lineName": "Линия 7-бис",
+    "lineColor": "#82DC73",
+    "distanceMeters": 484
+  },
+  {
+    "fromQid": "Q508256",
+    "toQid": "Q524191",
+    "fromName": "Бастий",
+    "toName": "Шемен-Вер",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 433
+  },
+  {
+    "fromQid": "Q508256",
+    "toQid": "Q680787",
+    "fromName": "Бастий",
+    "toName": "Ледрю-Роллен",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 534
+  },
+  {
+    "fromQid": "Q568195",
+    "toQid": "Q891362",
+    "fromName": "Жорес",
+    "toName": "Боливар",
+    "lineQid": "Q50749",
+    "lineName": "Линия 7-бис",
+    "lineColor": "#82DC73",
+    "distanceMeters": 393
+  },
+  {
+    "fromQid": "Q1458421",
+    "toQid": "Q601484",
+    "fromName": "Пон-Нёф",
+    "toName": "Шатле",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 358
+  },
+  {
+    "fromQid": "Q282600",
+    "toQid": "Q601484",
+    "fromName": "Пон-Мари",
+    "toName": "Шатле",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 972
+  },
+  {
+    "fromQid": "Q337855",
+    "toQid": "Q647271",
+    "fromName": "Федерб — Шалиньи",
+    "toName": "Рёйи — Дидро",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 371
+  },
+  {
+    "fromQid": "Q647271",
+    "toQid": "Q999159",
+    "fromName": "Рёйи — Дидро",
+    "toName": "Монгале",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 455
+  },
+  {
+    "fromQid": "Q1772478",
+    "toQid": "Q746288",
+    "fromName": "Рике",
+    "toName": "Криме",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 447
+  },
+  {
+    "fromQid": "Q1784008",
+    "toQid": "Q951466",
+    "fromName": "Ле Пеллетье",
+    "toName": "Шоссе-д’Антен — Лафайет",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 478
+  },
+  {
+    "fromQid": "Q1528456",
+    "toQid": "Q970075",
+    "fromName": "Энвалид",
+    "toName": "Конкорд",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 865
+  },
+  {
+    "fromQid": "Q1090753",
+    "toQid": "Q1403165",
+    "fromName": "Шато д`О",
+    "toName": "Страсбур — Сен-Дени",
+    "lineQid": "Q50743",
+    "lineName": "Линия 4",
+    "lineColor": "#A0006E",
+    "distanceMeters": 390
+  },
+  {
+    "fromQid": "Q1090753",
+    "toQid": "Q1494172",
+    "fromName": "Шато д`О",
+    "toName": "Гар-де-л’Эст",
+    "lineQid": "Q50743",
+    "lineName": "Линия 4",
+    "lineColor": "#A0006E",
+    "distanceMeters": 426
+  },
+  {
+    "fromQid": "Q1094294",
+    "toQid": "Q1598555",
+    "fromName": "Ситэ",
+    "toName": "Сен-Мишель",
+    "lineQid": "Q50743",
+    "lineName": "Линия 4",
+    "lineColor": "#A0006E",
+    "distanceMeters": 373
+  },
+  {
+    "fromQid": "Q1094294",
+    "toQid": "Q601484",
+    "fromName": "Ситэ",
+    "toName": "Шатле",
+    "lineQid": "Q50743",
+    "lineName": "Линия 4",
+    "lineColor": "#A0006E",
+    "distanceMeters": 360
+  },
+  {
+    "fromQid": "Q1187054",
+    "toQid": "Q1578058",
+    "fromName": "Данфер-Рошро",
+    "toName": "Распай",
+    "lineQid": "Q50743",
+    "lineName": "Линия 4",
+    "lineColor": "#A0006E",
+    "distanceMeters": 605
+  },
+  {
+    "fromQid": "Q1187054",
+    "toQid": "Q1406323",
+    "fromName": "Данфер-Рошро",
+    "toName": "Мутон-Дюверне",
+    "lineQid": "Q50743",
+    "lineName": "Линия 4",
+    "lineColor": "#A0006E",
+    "distanceMeters": 310
+  },
+  {
+    "fromQid": "Q119971",
+    "toQid": "Q450976",
+    "fromName": "Порт-д'Орлеан",
+    "toName": "Алезия",
+    "lineQid": "Q50743",
+    "lineName": "Линия 4",
+    "lineColor": "#A0006E",
+    "distanceMeters": 660
+  },
+  {
+    "fromQid": "Q119971",
+    "toQid": "Q2270685",
+    "fromName": "Порт-д'Орлеан",
+    "toName": "Мери-де-Монруж",
+    "lineQid": "Q50743",
+    "lineName": "Линия 4",
+    "lineColor": "#A0006E",
+    "distanceMeters": 635
+  },
+  {
+    "fromQid": "Q1315757",
+    "toQid": "Q1970334",
+    "fromName": "Рю-Сен-Мор",
+    "toName": "Пармантье",
+    "lineQid": "Q50741",
+    "lineName": "Линия 3",
+    "lineColor": "#6E6E00",
+    "distanceMeters": 383
+  },
+  {
+    "fromQid": "Q1315757",
+    "toQid": "Q176582",
+    "fromName": "Рю-Сен-Мор",
+    "toName": "Пер-Лашез",
+    "lineQid": "Q50741",
+    "lineName": "Линия 3",
+    "lineColor": "#6E6E00",
+    "distanceMeters": 603
+  },
+  {
+    "fromQid": "Q1341849",
+    "toQid": "Q1660212",
+    "fromName": "Репюблик",
+    "toName": "Тампль",
+    "lineQid": "Q50741",
+    "lineName": "Линия 3",
+    "lineColor": "#6E6E00",
+    "distanceMeters": 230
+  },
+  {
+    "fromQid": "Q1341849",
+    "toQid": "Q1970334",
+    "fromName": "Репюблик",
+    "toName": "Пармантье",
+    "lineQid": "Q50741",
+    "lineName": "Линия 3",
+    "lineColor": "#6E6E00",
+    "distanceMeters": 849
+  },
+  {
+    "fromQid": "Q1392037",
+    "toQid": "Q945229",
+    "fromName": "Опера",
+    "toName": "Катр-Септамбр",
+    "lineQid": "Q50741",
+    "lineName": "Линия 3",
+    "lineColor": "#6E6E00",
+    "distanceMeters": 348
+  },
+  {
+    "fromQid": "Q1392037",
+    "toQid": "Q1511406",
+    "fromName": "Опера",
+    "toName": "Гавр — Комартен",
+    "lineQid": "Q50741",
+    "lineName": "Линия 3",
+    "lineColor": "#6E6E00",
+    "distanceMeters": 478
+  },
+  {
+    "fromQid": "Q1403165",
+    "toQid": "Q669850",
+    "fromName": "Страсбур — Сен-Дени",
+    "toName": "Реомюр — Севастополь",
+    "lineQid": "Q50743",
+    "lineName": "Линия 4",
+    "lineColor": "#A0006E",
+    "distanceMeters": 355
+  },
+  {
+    "fromQid": "Q1406323",
+    "toQid": "Q450976",
+    "fromName": "Мутон-Дюверне",
+    "toName": "Алезия",
+    "lineQid": "Q50743",
+    "lineName": "Линия 4",
+    "lineColor": "#A0006E",
+    "distanceMeters": 379
+  },
+  {
+    "fromQid": "Q1494172",
+    "toQid": "Q1494174",
+    "fromName": "Гар-де-л’Эст",
+    "toName": "Гар-дю-Нор",
+    "lineQid": "Q50743",
+    "lineName": "Линия 4",
+    "lineColor": "#A0006E",
+    "distanceMeters": 494
+  },
+  {
+    "fromQid": "Q1494174",
+    "toQid": "Q807893",
+    "fromName": "Гар-дю-Нор",
+    "toName": "Барбес — Рошуар",
+    "lineQid": "Q50743",
+    "lineName": "Линия 4",
+    "lineColor": "#A0006E",
+    "distanceMeters": 545
+  },
+  {
+    "fromQid": "Q1511318",
+    "toQid": "Q1598555",
+    "fromName": "Одеон",
+    "toName": "Сен-Мишель",
+    "lineQid": "Q50743",
+    "lineName": "Линия 4",
+    "lineColor": "#A0006E",
+    "distanceMeters": 377
+  },
+  {
+    "fromQid": "Q1511318",
+    "toQid": "Q781873",
+    "fromName": "Одеон",
+    "toName": "Сен-Жермен-де-Пре",
+    "lineQid": "Q50743",
+    "lineName": "Линия 4",
+    "lineColor": "#A0006E",
+    "distanceMeters": 385
+  },
+  {
+    "fromQid": "Q1511335",
+    "toQid": "Q1784153",
+    "fromName": "Вилье",
+    "toName": "Мальзерб",
+    "lineQid": "Q50741",
+    "lineName": "Линия 3",
+    "lineColor": "#6E6E00",
+    "distanceMeters": 476
+  },
+  {
+    "fromQid": "Q1511335",
+    "toQid": "Q766618",
+    "fromName": "Вилье",
+    "toName": "Эроп",
+    "lineQid": "Q50741",
+    "lineName": "Линия 3",
+    "lineColor": "#6E6E00",
+    "distanceMeters": 620
+  },
+  {
+    "fromQid": "Q1511406",
+    "toQid": "Q1519529",
+    "fromName": "Гавр — Комартен",
+    "toName": "Сен-Лазар",
+    "lineQid": "Q50741",
+    "lineName": "Линия 3",
+    "lineColor": "#6E6E00",
+    "distanceMeters": 227
+  },
+  {
+    "fromQid": "Q1519529",
+    "toQid": "Q766618",
+    "fromName": "Сен-Лазар",
+    "toName": "Эроп",
+    "lineQid": "Q50741",
+    "lineName": "Линия 3",
+    "lineColor": "#6E6E00",
+    "distanceMeters": 455
+  },
+  {
+    "fromQid": "Q1576810",
+    "toQid": "Q601484",
+    "fromName": "Ле-Аль",
+    "toName": "Шатле",
+    "lineQid": "Q50743",
+    "lineName": "Линия 4",
+    "lineColor": "#A0006E",
+    "distanceMeters": 419
+  },
+  {
+    "fromQid": "Q1576810",
+    "toQid": "Q289916",
+    "fromName": "Ле-Аль",
+    "toName": "Этьен Марсель",
+    "lineQid": "Q50743",
+    "lineName": "Линия 4",
+    "lineColor": "#A0006E",
+    "distanceMeters": 253
+  },
+  {
+    "fromQid": "Q1578058",
+    "toQid": "Q954301",
+    "fromName": "Распай",
+    "toName": "Вавен",
+    "lineQid": "Q50743",
+    "lineName": "Линия 4",
+    "lineColor": "#A0006E",
+    "distanceMeters": 357
+  },
+  {
+    "fromQid": "Q163879",
+    "toQid": "Q1892927",
+    "fromName": "Симплон",
+    "toName": "Маркаде — Пуассонье",
+    "lineQid": "Q50743",
+    "lineName": "Линия 4",
+    "lineColor": "#A0006E",
+    "distanceMeters": 463
+  },
+  {
+    "fromQid": "Q163879",
+    "toQid": "Q1969480",
+    "fromName": "Симплон",
+    "toName": "Порт-де-Клиньянкур",
+    "lineQid": "Q50743",
+    "lineName": "Линия 4",
+    "lineColor": "#A0006E",
+    "distanceMeters": 340
+  },
+  {
+    "fromQid": "Q1660212",
+    "toQid": "Q713944",
+    "fromName": "Тампль",
+    "toName": "Ар-э-Метье",
+    "lineQid": "Q50741",
+    "lineName": "Линия 3",
+    "lineColor": "#6E6E00",
+    "distanceMeters": 299
+  },
+  {
+    "fromQid": "Q176582",
+    "toQid": "Q946826",
+    "fromName": "Пер-Лашез",
+    "toName": "Гамбетта",
+    "lineQid": "Q50741",
+    "lineName": "Линия 3",
+    "lineColor": "#6E6E00",
+    "distanceMeters": 813
+  },
+  {
+    "fromQid": "Q1783889",
+    "toQid": "Q895259",
+    "fromName": "Сантье",
+    "toName": "Бурс",
+    "lineQid": "Q50741",
+    "lineName": "Линия 3",
+    "lineColor": "#6E6E00",
+    "distanceMeters": 394
+  },
+  {
+    "fromQid": "Q1783889",
+    "toQid": "Q669850",
+    "fromName": "Сантье",
+    "toName": "Реомюр — Севастополь",
+    "lineQid": "Q50741",
+    "lineName": "Линия 3",
+    "lineColor": "#6E6E00",
+    "distanceMeters": 436
+  },
+  {
+    "fromQid": "Q1784153",
+    "toQid": "Q944564",
+    "fromName": "Мальзерб",
+    "toName": "Ваграм",
+    "lineQid": "Q50741",
+    "lineName": "Линия 3",
+    "lineColor": "#6E6E00",
+    "distanceMeters": 407
+  },
+  {
+    "fromQid": "Q1892927",
+    "toQid": "Q957172",
+    "fromName": "Маркаде — Пуассонье",
+    "toName": "Шато-Руж",
+    "lineQid": "Q50743",
+    "lineName": "Линия 4",
+    "lineColor": "#A0006E",
+    "distanceMeters": 412
+  },
+  {
+    "fromQid": "Q289916",
+    "toQid": "Q669850",
+    "fromName": "Этьен Марсель",
+    "toName": "Реомюр — Севастополь",
+    "lineQid": "Q50743",
+    "lineName": "Линия 4",
+    "lineColor": "#A0006E",
+    "distanceMeters": 398
+  },
+  {
+    "fromQid": "Q669850",
+    "toQid": "Q713944",
+    "fromName": "Реомюр — Севастополь",
+    "toName": "Ар-э-Метье",
+    "lineQid": "Q50741",
+    "lineName": "Линия 3",
+    "lineColor": "#6E6E00",
+    "distanceMeters": 377
+  },
+  {
+    "fromQid": "Q670081",
+    "toQid": "Q944564",
+    "fromName": "Перер",
+    "toName": "Ваграм",
+    "lineQid": "Q50741",
+    "lineName": "Линия 3",
+    "lineColor": "#6E6E00",
+    "distanceMeters": 330
+  },
+  {
+    "fromQid": "Q167371",
+    "toQid": "Q670081",
+    "fromName": "Порт-де-Шанперре",
+    "toName": "Перер",
+    "lineQid": "Q50741",
+    "lineName": "Линия 3",
+    "lineColor": "#6E6E00",
+    "distanceMeters": 425
+  },
+  {
+    "fromQid": "Q763411",
+    "toQid": "Q764465",
+    "fromName": "Сен-Пласид",
+    "toName": "Монпарнас — Бьенвеню",
+    "lineQid": "Q50743",
+    "lineName": "Линия 4",
+    "lineColor": "#A0006E",
+    "distanceMeters": 525
+  },
+  {
+    "fromQid": "Q764465",
+    "toQid": "Q954301",
+    "fromName": "Монпарнас — Бьенвеню",
+    "toName": "Вавен",
+    "lineQid": "Q50743",
+    "lineName": "Линия 4",
+    "lineColor": "#A0006E",
+    "distanceMeters": 480
+  },
+  {
+    "fromQid": "Q807893",
+    "toQid": "Q957172",
+    "fromName": "Барбес — Рошуар",
+    "toName": "Шато-Руж",
+    "lineQid": "Q50743",
+    "lineName": "Линия 4",
+    "lineColor": "#A0006E",
+    "distanceMeters": 395
+  },
+  {
+    "fromQid": "Q895259",
+    "toQid": "Q945229",
+    "fromName": "Бурс",
+    "toName": "Катр-Септамбр",
+    "lineQid": "Q50741",
+    "lineName": "Линия 3",
+    "lineColor": "#6E6E00",
+    "distanceMeters": 357
+  },
+  {
+    "fromQid": "Q1576190",
+    "toQid": "Q946826",
+    "fromName": "Пельпор",
+    "toName": "Гамбетта",
+    "lineQid": "Q50742",
+    "lineName": "Линия 3-бис",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 497
+  },
+  {
+    "fromQid": "Q1672055",
+    "toQid": "Q946826",
+    "fromName": "Порт-де-Баньоле",
+    "toName": "Гамбетта",
+    "lineQid": "Q50741",
+    "lineName": "Линия 3",
+    "lineColor": "#6E6E00",
+    "distanceMeters": 651
+  },
+  {
+    "fromQid": "Q1028368",
+    "toQid": "Q1415143",
+    "fromName": "Камбронн",
+    "toName": "Ла Мотт-Пике — Гренель",
+    "lineQid": "Q50746",
+    "lineName": "Линия 6",
+    "lineColor": "#82DC73",
+    "distanceMeters": 384
+  },
+  {
+    "fromQid": "Q1028368",
+    "toQid": "Q1969443",
+    "fromName": "Камбронн",
+    "toName": "Севр — Лекурб",
+    "lineQid": "Q50746",
+    "lineName": "Линия 6",
+    "lineColor": "#82DC73",
+    "distanceMeters": 522
+  },
+  {
+    "fromQid": "Q1172977",
+    "toQid": "Q602615",
+    "fromName": "Домениль",
+    "toName": "Дюгомье",
+    "lineQid": "Q50746",
+    "lineName": "Линия 6",
+    "lineColor": "#82DC73",
+    "distanceMeters": 432
+  },
+  {
+    "fromQid": "Q1172977",
+    "toQid": "Q815061",
+    "fromName": "Домениль",
+    "toName": "Бель-Эр",
+    "lineQid": "Q50746",
+    "lineName": "Линия 6",
+    "lineColor": "#82DC73",
+    "distanceMeters": 422
+  },
+  {
+    "fromQid": "Q1187054",
+    "toQid": "Q1578058",
+    "fromName": "Данфер-Рошро",
+    "toName": "Распай",
+    "lineQid": "Q50746",
+    "lineName": "Линия 6",
+    "lineColor": "#82DC73",
+    "distanceMeters": 605
+  },
+  {
+    "fromQid": "Q1187054",
+    "toQid": "Q1999538",
+    "fromName": "Данфер-Рошро",
+    "toName": "Сен-Жак",
+    "lineQid": "Q50746",
+    "lineName": "Линия 6",
+    "lineColor": "#82DC73",
+    "distanceMeters": 380
+  },
+  {
+    "fromQid": "Q1266508",
+    "toQid": "Q1415143",
+    "fromName": "Дюплекс",
+    "toName": "Ла Мотт-Пике — Гренель",
+    "lineQid": "Q50746",
+    "lineName": "Линия 6",
+    "lineColor": "#82DC73",
+    "distanceMeters": 371
+  },
+  {
+    "fromQid": "Q1266508",
+    "toQid": "Q1783899",
+    "fromName": "Дюплекс",
+    "toName": "Бир-Хакейм",
+    "lineQid": "Q50746",
+    "lineName": "Линия 6",
+    "lineColor": "#82DC73",
+    "distanceMeters": 496
+  },
+  {
+    "fromQid": "Q1272925",
+    "toQid": "Q1576609",
+    "fromName": "Трокадеро",
+    "toName": "Пасси",
+    "lineQid": "Q50746",
+    "lineName": "Линия 6",
+    "lineColor": "#82DC73",
+    "distanceMeters": 658
+  },
+  {
+    "fromQid": "Q1272925",
+    "toQid": "Q891105",
+    "fromName": "Трокадеро",
+    "toName": "Буасьер",
+    "lineQid": "Q50746",
+    "lineName": "Линия 6",
+    "lineColor": "#82DC73",
+    "distanceMeters": 459
+  },
+  {
+    "fromQid": "Q1284106",
+    "toQid": "Q764465",
+    "fromName": "Эдгар Кинэ",
+    "toName": "Монпарнас — Бьенвеню",
+    "lineQid": "Q50746",
+    "lineName": "Линия 6",
+    "lineColor": "#82DC73",
+    "distanceMeters": 426
+  },
+  {
+    "fromQid": "Q1284106",
+    "toQid": "Q1578058",
+    "fromName": "Эдгар Кинэ",
+    "toName": "Распай",
+    "lineQid": "Q50746",
+    "lineName": "Линия 6",
+    "lineColor": "#82DC73",
+    "distanceMeters": 322
+  },
+  {
+    "fromQid": "Q1341849",
+    "toQid": "Q1578030",
+    "fromName": "Репюблик",
+    "toName": "Оберкампф",
+    "lineQid": "Q50745",
+    "lineName": "Линия 5",
+    "lineColor": "#FF5A00",
+    "distanceMeters": 530
+  },
+  {
+    "fromQid": "Q1341849",
+    "toQid": "Q1677923",
+    "fromName": "Репюблик",
+    "toName": "Жак Бонсержан",
+    "lineQid": "Q50745",
+    "lineName": "Линия 5",
+    "lineColor": "#FF5A00",
+    "distanceMeters": 450
+  },
+  {
+    "fromQid": "Q1418711",
+    "toQid": "Q589686",
+    "fromName": "Насьон",
+    "toName": "Пикпюс",
+    "lineQid": "Q50746",
+    "lineName": "Линия 6",
+    "lineColor": "#82DC73",
+    "distanceMeters": 524
+  },
+  {
+    "fromQid": "Q1418821",
+    "toQid": "Q568195",
+    "fromName": "Сталинград",
+    "toName": "Жорес",
+    "lineQid": "Q50745",
+    "lineName": "Линия 5",
+    "lineColor": "#FF5A00",
+    "distanceMeters": 393
+  },
+  {
+    "fromQid": "Q1418821",
+    "toQid": "Q1494174",
+    "fromName": "Сталинград",
+    "toName": "Гар-дю-Нор",
+    "lineQid": "Q50745",
+    "lineName": "Линия 5",
+    "lineColor": "#FF5A00",
+    "distanceMeters": 954
+  },
+  {
+    "fromQid": "Q1494172",
+    "toQid": "Q1494174",
+    "fromName": "Гар-де-л’Эст",
+    "toName": "Гар-дю-Нор",
+    "lineQid": "Q50745",
+    "lineName": "Линия 5",
+    "lineColor": "#FF5A00",
+    "distanceMeters": 494
+  },
+  {
+    "fromQid": "Q1494172",
+    "toQid": "Q1677923",
+    "fromName": "Гар-де-л’Эст",
+    "toName": "Жак Бонсержан",
+    "lineQid": "Q50745",
+    "lineName": "Линия 5",
+    "lineColor": "#FF5A00",
+    "distanceMeters": 583
+  },
+  {
+    "fromQid": "Q1494179",
+    "toQid": "Q587093",
+    "fromName": "Гар д'Остерлиц",
+    "toName": "Сен-Марсель",
+    "lineQid": "Q50745",
+    "lineName": "Линия 5",
+    "lineColor": "#FF5A00",
+    "distanceMeters": 617
+  },
+  {
+    "fromQid": "Q1494179",
+    "toQid": "Q1969501",
+    "fromName": "Гар д'Остерлиц",
+    "toName": "Ке де ла Рапе",
+    "lineQid": "Q50745",
+    "lineName": "Линия 5",
+    "lineColor": "#FF5A00",
+    "distanceMeters": 437
+  },
+  {
+    "fromQid": "Q1529016",
+    "toQid": "Q950314",
+    "fromName": "Глясьер",
+    "toName": "Корвисар",
+    "lineQid": "Q50746",
+    "lineName": "Линия 6",
+    "lineColor": "#82DC73",
+    "distanceMeters": 533
+  },
+  {
+    "fromQid": "Q1529016",
+    "toQid": "Q1999538",
+    "fromName": "Глясьер",
+    "toName": "Сен-Жак",
+    "lineQid": "Q50746",
+    "lineName": "Линия 6",
+    "lineColor": "#82DC73",
+    "distanceMeters": 513
+  },
+  {
+    "fromQid": "Q1537246",
+    "toQid": "Q661846",
+    "fromName": "Пляс д’Итали",
+    "toName": "Насьональ",
+    "lineQid": "Q50746",
+    "lineName": "Линия 6",
+    "lineColor": "#82DC73",
+    "distanceMeters": 541
+  },
+  {
+    "fromQid": "Q1537246",
+    "toQid": "Q683208",
+    "fromName": "Пляс д’Итали",
+    "toName": "Кампо-Формио",
+    "lineQid": "Q50745",
+    "lineName": "Линия 5",
+    "lineColor": "#FF5A00",
+    "distanceMeters": 441
+  },
+  {
+    "fromQid": "Q1537246",
+    "toQid": "Q950314",
+    "fromName": "Пляс д’Итали",
+    "toName": "Корвисар",
+    "lineQid": "Q50746",
+    "lineName": "Линия 6",
+    "lineColor": "#82DC73",
+    "distanceMeters": 407
+  },
+  {
+    "fromQid": "Q1576609",
+    "toQid": "Q1783899",
+    "fromName": "Пасси",
+    "toName": "Бир-Хакейм",
+    "lineQid": "Q50746",
+    "lineName": "Линия 6",
+    "lineColor": "#82DC73",
+    "distanceMeters": 476
+  },
+  {
+    "fromQid": "Q1578030",
+    "toQid": "Q1789070",
+    "fromName": "Оберкампф",
+    "toName": "Ришар-Ленуар",
+    "lineQid": "Q50745",
+    "lineName": "Линия 5",
+    "lineColor": "#FF5A00",
+    "distanceMeters": 570
+  },
+  {
+    "fromQid": "Q1578103",
+    "toQid": "Q764465",
+    "fromName": "Пастер",
+    "toName": "Монпарнас — Бьенвеню",
+    "lineQid": "Q50746",
+    "lineName": "Линия 6",
+    "lineColor": "#82DC73",
+    "distanceMeters": 722
+  },
+  {
+    "fromQid": "Q1578103",
+    "toQid": "Q1969443",
+    "fromName": "Пастер",
+    "toName": "Севр — Лекурб",
+    "lineQid": "Q50746",
+    "lineName": "Линия 6",
+    "lineColor": "#82DC73",
+    "distanceMeters": 394
+  },
+  {
+    "fromQid": "Q1789070",
+    "toQid": "Q777553",
+    "fromName": "Ришар-Ленуар",
+    "toName": "Бреге — Сабен",
+    "lineQid": "Q50745",
+    "lineName": "Линия 5",
+    "lineColor": "#FF5A00",
+    "distanceMeters": 346
+  },
+  {
+    "fromQid": "Q1969501",
+    "toQid": "Q508256",
+    "fromName": "Ке де ла Рапе",
+    "toName": "Бастий",
+    "lineQid": "Q50745",
+    "lineName": "Линия 5",
+    "lineColor": "#FF5A00",
+    "distanceMeters": 765
+  },
+  {
+    "fromQid": "Q1969659",
+    "toQid": "Q937680",
+    "fromName": "Ке-де-ля-Гар",
+    "toName": "Шевальре",
+    "lineQid": "Q50746",
+    "lineName": "Линия 6",
+    "lineColor": "#82DC73",
+    "distanceMeters": 428
+  },
+  {
+    "fromQid": "Q1969659",
+    "toQid": "Q818853",
+    "fromName": "Ке-де-ля-Гар",
+    "toName": "Берси",
+    "lineQid": "Q50746",
+    "lineName": "Линия 6",
+    "lineColor": "#82DC73",
+    "distanceMeters": 612
+  },
+  {
+    "fromQid": "Q254308",
+    "toQid": "Q800624",
+    "fromName": "Клебе",
+    "toName": "Шарль де Голль — Этуаль",
+    "lineQid": "Q50746",
+    "lineName": "Линия 6",
+    "lineColor": "#82DC73",
+    "distanceMeters": 444
+  },
+  {
+    "fromQid": "Q254308",
+    "toQid": "Q891105",
+    "fromName": "Клебе",
+    "toName": "Буасьер",
+    "lineQid": "Q50746",
+    "lineName": "Линия 6",
+    "lineColor": "#82DC73",
+    "distanceMeters": 487
+  },
+  {
+    "fromQid": "Q508256",
+    "toQid": "Q777553",
+    "fromName": "Бастий",
+    "toName": "Бреге — Сабен",
+    "lineQid": "Q50745",
+    "lineName": "Линия 5",
+    "lineColor": "#FF5A00",
+    "distanceMeters": 446
+  },
+  {
+    "fromQid": "Q1572249",
+    "toQid": "Q568195",
+    "fromName": "Ломьер",
+    "toName": "Жорес",
+    "lineQid": "Q50745",
+    "lineName": "Линия 5",
+    "lineColor": "#FF5A00",
+    "distanceMeters": 620
+  },
+  {
+    "fromQid": "Q587093",
+    "toQid": "Q683208",
+    "fromName": "Сен-Марсель",
+    "toName": "Кампо-Формио",
+    "lineQid": "Q50745",
+    "lineName": "Линия 5",
+    "lineColor": "#FF5A00",
+    "distanceMeters": 349
+  },
+  {
+    "fromQid": "Q589686",
+    "toQid": "Q815061",
+    "fromName": "Пикпюс",
+    "toName": "Бель-Эр",
+    "lineQid": "Q50746",
+    "lineName": "Линия 6",
+    "lineColor": "#82DC73",
+    "distanceMeters": 415
+  },
+  {
+    "fromQid": "Q602615",
+    "toQid": "Q818853",
+    "fromName": "Дюгомье",
+    "toName": "Берси",
+    "lineQid": "Q50746",
+    "lineName": "Линия 6",
+    "lineColor": "#82DC73",
+    "distanceMeters": 713
+  },
+  {
+    "fromQid": "Q661846",
+    "toQid": "Q937680",
+    "fromName": "Насьональ",
+    "toName": "Шевальре",
+    "lineQid": "Q50746",
+    "lineName": "Линия 6",
+    "lineColor": "#82DC73",
+    "distanceMeters": 458
+  },
+  {
+    "fromQid": "Q1018164",
+    "toQid": "Q891362",
+    "fromName": "Бют-Шомон",
+    "toName": "Боливар",
+    "lineQid": "Q50749",
+    "lineName": "Линия 7-бис",
+    "lineColor": "#82DC73",
+    "distanceMeters": 533
+  },
+  {
+    "fromQid": "Q1018164",
+    "toQid": "Q894930",
+    "fromName": "Бют-Шомон",
+    "toName": "Боцарис",
+    "lineQid": "Q50749",
+    "lineName": "Линия 7-бис",
+    "lineColor": "#82DC73",
+    "distanceMeters": 476
+  },
+  {
+    "fromQid": "Q1018331",
+    "toQid": "Q631846",
+    "fromName": "Бузенваль",
+    "toName": "Мареше",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 406
+  },
+  {
+    "fromQid": "Q1165108",
+    "toQid": "Q751245",
+    "fromName": "Данюб",
+    "toName": "Пре-Сен-Жерве",
+    "lineQid": "Q50749",
+    "lineName": "Линия 7-бис",
+    "lineColor": "#82DC73",
+    "distanceMeters": 467
+  },
+  {
+    "fromQid": "Q1165108",
+    "toQid": "Q894930",
+    "fromName": "Данюб",
+    "toName": "Боцарис",
+    "lineQid": "Q50749",
+    "lineName": "Линия 7-бис",
+    "lineColor": "#82DC73",
+    "distanceMeters": 464
+  },
+  {
+    "fromQid": "Q1228836",
+    "toQid": "Q970844",
+    "fromName": "Мишель-Анж — Молитор",
+    "toName": "Эсельман",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 275
+  },
+  {
+    "fromQid": "Q1228836",
+    "toQid": "Q995228",
+    "fromName": "Мишель-Анж — Молитор",
+    "toName": "Мишель-Анж — Отёй",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 358
+  },
+  {
+    "fromQid": "Q1237945",
+    "toQid": "Q1768692",
+    "fromName": "Йена",
+    "toName": "Альма — Марсо",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 503
+  },
+  {
+    "fromQid": "Q1412692",
+    "toQid": "Q1543053",
+    "fromName": "Ришельё — Друо",
+    "toName": "Гран-Бульвар",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 361
+  },
+  {
+    "fromQid": "Q1412692",
+    "toQid": "Q1543053",
+    "fromName": "Ришельё — Друо",
+    "toName": "Гран-Бульвар",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 361
+  },
+  {
+    "fromQid": "Q1414178",
+    "toQid": "Q550042",
+    "fromName": "Фий-дю-Кальвер",
+    "toName": "Сен-Себастьен – Фруассар",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 429
+  },
+  {
+    "fromQid": "Q1450538",
+    "toQid": "Q1789126",
+    "fromName": "Сент-Амбруаз",
+    "toName": "Вольтер",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 596
+  },
+  {
+    "fromQid": "Q1451224",
+    "toQid": "Q970844",
+    "fromName": "Порт-де-Сен-Клу",
+    "toName": "Эсельман",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 596
+  },
+  {
+    "fromQid": "Q1451224",
+    "toQid": "Q613123",
+    "fromName": "Порт-де-Сен-Клу",
+    "toName": "Марсель Сенба",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 987
+  },
+  {
+    "fromQid": "Q1514082",
+    "toQid": "Q273476",
+    "fromName": "Латур-Мобур",
+    "toName": "Эколь Милитер",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 383
+  },
+  {
+    "fromQid": "Q1514082",
+    "toQid": "Q1528456",
+    "fromName": "Латур-Мобур",
+    "toName": "Энвалид",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 493
+  },
+  {
+    "fromQid": "Q1543053",
+    "toQid": "Q892720",
+    "fromName": "Гран-Бульвар",
+    "toName": "Бон-Нувель",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 395
+  },
+  {
+    "fromQid": "Q1543053",
+    "toQid": "Q892720",
+    "fromName": "Гран-Бульвар",
+    "toName": "Бон-Нувель",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 395
+  },
+  {
+    "fromQid": "Q1578045",
+    "toQid": "Q649273",
+    "fromName": "Миромениль",
+    "toName": "Сент-Огюстен",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 546
+  },
+  {
+    "fromQid": "Q1578045",
+    "toQid": "Q1784247",
+    "fromName": "Миромениль",
+    "toName": "Сен-Филипп-дю-Руль",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 358
+  },
+  {
+    "fromQid": "Q1666283",
+    "toQid": "Q946441",
+    "fromName": "Порт-де-Шарантон",
+    "toName": "Порт-Доре",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 602
+  },
+  {
+    "fromQid": "Q1666283",
+    "toQid": "Q1725892",
+    "fromName": "Порт-де-Шарантон",
+    "toName": "Либерте",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 916
+  },
+  {
+    "fromQid": "Q168170",
+    "toQid": "Q1969938",
+    "fromName": "Ля-Мюэт",
+    "toName": "Ранелаг",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 457
+  },
+  {
+    "fromQid": "Q168170",
+    "toQid": "Q771548",
+    "fromName": "Ля-Мюэт",
+    "toName": "Рю-де-ля-Помп",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 769
+  },
+  {
+    "fromQid": "Q1683797",
+    "toQid": "Q1969938",
+    "fromName": "Жасмен",
+    "toName": "Ранелаг",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 360
+  },
+  {
+    "fromQid": "Q1683797",
+    "toQid": "Q995228",
+    "fromName": "Жасмен",
+    "toName": "Мишель-Анж — Отёй",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 492
+  },
+  {
+    "fromQid": "Q1789126",
+    "toQid": "Q948012",
+    "fromName": "Вольтер",
+    "toName": "Шаронн",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 457
+  },
+  {
+    "fromQid": "Q1789135",
+    "toQid": "Q751245",
+    "fromName": "Пляс-де-Фет",
+    "toName": "Пре-Сен-Жерве",
+    "lineQid": "Q50749",
+    "lineName": "Линия 7-бис",
+    "lineColor": "#82DC73",
+    "distanceMeters": 571
+  },
+  {
+    "fromQid": "Q1789135",
+    "toQid": "Q894930",
+    "fromName": "Пляс-де-Фет",
+    "toName": "Боцарис",
+    "lineQid": "Q50749",
+    "lineName": "Линия 7-бис",
+    "lineColor": "#82DC73",
+    "distanceMeters": 494
+  },
+  {
+    "fromQid": "Q1969472",
+    "toQid": "Q948012",
+    "fromName": "Рю-де-Буле",
+    "toName": "Шаронн",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 550
+  },
+  {
+    "fromQid": "Q1969904",
+    "toQid": "Q761518",
+    "fromName": "Пон-де-Севр",
+    "toName": "Бийанкур",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 598
+  },
+  {
+    "fromQid": "Q1415143",
+    "toQid": "Q2687093",
+    "fromName": "Ла Мотт-Пике — Гренель",
+    "toName": "Champ de Mars",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 332
+  },
+  {
+    "fromQid": "Q2687093",
+    "toQid": "Q273476",
+    "fromName": "Champ de Mars",
+    "toName": "Эколь Милитер",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 582
+  },
+  {
+    "fromQid": "Q337855",
+    "toQid": "Q680787",
+    "fromName": "Федерб — Шалиньи",
+    "toName": "Ледрю-Роллен",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 602
+  },
+  {
+    "fromQid": "Q524191",
+    "toQid": "Q550042",
+    "fromName": "Шемен-Вер",
+    "toName": "Сен-Себастьен – Фруассар",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 406
+  },
+  {
+    "fromQid": "Q613123",
+    "toQid": "Q761518",
+    "fromName": "Марсель Сенба",
+    "toName": "Бийанкур",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 536
+  },
+  {
+    "fromQid": "Q616619",
+    "toQid": "Q946441",
+    "fromName": "Мишель Бизо",
+    "toName": "Порт-Доре",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 317
+  },
+  {
+    "fromQid": "Q631846",
+    "toQid": "Q968336",
+    "fromName": "Мареше",
+    "toName": "Порт-де-Монтрёй",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 416
+  },
+  {
+    "fromQid": "Q1651903",
+    "toQid": "Q804647",
+    "fromName": "Лурмель",
+    "toName": "Балар",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 344
+  },
+  {
+    "fromQid": "Q1784141",
+    "toQid": "Q968336",
+    "fromName": "Робеспьер",
+    "toName": "Порт-де-Монтрёй",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 869
+  },
+  {
+    "fromQid": "Q1463644",
+    "toQid": "Q257465",
+    "fromName": "Жюссьё",
+    "toName": "Сюлли-Морлан",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 735
+  },
+  {
+    "fromQid": "Q1463644",
+    "toQid": "Q177476",
+    "fromName": "Жюссьё",
+    "toName": "Пляс-Монж",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 374
+  },
+  {
+    "fromQid": "Q1576190",
+    "toQid": "Q1576198",
+    "fromName": "Пельпор",
+    "toName": "Сен-Фаржо",
+    "lineQid": "Q50742",
+    "lineName": "Линия 3-бис",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 422
+  },
+  {
+    "fromQid": "Q1576198",
+    "toQid": "Q606164",
+    "fromName": "Сен-Фаржо",
+    "toName": "Порт-де-Лила",
+    "lineQid": "Q50742",
+    "lineName": "Линия 3-бис",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 579
+  },
+  {
+    "fromQid": "Q1576642",
+    "toQid": "Q930284",
+    "fromName": "Мезон-Бланш",
+    "toName": "Ле-Кремлен — Бисетр",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 1381
+  },
+  {
+    "fromQid": "Q1576642",
+    "toQid": "Q1783630",
+    "fromName": "Мезон-Бланш",
+    "toName": "Порт-д’Итали",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 353
+  },
+  {
+    "fromQid": "Q1576642",
+    "toQid": "Q1576648",
+    "fromName": "Мезон-Бланш",
+    "toName": "Толбиак",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 476
+  },
+  {
+    "fromQid": "Q177476",
+    "toQid": "Q938430",
+    "fromName": "Пляс-Монж",
+    "toName": "Сансье — Добантон",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 312
+  },
+  {
+    "fromQid": "Q1783617",
+    "toQid": "Q938430",
+    "fromName": "Ле-Гобелен",
+    "toName": "Сансье — Добантон",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 559
+  },
+  {
+    "fromQid": "Q1783630",
+    "toQid": "Q953454",
+    "fromName": "Порт-д’Итали",
+    "toName": "Порт-де-Шуази",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 348
+  },
+  {
+    "fromQid": "Q1783894",
+    "toQid": "Q781873",
+    "fromName": "Сен-Сюльпис",
+    "toName": "Сен-Жермен-де-Пре",
+    "lineQid": "Q50743",
+    "lineName": "Линия 4",
+    "lineColor": "#A0006E",
+    "distanceMeters": 376
+  },
+  {
+    "fromQid": "Q1783894",
+    "toQid": "Q763411",
+    "fromName": "Сен-Сюльпис",
+    "toName": "Сен-Пласид",
+    "lineQid": "Q50743",
+    "lineName": "Линия 4",
+    "lineColor": "#A0006E",
+    "distanceMeters": 529
+  },
+  {
+    "fromQid": "Q1784015",
+    "toQid": "Q953454",
+    "fromName": "Порт-д’Иври",
+    "toName": "Порт-де-Шуази",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 405
+  },
+  {
+    "fromQid": "Q1784003",
+    "toQid": "Q1784015",
+    "fromName": "Пьер-э-Мари Кюри",
+    "toName": "Порт-д’Иври",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 936
+  },
+  {
+    "fromQid": "Q257465",
+    "toQid": "Q282600",
+    "fromName": "Сюлли-Морлан",
+    "toName": "Пон-Мари",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 357
+  },
+  {
+    "fromQid": "Q571446",
+    "toQid": "Q758464",
+    "fromName": "Порт-де-ля-Вийет",
+    "toName": "Обервилье — Пантен — Катр-Шемен",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 869
+  },
+  {
+    "fromQid": "Q1267446",
+    "toQid": "Q1392295",
+    "fromName": "Дюрок",
+    "toName": "Сен-Франсуа-Ксавье",
+    "lineQid": "Q50759",
+    "lineName": "Линия 13",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 574
+  },
+  {
+    "fromQid": "Q1392295",
+    "toQid": "Q614636",
+    "fromName": "Сен-Франсуа-Ксавье",
+    "toName": "Варен",
+    "lineQid": "Q50759",
+    "lineName": "Линия 13",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 464
+  },
+  {
+    "fromQid": "Q1528456",
+    "toQid": "Q614636",
+    "fromName": "Энвалид",
+    "toName": "Варен",
+    "lineQid": "Q50759",
+    "lineName": "Линия 13",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 525
+  },
+  {
+    "fromQid": "Q1576642",
+    "toQid": "Q1673779",
+    "fromName": "Мезон-Бланш",
+    "toName": "Олимпиад",
+    "lineQid": "Q50761",
+    "lineName": "Линия 14",
+    "lineColor": "#640082",
+    "distanceMeters": 763
+  },
+  {
+    "fromQid": "Q1576642",
+    "toQid": "Q25478742",
+    "fromName": "Мезон-Бланш",
+    "toName": "Hôpital Bicêtre",
+    "lineQid": "Q50761",
+    "lineName": "Линия 14",
+    "lineColor": "#640082",
+    "distanceMeters": 1535
+  },
+  {
+    "fromQid": "Q181669",
+    "toQid": "Q738879",
+    "fromName": "Порт-де-Сент-Уэн",
+    "toName": "Гай Мокет",
+    "lineQid": "Q50759",
+    "lineName": "Линия 13",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 505
+  },
+  {
+    "fromQid": "Q181669",
+    "toQid": "Q586851",
+    "fromName": "Порт-де-Сент-Уэн",
+    "toName": "Гарибальди",
+    "lineQid": "Q50759",
+    "lineName": "Линия 13",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 1108
+  },
+  {
+    "fromQid": "Q1969959",
+    "toQid": "Q2979015",
+    "fromName": "Порт-де-Клиши",
+    "toName": "Saint-Ouen",
+    "lineQid": "Q50761",
+    "lineName": "Линия 14",
+    "lineColor": "#640082",
+    "distanceMeters": 1333
+  },
+  {
+    "fromQid": "Q1969959",
+    "toQid": "Q923435",
+    "fromName": "Порт-де-Клиши",
+    "toName": "Брошан",
+    "lineQid": "Q50759",
+    "lineName": "Линия 13",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 578
+  },
+  {
+    "fromQid": "Q1885852",
+    "toQid": "Q1969959",
+    "fromName": "Мэри-де-Клиши",
+    "toName": "Порт-де-Клиши",
+    "lineQid": "Q50759",
+    "lineName": "Линия 13",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 1258
+  },
+  {
+    "fromQid": "Q1969959",
+    "toQid": "Q3396323",
+    "fromName": "Порт-де-Клиши",
+    "toName": "Пон-Кардинет",
+    "lineQid": "Q50761",
+    "lineName": "Линия 14",
+    "lineColor": "#640082",
+    "distanceMeters": 609
+  },
+  {
+    "fromQid": "Q738879",
+    "toQid": "Q780625",
+    "fromName": "Гай Мокет",
+    "toName": "Ля-Фурш",
+    "lineQid": "Q50759",
+    "lineName": "Линия 13",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 596
+  },
+  {
+    "fromQid": "Q780625",
+    "toQid": "Q923435",
+    "fromName": "Ля-Фурш",
+    "toName": "Брошан",
+    "lineQid": "Q50759",
+    "lineName": "Линия 13",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 622
+  },
+  {
+    "fromQid": "Q2687093",
+    "toQid": "Q273476",
+    "fromName": "Champ de Mars",
+    "toName": "Эколь Милитер",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 582
+  },
+  {
+    "fromQid": "Q1019487",
+    "toQid": "Q585752",
+    "fromName": "Беро",
+    "toName": "Шато-де-Венсен",
+    "lineQid": "Q13224",
+    "lineName": "Линия 1",
+    "lineColor": "#FFBE00",
+    "distanceMeters": 757
+  },
+  {
+    "fromQid": "Q1019487",
+    "toQid": "Q1784678",
+    "fromName": "Беро",
+    "toName": "Сен-Манде",
+    "lineQid": "Q13224",
+    "lineName": "Линия 1",
+    "lineColor": "#FFBE00",
+    "distanceMeters": 781
+  },
+  {
+    "fromQid": "Q1061527",
+    "toQid": "Q1528456",
+    "fromName": "Шанз-Элизе — Клемансо",
+    "toName": "Энвалид",
+    "lineQid": "Q13224",
+    "lineName": "Линия 1",
+    "lineColor": "#FFBE00",
+    "distanceMeters": 734
+  },
+  {
+    "fromQid": "Q167371",
+    "toQid": "Q1785287",
+    "fromName": "Порт-де-Шанперре",
+    "toName": "Луиз Мишель",
+    "lineQid": "Q50741",
+    "lineName": "Линия 3",
+    "lineColor": "#6E6E00",
+    "distanceMeters": 532
+  },
+  {
+    "fromQid": "Q1785287",
+    "toQid": "Q487505",
+    "fromName": "Луиз Мишель",
+    "toName": "Анатоль Франс",
+    "lineQid": "Q50741",
+    "lineName": "Линия 3",
+    "lineColor": "#6E6E00",
+    "distanceMeters": 392
+  },
+  {
+    "fromQid": "Q1969462",
+    "toQid": "Q487505",
+    "fromName": "Пон-де-Левалюа — Бекон",
+    "toName": "Анатоль Франс",
+    "lineQid": "Q50741",
+    "lineName": "Линия 3",
+    "lineColor": "#6E6E00",
+    "distanceMeters": 692
+  },
+  {
+    "fromQid": "Q585752",
+    "toQid": "Q61082770",
+    "fromName": "Шато-де-Венсен",
+    "toName": "Les Rigollots",
+    "lineQid": "Q13224",
+    "lineName": "Линия 1",
+    "lineColor": "#FFBE00",
+    "distanceMeters": 1356
+  },
+  {
+    "fromQid": "Q1103432",
+    "toQid": "Q1789145",
+    "fromName": "Клюни — Ля-Сорбонн",
+    "toName": "Мобер — Мютюалите",
+    "lineQid": "Q50754",
+    "lineName": "Линия 10",
+    "lineColor": "#DC9600",
+    "distanceMeters": 297
+  },
+  {
+    "fromQid": "Q1132595",
+    "toQid": "Q1885858",
+    "fromName": "Корентен Селтон",
+    "toName": "Мэри-д’Исси",
+    "lineQid": "Q50757",
+    "lineName": "Линия 12",
+    "lineColor": "#00643C",
+    "distanceMeters": 511
+  },
+  {
+    "fromQid": "Q1132595",
+    "toQid": "Q1969289",
+    "fromName": "Корентен Селтон",
+    "toName": "Порт-де-Версай",
+    "lineQid": "Q50757",
+    "lineName": "Линия 12",
+    "lineColor": "#00643C",
+    "distanceMeters": 876
+  },
+  {
+    "fromQid": "Q1228836",
+    "toQid": "Q426440",
+    "fromName": "Мишель-Анж — Молитор",
+    "toName": "Булонь — Жан Жорес",
+    "lineQid": "Q50754",
+    "lineName": "Линия 10",
+    "lineColor": "#DC9600",
+    "distanceMeters": 1700
+  },
+  {
+    "fromQid": "Q1228836",
+    "toQid": "Q927829",
+    "fromName": "Мишель-Анж — Молитор",
+    "toName": "Шардон-Лагаш",
+    "lineQid": "Q50754",
+    "lineName": "Линия 10",
+    "lineColor": "#DC9600",
+    "distanceMeters": 403
+  },
+  {
+    "fromQid": "Q1263417",
+    "toQid": "Q606164",
+    "fromName": "Телеграф",
+    "toName": "Порт-де-Лила",
+    "lineQid": "Q50756",
+    "lineName": "Линия 11",
+    "lineColor": "#6E491E",
+    "distanceMeters": 637
+  },
+  {
+    "fromQid": "Q1263417",
+    "toQid": "Q1789135",
+    "fromName": "Телеграф",
+    "toName": "Пляс-де-Фет",
+    "lineQid": "Q50756",
+    "lineName": "Линия 11",
+    "lineColor": "#6E491E",
+    "distanceMeters": 397
+  },
+  {
+    "fromQid": "Q1267446",
+    "toQid": "Q1511392",
+    "fromName": "Дюрок",
+    "toName": "Сегюр",
+    "lineQid": "Q50754",
+    "lineName": "Линия 10",
+    "lineColor": "#DC9600",
+    "distanceMeters": 651
+  },
+  {
+    "fromQid": "Q1267446",
+    "toQid": "Q1511414",
+    "fromName": "Дюрок",
+    "toName": "Вано",
+    "lineQid": "Q50754",
+    "lineName": "Линия 10",
+    "lineColor": "#DC9600",
+    "distanceMeters": 425
+  },
+  {
+    "fromQid": "Q1368640",
+    "toQid": "Q954566",
+    "fromName": "Сольферино",
+    "toName": "Рю-дю-Бак",
+    "lineQid": "Q50757",
+    "lineName": "Линия 12",
+    "lineColor": "#00643C",
+    "distanceMeters": 349
+  },
+  {
+    "fromQid": "Q1463644",
+    "toQid": "Q607342",
+    "fromName": "Жюссьё",
+    "toName": "Кардинал Лемуан",
+    "lineQid": "Q50754",
+    "lineName": "Линия 10",
+    "lineColor": "#DC9600",
+    "distanceMeters": 305
+  },
+  {
+    "fromQid": "Q1511378",
+    "toQid": "Q274534",
+    "fromName": "Жавель — Андре Ситроен",
+    "toName": "Эглиз-д’Отёй",
+    "lineQid": "Q50754",
+    "lineName": "Линия 10",
+    "lineColor": "#DC9600",
+    "distanceMeters": 712
+  },
+  {
+    "fromQid": "Q1511378",
+    "toQid": "Q632881",
+    "fromName": "Жавель — Андре Ситроен",
+    "toName": "Шарль Мишель",
+    "lineQid": "Q50754",
+    "lineName": "Линия 10",
+    "lineColor": "#DC9600",
+    "distanceMeters": 613
+  },
+  {
+    "fromQid": "Q1511378",
+    "toQid": "Q517739",
+    "fromName": "Жавель — Андре Ситроен",
+    "toName": "Мирабо",
+    "lineQid": "Q50754",
+    "lineName": "Линия 10",
+    "lineColor": "#DC9600",
+    "distanceMeters": 510
+  },
+  {
+    "fromQid": "Q1511414",
+    "toQid": "Q1578089",
+    "fromName": "Вано",
+    "toName": "Севр — Бабилон",
+    "lineQid": "Q50754",
+    "lineName": "Линия 10",
+    "lineColor": "#DC9600",
+    "distanceMeters": 476
+  },
+  {
+    "fromQid": "Q1517347",
+    "toQid": "Q1789135",
+    "fromName": "Журден",
+    "toName": "Пляс-де-Фет",
+    "lineQid": "Q50756",
+    "lineName": "Линия 11",
+    "lineColor": "#6E491E",
+    "distanceMeters": 261
+  },
+  {
+    "fromQid": "Q1517347",
+    "toQid": "Q1969303",
+    "fromName": "Журден",
+    "toName": "Пирене",
+    "lineQid": "Q50756",
+    "lineName": "Линия 11",
+    "lineColor": "#6E491E",
+    "distanceMeters": 427
+  },
+  {
+    "fromQid": "Q1578078",
+    "toQid": "Q995228",
+    "fromName": "Порт-д’Отёй",
+    "toName": "Мишель-Анж — Отёй",
+    "lineQid": "Q50754",
+    "lineName": "Линия 10",
+    "lineColor": "#DC9600",
+    "distanceMeters": 384
+  },
+  {
+    "fromQid": "Q1578078",
+    "toQid": "Q426440",
+    "fromName": "Порт-д’Отёй",
+    "toName": "Булонь — Жан Жорес",
+    "lineQid": "Q50754",
+    "lineName": "Линия 10",
+    "lineColor": "#DC9600",
+    "distanceMeters": 1601
+  },
+  {
+    "fromQid": "Q1578089",
+    "toQid": "Q1969677",
+    "fromName": "Севр — Бабилон",
+    "toName": "Ренн",
+    "lineQid": "Q50757",
+    "lineName": "Линия 12",
+    "lineColor": "#00643C",
+    "distanceMeters": 379
+  },
+  {
+    "fromQid": "Q1578089",
+    "toQid": "Q954566",
+    "fromName": "Севр — Бабилон",
+    "toName": "Рю-дю-Бак",
+    "lineQid": "Q50757",
+    "lineName": "Линия 12",
+    "lineColor": "#00643C",
+    "distanceMeters": 470
+  },
+  {
+    "fromQid": "Q1578089",
+    "toQid": "Q974510",
+    "fromName": "Севр — Бабилон",
+    "toName": "Мабильон",
+    "lineQid": "Q50754",
+    "lineName": "Линия 10",
+    "lineColor": "#DC9600",
+    "distanceMeters": 649
+  },
+  {
+    "fromQid": "Q1622759",
+    "toQid": "Q382659",
+    "fromName": "Маркс Дормуа",
+    "toName": "Порт-де-ля-Шапель",
+    "lineQid": "Q50757",
+    "lineName": "Линия 12",
+    "lineColor": "#00643C",
+    "distanceMeters": 744
+  },
+  {
+    "fromQid": "Q1789145",
+    "toQid": "Q607342",
+    "fromName": "Мобер — Мютюалите",
+    "toName": "Кардинал Лемуан",
+    "lineQid": "Q50754",
+    "lineName": "Линия 10",
+    "lineColor": "#DC9600",
+    "distanceMeters": 474
+  },
+  {
+    "fromQid": "Q1969904",
+    "toQid": "Q19829177",
+    "fromName": "Пон-де-Севр",
+    "toName": "Issy RER",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 2324
+  },
+  {
+    "fromQid": "Q1969904",
+    "toQid": "Q61083329",
+    "fromName": "Пон-де-Севр",
+    "toName": "Сен-Клу",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 1877
+  },
+  {
+    "fromQid": "Q238902",
+    "toQid": "Q769848",
+    "fromName": "Волонтер",
+    "toName": "Вожирар",
+    "lineQid": "Q50757",
+    "lineName": "Линия 12",
+    "lineColor": "#00643C",
+    "distanceMeters": 484
+  },
+  {
+    "fromQid": "Q274534",
+    "toQid": "Q995228",
+    "fromName": "Эглиз-д’Отёй",
+    "toName": "Мишель-Анж — Отёй",
+    "lineQid": "Q50754",
+    "lineName": "Линия 10",
+    "lineColor": "#DC9600",
+    "distanceMeters": 368
+  },
+  {
+    "fromQid": "Q306256",
+    "toQid": "Q980380",
+    "fromName": "Аббес",
+    "toName": "Ламарк — Коленкур",
+    "lineQid": "Q50757",
+    "lineName": "Линия 12",
+    "lineColor": "#00643C",
+    "distanceMeters": 587
+  },
+  {
+    "fromQid": "Q1185683",
+    "toQid": "Q382659",
+    "fromName": "Фронт Популер",
+    "toName": "Порт-де-ля-Шапель",
+    "lineQid": "Q50757",
+    "lineName": "Линия 12",
+    "lineColor": "#00643C",
+    "distanceMeters": 1186
+  },
+  {
+    "fromQid": "Q517739",
+    "toQid": "Q927829",
+    "fromName": "Мирабо",
+    "toName": "Шардон-Лагаш",
+    "lineQid": "Q50754",
+    "lineName": "Линия 10",
+    "lineColor": "#DC9600",
+    "distanceMeters": 363
+  },
+  {
+    "fromQid": "Q606164",
+    "toQid": "Q683544",
+    "fromName": "Порт-де-Лила",
+    "toName": "Мэри-де-Лила",
+    "lineQid": "Q50756",
+    "lineName": "Линия 11",
+    "lineColor": "#6E491E",
+    "distanceMeters": 756
+  },
+  {
+    "fromQid": "Q617430",
+    "toQid": "Q980380",
+    "fromName": "Жюль Жоффрен",
+    "toName": "Ламарк — Коленкур",
+    "lineQid": "Q50757",
+    "lineName": "Линия 12",
+    "lineColor": "#00643C",
+    "distanceMeters": 543
+  },
+  {
+    "fromQid": "Q632881",
+    "toQid": "Q790593",
+    "fromName": "Шарль Мишель",
+    "toName": "Авеню Эмиль Золя",
+    "lineQid": "Q50754",
+    "lineName": "Линия 10",
+    "lineColor": "#DC9600",
+    "distanceMeters": 614
+  },
+  {
+    "fromQid": "Q1344555",
+    "toQid": "Q649160",
+    "fromName": "Пон-де-Нёйи",
+    "toName": "Ле-Саблон",
+    "lineQid": "Q13224",
+    "lineName": "Линия 1",
+    "lineColor": "#FFBE00",
+    "distanceMeters": 1008
+  },
+  {
+    "fromQid": "Q1344555",
+    "toQid": "Q1368326",
+    "fromName": "Пон-де-Нёйи",
+    "toName": "Эсплянад-де-Ля-Дефанс",
+    "lineQid": "Q13224",
+    "lineName": "Линия 1",
+    "lineColor": "#FFBE00",
+    "distanceMeters": 784
+  },
+  {
+    "fromQid": "Q1368326",
+    "toQid": "Q140277",
+    "fromName": "Эсплянад-де-Ля-Дефанс",
+    "toName": "Ля Дефанс — Гранд Арш",
+    "lineQid": "Q13224",
+    "lineName": "Линия 1",
+    "lineColor": "#FFBE00",
+    "distanceMeters": 1025
+  },
+  {
+    "fromQid": "Q1672055",
+    "toQid": "Q915581",
+    "fromName": "Порт-де-Баньоле",
+    "toName": "Гальени",
+    "lineQid": "Q50741",
+    "lineName": "Линия 3",
+    "lineColor": "#6E6E00",
+    "distanceMeters": 693
+  },
+  {
+    "fromQid": "Q25396695",
+    "toQid": "Q61084127",
+    "fromName": "Grand Pêchers",
+    "toName": "Val de Fontenay",
+    "lineQid": "Q13224",
+    "lineName": "Линия 1",
+    "lineColor": "#FFBE00",
+    "distanceMeters": 1766
+  },
+  {
+    "fromQid": "Q25396695",
+    "toQid": "Q61082770",
+    "fromName": "Grand Pêchers",
+    "toName": "Les Rigollots",
+    "lineQid": "Q13224",
+    "lineName": "Линия 1",
+    "lineColor": "#FFBE00",
+    "distanceMeters": 1153
+  },
+  {
+    "fromQid": "Q1267664",
+    "toQid": "Q961089",
+    "fromName": "Вильжюиф — Луи Арагон",
+    "toName": "Вильжюиф — Поль Вайян-Кутюрье",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 963
+  },
+  {
+    "fromQid": "Q1320288",
+    "toQid": "Q1438901",
+    "fromName": "Ля-Курнёв — 8 мая 1945",
+    "toName": "Фор-д’Обервилье",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 873
+  },
+  {
+    "fromQid": "Q1438901",
+    "toQid": "Q758464",
+    "fromName": "Фор-д’Обервилье",
+    "toName": "Обервилье — Пантен — Катр-Шемен",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 1414
+  },
+  {
+    "fromQid": "Q1495676",
+    "toQid": "Q1785048",
+    "fromName": "Урк",
+    "toName": "Порт-де-Пантен",
+    "lineQid": "Q50745",
+    "lineName": "Линия 5",
+    "lineColor": "#FF5A00",
+    "distanceMeters": 565
+  },
+  {
+    "fromQid": "Q1495676",
+    "toQid": "Q1572249",
+    "fromName": "Урк",
+    "toName": "Ломьер",
+    "lineQid": "Q50745",
+    "lineName": "Линия 5",
+    "lineColor": "#FF5A00",
+    "distanceMeters": 541
+  },
+  {
+    "fromQid": "Q1783997",
+    "toQid": "Q1784003",
+    "fromName": "Мэри-д’Иври",
+    "toName": "Пьер-э-Мари Кюри",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 658
+  },
+  {
+    "fromQid": "Q1785048",
+    "toQid": "Q585712",
+    "fromName": "Порт-де-Пантен",
+    "toName": "Гош",
+    "lineQid": "Q50745",
+    "lineName": "Линия 5",
+    "lineColor": "#FF5A00",
+    "distanceMeters": 818
+  },
+  {
+    "fromQid": "Q2270685",
+    "toQid": "Q3501980",
+    "fromName": "Мери-де-Монруж",
+    "toName": "Barbara",
+    "lineQid": "Q50743",
+    "lineName": "Линия 4",
+    "lineColor": "#A0006E",
+    "distanceMeters": 995
+  },
+  {
+    "fromQid": "Q274526",
+    "toQid": "Q888758",
+    "fromName": "Эглиз-де-Пантен",
+    "toName": "Бобиньи — Пантен — Раймон Кено",
+    "lineQid": "Q50745",
+    "lineName": "Линия 5",
+    "lineColor": "#FF5A00",
+    "distanceMeters": 892
+  },
+  {
+    "fromQid": "Q274526",
+    "toQid": "Q585712",
+    "fromName": "Эглиз-де-Пантен",
+    "toName": "Гош",
+    "lineQid": "Q50745",
+    "lineName": "Линия 5",
+    "lineColor": "#FF5A00",
+    "distanceMeters": 752
+  },
+  {
+    "fromQid": "Q2879106",
+    "toQid": "Q3501980",
+    "fromName": "Bagneux–Lucie Aubrac",
+    "toName": "Barbara",
+    "lineQid": "Q50743",
+    "lineName": "Линия 4",
+    "lineColor": "#A0006E",
+    "distanceMeters": 723
+  },
+  {
+    "fromQid": "Q476557",
+    "toQid": "Q961089",
+    "fromName": "Вильжюиф – Лео Лагранж",
+    "toName": "Вильжюиф — Поль Вайян-Кутюрье",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 917
+  },
+  {
+    "fromQid": "Q476557",
+    "toQid": "Q930284",
+    "fromName": "Вильжюиф – Лео Лагранж",
+    "toName": "Ле-Кремлен — Бисетр",
+    "lineQid": "Q50748",
+    "lineName": "Линия 7",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 724
+  },
+  {
+    "fromQid": "Q593257",
+    "toQid": "Q888758",
+    "fromName": "Бобиньи — Пабло Пикассо",
+    "toName": "Бобиньи — Пантен — Раймон Кено",
+    "lineQid": "Q50745",
+    "lineName": "Линия 5",
+    "lineColor": "#FF5A00",
+    "distanceMeters": 2208
+  },
+  {
+    "fromQid": "Q1063134",
+    "toQid": "Q1725892",
+    "fromName": "Шарантон — Эколь",
+    "toName": "Либерте",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 694
+  },
+  {
+    "fromQid": "Q1063134",
+    "toQid": "Q273645",
+    "fromName": "Шарантон — Эколь",
+    "toName": "Эколь Ветеринер де Мезон-Альфор",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 924
+  },
+  {
+    "fromQid": "Q1140796",
+    "toQid": "Q1784141",
+    "fromName": "Круа-де-Шаво",
+    "toName": "Робеспьер",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 923
+  },
+  {
+    "fromQid": "Q1140796",
+    "toQid": "Q668351",
+    "fromName": "Круа-де-Шаво",
+    "toName": "Мэри-де-Монтрёй",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 647
+  },
+  {
+    "fromQid": "Q1142525",
+    "toQid": "Q592367",
+    "fromName": "Кретей — Лэша",
+    "toName": "Кретей – Университе",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 750
+  },
+  {
+    "fromQid": "Q1142525",
+    "toQid": "Q766906",
+    "fromName": "Кретей — Лэша",
+    "toName": "Мезон-Альфор – Ле-Жуйёт",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 699
+  },
+  {
+    "fromQid": "Q1405224",
+    "toQid": "Q273645",
+    "fromName": "Мезон-Альфор — Стад",
+    "toName": "Эколь Ветеринер де Мезон-Альфор",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 1257
+  },
+  {
+    "fromQid": "Q1405224",
+    "toQid": "Q766906",
+    "fromName": "Мезон-Альфор — Стад",
+    "toName": "Мезон-Альфор – Ле-Жуйёт",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 1029
+  },
+  {
+    "fromQid": "Q1479476",
+    "toQid": "Q608305",
+    "fromName": "Феликс Фор",
+    "toName": "Коммерс",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 268
+  },
+  {
+    "fromQid": "Q1479476",
+    "toQid": "Q894984",
+    "fromName": "Феликс Фор",
+    "toName": "Бусико",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 338
+  },
+  {
+    "fromQid": "Q108990983",
+    "toQid": "Q16040484",
+    "fromName": "Aristide Briand",
+    "toName": "Montreuil - Hôpital",
+    "lineQid": "Q50753",
+    "lineName": "Линия 9",
+    "lineColor": "#D2D200",
+    "distanceMeters": 1013
+  },
+  {
+    "fromQid": "Q1651903",
+    "toQid": "Q894984",
+    "fromName": "Лурмель",
+    "toName": "Бусико",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 526
+  },
+  {
+    "fromQid": "Q1845408",
+    "toQid": "Q935233",
+    "fromName": "Кретей – Префектюр",
+    "toName": "Поинт-дю-Лак",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 1286
+  },
+  {
+    "fromQid": "Q1845408",
+    "toQid": "Q592367",
+    "fromName": "Кретей – Префектюр",
+    "toName": "Кретей – Университе",
+    "lineQid": "Q50751",
+    "lineName": "Линия 8",
+    "lineColor": "#D282BE",
+    "distanceMeters": 1288
+  },
+  {
+    "fromQid": "Q426440",
+    "toQid": "Q895108",
+    "fromName": "Булонь — Жан Жорес",
+    "toName": "Булонь — Пон-де-Сен-Клу",
+    "lineQid": "Q50754",
+    "lineName": "Линия 10",
+    "lineColor": "#DC9600",
+    "distanceMeters": 791
+  },
+  {
+    "fromQid": "Q571159",
+    "toQid": "Q65225578",
+    "fromName": "Библиотека Миттерана",
+    "toName": "Брюнесо - Массена",
+    "lineQid": "Q50754",
+    "lineName": "Линия 10",
+    "lineColor": "#DC9600",
+    "distanceMeters": 781
+  },
+  {
+    "fromQid": "Q108990983",
+    "toQid": "Q16040484",
+    "fromName": "Aristide Briand",
+    "toName": "Montreuil - Hôpital",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1013
+  },
+  {
+    "fromQid": "Q108990983",
+    "toQid": "Q668351",
+    "fromName": "Aristide Briand",
+    "toName": "Мэри-де-Монтрёй",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1013
+  },
+  {
+    "fromQid": "Q21294263",
+    "toQid": "Q65225808",
+    "fromName": "Aéroport d'Orly",
+    "toName": "Antonypole - Wissous Centre",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 3955
+  },
+  {
+    "fromQid": "Q61084138",
+    "toQid": "Q65225995",
+    "fromName": "Нантер — Ла-Фоли",
+    "toName": "Rueil",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 4223
+  },
+  {
+    "fromQid": "Q65225719",
+    "toQid": "Q65225822",
+    "fromName": "Guyancourt",
+    "toName": "CEA Saint-Aubin",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 7416
+  },
+  {
+    "fromQid": "Q65225719",
+    "toQid": "Q65225721",
+    "fromName": "Guyancourt",
+    "toName": "Satory",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 3766
+  },
+  {
+    "fromQid": "Q65225808",
+    "toQid": "Q65225920",
+    "fromName": "Antonypole - Wissous Centre",
+    "toName": "Massy Opéra",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1432
+  },
+  {
+    "fromQid": "Q65225634",
+    "toQid": "Q65225822",
+    "fromName": "Université Paris-Saclay",
+    "toName": "CEA Saint-Aubin",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2181
+  },
+  {
+    "fromQid": "Q65225917",
+    "toQid": "Q65225920",
+    "fromName": "Massy - Palaiseau",
+    "toName": "Massy Opéra",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2477
+  },
+  {
+    "fromQid": "Q61082679",
+    "toQid": "Q65225917",
+    "fromName": "Polytechnique",
+    "toName": "Massy - Palaiseau",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 4347
+  },
+  {
+    "fromQid": "Q1090894",
+    "toQid": "Q2879106",
+    "fromName": "Шатийон — Монруж",
+    "toName": "Bagneux–Lucie Aubrac",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 1461
+  },
+  {
+    "fromQid": "Q1090894",
+    "toQid": "Q19829153",
+    "fromName": "Шатийон — Монруж",
+    "toName": "Fort d'Issy - Vanves - Clamart",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 2099
+  },
+  {
+    "fromQid": "Q1137613",
+    "toQid": "Q571159",
+    "fromName": "Кур-Сент-Эмильон",
+    "toName": "Библиотека Миттерана",
+    "lineQid": "Q50761",
+    "lineName": "Линия 14",
+    "lineColor": "#640082",
+    "distanceMeters": 794
+  },
+  {
+    "fromQid": "Q1142525",
+    "toQid": "Q19860375",
+    "fromName": "Кретей — Лэша",
+    "toName": "Le Vert de Maisons",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 1469
+  },
+  {
+    "fromQid": "Q1142525",
+    "toQid": "Q19860553",
+    "fromName": "Кретей — Лэша",
+    "toName": "Saint-Maur - Créteil",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 2064
+  },
+  {
+    "fromQid": "Q1267664",
+    "toQid": "Q18745537",
+    "fromName": "Вильжюиф — Луи Арагон",
+    "toName": "Vitry Centre",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 1472
+  },
+  {
+    "fromQid": "Q1267664",
+    "toQid": "Q16041258",
+    "fromName": "Вильжюиф — Луи Арагон",
+    "toName": "Villejuif - Gustave Roussy",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 1485
+  },
+  {
+    "fromQid": "Q140277",
+    "toQid": "Q65225820",
+    "fromName": "Ля Дефанс — Гранд Арш",
+    "toName": "Бекон-Ле-Брюйер",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 2596
+  },
+  {
+    "fromQid": "Q140277",
+    "toQid": "Q61084138",
+    "fromName": "Ля Дефанс — Гранд Арш",
+    "toName": "Нантер — Ла-Фоли",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 1097
+  },
+  {
+    "fromQid": "Q1438901",
+    "toQid": "Q31190670",
+    "fromName": "Фор-д’Обервилье",
+    "toName": "Дранси — Бобиньи",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 1674
+  },
+  {
+    "fromQid": "Q1438901",
+    "toQid": "Q1612093",
+    "fromName": "Фор-д’Обервилье",
+    "toName": "Мэри д'Обервилье",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 1678
+  },
+  {
+    "fromQid": "Q16041052",
+    "toQid": "Q61084127",
+    "fromName": "Rosny-Bois-Perrier",
+    "toName": "Val de Fontenay",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 3052
+  },
+  {
+    "fromQid": "Q16041052",
+    "toQid": "Q61084135",
+    "fromName": "Rosny-Bois-Perrier",
+    "toName": "Бонди",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 1266
+  },
+  {
+    "fromQid": "Q16041258",
+    "toQid": "Q25478742",
+    "fromName": "Villejuif - Gustave Roussy",
+    "toName": "Hôpital Bicêtre",
+    "lineQid": "Q50761",
+    "lineName": "Линия 14",
+    "lineColor": "#640082",
+    "distanceMeters": 1853
+  },
+  {
+    "fromQid": "Q16041258",
+    "toQid": "Q19828947",
+    "fromName": "Villejuif - Gustave Roussy",
+    "toName": "Arcueil - Cachan",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 1625
+  },
+  {
+    "fromQid": "Q16041258",
+    "toQid": "Q25478746",
+    "fromName": "Villejuif - Gustave Roussy",
+    "toName": "L'Haÿ-les-Roses",
+    "lineQid": "Q50761",
+    "lineName": "Линия 14",
+    "lineColor": "#640082",
+    "distanceMeters": 2008
+  },
+  {
+    "fromQid": "Q1612093",
+    "toQid": "Q65225999",
+    "fromName": "Мэри д'Обервилье",
+    "toName": "Stade de France",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 1344
+  },
+  {
+    "fromQid": "Q1673779",
+    "toQid": "Q571159",
+    "fromName": "Олимпиад",
+    "toName": "Библиотека Миттерана",
+    "lineQid": "Q50761",
+    "lineName": "Линия 14",
+    "lineColor": "#640082",
+    "distanceMeters": 833
+  },
+  {
+    "fromQid": "Q18745100",
+    "toQid": "Q19945187",
+    "fromName": "Bry-Villiers-Champigny",
+    "toName": "Noisy - Champs",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 4463
+  },
+  {
+    "fromQid": "Q18745100",
+    "toQid": "Q19406860",
+    "fromName": "Bry-Villiers-Champigny",
+    "toName": "Champigny Centre",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 1968
+  },
+  {
+    "fromQid": "Q1885854",
+    "toQid": "Q2979015",
+    "fromName": "Мэри-де-Сент-Уэн",
+    "toName": "Saint-Ouen",
+    "lineQid": "Q50761",
+    "lineName": "Линия 14",
+    "lineColor": "#640082",
+    "distanceMeters": 1174
+  },
+  {
+    "fromQid": "Q1885854",
+    "toQid": "Q3462074",
+    "fromName": "Мэри-де-Сент-Уэн",
+    "toName": "Saint-Denis Pleyel",
+    "lineQid": "Q50761",
+    "lineName": "Линия 14",
+    "lineColor": "#640082",
+    "distanceMeters": 1160
+  },
+  {
+    "fromQid": "Q19406860",
+    "toQid": "Q19860553",
+    "fromName": "Champigny Centre",
+    "toName": "Saint-Maur - Créteil",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 2383
+  },
+  {
+    "fromQid": "Q19406860",
+    "toQid": "Q61084132",
+    "fromName": "Champigny Centre",
+    "toName": "Nogent - Le Perreux",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 2516
+  },
+  {
+    "fromQid": "Q19828947",
+    "toQid": "Q2879106",
+    "fromName": "Arcueil - Cachan",
+    "toName": "Bagneux–Lucie Aubrac",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 984
+  },
+  {
+    "fromQid": "Q19829153",
+    "toQid": "Q19829177",
+    "fromName": "Fort d'Issy - Vanves - Clamart",
+    "toName": "Issy RER",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 1256
+  },
+  {
+    "fromQid": "Q18745537",
+    "toQid": "Q19860371",
+    "fromName": "Vitry Centre",
+    "toName": "Les Ardoines",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 1770
+  },
+  {
+    "fromQid": "Q19860371",
+    "toQid": "Q19860375",
+    "fromName": "Les Ardoines",
+    "toName": "Le Vert de Maisons",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 1923
+  },
+  {
+    "fromQid": "Q21294263",
+    "toQid": "Q50724143",
+    "fromName": "Aéroport d'Orly",
+    "toName": "Thiais - Orly",
+    "lineQid": "Q50761",
+    "lineName": "Линия 14",
+    "lineColor": "#640082",
+    "distanceMeters": 2227
+  },
+  {
+    "fromQid": "Q22248250",
+    "toQid": "Q39076525",
+    "fromName": "Clichy - Montfermeil",
+    "toName": "Sevran - Livry",
+    "lineQid": "Q16655715",
+    "lineName": "Линия 16",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 3794
+  },
+  {
+    "fromQid": "Q22248250",
+    "toQid": "Q30050795",
+    "fromName": "Clichy - Montfermeil",
+    "toName": "Chelles",
+    "lineQid": "Q16655715",
+    "lineName": "Линия 16",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 3972
+  },
+  {
+    "fromQid": "Q25478746",
+    "toQid": "Q25478754",
+    "fromName": "L'Haÿ-les-Roses",
+    "toName": "Chevilly-Larue",
+    "lineQid": "Q50761",
+    "lineName": "Линия 14",
+    "lineColor": "#640082",
+    "distanceMeters": 2003
+  },
+  {
+    "fromQid": "Q25478754",
+    "toQid": "Q50724143",
+    "fromName": "Chevilly-Larue",
+    "toName": "Thiais - Orly",
+    "lineQid": "Q50761",
+    "lineName": "Линия 14",
+    "lineColor": "#640082",
+    "distanceMeters": 1386
+  },
+  {
+    "fromQid": "Q19945187",
+    "toQid": "Q30050795",
+    "fromName": "Noisy - Champs",
+    "toName": "Chelles",
+    "lineQid": "Q16655715",
+    "lineName": "Линия 16",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 3519
+  },
+  {
+    "fromQid": "Q31190668",
+    "toQid": "Q31190669",
+    "fromName": "Nanterre La Boule",
+    "toName": "Rueil – Suresnes Mont-Valérien",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 1731
+  },
+  {
+    "fromQid": "Q31190668",
+    "toQid": "Q61084138",
+    "fromName": "Nanterre La Boule",
+    "toName": "Нантер — Ла-Фоли",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 2141
+  },
+  {
+    "fromQid": "Q31190670",
+    "toQid": "Q593257",
+    "fromName": "Дранси — Бобиньи",
+    "toName": "Бобиньи — Пабло Пикассо",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 1948
+  },
+  {
+    "fromQid": "Q33052682",
+    "toQid": "Q75880160",
+    "fromName": "Le Bourget RER",
+    "toName": "La Courneuve - Six Routes",
+    "lineQid": "Q16655715",
+    "lineName": "Линия 16",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 2766
+  },
+  {
+    "fromQid": "Q33052682",
+    "toQid": "Q39279937",
+    "fromName": "Le Bourget RER",
+    "toName": "Le Blanc-Mesnil",
+    "lineQid": "Q16655715",
+    "lineName": "Линия 16",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 3435
+  },
+  {
+    "fromQid": "Q3462074",
+    "toQid": "Q75880160",
+    "fromName": "Saint-Denis Pleyel",
+    "toName": "La Courneuve - Six Routes",
+    "lineQid": "Q16655715",
+    "lineName": "Линия 16",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 3054
+  },
+  {
+    "fromQid": "Q3462074",
+    "toQid": "Q65225999",
+    "fromName": "Saint-Denis Pleyel",
+    "toName": "Stade de France",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 1227
+  },
+  {
+    "fromQid": "Q3462074",
+    "toQid": "Q65225899",
+    "fromName": "Saint-Denis Pleyel",
+    "toName": "Ле-Грезийон",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 2483
+  },
+  {
+    "fromQid": "Q39279937",
+    "toQid": "Q39281462",
+    "fromName": "Le Blanc-Mesnil",
+    "toName": "Aulnay",
+    "lineQid": "Q16655715",
+    "lineName": "Линия 16",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 1933
+  },
+  {
+    "fromQid": "Q39144423",
+    "toQid": "Q39281462",
+    "fromName": "Sevran - Beaudottes",
+    "toName": "Aulnay",
+    "lineQid": "Q16655715",
+    "lineName": "Линия 16",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 2767
+  },
+  {
+    "fromQid": "Q593257",
+    "toQid": "Q76467149",
+    "fromName": "Бобиньи — Пабло Пикассо",
+    "toName": "Пон-де-Бонди",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 1571
+  },
+  {
+    "fromQid": "Q61084135",
+    "toQid": "Q76467149",
+    "fromName": "Бонди",
+    "toName": "Пон-де-Бонди",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 1427
+  },
+  {
+    "fromQid": "Q65225817",
+    "toQid": "Q962861",
+    "fromName": "Буа-Коломб",
+    "toName": "Лез-Аньет",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 1386
+  },
+  {
+    "fromQid": "Q65225817",
+    "toQid": "Q65225820",
+    "fromName": "Буа-Коломб",
+    "toName": "Бекон-Ле-Брюйер",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 1140
+  },
+  {
+    "fromQid": "Q65225899",
+    "toQid": "Q962861",
+    "fromName": "Ле-Грезийон",
+    "toName": "Лез-Аньет",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 1966
+  },
+  {
+    "fromQid": "Q33052682",
+    "toQid": "Q61039296",
+    "fromName": "Le Bourget RER",
+    "toName": "Le Bourget - Aéroport",
+    "lineQid": "Q16655720",
+    "lineName": "Линия 17",
+    "lineColor": "#D2D200",
+    "distanceMeters": 2068
+  },
+  {
+    "fromQid": "Q33052682",
+    "toQid": "Q75880160",
+    "fromName": "Le Bourget RER",
+    "toName": "La Courneuve - Six Routes",
+    "lineQid": "Q16655720",
+    "lineName": "Линия 17",
+    "lineColor": "#D2D200",
+    "distanceMeters": 2766
+  },
+  {
+    "fromQid": "Q3462074",
+    "toQid": "Q75880160",
+    "fromName": "Saint-Denis Pleyel",
+    "toName": "La Courneuve - Six Routes",
+    "lineQid": "Q16655720",
+    "lineName": "Линия 17",
+    "lineColor": "#D2D200",
+    "distanceMeters": 3054
+  },
+  {
+    "fromQid": "Q61039296",
+    "toQid": "Q61039668",
+    "fromName": "Le Bourget - Aéroport",
+    "toName": "Triangle de Gonesse",
+    "lineQid": "Q16655720",
+    "lineName": "Линия 17",
+    "lineColor": "#D2D200",
+    "distanceMeters": 4568
+  },
+  {
+    "fromQid": "Q61082805",
+    "toQid": "Q65225815",
+    "fromName": "Le Mesnil-Amelot",
+    "toName": "Aéroport Charles-de-Gaulle Terminal 4",
+    "lineQid": "Q16655720",
+    "lineName": "Линия 17",
+    "lineColor": "#D2D200",
+    "distanceMeters": 2528
+  },
+  {
+    "fromQid": "Q65225812",
+    "toQid": "Q65225815",
+    "fromName": "Aéroport Charles-de-Gaulle Terminal 2",
+    "toName": "Aéroport Charles-de-Gaulle Terminal 4",
+    "lineQid": "Q16655720",
+    "lineName": "Линия 17",
+    "lineColor": "#D2D200",
+    "distanceMeters": 589
+  },
+  {
+    "fromQid": "Q65225812",
+    "toQid": "Q65225937",
+    "fromName": "Aéroport Charles-de-Gaulle Terminal 2",
+    "toName": "Parc des Expositions",
+    "lineQid": "Q16655720",
+    "lineName": "Линия 17",
+    "lineColor": "#D2D200",
+    "distanceMeters": 5341
+  },
+  {
+    "fromQid": "Q1044915",
+    "toQid": "Q1969873",
+    "fromName": "Карфур-Плейель",
+    "toName": "Сен-Дени — Порт-де-Пари",
+    "lineQid": "Q50759",
+    "lineName": "Линия 13",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 1567
+  },
+  {
+    "fromQid": "Q1044915",
+    "toQid": "Q1885854",
+    "fromName": "Карфур-Плейель",
+    "toName": "Мэри-де-Сент-Уэн",
+    "lineQid": "Q50759",
+    "lineName": "Линия 13",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 1118
+  },
+  {
+    "fromQid": "Q1090894",
+    "toQid": "Q1731762",
+    "fromName": "Шатийон — Монруж",
+    "toName": "Малакофф — Рю-Этьен-Доле",
+    "lineQid": "Q50759",
+    "lineName": "Линия 13",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 545
+  },
+  {
+    "fromQid": "Q1185683",
+    "toQid": "Q766186",
+    "fromName": "Фронт Популер",
+    "toName": "Aimé Césaire",
+    "lineQid": "Q50757",
+    "lineName": "Линия 12",
+    "lineColor": "#00643C",
+    "distanceMeters": 904
+  },
+  {
+    "fromQid": "Q1344485",
+    "toQid": "Q1684455",
+    "fromName": "Плезанс",
+    "toName": "Пернети",
+    "lineQid": "Q50759",
+    "lineName": "Линия 13",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 464
+  },
+  {
+    "fromQid": "Q1344485",
+    "toQid": "Q1547535",
+    "fromName": "Плезанс",
+    "toName": "Порт-де-Ванв",
+    "lineQid": "Q50759",
+    "lineName": "Линия 13",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 684
+  },
+  {
+    "fromQid": "Q1547535",
+    "toQid": "Q1886721",
+    "fromName": "Порт-де-Ванв",
+    "toName": "Малакофф – Плато-де-Ванв",
+    "lineQid": "Q50759",
+    "lineName": "Линия 13",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 797
+  },
+  {
+    "fromQid": "Q16040484",
+    "toQid": "Q16040556",
+    "fromName": "Montreuil - Hôpital",
+    "toName": "La Dhuys",
+    "lineQid": "Q50756",
+    "lineName": "Линия 11",
+    "lineColor": "#6E491E",
+    "distanceMeters": 778
+  },
+  {
+    "fromQid": "Q16040484",
+    "toQid": "Q16040875",
+    "fromName": "Montreuil - Hôpital",
+    "toName": "Romainville - Carnot",
+    "lineQid": "Q50756",
+    "lineName": "Линия 11",
+    "lineColor": "#6E491E",
+    "distanceMeters": 1161
+  },
+  {
+    "fromQid": "Q16040556",
+    "toQid": "Q16040626",
+    "fromName": "La Dhuys",
+    "toName": "Coteaux Beauclair",
+    "lineQid": "Q50756",
+    "lineName": "Линия 11",
+    "lineColor": "#6E491E",
+    "distanceMeters": 557
+  },
+  {
+    "fromQid": "Q16040585",
+    "toQid": "Q683544",
+    "fromName": "Serge Gainsbourg",
+    "toName": "Мэри-де-Лила",
+    "lineQid": "Q50756",
+    "lineName": "Линия 11",
+    "lineColor": "#6E491E",
+    "distanceMeters": 848
+  },
+  {
+    "fromQid": "Q16040585",
+    "toQid": "Q16040875",
+    "fromName": "Serge Gainsbourg",
+    "toName": "Romainville - Carnot",
+    "lineQid": "Q50756",
+    "lineName": "Линия 11",
+    "lineColor": "#6E491E",
+    "distanceMeters": 978
+  },
+  {
+    "fromQid": "Q16040626",
+    "toQid": "Q16041052",
+    "fromName": "Coteaux Beauclair",
+    "toName": "Rosny-Bois-Perrier",
+    "lineQid": "Q50756",
+    "lineName": "Линия 11",
+    "lineColor": "#6E491E",
+    "distanceMeters": 986
+  },
+  {
+    "fromQid": "Q16041052",
+    "toQid": "Q65225725",
+    "fromName": "Rosny-Bois-Perrier",
+    "toName": "Villemomble",
+    "lineQid": "Q50756",
+    "lineName": "Линия 11",
+    "lineColor": "#6E491E",
+    "distanceMeters": 1926
+  },
+  {
+    "fromQid": "Q1612093",
+    "toQid": "Q766186",
+    "fromName": "Мэри д'Обервилье",
+    "toName": "Aimé Césaire",
+    "lineQid": "Q50757",
+    "lineName": "Линия 12",
+    "lineColor": "#00643C",
+    "distanceMeters": 639
+  },
+  {
+    "fromQid": "Q1684455",
+    "toQid": "Q377782",
+    "fromName": "Пернети",
+    "toName": "Гаите",
+    "lineQid": "Q50759",
+    "lineName": "Линия 13",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 607
+  },
+  {
+    "fromQid": "Q1731762",
+    "toQid": "Q1886721",
+    "fromName": "Малакофф — Рю-Этьен-Доле",
+    "toName": "Малакофф – Плато-де-Ванв",
+    "lineQid": "Q50759",
+    "lineName": "Линия 13",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 900
+  },
+  {
+    "fromQid": "Q1783803",
+    "toQid": "Q810151",
+    "fromName": "Сен-Дени — Университе",
+    "toName": "Базилик-де-Сен-Дени",
+    "lineQid": "Q50759",
+    "lineName": "Линия 13",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 888
+  },
+  {
+    "fromQid": "Q1885852",
+    "toQid": "Q645691",
+    "fromName": "Мэри-де-Клиши",
+    "toName": "Габриэль Пери",
+    "lineQid": "Q50759",
+    "lineName": "Линия 13",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 1610
+  },
+  {
+    "fromQid": "Q1885854",
+    "toQid": "Q586851",
+    "fromName": "Мэри-де-Сент-Уэн",
+    "toName": "Гарибальди",
+    "lineQid": "Q50759",
+    "lineName": "Линия 13",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 600
+  },
+  {
+    "fromQid": "Q1969873",
+    "toQid": "Q810151",
+    "fromName": "Сен-Дени — Порт-де-Пари",
+    "toName": "Базилик-де-Сен-Дени",
+    "lineQid": "Q50759",
+    "lineName": "Линия 13",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 928
+  },
+  {
+    "fromQid": "Q645691",
+    "toQid": "Q962861",
+    "fromName": "Габриэль Пери",
+    "toName": "Лез-Аньет",
+    "lineQid": "Q50759",
+    "lineName": "Линия 13",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 943
+  },
+  {
+    "fromQid": "Q733618",
+    "toQid": "Q962861",
+    "fromName": "Ле-Куртий",
+    "toName": "Лез-Аньет",
+    "lineQid": "Q50759",
+    "lineName": "Линия 13",
+    "lineColor": "#82C8E6",
+    "distanceMeters": 848
+  },
+  {
+    "fromQid": "Q61082679",
+    "toQid": "Q65225634",
+    "fromName": "Polytechnique",
+    "toName": "Université Paris-Saclay",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2037
+  },
+  {
+    "fromQid": "Q65225721",
+    "toQid": "Q65226013",
+    "fromName": "Satory",
+    "toName": "Versailles Chantiers",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2504
+  },
+  {
+    "fromQid": "Q65225995",
+    "toQid": "Q65226013",
+    "fromName": "Rueil",
+    "toName": "Versailles Chantiers",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 11061
+  },
+  {
+    "fromQid": "Q31190669",
+    "toQid": "Q61083329",
+    "fromName": "Rueil – Suresnes Mont-Valérien",
+    "toName": "Сен-Клу",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 3343
+  },
+  {
+    "fromQid": "Q39076525",
+    "toQid": "Q39144423",
+    "fromName": "Sevran - Livry",
+    "toName": "Sevran - Beaudottes",
+    "lineQid": "Q16655715",
+    "lineName": "Линия 16",
+    "lineColor": "#FF82B4",
+    "distanceMeters": 1473
+  },
+  {
+    "fromQid": "Q61039668",
+    "toQid": "Q65225937",
+    "fromName": "Triangle de Gonesse",
+    "toName": "Parc des Expositions",
+    "lineQid": "Q16655720",
+    "lineName": "Линия 17",
+    "lineColor": "#D2D200",
+    "distanceMeters": 2868
+  },
+  {
+    "fromQid": "Q61084127",
+    "toQid": "Q61084132",
+    "fromName": "Val de Fontenay",
+    "toName": "Nogent - Le Perreux",
+    "lineQid": "Q3240151",
+    "lineName": "Линия 15",
+    "lineColor": "#A50034",
+    "distanceMeters": 1971
+  }
+]

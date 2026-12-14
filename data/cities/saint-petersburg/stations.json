@@ -1,0 +1,1543 @@
+[
+  {
+    "wikidataId": "Q2016654",
+    "nameRu": "Автово",
+    "nameEn": "Avtovo",
+    "lat": 59.867325,
+    "lng": 30.261353,
+    "openedYear": 1955,
+    "annualRidership": 14652984,
+    "dailyRidership": 40145,
+    "lines": [
+      "Line 1",
+      "Кировско-Выборгская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D0%B2%D1%82%D0%BE%D0%B2%D0%BE_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Avtovo_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2280543",
+    "nameRu": "Балтийская",
+    "nameEn": "Baltiyskaya",
+    "lat": 59.907214,
+    "lng": 30.299517,
+    "openedYear": 1955,
+    "annualRidership": 13707504,
+    "dailyRidership": 37555,
+    "lines": [
+      "Line 1",
+      "Кировско-Выборгская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%BB%D1%82%D0%B8%D0%B9%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Baltiyskaya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2188273",
+    "nameRu": "Кировский завод",
+    "nameEn": "Kirovsky Zavod",
+    "lat": 59.8797,
+    "lng": 30.261911,
+    "openedYear": 1955,
+    "annualRidership": 10502700,
+    "dailyRidership": 28775,
+    "lines": [
+      "Line 1",
+      "Кировско-Выборгская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B8%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kirovsky_Zavod_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q1905556",
+    "nameRu": "Нарвская",
+    "nameEn": "Narvskaya",
+    "lat": 59.901208,
+    "lng": 30.274903,
+    "openedYear": 1955,
+    "annualRidership": 14634012,
+    "dailyRidership": 40093,
+    "lines": [
+      "Line 1",
+      "Кировско-Выборгская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%80%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Narvskaya",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q1509584",
+    "nameRu": "Площадь Восстания",
+    "nameEn": "Ploshchad Vosstaniya",
+    "lat": 59.931592,
+    "lng": 30.360482,
+    "openedYear": 1955,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 1",
+      "Кировско-Выборгская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_%D0%92%D0%BE%D1%81%D1%81%D1%82%D0%B0%D0%BD%D0%B8%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ploshchad_Vosstaniya_(Saint_Petersburg_Metro)"
+  },
+  {
+    "wikidataId": "Q1461960",
+    "nameRu": "Технологический институт",
+    "nameEn": "Tekhnologichesky Institut",
+    "lat": 59.916389,
+    "lng": 30.318611,
+    "openedYear": 1955,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 1",
+      "Line 2",
+      "Кировско-Выборгская линия",
+      "Московско-Петроградская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%B8%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Tekhnologichesky_Institut_(Saint_Petersburg_Metro)"
+  },
+  {
+    "wikidataId": "Q745199",
+    "nameRu": "Владимирская",
+    "nameEn": "Vladimirskaya",
+    "lat": 59.927543,
+    "lng": 30.348012,
+    "openedYear": 1955,
+    "annualRidership": 9676356,
+    "dailyRidership": 26511,
+    "lines": [
+      "Line 1",
+      "Кировско-Выборгская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Vladimirskaya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2079447",
+    "nameRu": "Пушкинская",
+    "nameEn": "Pushkinskaya",
+    "lat": 59.920689,
+    "lng": 30.329669,
+    "openedYear": 1956,
+    "annualRidership": 6669684,
+    "dailyRidership": 18273,
+    "lines": [
+      "Line 1",
+      "Кировско-Выборгская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Pushkinskaya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2280581",
+    "nameRu": "Чернышевская",
+    "nameEn": "Chernyshevskaya",
+    "lat": 59.944556,
+    "lng": 30.359967,
+    "openedYear": 1958,
+    "annualRidership": 16551192,
+    "dailyRidership": 45346,
+    "lines": [
+      "Line 1",
+      "Кировско-Выборгская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D1%80%D0%BD%D1%8B%D1%88%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Chernyshevskaya",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2430298",
+    "nameRu": "Площадь Ленина",
+    "nameEn": "Ploshchad Lenina",
+    "lat": 59.957094,
+    "lng": 30.355547,
+    "openedYear": 1958,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 1",
+      "Кировско-Выборгская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ploshchad_Lenina_(Saint_Petersburg_Metro)"
+  },
+  {
+    "wikidataId": "Q2315696",
+    "nameRu": "Электросила",
+    "nameEn": "Elektrosila",
+    "lat": 59.879203,
+    "lng": 30.318644,
+    "openedYear": 1961,
+    "annualRidership": 8776092,
+    "dailyRidership": 24044,
+    "lines": [
+      "Line 2",
+      "Московско-Петроградская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D1%81%D0%B8%D0%BB%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Elektrosila_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2315687",
+    "nameRu": "Фрунзенская",
+    "nameEn": "Frunzenskaya",
+    "lat": 59.906281,
+    "lng": 30.31745,
+    "openedYear": 1961,
+    "annualRidership": 5934252,
+    "dailyRidership": 16258,
+    "lines": [
+      "Line 2",
+      "Московско-Петроградская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A4%D1%80%D1%83%D0%BD%D0%B7%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Frunzenskaya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2148112",
+    "nameRu": "Московские ворота",
+    "nameEn": "Moskovskiye Vorota",
+    "lat": 59.891808,
+    "lng": 30.317881,
+    "openedYear": 1961,
+    "annualRidership": 8272980,
+    "dailyRidership": 22666,
+    "lines": [
+      "Line 2",
+      "Московско-Петроградская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B5_%D0%B2%D0%BE%D1%80%D0%BE%D1%82%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Moskovskiye_Vorota_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2454785",
+    "nameRu": "Парк Победы",
+    "nameEn": "Park Pobedy",
+    "lat": 59.86749,
+    "lng": 30.32148,
+    "openedYear": 1961,
+    "annualRidership": 11372196,
+    "dailyRidership": 31157,
+    "lines": [
+      "Line 2",
+      "Московско-Петроградская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%BA_%D0%9F%D0%BE%D0%B1%D0%B5%D0%B4%D1%8B_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Park_Pobedy_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q970832",
+    "nameRu": "Горьковская",
+    "nameEn": "Gorkovskaya",
+    "lat": 59.956147,
+    "lng": 30.318753,
+    "openedYear": 1963,
+    "annualRidership": 13850136,
+    "dailyRidership": 37946,
+    "lines": [
+      "Line 2",
+      "Московско-Петроградская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Gorkovskaya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q1526483",
+    "nameRu": "Невский проспект",
+    "nameEn": "Nevsky Prospekt",
+    "lat": 59.934444,
+    "lng": 30.330833,
+    "openedYear": 1963,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 2",
+      "Московско-Петроградская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Nevsky_Prospekt_(Saint_Petersburg_Metro)"
+  },
+  {
+    "wikidataId": "Q1900080",
+    "nameRu": "Петроградская",
+    "nameEn": "Petrogradskaya",
+    "lat": 59.966378,
+    "lng": 30.311556,
+    "openedYear": 1963,
+    "annualRidership": 20789628,
+    "dailyRidership": 56958,
+    "lines": [
+      "Line 2",
+      "Московско-Петроградская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%B0%D1%8F",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Petrogradskaya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2278336",
+    "nameRu": "Сенная площадь",
+    "nameEn": "Sennaya Ploshchad",
+    "lat": 59.92597,
+    "lng": 30.32009,
+    "openedYear": 1963,
+    "annualRidership": 14486664,
+    "dailyRidership": 39689,
+    "lines": [
+      "Line 2",
+      "Московско-Петроградская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Sennaya_Ploshchad_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q3020311",
+    "nameRu": "Дачное",
+    "nameEn": "Dachnoye",
+    "lat": 59.855361,
+    "lng": 30.270347,
+    "openedYear": 1966,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 1",
+      "Кировско-Выборгская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%94%D0%B0%D1%87%D0%BD%D0%BE%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Dachnoye_(Saint_Petersburg_Metro)"
+  },
+  {
+    "wikidataId": "Q1538679",
+    "nameRu": "Гостиный двор",
+    "nameEn": "Gostiny Dvor",
+    "lat": 59.933889,
+    "lng": 30.334167,
+    "openedYear": 1967,
+    "annualRidership": 12756252,
+    "dailyRidership": 34949,
+    "lines": [
+      "Line 3",
+      "Невско-Василеостровская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D1%8B%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Gostiny_Dvor_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q1886055",
+    "nameRu": "Маяковская",
+    "nameEn": "Mayakovskaya",
+    "lat": 59.93054,
+    "lng": 30.35761,
+    "openedYear": 1967,
+    "annualRidership": 9319896,
+    "dailyRidership": 25534,
+    "lines": [
+      "Line 3",
+      "Невско-Василеостровская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%8F%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Mayakovskaya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q1281082",
+    "nameRu": "Площадь Александра Невского-1",
+    "nameEn": "Ploshchad Alexandra Nevskogo I",
+    "lat": 59.924369,
+    "lng": 30.384989,
+    "openedYear": 1967,
+    "annualRidership": 8487864,
+    "dailyRidership": 23254,
+    "lines": [
+      "Line 3",
+      "Невско-Василеостровская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0_%D0%9D%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%9D%D0%B5%D0%B2%D1%81%D0%BA%D0%BE-%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B5%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ploshchad_Alexandra_Nevskogo_I_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q640755",
+    "nameRu": "Василеостровская",
+    "nameEn": "Vasileostrovskaya",
+    "lat": 59.942583,
+    "lng": 30.278222,
+    "openedYear": 1967,
+    "annualRidership": 19013940,
+    "dailyRidership": 52093,
+    "lines": [
+      "Line 3",
+      "Невско-Василеостровская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B5%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Vasileostrovskaya",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2454798",
+    "nameRu": "Московская",
+    "nameEn": "Moskovskaya",
+    "lat": 59.852192,
+    "lng": 30.322206,
+    "openedYear": 1969,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 2",
+      "Московско-Петроградская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Moskovskaya_(Saint_Petersburg_Metro)"
+  },
+  {
+    "wikidataId": "Q2710207",
+    "nameRu": "Ломоносовская",
+    "nameEn": "Lomonosovskaya",
+    "lat": 59.8787,
+    "lng": 30.44023,
+    "openedYear": 1970,
+    "annualRidership": 10969656,
+    "dailyRidership": 30054,
+    "lines": [
+      "Line 3",
+      "Невско-Василеостровская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9B%D0%BE%D0%BC%D0%BE%D0%BD%D0%BE%D1%81%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Lomonosovskaya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2711214",
+    "nameRu": "Елизаровская",
+    "nameEn": "Yelizarovskaya",
+    "lat": 59.8967,
+    "lng": 30.4235,
+    "openedYear": 1970,
+    "annualRidership": 8134308,
+    "dailyRidership": 22286,
+    "lines": [
+      "Line 3",
+      "Невско-Василеостровская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%95%D0%BB%D0%B8%D0%B7%D0%B0%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Yelizarovskaya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2053224",
+    "nameRu": "Купчино",
+    "nameEn": "Kupchino",
+    "lat": 59.829444,
+    "lng": 30.375556,
+    "openedYear": 1972,
+    "annualRidership": 26455200,
+    "dailyRidership": 72480,
+    "lines": [
+      "Line 2",
+      "Московско-Петроградская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%BF%D1%87%D0%B8%D0%BD%D0%BE_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kupchino_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q304248",
+    "nameRu": "Звёздная",
+    "nameEn": "Zvyozdnaya",
+    "lat": 59.833233,
+    "lng": 30.349492,
+    "openedYear": 1972,
+    "annualRidership": 11471580,
+    "dailyRidership": 31429,
+    "lines": [
+      "Line 2",
+      "Московско-Петроградская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%97%D0%B2%D1%91%D0%B7%D0%B4%D0%BD%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Zvyozdnaya",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2315672",
+    "nameRu": "Академическая",
+    "nameEn": "Akademicheskaya",
+    "lat": 60.01277,
+    "lng": 30.396016,
+    "openedYear": 1975,
+    "annualRidership": 15476580,
+    "dailyRidership": 42402,
+    "lines": [
+      "Line 1",
+      "Кировско-Выборгская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Akademicheskaya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q1827075",
+    "nameRu": "Лесная",
+    "nameEn": "Lesnaya",
+    "lat": 59.984811,
+    "lng": 30.344325,
+    "openedYear": 1975,
+    "annualRidership": 9278532,
+    "dailyRidership": 25421,
+    "lines": [
+      "Line 1",
+      "Кировско-Выборгская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D1%81%D0%BD%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Lesnaya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q1838062",
+    "nameRu": "Площадь Мужества",
+    "nameEn": "Ploschad Muzhestva",
+    "lat": 59.999744,
+    "lng": 30.366158,
+    "openedYear": 1975,
+    "annualRidership": 9625092,
+    "dailyRidership": 26370,
+    "lines": [
+      "Line 1",
+      "Кировско-Выборгская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_%D0%9C%D1%83%D0%B6%D0%B5%D1%81%D1%82%D0%B2%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ploschad_Muzhestva_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2262861",
+    "nameRu": "Политехническая",
+    "nameEn": "Politekhnicheskaya",
+    "lat": 60.008942,
+    "lng": 30.370892,
+    "openedYear": 1975,
+    "annualRidership": 9524328,
+    "dailyRidership": 26094,
+    "lines": [
+      "Line 1",
+      "Кировско-Выборгская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D0%B8%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Politekhnicheskaya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q579642",
+    "nameRu": "Выборгская",
+    "nameEn": "Vyborgskaya",
+    "lat": 59.971047,
+    "lng": 30.347389,
+    "openedYear": 1975,
+    "annualRidership": 11144412,
+    "dailyRidership": 30533,
+    "lines": [
+      "Line 1",
+      "Кировско-Выборгская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D0%B3%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Vyborgskaya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2089886",
+    "nameRu": "Ленинский проспект",
+    "nameEn": "Leninsky Prospekt",
+    "lat": 59.8514,
+    "lng": 30.268306,
+    "openedYear": 1977,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 1",
+      "Кировско-Выборгская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Leninsky_Prospekt_(Saint_Petersburg_Metro)"
+  },
+  {
+    "wikidataId": "Q1967220",
+    "nameRu": "Проспект Ветеранов",
+    "nameEn": "Prospekt Veteranov",
+    "lat": 59.84194,
+    "lng": 30.25229,
+    "openedYear": 1977,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 1",
+      "Кировско-Выборгская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%92%D0%B5%D1%82%D0%B5%D1%80%D0%B0%D0%BD%D0%BE%D0%B2_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Prospekt_Veteranov_(Saint_Petersburg_Metro)"
+  },
+  {
+    "wikidataId": "Q2316707",
+    "nameRu": "Гражданский проспект",
+    "nameEn": "Grazhdansky Prospekt",
+    "lat": 60.034675,
+    "lng": 30.418397,
+    "openedYear": 1978,
+    "annualRidership": 16351608,
+    "dailyRidership": 44799,
+    "lines": [
+      "Line 1",
+      "Кировско-Выборгская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D0%B6%D0%B4%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Grazhdansky_Prospekt_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2542458",
+    "nameRu": "Приморская",
+    "nameEn": "Primorskaya",
+    "lat": 59.9485,
+    "lng": 30.234,
+    "openedYear": 1979,
+    "annualRidership": 15996216,
+    "dailyRidership": 43825,
+    "lines": [
+      "Line 3",
+      "Невско-Василеостровская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B8%D0%BC%D0%BE%D1%80%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Primorskaya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2321113",
+    "nameRu": "Обухово",
+    "nameEn": "Obukhovo",
+    "lat": 59.848711,
+    "lng": 30.457742,
+    "openedYear": 1981,
+    "annualRidership": 3263208,
+    "dailyRidership": 8940,
+    "lines": [
+      "Line 3",
+      "Невско-Василеостровская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9E%D0%B1%D1%83%D1%85%D0%BE%D0%B2%D0%BE_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Obukhovo_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2059086",
+    "nameRu": "Пролетарская",
+    "nameEn": "Proletarskaya",
+    "lat": 59.865194,
+    "lng": 30.470272,
+    "openedYear": 1981,
+    "annualRidership": 6352392,
+    "dailyRidership": 17404,
+    "lines": [
+      "Line 3",
+      "Невско-Василеостровская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%BB%D0%B5%D1%82%D0%B0%D1%80%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Proletarskaya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q82393",
+    "nameRu": "Чёрная речка",
+    "nameEn": "Chornaya Rechka",
+    "lat": 59.985478,
+    "lng": 30.300819,
+    "openedYear": 1982,
+    "annualRidership": 14106720,
+    "dailyRidership": 38649,
+    "lines": [
+      "Line 2",
+      "Московско-Петроградская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A7%D1%91%D1%80%D0%BD%D0%B0%D1%8F_%D1%80%D0%B5%D1%87%D0%BA%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Chyornaya_Rechka_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q748709",
+    "nameRu": "Пионерская",
+    "nameEn": "Pionerskaya",
+    "lat": 60.002483,
+    "lng": 30.296808,
+    "openedYear": 1982,
+    "annualRidership": 22002840,
+    "dailyRidership": 60282,
+    "lines": [
+      "Line 2",
+      "Московско-Петроградская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BE%D0%BD%D0%B5%D1%80%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Pionerskaya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2734724",
+    "nameRu": "Удельная",
+    "nameEn": "Udelnaya",
+    "lat": 60.016661,
+    "lng": 30.315647,
+    "openedYear": 1982,
+    "annualRidership": 9499056,
+    "dailyRidership": 26025,
+    "lines": [
+      "Line 2",
+      "Московско-Петроградская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A3%D0%B4%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Udelnaya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2536740",
+    "nameRu": "Рыбацкое",
+    "nameEn": "Rybatskoye",
+    "lat": 59.830878,
+    "lng": 30.500117,
+    "openedYear": 1984,
+    "annualRidership": 9777024,
+    "dailyRidership": 26786,
+    "lines": [
+      "Line 3",
+      "Невско-Василеостровская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A0%D1%8B%D0%B1%D0%B0%D1%86%D0%BA%D0%BE%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Rybatskoye_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2205836",
+    "nameRu": "Ладожская",
+    "nameEn": "Ladozhskaya",
+    "lat": 59.932444,
+    "lng": 30.439306,
+    "openedYear": 1985,
+    "annualRidership": 28576128,
+    "dailyRidership": 78291,
+    "lines": [
+      "Line 4",
+      "Лахтинско-Правобережная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B0%D0%B4%D0%BE%D0%B6%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ladozhskaya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2503771",
+    "nameRu": "Новочеркасская",
+    "nameEn": "Novocherkasskaya",
+    "lat": 59.929056,
+    "lng": 30.411778,
+    "openedYear": 1985,
+    "annualRidership": 10614588,
+    "dailyRidership": 29081,
+    "lines": [
+      "Line 4",
+      "Лахтинско-Правобережная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D0%B2%D0%BE%D1%87%D0%B5%D1%80%D0%BA%D0%B0%D1%81%D1%81%D0%BA%D0%B0%D1%8F",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Novocherkasskaya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q1860079",
+    "nameRu": "Площадь Александра Невского-2",
+    "nameEn": "Ploshchad Alexandra Nevskogo II (Saint Petersburg Metro)",
+    "lat": 59.923639,
+    "lng": 30.383333,
+    "openedYear": 1985,
+    "annualRidership": 4036824,
+    "dailyRidership": 11060,
+    "lines": [
+      "Line 4",
+      "Лахтинско-Правобережная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0_%D0%9D%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%9B%D0%B0%D1%85%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%BE-%D0%9F%D1%80%D0%B0%D0%B2%D0%BE%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F_%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ploshchad_Alexandra_Nevskogo_II_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2570734",
+    "nameRu": "Проспект Большевиков",
+    "nameEn": "Prospekt Bolshevikov",
+    "lat": 59.919917,
+    "lng": 30.46675,
+    "openedYear": 1985,
+    "annualRidership": 17368284,
+    "dailyRidership": 47584,
+    "lines": [
+      "Line 4",
+      "Лахтинско-Правобережная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%B5%D0%B2%D0%B8%D0%BA%D0%BE%D0%B2_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Prospekt_Bolshevikov_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2711640",
+    "nameRu": "Улица Дыбенко",
+    "nameEn": "Ulitsa Dybenko",
+    "lat": 59.907444,
+    "lng": 30.483356,
+    "openedYear": 1987,
+    "annualRidership": 18916260,
+    "dailyRidership": 51825,
+    "lines": [
+      "Line 4",
+      "Лахтинско-Правобережная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A3%D0%BB%D0%B8%D1%86%D0%B0_%D0%94%D1%8B%D0%B1%D0%B5%D0%BD%D0%BA%D0%BE_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ulitsa_Dybenko_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2241386",
+    "nameRu": "Озерки",
+    "nameEn": "Ozerki",
+    "lat": 60.03715,
+    "lng": 30.321517,
+    "openedYear": 1988,
+    "annualRidership": 13709820,
+    "dailyRidership": 37561,
+    "lines": [
+      "Line 2",
+      "Московско-Петроградская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9E%D0%B7%D0%B5%D1%80%D0%BA%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ozerki_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2430311",
+    "nameRu": "Проспект Просвещения",
+    "nameEn": "Prospekt Prosvescheniya",
+    "lat": 60.051442,
+    "lng": 30.332489,
+    "openedYear": 1988,
+    "annualRidership": 21938940,
+    "dailyRidership": 60107,
+    "lines": [
+      "Line 2",
+      "Московско-Петроградская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%9F%D1%80%D0%BE%D1%81%D0%B2%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Prospekt_Prosvescheniya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q1251119",
+    "nameRu": "Достоевская",
+    "nameEn": "Dostoyevskaya",
+    "lat": 59.928306,
+    "lng": 30.345917,
+    "openedYear": 1991,
+    "annualRidership": 6184068,
+    "dailyRidership": 16943,
+    "lines": [
+      "Line 4",
+      "Лахтинско-Правобережная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Dostoyevskaya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2535646",
+    "nameRu": "Лиговский проспект",
+    "nameEn": "Ligovsky Prospekt",
+    "lat": 59.920778,
+    "lng": 30.355222,
+    "openedYear": 1991,
+    "annualRidership": 6401460,
+    "dailyRidership": 17538,
+    "lines": [
+      "Line 4",
+      "Лахтинско-Правобережная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B8%D0%B3%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ligovsky_Prospekt_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2315663",
+    "nameRu": "Садовая",
+    "nameEn": "Sadovaya",
+    "lat": 59.926667,
+    "lng": 30.3185,
+    "openedYear": 1991,
+    "annualRidership": 6144408,
+    "dailyRidership": 16834,
+    "lines": [
+      "Line 4",
+      "Line 5",
+      "Лахтинско-Правобережная линия",
+      "Фрунзенско-Приморская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%B4%D0%BE%D0%B2%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Sadovaya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2455482",
+    "nameRu": "Чкаловская",
+    "nameEn": "Chkalovskaya",
+    "lat": 59.961056,
+    "lng": 30.292028,
+    "openedYear": 1997,
+    "annualRidership": 9073584,
+    "dailyRidership": 24859,
+    "lines": [
+      "Line 4",
+      "Line 5",
+      "Лахтинско-Правобережная линия",
+      "Фрунзенско-Приморская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A7%D0%BA%D0%B0%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Chkalovskaya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2352075",
+    "nameRu": "Спортивная",
+    "nameEn": "Sportivnaya",
+    "lat": 59.952083,
+    "lng": 30.290611,
+    "openedYear": 1997,
+    "annualRidership": 5173056,
+    "dailyRidership": 14173,
+    "lines": [
+      "Line 4",
+      "Line 5",
+      "Лахтинско-Правобережная линия",
+      "Фрунзенско-Приморская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%BE%D1%80%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Sportivnaya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2711654",
+    "nameRu": "Крестовский остров",
+    "nameEn": "Krestovsky Ostrov",
+    "lat": 59.971781,
+    "lng": 30.259442,
+    "openedYear": 1999,
+    "annualRidership": 6672348,
+    "dailyRidership": 18280,
+    "lines": [
+      "Line 5",
+      "Фрунзенско-Приморская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B5%D1%81%D1%82%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Krestovsky_Ostrov_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2711531",
+    "nameRu": "Старая Деревня",
+    "nameEn": "Staraya Derevnya",
+    "lat": 59.989611,
+    "lng": 30.255111,
+    "openedYear": 1999,
+    "annualRidership": 13858488,
+    "dailyRidership": 37968,
+    "lines": [
+      "Line 5",
+      "Фрунзенско-Приморская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D1%80%D0%B0%D1%8F_%D0%94%D0%B5%D1%80%D0%B5%D0%B2%D0%BD%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Staraya_Derevnya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2566876",
+    "nameRu": "Комендантский проспект",
+    "nameEn": "Komendantsky Prospekt",
+    "lat": 60.009978,
+    "lng": 30.256975,
+    "openedYear": 2005,
+    "annualRidership": 17233908,
+    "dailyRidership": 47216,
+    "lines": [
+      "Line 5",
+      "Фрунзенско-Приморская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D0%B0%D0%BD%D1%82%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Komendantsky_Prospekt_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2454808",
+    "nameRu": "Парнас",
+    "nameEn": "Parnas",
+    "lat": 60.06692,
+    "lng": 30.33403,
+    "openedYear": 2006,
+    "annualRidership": 10673160,
+    "dailyRidership": 29242,
+    "lines": [
+      "Line 2",
+      "Московско-Петроградская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%BD%D0%B0%D1%81_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Parnas_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2426945",
+    "nameRu": "Волковская",
+    "nameEn": "Volkovskaya",
+    "lat": 59.896053,
+    "lng": 30.358475,
+    "openedYear": 2008,
+    "annualRidership": 2059752,
+    "dailyRidership": 5643,
+    "lines": [
+      "Line 5",
+      "Фрунзенско-Приморская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Volkovskaya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2310323",
+    "nameRu": "Звенигородская",
+    "nameEn": "Zvenigorodskaya",
+    "lat": 59.9219,
+    "lng": 30.33273,
+    "openedYear": 2008,
+    "annualRidership": 5706792,
+    "dailyRidership": 15635,
+    "lines": [
+      "Line 5",
+      "Фрунзенско-Приморская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%97%D0%B2%D0%B5%D0%BD%D0%B8%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Zvenigorodskaya",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2424515",
+    "nameRu": "Спасская",
+    "nameEn": "Spasskaya",
+    "lat": 59.92627,
+    "lng": 30.31767,
+    "openedYear": 2009,
+    "annualRidership": 8137188,
+    "dailyRidership": 22294,
+    "lines": [
+      "Line 4",
+      "Лахтинско-Правобережная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B0%D1%81%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Spasskaya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2321839",
+    "nameRu": "Обводный канал",
+    "nameEn": "Obvodny Kanal",
+    "lat": 59.914686,
+    "lng": 30.34815,
+    "openedYear": 2010,
+    "annualRidership": 6374448,
+    "dailyRidership": 17464,
+    "lines": [
+      "Line 5",
+      "Фрунзенско-Приморская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9E%D0%B1%D0%B2%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Obvodny_Kanal_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q2477938",
+    "nameRu": "Адмиралтейская",
+    "nameEn": "Admiralteyskaya",
+    "lat": 59.936097,
+    "lng": 30.314747,
+    "openedYear": 2011,
+    "annualRidership": 11908428,
+    "dailyRidership": 32626,
+    "lines": [
+      "Line 5",
+      "Фрунзенско-Приморская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D0%B4%D0%BC%D0%B8%D1%80%D0%B0%D0%BB%D1%82%D0%B5%D0%B9%D1%81%D0%BA%D0%B0%D1%8F",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Admiralteyskaya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q1970610",
+    "nameRu": "Бухарестская",
+    "nameEn": "Bukharestskaya",
+    "lat": 59.883611,
+    "lng": 30.369444,
+    "openedYear": 2012,
+    "annualRidership": 3983184,
+    "dailyRidership": 10913,
+    "lines": [
+      "Line 5",
+      "Фрунзенско-Приморская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D1%83%D1%85%D0%B0%D1%80%D0%B5%D1%81%D1%82%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Bukharestskaya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q1971134",
+    "nameRu": "Международная",
+    "nameEn": "Mezhdunarodnaya metro station",
+    "lat": 59.87,
+    "lng": 30.379722,
+    "openedYear": 2012,
+    "annualRidership": 11778432,
+    "dailyRidership": 32270,
+    "lines": [
+      "Line 5",
+      "Фрунзенско-Приморская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B6%D0%B4%D1%83%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Mezhdunarodnaya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q4473867",
+    "nameRu": "Беговая",
+    "nameEn": "Begovaya",
+    "lat": 59.987222,
+    "lng": 30.202222,
+    "openedYear": 2018,
+    "annualRidership": 10579464,
+    "dailyRidership": 28985,
+    "lines": [
+      "Line 3",
+      "Невско-Василеостровская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%B3%D0%BE%D0%B2%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Begovaya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q4324285",
+    "nameRu": "Зенит",
+    "nameEn": "Zenit",
+    "lat": 59.972222,
+    "lng": 30.211667,
+    "openedYear": 2018,
+    "annualRidership": 3620112,
+    "dailyRidership": 9918,
+    "lines": [
+      "Line 3",
+      "Невско-Василеостровская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%97%D0%B5%D0%BD%D0%B8%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Zenit_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q4170756",
+    "nameRu": "Дунайская",
+    "nameEn": "Dunayskaya",
+    "lat": 59.840278,
+    "lng": 30.410278,
+    "openedYear": 2019,
+    "annualRidership": 7711200,
+    "dailyRidership": 21127,
+    "lines": [
+      "Line 5",
+      "Фрунзенско-Приморская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%94%D1%83%D0%BD%D0%B0%D0%B9%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Dunayskaya_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q4381356",
+    "nameRu": "Проспект Славы",
+    "nameEn": "Prospekt Slavy",
+    "lat": 59.858056,
+    "lng": 30.393889,
+    "openedYear": 2019,
+    "annualRidership": 9507204,
+    "dailyRidership": 26047,
+    "lines": [
+      "Line 5",
+      "Фрунзенско-Приморская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%A1%D0%BB%D0%B0%D0%B2%D1%8B_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Prospekt_Slavy_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q4528147",
+    "nameRu": "Шушары",
+    "nameEn": "Shushary",
+    "lat": 59.82,
+    "lng": 30.432778,
+    "openedYear": 2019,
+    "annualRidership": 2894160,
+    "dailyRidership": 7929,
+    "lines": [
+      "Line 5",
+      "Фрунзенско-Приморская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A8%D1%83%D1%88%D0%B0%D1%80%D1%8B_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Shushary_(Saint_Petersburg_Metro)",
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q4092997",
+    "nameRu": "Горный институт",
+    "nameEn": "Gorny Institut",
+    "lat": 59.9325,
+    "lng": 30.261111,
+    "openedYear": 2024,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 4",
+      "Лахтинско-Правобережная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D0%BD%D1%8B%D0%B9_%D0%B8%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Gorny_Institut_(Saint_Petersburg_Metro)"
+  },
+  {
+    "wikidataId": "Q4384339",
+    "nameRu": "Путиловская",
+    "nameEn": "Putilovskaya",
+    "lat": 59.87917,
+    "lng": 30.26528,
+    "openedYear": 2025,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 6",
+      "Красносельско-Калининская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D1%83%D1%82%D0%B8%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Putilovskaya"
+  },
+  {
+    "wikidataId": "Q4533660",
+    "nameRu": "Юго-Западная",
+    "nameEn": "Yugo-Zapadnaya",
+    "lat": 59.859396,
+    "lng": 30.229397,
+    "openedYear": 2025,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 6",
+      "Красносельско-Калининская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%AE%D0%B3%D0%BE-%D0%97%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Yugo-Zapadnaya_(Saint_Petersburg_Metro)"
+  },
+  {
+    "wikidataId": "Q4057884",
+    "nameRu": "Адмиралтейская",
+    "nameEn": "Admiralteyskaya 2",
+    "lat": 59.935278,
+    "lng": 30.315,
+    "openedYear": null,
+    "annualRidership": 11908428,
+    "dailyRidership": 32626,
+    "lines": [
+      "Line 3",
+      "Невско-Василеостровская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D0%B4%D0%BC%D0%B8%D1%80%D0%B0%D0%BB%D1%82%D0%B5%D0%B9%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%9D%D0%B5%D0%B2%D1%81%D0%BA%D0%BE-%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B5%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F)",
+    "wikipediaEn": null,
+    "ridershipYear": 2018,
+    "ridershipSource": "ГУП «Петербургский метрополитен» (официальная статистика)"
+  },
+  {
+    "wikidataId": "Q4539751",
+    "nameRu": "Богатырская",
+    "nameEn": "Bogatyrskaya",
+    "lat": 60.007517,
+    "lng": 30.212104,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 3",
+      "Невско-Василеостровская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%B3%D0%B0%D1%82%D1%8B%D1%80%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": null
+  },
+  {
+    "wikidataId": "Q4094212",
+    "nameRu": "Боровая",
+    "nameEn": "Borovaya (metro station)",
+    "lat": 59.905,
+    "lng": 30.344444,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 6",
+      "Красносельско-Калининская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D0%BE%D0%B2%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": null
+  },
+  {
+    "wikidataId": "Q4193907",
+    "nameRu": "Каменка",
+    "nameEn": "Kamenka",
+    "lat": 60.028,
+    "lng": 30.235,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 3",
+      "Невско-Василеостровская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BA%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": null
+  },
+  {
+    "wikidataId": "Q4472531",
+    "nameRu": "Улица Коммуны",
+    "nameEn": "Kommuny Street (metro station)",
+    "lat": 59.945833,
+    "lng": 30.505556,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [],
+    "wikipediaRu": null,
+    "wikipediaEn": null
+  },
+  {
+    "wikidataId": "Q4244554",
+    "nameRu": "Кудрово",
+    "nameEn": "Kudrovo",
+    "lat": 59.8944,
+    "lng": 30.5097,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 4",
+      "Лахтинско-Правобережная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%B4%D1%80%D0%BE%D0%B2%D0%BE_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": null
+  },
+  {
+    "wikidataId": "Q16677928",
+    "nameRu": "Морской фасад",
+    "nameEn": "Morskoy fasad",
+    "lat": 59.94389,
+    "lng": 30.19306,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 4",
+      "Лахтинско-Правобережная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null
+  },
+  {
+    "wikidataId": "Q4527297",
+    "nameRu": "Шуваловский проспект",
+    "nameEn": "Shuvalovsky Prospekt",
+    "lat": 60.03,
+    "lng": 30.233361,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 5",
+      "Фрунзенско-Приморская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A8%D1%83%D0%B2%D0%B0%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": null
+  },
+  {
+    "wikidataId": "Q4453513",
+    "nameRu": "Театральная",
+    "nameEn": "Teatralnaya",
+    "lat": 59.926667,
+    "lng": 30.297222,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 4",
+      "Лахтинско-Правобережная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%B0%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Teatralnaya_(Saint_Petersburg_Metro)"
+  },
+  {
+    "wikidataId": "Q4096920",
+    "nameRu": "Броневая",
+    "nameEn": "Броневая",
+    "lat": 59.8761,
+    "lng": 30.3046,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 6",
+      "Красносельско-Калининская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%BE%D0%BD%D0%B5%D0%B2%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": null
+  },
+  {
+    "wikidataId": "Q4524976",
+    "nameRu": "Гавань",
+    "nameEn": "Гавань",
+    "lat": 59.93306,
+    "lng": 30.235,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 4",
+      "Лахтинско-Правобережная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D0%B2%D0%B0%D0%BD%D1%8C_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": null
+  },
+  {
+    "wikidataId": "Q4188228",
+    "nameRu": "Заставская",
+    "nameEn": "Заставская",
+    "lat": 59.890833,
+    "lng": 30.311667,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 6",
+      "Красносельско-Калининская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D1%81%D1%82%D0%B0%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": null
+  },
+  {
+    "wikidataId": "Q4329085",
+    "nameRu": "Каретная",
+    "nameEn": "Каретная",
+    "lat": 59.9136,
+    "lng": 30.3596,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 6",
+      "Красносельско-Калининская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%B5%D1%82%D0%BD%D0%B0%D1%8F",
+    "wikipediaEn": null
+  },
+  {
+    "wikidataId": "Q22697156",
+    "nameRu": "Юго-Восточная",
+    "nameEn": "Юго-Восточная",
+    "lat": 59.862,
+    "lng": 30.52,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 4",
+      "Лахтинско-Правобережная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null
+  }
+]

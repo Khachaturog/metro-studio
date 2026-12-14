@@ -1,0 +1,3982 @@
+[
+  {
+    "fromQid": "Q1061682",
+    "toQid": "Q1431081",
+    "fromName": "Chancery Lane tube station",
+    "toName": "St. Paul's tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 1014
+  },
+  {
+    "fromQid": "Q1061682",
+    "toQid": "Q1433544",
+    "fromName": "Chancery Lane tube station",
+    "toName": "Holborn tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 627
+  },
+  {
+    "fromQid": "Q1211566",
+    "toQid": "Q2120048",
+    "fromName": "Shepherd's Bush tube station",
+    "toName": "White City tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 910
+  },
+  {
+    "fromQid": "Q1211566",
+    "toQid": "Q615430",
+    "fromName": "Shepherd's Bush tube station",
+    "toName": "Holland Park tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 973
+  },
+  {
+    "fromQid": "Q1431057",
+    "toQid": "Q786259",
+    "fromName": "Ланкастер-Гейт",
+    "toName": "Marble Arch tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 1199
+  },
+  {
+    "fromQid": "Q1431057",
+    "toQid": "Q649184",
+    "fromName": "Ланкастер-Гейт",
+    "toName": "Queensway tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 848
+  },
+  {
+    "fromQid": "Q140030077",
+    "toQid": "Q1431081",
+    "fromName": "Bank tube station",
+    "toName": "St. Paul's tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 621
+  },
+  {
+    "fromQid": "Q1431094",
+    "toQid": "Q1433544",
+    "fromName": "Тоттенхэм-Корт-Роуд",
+    "toName": "Holborn tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 760
+  },
+  {
+    "fromQid": "Q1431094",
+    "toQid": "Q678791",
+    "fromName": "Тоттенхэм-Корт-Роуд",
+    "toName": "Оксфордская площадь",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 755
+  },
+  {
+    "fromQid": "Q117586",
+    "toQid": "Q1549562",
+    "fromName": "Brixton tube station",
+    "toName": "Stockwell tube station",
+    "lineQid": "Q203030",
+    "lineName": "линия Виктория",
+    "lineColor": "#0098D8",
+    "distanceMeters": 1208
+  },
+  {
+    "fromQid": "Q1549562",
+    "toQid": "Q664375",
+    "fromName": "Stockwell tube station",
+    "toName": "Vauxhall tube station",
+    "lineQid": "Q203030",
+    "lineName": "линия Виктория",
+    "lineColor": "#0098D8",
+    "distanceMeters": 1484
+  },
+  {
+    "fromQid": "Q1803672",
+    "toQid": "Q649184",
+    "fromName": "Ноттинг-хилл Гейт",
+    "toName": "Queensway tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 673
+  },
+  {
+    "fromQid": "Q1803672",
+    "toQid": "Q615430",
+    "fromName": "Ноттинг-хилл Гейт",
+    "toName": "Holland Park tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 624
+  },
+  {
+    "fromQid": "Q1366462",
+    "toQid": "Q3090826",
+    "fromName": "Зелёный Парк",
+    "toName": "Victoria tube station",
+    "lineQid": "Q203030",
+    "lineName": "линия Виктория",
+    "lineColor": "#0098D8",
+    "distanceMeters": 1156
+  },
+  {
+    "fromQid": "Q1473963",
+    "toQid": "Q3090826",
+    "fromName": "Пимлико (станция метро)",
+    "toName": "Victoria tube station",
+    "lineQid": "Q203030",
+    "lineName": "линия Виктория",
+    "lineColor": "#0098D8",
+    "distanceMeters": 1133
+  },
+  {
+    "fromQid": "Q140030077",
+    "toQid": "Q3257126",
+    "fromName": "Bank tube station",
+    "toName": "Ливерпуль-стрит",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 785
+  },
+  {
+    "fromQid": "Q3257126",
+    "toQid": "Q831397",
+    "fromName": "Ливерпуль-стрит",
+    "toName": "Бетнал-Грин",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 2023
+  },
+  {
+    "fromQid": "Q1347650",
+    "toQid": "Q450510",
+    "fromName": "Эппинг",
+    "toName": "North Weald railway station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 3864
+  },
+  {
+    "fromQid": "Q1366438",
+    "toQid": "Q678791",
+    "fromName": "Уоррен-Стрит",
+    "toName": "Оксфордская площадь",
+    "lineQid": "Q203030",
+    "lineName": "линия Виктория",
+    "lineColor": "#0098D8",
+    "distanceMeters": 1075
+  },
+  {
+    "fromQid": "Q678791",
+    "toQid": "Q892189",
+    "fromName": "Оксфордская площадь",
+    "toName": "Бонд-стрит",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 546
+  },
+  {
+    "fromQid": "Q1366462",
+    "toQid": "Q678791",
+    "fromName": "Зелёный Парк",
+    "toName": "Оксфордская площадь",
+    "lineQid": "Q203030",
+    "lineName": "линия Виктория",
+    "lineColor": "#0098D8",
+    "distanceMeters": 932
+  },
+  {
+    "fromQid": "Q786259",
+    "toQid": "Q892189",
+    "fromName": "Marble Arch tube station",
+    "toName": "Бонд-стрит",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 627
+  },
+  {
+    "fromQid": "Q1363805",
+    "toQid": "Q800705",
+    "fromName": "West Acton tube station",
+    "toName": "Ealing Broadway station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 1463
+  },
+  {
+    "fromQid": "Q1378779",
+    "toQid": "Q826120",
+    "fromName": "Юстон",
+    "toName": "Кингс-Кросс Сент-Панкрасс",
+    "lineQid": "Q203030",
+    "lineName": "линия Виктория",
+    "lineColor": "#0098D8",
+    "distanceMeters": 654
+  },
+  {
+    "fromQid": "Q104414171",
+    "toQid": "Q826120",
+    "fromName": "Highbury & Islington tube station",
+    "toName": "Кингс-Кросс Сент-Панкрасс",
+    "lineQid": "Q203030",
+    "lineName": "линия Виктория",
+    "lineColor": "#0098D8",
+    "distanceMeters": 2180
+  },
+  {
+    "fromQid": "Q10319641",
+    "toQid": "Q1334978",
+    "fromName": "Ватерлоо (станция метро)",
+    "toName": "Эмбанкмент",
+    "lineQid": "Q19892",
+    "lineName": "линия Бейкерлоо",
+    "lineColor": "#894E25",
+    "distanceMeters": 833
+  },
+  {
+    "fromQid": "Q10319641",
+    "toQid": "Q1549587",
+    "fromName": "Ватерлоо (станция метро)",
+    "toName": "Северный Ламбет (станция метро)",
+    "lineQid": "Q19892",
+    "lineName": "линия Бейкерлоо",
+    "lineColor": "#894E25",
+    "distanceMeters": 412
+  },
+  {
+    "fromQid": "Q1300073",
+    "toQid": "Q616218",
+    "fromName": "Финчли-роуд",
+    "toName": "Бейкер-стрит",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 3171
+  },
+  {
+    "fromQid": "Q1300073",
+    "toQid": "Q956849",
+    "fromName": "Финчли-роуд",
+    "toName": "Парк Уэмбли",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 7095
+  },
+  {
+    "fromQid": "Q1334978",
+    "toQid": "Q795322",
+    "fromName": "Эмбанкмент",
+    "toName": "Чаринг-Кросс (станция метро)",
+    "lineQid": "Q19892",
+    "lineName": "линия Бейкерлоо",
+    "lineColor": "#894E25",
+    "distanceMeters": 189
+  },
+  {
+    "fromQid": "Q1366453",
+    "toQid": "Q946924",
+    "fromName": "Юстон-сквер",
+    "toName": "Грейт-Портленд-стрит",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 596
+  },
+  {
+    "fromQid": "Q1366453",
+    "toQid": "Q826120",
+    "fromName": "Юстон-сквер",
+    "toName": "Кингс-Кросс Сент-Панкрасс",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 946
+  },
+  {
+    "fromQid": "Q138914",
+    "toQid": "Q800618",
+    "fromName": "Чешам",
+    "toName": "Челфонт-энд-Лэтимер (станция)",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 5389
+  },
+  {
+    "fromQid": "Q1481451",
+    "toQid": "Q1549587",
+    "fromName": "Элефант-энд-Касл",
+    "toName": "Северный Ламбет (станция метро)",
+    "lineQid": "Q19892",
+    "lineName": "линия Бейкерлоо",
+    "lineColor": "#894E25",
+    "distanceMeters": 854
+  },
+  {
+    "fromQid": "Q1924802",
+    "toQid": "Q2000556",
+    "fromName": "Пиннер",
+    "toName": "Норсвуд Хиллз",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 2153
+  },
+  {
+    "fromQid": "Q1924802",
+    "toQid": "Q645943",
+    "fromName": "Пиннер",
+    "toName": "Северный Харроу",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 1522
+  },
+  {
+    "fromQid": "Q3257126",
+    "toQid": "Q782929",
+    "fromName": "Ливерпуль-стрит",
+    "toName": "Олдгейт",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 629
+  },
+  {
+    "fromQid": "Q3257126",
+    "toQid": "Q801210",
+    "fromName": "Ливерпуль-стрит",
+    "toName": "Мургейт",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 505
+  },
+  {
+    "fromQid": "Q1486729",
+    "toQid": "Q3360320",
+    "fromName": "Ворик-авеню",
+    "toName": "Паддингтон (станция метро)",
+    "lineQid": "Q19892",
+    "lineName": "линия Бейкерлоо",
+    "lineColor": "#894E25",
+    "distanceMeters": 814
+  },
+  {
+    "fromQid": "Q1347608",
+    "toQid": "Q3360320",
+    "fromName": "Эджвер-роуд",
+    "toName": "Паддингтон (станция метро)",
+    "lineQid": "Q19892",
+    "lineName": "линия Бейкерлоо",
+    "lineColor": "#894E25",
+    "distanceMeters": 592
+  },
+  {
+    "fromQid": "Q38876",
+    "toQid": "Q800754",
+    "fromName": "Барбикэн",
+    "toName": "Фаррингдон (станция)",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 507
+  },
+  {
+    "fromQid": "Q38876",
+    "toQid": "Q801210",
+    "fromName": "Барбикэн",
+    "toName": "Мургейт",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 654
+  },
+  {
+    "fromQid": "Q1259474",
+    "toQid": "Q616218",
+    "fromName": "Риджентс-парк",
+    "toName": "Бейкер-стрит",
+    "lineQid": "Q19892",
+    "lineName": "линия Бейкерлоо",
+    "lineColor": "#894E25",
+    "distanceMeters": 697
+  },
+  {
+    "fromQid": "Q3296287",
+    "toQid": "Q616218",
+    "fromName": "Марлибон",
+    "toName": "Бейкер-стрит",
+    "lineQid": "Q19892",
+    "lineName": "линия Бейкерлоо",
+    "lineColor": "#894E25",
+    "distanceMeters": 467
+  },
+  {
+    "fromQid": "Q616218",
+    "toQid": "Q946924",
+    "fromName": "Бейкер-стрит",
+    "toName": "Грейт-Портленд-стрит",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 900
+  },
+  {
+    "fromQid": "Q2000556",
+    "toQid": "Q631448",
+    "fromName": "Норсвуд Хиллз",
+    "toName": "Норсвуд",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 1559
+  },
+  {
+    "fromQid": "Q1447922",
+    "toQid": "Q631448",
+    "fromName": "Мур Парк",
+    "toName": "Норсвуд",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 2172
+  },
+  {
+    "fromQid": "Q1974743",
+    "toQid": "Q654577",
+    "fromName": "Норсвик Парк",
+    "toName": "Harrow-on-the-Hill",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 1274
+  },
+  {
+    "fromQid": "Q645943",
+    "toQid": "Q654577",
+    "fromName": "Северный Харроу",
+    "toName": "Harrow-on-the-Hill",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 1869
+  },
+  {
+    "fromQid": "Q1974740",
+    "toQid": "Q654577",
+    "fromName": "Западный Харроу",
+    "toName": "Harrow-on-the-Hill",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 1129
+  },
+  {
+    "fromQid": "Q1259474",
+    "toQid": "Q678791",
+    "fromName": "Риджентс-парк",
+    "toName": "Оксфордская площадь",
+    "lineQid": "Q19892",
+    "lineName": "линия Бейкерлоо",
+    "lineColor": "#894E25",
+    "distanceMeters": 960
+  },
+  {
+    "fromQid": "Q26448",
+    "toQid": "Q678791",
+    "fromName": "Площадь Пикадилли",
+    "toName": "Оксфордская площадь",
+    "lineQid": "Q19892",
+    "lineName": "линия Бейкерлоо",
+    "lineColor": "#894E25",
+    "distanceMeters": 798
+  },
+  {
+    "fromQid": "Q800384",
+    "toQid": "Q800618",
+    "fromName": "Амершам (станция)",
+    "toName": "Челфонт-энд-Лэтимер (станция)",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 3273
+  },
+  {
+    "fromQid": "Q800618",
+    "toQid": "Q800623",
+    "fromName": "Челфонт-энд-Лэтимер (станция)",
+    "toName": "Чорливуд (станция)",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 3316
+  },
+  {
+    "fromQid": "Q800623",
+    "toQid": "Q801365",
+    "fromName": "Чорливуд (станция)",
+    "toName": "Рикмэнсворс (станция)",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 3468
+  },
+  {
+    "fromQid": "Q800754",
+    "toQid": "Q826120",
+    "fromName": "Фаррингдон (станция)",
+    "toName": "Кингс-Кросс Сент-Панкрасс",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 1702
+  },
+  {
+    "fromQid": "Q1447922",
+    "toQid": "Q801365",
+    "fromName": "Мур Парк",
+    "toName": "Рикмэнсворс (станция)",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 3137
+  },
+  {
+    "fromQid": "Q800892",
+    "toQid": "Q801623",
+    "fromName": "Harlesden station",
+    "toName": "Willesden Junction station",
+    "lineQid": "Q19892",
+    "lineName": "линия Бейкерлоо",
+    "lineColor": "#894E25",
+    "distanceMeters": 1032
+  },
+  {
+    "fromQid": "Q800999",
+    "toQid": "Q801623",
+    "fromName": "Кенсал-грин",
+    "toName": "Willesden Junction station",
+    "lineQid": "Q19892",
+    "lineName": "линия Бейкерлоо",
+    "lineColor": "#894E25",
+    "distanceMeters": 1335
+  },
+  {
+    "fromQid": "Q1974765",
+    "toQid": "Q956849",
+    "fromName": "Прэстон Роад",
+    "toName": "Парк Уэмбли",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 1454
+  },
+  {
+    "fromQid": "Q10319641",
+    "toQid": "Q140030077",
+    "fromName": "Ватерлоо (станция метро)",
+    "toName": "Bank tube station",
+    "lineQid": "Q207699",
+    "lineName": "линия Ватерлоо-энд-Сити",
+    "lineColor": "#93CEBA",
+    "distanceMeters": 2059
+  },
+  {
+    "fromQid": "Q1276908",
+    "toQid": "Q344481",
+    "fromName": "Ealing Common tube station",
+    "toName": "Acton Town tube station",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 1000
+  },
+  {
+    "fromQid": "Q1272075",
+    "toQid": "Q1276908",
+    "fromName": "North Ealing",
+    "toName": "Ealing Common tube station",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 824
+  },
+  {
+    "fromQid": "Q1277562",
+    "toQid": "Q1431088",
+    "fromName": "Earl’s Court tube station",
+    "toName": "Глостер-роуд",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 797
+  },
+  {
+    "fromQid": "Q1277562",
+    "toQid": "Q808729",
+    "fromName": "Earl’s Court tube station",
+    "toName": "Баронс-корт",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 1394
+  },
+  {
+    "fromQid": "Q1431088",
+    "toQid": "Q976035",
+    "fromName": "Глостер-роуд",
+    "toName": "Южный Кенсингтон",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 640
+  },
+  {
+    "fromQid": "Q1439481",
+    "toQid": "Q978377",
+    "fromName": "Hounslow Central tube station",
+    "toName": "Hounslow West tube station",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 1350
+  },
+  {
+    "fromQid": "Q1439481",
+    "toQid": "Q1631346",
+    "fromName": "Hounslow Central tube station",
+    "toName": "Hounslow East tube station",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 717
+  },
+  {
+    "fromQid": "Q2304475",
+    "toQid": "Q344481",
+    "fromName": "South Ealing tube station",
+    "toName": "Acton Town tube station",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 1893
+  },
+  {
+    "fromQid": "Q2304475",
+    "toQid": "Q764016",
+    "fromName": "South Ealing tube station",
+    "toName": "Northfields tube station",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 523
+  },
+  {
+    "fromQid": "Q344481",
+    "toQid": "Q519434",
+    "fromName": "Acton Town tube station",
+    "toName": "Тернем-Грин",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 1921
+  },
+  {
+    "fromQid": "Q519434",
+    "toQid": "Q7486929",
+    "fromName": "Тернем-Грин",
+    "toName": "Станция «Хаммерсмит» (Дистрикт, Пиккадилли)",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 2134
+  },
+  {
+    "fromQid": "Q344481",
+    "toQid": "Q7486929",
+    "fromName": "Acton Town tube station",
+    "toName": "Станция «Хаммерсмит» (Дистрикт, Пиккадилли)",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 4003
+  },
+  {
+    "fromQid": "Q7486929",
+    "toQid": "Q808729",
+    "fromName": "Станция «Хаммерсмит» (Дистрикт, Пиккадилли)",
+    "toName": "Баронс-корт",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 790
+  },
+  {
+    "fromQid": "Q1026585",
+    "toQid": "Q826120",
+    "fromName": "Caledonian Road tube station",
+    "toName": "Кингс-Кросс Сент-Панкрасс",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 2052
+  },
+  {
+    "fromQid": "Q1377634",
+    "toQid": "Q826120",
+    "fromName": "Russell Square tube station",
+    "toName": "Кингс-Кросс Сент-Панкрасс",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 795
+  },
+  {
+    "fromQid": "Q651554",
+    "toQid": "Q894569",
+    "fromName": "Osterley tube station",
+    "toName": "Boston Manor tube station",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 2448
+  },
+  {
+    "fromQid": "Q764016",
+    "toQid": "Q894569",
+    "fromName": "Northfields tube station",
+    "toName": "Boston Manor tube station",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 872
+  },
+  {
+    "fromQid": "Q1757120",
+    "toQid": "Q976035",
+    "fromName": "Найтсбридж",
+    "toName": "Южный Кенсингтон",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 1230
+  },
+  {
+    "fromQid": "Q1197072",
+    "toQid": "Q978377",
+    "fromName": "Hatton Cross tube station",
+    "toName": "Hounslow West tube station",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 2720
+  },
+  {
+    "fromQid": "Q1284426",
+    "toQid": "Q616218",
+    "fromName": "Эджвер-роуд",
+    "toName": "Бейкер-стрит",
+    "lineQid": "Q211270",
+    "lineName": "линия Хаммерсмит-энд-Сити",
+    "lineColor": "#F4A9BE",
+    "distanceMeters": 825
+  },
+  {
+    "fromQid": "Q1284426",
+    "toQid": "Q29378866",
+    "fromName": "Эджвер-роуд",
+    "toName": "Paddington (Bishop's Road) tube station",
+    "lineQid": "Q211270",
+    "lineName": "линия Хаммерсмит-энд-Сити",
+    "lineColor": "#F4A9BE",
+    "distanceMeters": 757
+  },
+  {
+    "fromQid": "Q1366453",
+    "toQid": "Q826120",
+    "fromName": "Юстон-сквер",
+    "toName": "Кингс-Кросс Сент-Панкрасс",
+    "lineQid": "Q211270",
+    "lineName": "линия Хаммерсмит-энд-Сити",
+    "lineColor": "#F4A9BE",
+    "distanceMeters": 946
+  },
+  {
+    "fromQid": "Q1366453",
+    "toQid": "Q946924",
+    "fromName": "Юстон-сквер",
+    "toName": "Грейт-Портленд-стрит",
+    "lineQid": "Q211270",
+    "lineName": "линия Хаммерсмит-энд-Сити",
+    "lineColor": "#F4A9BE",
+    "distanceMeters": 596
+  },
+  {
+    "fromQid": "Q1411854",
+    "toQid": "Q1857925",
+    "fromName": "Лэдброк-Гроув",
+    "toName": "Уэстбурн-парк",
+    "lineQid": "Q211270",
+    "lineName": "линия Хаммерсмит-энд-Сити",
+    "lineColor": "#F4A9BE",
+    "distanceMeters": 788
+  },
+  {
+    "fromQid": "Q1411854",
+    "toQid": "Q736375",
+    "fromName": "Лэдброк-Гроув",
+    "toName": "Лэтимер-роуд",
+    "lineQid": "Q211270",
+    "lineName": "линия Хаммерсмит-энд-Сити",
+    "lineColor": "#F4A9BE",
+    "distanceMeters": 588
+  },
+  {
+    "fromQid": "Q1431064",
+    "toQid": "Q3257126",
+    "fromName": "Олдгейт-Ист",
+    "toName": "Ливерпуль-стрит",
+    "lineQid": "Q211270",
+    "lineName": "линия Хаммерсмит-энд-Сити",
+    "lineColor": "#F4A9BE",
+    "distanceMeters": 734
+  },
+  {
+    "fromQid": "Q1431064",
+    "toQid": "Q605723",
+    "fromName": "Олдгейт-Ист",
+    "toName": "Уайтчепел (станция)",
+    "lineQid": "Q211270",
+    "lineName": "линия Хаммерсмит-энд-Сити",
+    "lineColor": "#F4A9BE",
+    "distanceMeters": 901
+  },
+  {
+    "fromQid": "Q1757115",
+    "toQid": "Q1857925",
+    "fromName": "Ройал Оук",
+    "toName": "Уэстбурн-парк",
+    "lineQid": "Q211270",
+    "lineName": "линия Хаммерсмит-энд-Сити",
+    "lineColor": "#F4A9BE",
+    "distanceMeters": 929
+  },
+  {
+    "fromQid": "Q1757115",
+    "toQid": "Q29378866",
+    "fromName": "Ройал Оук",
+    "toName": "Paddington (Bishop's Road) tube station",
+    "lineQid": "Q211270",
+    "lineName": "линия Хаммерсмит-энд-Сити",
+    "lineColor": "#F4A9BE",
+    "distanceMeters": 666
+  },
+  {
+    "fromQid": "Q1762419",
+    "toQid": "Q301995",
+    "fromName": "Хаммерсмит",
+    "toName": "Голдхок-роуд",
+    "lineQid": "Q211270",
+    "lineName": "линия Хаммерсмит-энд-Сити",
+    "lineColor": "#F4A9BE",
+    "distanceMeters": 869
+  },
+  {
+    "fromQid": "Q1857909",
+    "toQid": "Q2211127",
+    "fromName": "Шеффердс Буш Маркет",
+    "toName": "Вуд-лэйн",
+    "lineQid": "Q211270",
+    "lineName": "линия Хаммерсмит-энд-Сити",
+    "lineColor": "#F4A9BE",
+    "distanceMeters": 467
+  },
+  {
+    "fromQid": "Q1857909",
+    "toQid": "Q736375",
+    "fromName": "Шеффердс Буш Маркет",
+    "toName": "Лэтимер-роуд",
+    "lineQid": "Q211270",
+    "lineName": "линия Хаммерсмит-энд-Сити",
+    "lineColor": "#F4A9BE",
+    "distanceMeters": 1098
+  },
+  {
+    "fromQid": "Q1857909",
+    "toQid": "Q301995",
+    "fromName": "Шеффердс Буш Маркет",
+    "toName": "Голдхок-роуд",
+    "lineQid": "Q211270",
+    "lineName": "линия Хаммерсмит-энд-Сити",
+    "lineColor": "#F4A9BE",
+    "distanceMeters": 428
+  },
+  {
+    "fromQid": "Q3257126",
+    "toQid": "Q801210",
+    "fromName": "Ливерпуль-стрит",
+    "toName": "Мургейт",
+    "lineQid": "Q211270",
+    "lineName": "линия Хаммерсмит-энд-Сити",
+    "lineColor": "#F4A9BE",
+    "distanceMeters": 505
+  },
+  {
+    "fromQid": "Q38876",
+    "toQid": "Q801210",
+    "fromName": "Барбикэн",
+    "toName": "Мургейт",
+    "lineQid": "Q211270",
+    "lineName": "линия Хаммерсмит-энд-Сити",
+    "lineColor": "#F4A9BE",
+    "distanceMeters": 654
+  },
+  {
+    "fromQid": "Q38876",
+    "toQid": "Q800754",
+    "fromName": "Барбикэн",
+    "toName": "Фаррингдон (станция)",
+    "lineQid": "Q211270",
+    "lineName": "линия Хаммерсмит-энд-Сити",
+    "lineColor": "#F4A9BE",
+    "distanceMeters": 507
+  },
+  {
+    "fromQid": "Q1891699",
+    "toQid": "Q605723",
+    "fromName": "Степни-Грин",
+    "toName": "Уайтчепел (станция)",
+    "lineQid": "Q211270",
+    "lineName": "линия Хаммерсмит-энд-Сити",
+    "lineColor": "#F4A9BE",
+    "distanceMeters": 1056
+  },
+  {
+    "fromQid": "Q616218",
+    "toQid": "Q946924",
+    "fromName": "Бейкер-стрит",
+    "toName": "Грейт-Портленд-стрит",
+    "lineQid": "Q211270",
+    "lineName": "линия Хаммерсмит-энд-Сити",
+    "lineColor": "#F4A9BE",
+    "distanceMeters": 900
+  },
+  {
+    "fromQid": "Q2211127",
+    "toQid": "Q736375",
+    "fromName": "Вуд-лэйн",
+    "toName": "Лэтимер-роуд",
+    "lineQid": "Q211270",
+    "lineName": "линия Хаммерсмит-энд-Сити",
+    "lineColor": "#F4A9BE",
+    "distanceMeters": 662
+  },
+  {
+    "fromQid": "Q800754",
+    "toQid": "Q826120",
+    "fromName": "Фаррингдон (станция)",
+    "toName": "Кингс-Кросс Сент-Панкрасс",
+    "lineQid": "Q211270",
+    "lineName": "линия Хаммерсмит-энд-Сити",
+    "lineColor": "#F4A9BE",
+    "distanceMeters": 1702
+  },
+  {
+    "fromQid": "Q105495211",
+    "toQid": "Q1277562",
+    "fromName": "Kensington (Olympia)",
+    "toName": "Earl’s Court tube station",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 1317
+  },
+  {
+    "fromQid": "Q1074875",
+    "toQid": "Q344481",
+    "fromName": "Chiswick Park tube station",
+    "toName": "Acton Town tube station",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 1261
+  },
+  {
+    "fromQid": "Q1074875",
+    "toQid": "Q519434",
+    "fromName": "Chiswick Park tube station",
+    "toName": "Тернем-Грин",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 888
+  },
+  {
+    "fromQid": "Q113112546",
+    "toQid": "Q1974778",
+    "fromName": "Wimbledon",
+    "toName": "Wimbledon Park tube station",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 1520
+  },
+  {
+    "fromQid": "Q1135834",
+    "toQid": "Q1567095",
+    "fromName": "Вестминстер",
+    "toName": "Сент-Джеймсский парк",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 661
+  },
+  {
+    "fromQid": "Q1135834",
+    "toQid": "Q1334978",
+    "fromName": "Вестминстер",
+    "toName": "Эмбанкмент",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 709
+  },
+  {
+    "fromQid": "Q1135834",
+    "toQid": "Q1567095",
+    "fromName": "Вестминстер",
+    "toName": "Сент-Джеймсский парк",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 661
+  },
+  {
+    "fromQid": "Q1135834",
+    "toQid": "Q1334978",
+    "fromName": "Вестминстер",
+    "toName": "Эмбанкмент",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 709
+  },
+  {
+    "fromQid": "Q115974392",
+    "toQid": "Q1475207",
+    "fromName": "Monument tube station",
+    "toName": "Тауэр Хилл",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 702
+  },
+  {
+    "fromQid": "Q115974392",
+    "toQid": "Q21436549",
+    "fromName": "Monument tube station",
+    "toName": "Кэннон Стрит",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 306
+  },
+  {
+    "fromQid": "Q115974392",
+    "toQid": "Q1475207",
+    "fromName": "Monument tube station",
+    "toName": "Тауэр Хилл",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 702
+  },
+  {
+    "fromQid": "Q115974392",
+    "toQid": "Q21436549",
+    "fromName": "Monument tube station",
+    "toName": "Кэннон Стрит",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 306
+  },
+  {
+    "fromQid": "Q1276908",
+    "toQid": "Q800705",
+    "fromName": "Ealing Common tube station",
+    "toName": "Ealing Broadway station",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 1041
+  },
+  {
+    "fromQid": "Q1276908",
+    "toQid": "Q344481",
+    "fromName": "Ealing Common tube station",
+    "toName": "Acton Town tube station",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 1000
+  },
+  {
+    "fromQid": "Q1277562",
+    "toQid": "Q801595",
+    "fromName": "Earl’s Court tube station",
+    "toName": "West Brompton station",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 535
+  },
+  {
+    "fromQid": "Q1277562",
+    "toQid": "Q634345",
+    "fromName": "Earl’s Court tube station",
+    "toName": "Хай-стрит Кенсингтон",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 995
+  },
+  {
+    "fromQid": "Q1277562",
+    "toQid": "Q944664",
+    "fromName": "Earl’s Court tube station",
+    "toName": "West Kensington tube station",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 894
+  },
+  {
+    "fromQid": "Q1277562",
+    "toQid": "Q1431088",
+    "fromName": "Earl’s Court tube station",
+    "toName": "Глостер-роуд",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 797
+  },
+  {
+    "fromQid": "Q1277984",
+    "toQid": "Q1974786",
+    "fromName": "East Putney tube station",
+    "toName": "Southfields tube station",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 1561
+  },
+  {
+    "fromQid": "Q1277984",
+    "toQid": "Q1974794",
+    "fromName": "East Putney tube station",
+    "toName": "Putney Bridge tube station",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 1080
+  },
+  {
+    "fromQid": "Q1284426",
+    "toQid": "Q3360320",
+    "fromName": "Эджвер-роуд",
+    "toName": "Паддингтон (станция метро)",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 730
+  },
+  {
+    "fromQid": "Q1284426",
+    "toQid": "Q29378866",
+    "fromName": "Эджвер-роуд",
+    "toName": "Paddington (Bishop's Road) tube station",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 757
+  },
+  {
+    "fromQid": "Q1284426",
+    "toQid": "Q616218",
+    "fromName": "Эджвер-роуд",
+    "toName": "Бейкер-стрит",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 825
+  },
+  {
+    "fromQid": "Q1334978",
+    "toQid": "Q1431071",
+    "fromName": "Эмбанкмент",
+    "toName": "Темпл",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 693
+  },
+  {
+    "fromQid": "Q1366453",
+    "toQid": "Q826120",
+    "fromName": "Юстон-сквер",
+    "toName": "Кингс-Кросс Сент-Панкрасс",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 946
+  },
+  {
+    "fromQid": "Q1366453",
+    "toQid": "Q946924",
+    "fromName": "Юстон-сквер",
+    "toName": "Грейт-Портленд-стрит",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 596
+  },
+  {
+    "fromQid": "Q1411854",
+    "toQid": "Q736375",
+    "fromName": "Лэдброк-Гроув",
+    "toName": "Лэтимер-роуд",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 588
+  },
+  {
+    "fromQid": "Q1411854",
+    "toQid": "Q1857925",
+    "fromName": "Лэдброк-Гроув",
+    "toName": "Уэстбурн-парк",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 788
+  },
+  {
+    "fromQid": "Q1431071",
+    "toQid": "Q16039690",
+    "fromName": "Темпл",
+    "toName": "Blackfriars tube station",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 743
+  },
+  {
+    "fromQid": "Q1431088",
+    "toQid": "Q634345",
+    "fromName": "Глостер-роуд",
+    "toName": "Хай-стрит Кенсингтон",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 945
+  },
+  {
+    "fromQid": "Q1431088",
+    "toQid": "Q976035",
+    "fromName": "Глостер-роуд",
+    "toName": "Южный Кенсингтон",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 640
+  },
+  {
+    "fromQid": "Q1477336",
+    "toQid": "Q16039690",
+    "fromName": "Мэншн Хаус",
+    "toName": "Blackfriars tube station",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 665
+  },
+  {
+    "fromQid": "Q1477336",
+    "toQid": "Q21436549",
+    "fromName": "Мэншн Хаус",
+    "toName": "Кэннон Стрит",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 274
+  },
+  {
+    "fromQid": "Q1530578",
+    "toQid": "Q3090826",
+    "fromName": "Слоун-сквер",
+    "toName": "Victoria tube station",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 936
+  },
+  {
+    "fromQid": "Q1530578",
+    "toQid": "Q976035",
+    "fromName": "Слоун-сквер",
+    "toName": "Южный Кенсингтон",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 1204
+  },
+  {
+    "fromQid": "Q1567095",
+    "toQid": "Q3090826",
+    "fromName": "Сент-Джеймсский парк",
+    "toName": "Victoria tube station",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 784
+  },
+  {
+    "fromQid": "Q1757115",
+    "toQid": "Q1857925",
+    "fromName": "Ройал Оук",
+    "toName": "Уэстбурн-парк",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 929
+  },
+  {
+    "fromQid": "Q1757115",
+    "toQid": "Q29378866",
+    "fromName": "Ройал Оук",
+    "toName": "Paddington (Bishop's Road) tube station",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 666
+  },
+  {
+    "fromQid": "Q1762419",
+    "toQid": "Q301995",
+    "fromName": "Хаммерсмит",
+    "toName": "Голдхок-роуд",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 869
+  },
+  {
+    "fromQid": "Q1803672",
+    "toQid": "Q634345",
+    "fromName": "Ноттинг-хилл Гейт",
+    "toName": "Хай-стрит Кенсингтон",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 964
+  },
+  {
+    "fromQid": "Q1803672",
+    "toQid": "Q812631",
+    "fromName": "Ноттинг-хилл Гейт",
+    "toName": "Бэйсуотер",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 707
+  },
+  {
+    "fromQid": "Q1857909",
+    "toQid": "Q2211127",
+    "fromName": "Шеффердс Буш Маркет",
+    "toName": "Вуд-лэйн",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 467
+  },
+  {
+    "fromQid": "Q1857909",
+    "toQid": "Q301995",
+    "fromName": "Шеффердс Буш Маркет",
+    "toName": "Голдхок-роуд",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 428
+  },
+  {
+    "fromQid": "Q3257126",
+    "toQid": "Q782929",
+    "fromName": "Ливерпуль-стрит",
+    "toName": "Олдгейт",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 629
+  },
+  {
+    "fromQid": "Q3257126",
+    "toQid": "Q801210",
+    "fromName": "Ливерпуль-стрит",
+    "toName": "Мургейт",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 505
+  },
+  {
+    "fromQid": "Q3360320",
+    "toQid": "Q812631",
+    "fromName": "Паддингтон (станция метро)",
+    "toName": "Бэйсуотер",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 941
+  },
+  {
+    "fromQid": "Q3360320",
+    "toQid": "Q812631",
+    "fromName": "Паддингтон (станция метро)",
+    "toName": "Бэйсуотер",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 941
+  },
+  {
+    "fromQid": "Q1284426",
+    "toQid": "Q3360320",
+    "fromName": "Эджвер-роуд",
+    "toName": "Паддингтон (станция метро)",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 730
+  },
+  {
+    "fromQid": "Q38876",
+    "toQid": "Q800754",
+    "fromName": "Барбикэн",
+    "toName": "Фаррингдон (станция)",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 507
+  },
+  {
+    "fromQid": "Q38876",
+    "toQid": "Q801210",
+    "fromName": "Барбикэн",
+    "toName": "Мургейт",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 654
+  },
+  {
+    "fromQid": "Q519434",
+    "toQid": "Q800858",
+    "fromName": "Тернем-Грин",
+    "toName": "Gunnersbury station",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 1504
+  },
+  {
+    "fromQid": "Q1342356",
+    "toQid": "Q519434",
+    "fromName": "Stamford Brook tube station",
+    "toName": "Тернем-Грин",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 635
+  },
+  {
+    "fromQid": "Q1431064",
+    "toQid": "Q605723",
+    "fromName": "Олдгейт-Ист",
+    "toName": "Уайтчепел (станция)",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 901
+  },
+  {
+    "fromQid": "Q1891699",
+    "toQid": "Q605723",
+    "fromName": "Степни-Грин",
+    "toName": "Уайтчепел (станция)",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 1056
+  },
+  {
+    "fromQid": "Q616218",
+    "toQid": "Q946924",
+    "fromName": "Бейкер-стрит",
+    "toName": "Грейт-Портленд-стрит",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 900
+  },
+  {
+    "fromQid": "Q1803672",
+    "toQid": "Q634345",
+    "fromName": "Ноттинг-хилл Гейт",
+    "toName": "Хай-стрит Кенсингтон",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 964
+  },
+  {
+    "fromQid": "Q2211127",
+    "toQid": "Q736375",
+    "fromName": "Вуд-лэйн",
+    "toName": "Лэтимер-роуд",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 662
+  },
+  {
+    "fromQid": "Q7486929",
+    "toQid": "Q808729",
+    "fromName": "Станция «Хаммерсмит» (Дистрикт, Пиккадилли)",
+    "toName": "Баронс-корт",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 790
+  },
+  {
+    "fromQid": "Q7486929",
+    "toQid": "Q768560",
+    "fromName": "Станция «Хаммерсмит» (Дистрикт, Пиккадилли)",
+    "toName": "Ревенскорт-парк",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 803
+  },
+  {
+    "fromQid": "Q1342356",
+    "toQid": "Q768560",
+    "fromName": "Stamford Brook tube station",
+    "toName": "Ревенскорт-парк",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 698
+  },
+  {
+    "fromQid": "Q1475207",
+    "toQid": "Q782929",
+    "fromName": "Тауэр Хилл",
+    "toName": "Олдгейт",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 445
+  },
+  {
+    "fromQid": "Q800754",
+    "toQid": "Q826120",
+    "fromName": "Фаррингдон (станция)",
+    "toName": "Кингс-Кросс Сент-Панкрасс",
+    "lineQid": "Q210321",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#FFCE00",
+    "distanceMeters": 1702
+  },
+  {
+    "fromQid": "Q531444",
+    "toQid": "Q826120",
+    "fromName": "Энджел",
+    "toName": "Кингс-Кросс Сент-Панкрасс",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 1336
+  },
+  {
+    "fromQid": "Q1378779",
+    "toQid": "Q826120",
+    "fromName": "Юстон",
+    "toName": "Кингс-Кросс Сент-Панкрасс",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 654
+  },
+  {
+    "fromQid": "Q11762492",
+    "toQid": "Q894073",
+    "fromName": "Лондон-бридж",
+    "toName": "Боро (станция метро)",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 632
+  },
+  {
+    "fromQid": "Q1481451",
+    "toQid": "Q894073",
+    "fromName": "Элефант-энд-Касл",
+    "toName": "Боро (станция метро)",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 771
+  },
+  {
+    "fromQid": "Q1780856",
+    "toQid": "Q91938071",
+    "fromName": "Tufnell Park tube station",
+    "toName": "Kentish Town tube station",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 744
+  },
+  {
+    "fromQid": "Q1028430",
+    "toQid": "Q91938071",
+    "fromName": "Камден-Таун",
+    "toName": "Kentish Town tube station",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 1256
+  },
+  {
+    "fromQid": "Q808729",
+    "toQid": "Q944664",
+    "fromName": "Баронс-корт",
+    "toName": "West Kensington tube station",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 501
+  },
+  {
+    "fromQid": "Q1431088",
+    "toQid": "Q976035",
+    "fromName": "Глостер-роуд",
+    "toName": "Южный Кенсингтон",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 640
+  },
+  {
+    "fromQid": "Q1530578",
+    "toQid": "Q976035",
+    "fromName": "Слоун-сквер",
+    "toName": "Южный Кенсингтон",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 1204
+  },
+  {
+    "fromQid": "Q140030077",
+    "toQid": "Q801210",
+    "fromName": "Bank tube station",
+    "toName": "Мургейт",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 583
+  },
+  {
+    "fromQid": "Q11762492",
+    "toQid": "Q140030077",
+    "fromName": "Лондон-бридж",
+    "toName": "Bank tube station",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 863
+  },
+  {
+    "fromQid": "Q654577",
+    "toQid": "Q801365",
+    "fromName": "Harrow-on-the-Hill",
+    "toName": "Рикмэнсворс (станция)",
+    "lineQid": "Q6671156",
+    "lineName": "London–Aylesbury line",
+    "lineColor": null,
+    "distanceMeters": 11595
+  },
+  {
+    "fromQid": "Q800384",
+    "toQid": "Q800618",
+    "fromName": "Амершам (станция)",
+    "toName": "Челфонт-энд-Лэтимер (станция)",
+    "lineQid": "Q6671156",
+    "lineName": "London–Aylesbury line",
+    "lineColor": null,
+    "distanceMeters": 3273
+  },
+  {
+    "fromQid": "Q800618",
+    "toQid": "Q800623",
+    "fromName": "Челфонт-энд-Лэтимер (станция)",
+    "toName": "Чорливуд (станция)",
+    "lineQid": "Q6671156",
+    "lineName": "London–Aylesbury line",
+    "lineColor": null,
+    "distanceMeters": 3316
+  },
+  {
+    "fromQid": "Q800623",
+    "toQid": "Q801365",
+    "fromName": "Чорливуд (станция)",
+    "toName": "Рикмэнсворс (станция)",
+    "lineQid": "Q6671156",
+    "lineName": "London–Aylesbury line",
+    "lineColor": null,
+    "distanceMeters": 3468
+  },
+  {
+    "fromQid": "Q800451",
+    "toQid": "Q801547",
+    "fromName": "Баркинг",
+    "toName": "Апминстер",
+    "lineQid": "Q106104076",
+    "lineName": "London, Tilbury and Southend line",
+    "lineColor": null,
+    "distanceMeters": 11921
+  },
+  {
+    "fromQid": "Q10319641",
+    "toQid": "Q990658",
+    "fromName": "Ватерлоо (станция метро)",
+    "toName": "Олдвич",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1092
+  },
+  {
+    "fromQid": "Q1426090",
+    "toQid": "Q605723",
+    "fromName": "Shoreditch",
+    "toName": "Уайтчепел (станция)",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 768
+  },
+  {
+    "fromQid": "Q1738951",
+    "toQid": "Q18619284",
+    "fromName": "Kennington tube station",
+    "toName": "Nine Elms tube station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1855
+  },
+  {
+    "fromQid": "Q1431064",
+    "toQid": "Q2324010",
+    "fromName": "Олдгейт-Ист",
+    "toName": "St Mary's tube station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 600
+  },
+  {
+    "fromQid": "Q800858",
+    "toQid": "Q801000",
+    "fromName": "Gunnersbury station",
+    "toName": "Kew Gardens station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1696
+  },
+  {
+    "fromQid": "Q801000",
+    "toQid": "Q801366",
+    "fromName": "Kew Gardens station",
+    "toName": "Richmond station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1892
+  },
+  {
+    "fromQid": "Q1741248",
+    "toQid": "Q1857104",
+    "fromName": "Kilburn tube station",
+    "toName": "Willesden Green tube station",
+    "lineQid": "Q961290",
+    "lineName": "Юбилейная линия",
+    "lineColor": "#A1A5A7",
+    "distanceMeters": 1191
+  },
+  {
+    "fromQid": "Q1741248",
+    "toQid": "Q1857089",
+    "fromName": "Kilburn tube station",
+    "toName": "Вест-Хамстед",
+    "lineQid": "Q961290",
+    "lineName": "Юбилейная линия",
+    "lineColor": "#A1A5A7",
+    "distanceMeters": 980
+  },
+  {
+    "fromQid": "Q1235761",
+    "toQid": "Q1857076",
+    "fromName": "Dollis Hill tube station",
+    "toName": "Нисден",
+    "lineQid": "Q961290",
+    "lineName": "Юбилейная линия",
+    "lineColor": "#A1A5A7",
+    "distanceMeters": 844
+  },
+  {
+    "fromQid": "Q1857076",
+    "toQid": "Q956849",
+    "fromName": "Нисден",
+    "toName": "Парк Уэмбли",
+    "lineQid": "Q961290",
+    "lineName": "Юбилейная линия",
+    "lineColor": "#A1A5A7",
+    "distanceMeters": 2273
+  },
+  {
+    "fromQid": "Q1300073",
+    "toQid": "Q1857089",
+    "fromName": "Финчли-роуд",
+    "toName": "Вест-Хамстед",
+    "lineQid": "Q961290",
+    "lineName": "Юбилейная линия",
+    "lineColor": "#A1A5A7",
+    "distanceMeters": 712
+  },
+  {
+    "fromQid": "Q1235761",
+    "toQid": "Q1857104",
+    "fromName": "Dollis Hill tube station",
+    "toName": "Willesden Green tube station",
+    "lineQid": "Q961290",
+    "lineName": "Юбилейная линия",
+    "lineColor": "#A1A5A7",
+    "distanceMeters": 1212
+  },
+  {
+    "fromQid": "Q616218",
+    "toQid": "Q892189",
+    "fromName": "Бейкер-стрит",
+    "toName": "Бонд-стрит",
+    "lineQid": "Q961290",
+    "lineName": "Юбилейная линия",
+    "lineColor": "#A1A5A7",
+    "distanceMeters": 1050
+  },
+  {
+    "fromQid": "Q1366462",
+    "toQid": "Q892189",
+    "fromName": "Зелёный Парк",
+    "toName": "Бонд-стрит",
+    "lineQid": "Q961290",
+    "lineName": "Юбилейная линия",
+    "lineColor": "#A1A5A7",
+    "distanceMeters": 946
+  },
+  {
+    "fromQid": "Q1742147",
+    "toQid": "Q956849",
+    "fromName": "Кингсберри",
+    "toName": "Парк Уэмбли",
+    "lineQid": "Q961290",
+    "lineName": "Юбилейная линия",
+    "lineColor": "#A1A5A7",
+    "distanceMeters": 2348
+  },
+  {
+    "fromQid": "Q10319641",
+    "toQid": "Q1135834",
+    "fromName": "Ватерлоо (станция метро)",
+    "toName": "Вестминстер",
+    "lineQid": "Q961290",
+    "lineName": "Юбилейная линия",
+    "lineColor": "#A1A5A7",
+    "distanceMeters": 862
+  },
+  {
+    "fromQid": "Q10319641",
+    "toQid": "Q38909",
+    "fromName": "Ватерлоо (станция метро)",
+    "toName": "Саутуарк",
+    "lineQid": "Q961290",
+    "lineName": "Юбилейная линия",
+    "lineColor": "#A1A5A7",
+    "distanceMeters": 575
+  },
+  {
+    "fromQid": "Q10319641",
+    "toQid": "Q1738951",
+    "fromName": "Ватерлоо (станция метро)",
+    "toName": "Kennington tube station",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 1628
+  },
+  {
+    "fromQid": "Q10319641",
+    "toQid": "Q1334978",
+    "fromName": "Ватерлоо (станция метро)",
+    "toName": "Эмбанкмент",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 833
+  },
+  {
+    "fromQid": "Q1095075",
+    "toQid": "Q1095082",
+    "fromName": "Clapham Common tube station",
+    "toName": "Clapham North tube station",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 677
+  },
+  {
+    "fromQid": "Q1095075",
+    "toQid": "Q1095083",
+    "fromName": "Clapham Common tube station",
+    "toName": "Clapham South tube station",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 1208
+  },
+  {
+    "fromQid": "Q1095082",
+    "toQid": "Q1549562",
+    "fromName": "Clapham North tube station",
+    "toName": "Stockwell tube station",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 993
+  },
+  {
+    "fromQid": "Q1135834",
+    "toQid": "Q1366462",
+    "fromName": "Вестминстер",
+    "toName": "Зелёный Парк",
+    "lineQid": "Q961290",
+    "lineName": "Юбилейная линия",
+    "lineColor": "#A1A5A7",
+    "distanceMeters": 1389
+  },
+  {
+    "fromQid": "Q11762492",
+    "toQid": "Q38909",
+    "fromName": "Лондон-бридж",
+    "toName": "Саутуарк",
+    "lineQid": "Q961290",
+    "lineName": "Юбилейная линия",
+    "lineColor": "#A1A5A7",
+    "distanceMeters": 1171
+  },
+  {
+    "fromQid": "Q11762492",
+    "toQid": "Q822041",
+    "fromName": "Лондон-бридж",
+    "toName": "Бермондси (станция метро)",
+    "lineQid": "Q961290",
+    "lineName": "Юбилейная линия",
+    "lineColor": "#A1A5A7",
+    "distanceMeters": 1886
+  },
+  {
+    "fromQid": "Q1277850",
+    "toQid": "Q617824",
+    "fromName": "East Finchley tube station",
+    "toName": "Highgate tube station",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 1671
+  },
+  {
+    "fromQid": "Q1277850",
+    "toQid": "Q1416721",
+    "fromName": "East Finchley tube station",
+    "toName": "Finchley Central tube station",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 2513
+  },
+  {
+    "fromQid": "Q1300073",
+    "toQid": "Q962261",
+    "fromName": "Финчли-роуд",
+    "toName": "Суис-Котедж",
+    "lineQid": "Q961290",
+    "lineName": "Юбилейная линия",
+    "lineColor": "#A1A5A7",
+    "distanceMeters": 600
+  },
+  {
+    "fromQid": "Q1334978",
+    "toQid": "Q1431071",
+    "fromName": "Эмбанкмент",
+    "toName": "Темпл",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 693
+  },
+  {
+    "fromQid": "Q1334978",
+    "toQid": "Q795322",
+    "fromName": "Эмбанкмент",
+    "toName": "Чаринг-Кросс (станция метро)",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 189
+  },
+  {
+    "fromQid": "Q1431064",
+    "toQid": "Q1475207",
+    "fromName": "Олдгейт-Ист",
+    "toName": "Тауэр Хилл",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 635
+  },
+  {
+    "fromQid": "Q1431071",
+    "toQid": "Q16039690",
+    "fromName": "Темпл",
+    "toName": "Blackfriars tube station",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 743
+  },
+  {
+    "fromQid": "Q1431094",
+    "toQid": "Q2538959",
+    "fromName": "Тоттенхэм-Корт-Роуд",
+    "toName": "Leicester Square tube station",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 559
+  },
+  {
+    "fromQid": "Q1431094",
+    "toQid": "Q746880",
+    "fromName": "Тоттенхэм-Корт-Роуд",
+    "toName": "Goodge Street tube station",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 581
+  },
+  {
+    "fromQid": "Q1457814",
+    "toQid": "Q1974794",
+    "fromName": "Парсонс Грин",
+    "toName": "Putney Bridge tube station",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 941
+  },
+  {
+    "fromQid": "Q1457814",
+    "toQid": "Q1473616",
+    "fromName": "Парсонс Грин",
+    "toName": "Fulham Broadway tube station",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 747
+  },
+  {
+    "fromQid": "Q1473616",
+    "toQid": "Q801595",
+    "fromName": "Fulham Broadway tube station",
+    "toName": "West Brompton station",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 745
+  },
+  {
+    "fromQid": "Q1477336",
+    "toQid": "Q16039690",
+    "fromName": "Мэншн Хаус",
+    "toName": "Blackfriars tube station",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 665
+  },
+  {
+    "fromQid": "Q1477336",
+    "toQid": "Q21436549",
+    "fromName": "Мэншн Хаус",
+    "toName": "Кэннон Стрит",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 274
+  },
+  {
+    "fromQid": "Q1481451",
+    "toQid": "Q1738951",
+    "fromName": "Элефант-энд-Касл",
+    "toName": "Kennington tube station",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 846
+  },
+  {
+    "fromQid": "Q1530578",
+    "toQid": "Q3090826",
+    "fromName": "Слоун-сквер",
+    "toName": "Victoria tube station",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 936
+  },
+  {
+    "fromQid": "Q1549562",
+    "toQid": "Q426804",
+    "fromName": "Stockwell tube station",
+    "toName": "Oval tube station",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 1247
+  },
+  {
+    "fromQid": "Q1567095",
+    "toQid": "Q3090826",
+    "fromName": "Сент-Джеймсский парк",
+    "toName": "Victoria tube station",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 784
+  },
+  {
+    "fromQid": "Q1489665",
+    "toQid": "Q1628404",
+    "fromName": "Upminster Bridge tube station",
+    "toName": "Hornchurch tube station",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 1153
+  },
+  {
+    "fromQid": "Q1332680",
+    "toQid": "Q1628404",
+    "fromName": "Elm Park tube station",
+    "toName": "Hornchurch tube station",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 1531
+  },
+  {
+    "fromQid": "Q1416721",
+    "toQid": "Q1670635",
+    "fromName": "Finchley Central tube station",
+    "toName": "Mill Hill East tube station",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 1419
+  },
+  {
+    "fromQid": "Q1738951",
+    "toQid": "Q426804",
+    "fromName": "Kennington tube station",
+    "toName": "Oval tube station",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 884
+  },
+  {
+    "fromQid": "Q1803672",
+    "toQid": "Q812631",
+    "fromName": "Ноттинг-хилл Гейт",
+    "toName": "Бэйсуотер",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 707
+  },
+  {
+    "fromQid": "Q1974778",
+    "toQid": "Q1974786",
+    "fromName": "Wimbledon Park tube station",
+    "toName": "Southfields tube station",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 1320
+  },
+  {
+    "fromQid": "Q531444",
+    "toQid": "Q801299",
+    "fromName": "Энджел",
+    "toName": "Олд-Стрит",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 1329
+  },
+  {
+    "fromQid": "Q1426090",
+    "toQid": "Q605723",
+    "fromName": "Shoreditch",
+    "toName": "Уайтчепел (станция)",
+    "lineQid": "Q831794",
+    "lineName": "Линия Восточного Лондона",
+    "lineColor": "#EF7B10",
+    "distanceMeters": 768
+  },
+  {
+    "fromQid": "Q1549556",
+    "toQid": "Q616218",
+    "fromName": "Сент-Джонс-Вуд",
+    "toName": "Бейкер-стрит",
+    "lineQid": "Q961290",
+    "lineName": "Юбилейная линия",
+    "lineColor": "#A1A5A7",
+    "distanceMeters": 1799
+  },
+  {
+    "fromQid": "Q617824",
+    "toQid": "Q636351",
+    "fromName": "Highgate tube station",
+    "toName": "Archway tube station",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 1552
+  },
+  {
+    "fromQid": "Q800858",
+    "toQid": "Q801000",
+    "fromName": "Gunnersbury station",
+    "toName": "Kew Gardens station",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 1696
+  },
+  {
+    "fromQid": "Q801000",
+    "toQid": "Q801366",
+    "fromName": "Kew Gardens station",
+    "toName": "Richmond station",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 1892
+  },
+  {
+    "fromQid": "Q801210",
+    "toQid": "Q801299",
+    "fromName": "Мургейт",
+    "toName": "Олд-Стрит",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 837
+  },
+  {
+    "fromQid": "Q1489665",
+    "toQid": "Q801547",
+    "fromName": "Upminster Bridge tube station",
+    "toName": "Апминстер",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 1178
+  },
+  {
+    "fromQid": "Q1366438",
+    "toQid": "Q1378779",
+    "fromName": "Уоррен-Стрит",
+    "toName": "Юстон",
+    "lineQid": "Q203030",
+    "lineName": "линия Виктория",
+    "lineColor": "#0098D8",
+    "distanceMeters": 546
+  },
+  {
+    "fromQid": "Q104414171",
+    "toQid": "Q21272787",
+    "fromName": "Highbury & Islington tube station",
+    "toName": "Finsbury Park tube station",
+    "lineQid": "Q203030",
+    "lineName": "линия Виктория",
+    "lineColor": "#0098D8",
+    "distanceMeters": 2106
+  },
+  {
+    "fromQid": "Q21272787",
+    "toQid": "Q801433",
+    "fromName": "Finsbury Park tube station",
+    "toName": "Seven Sisters station",
+    "lineQid": "Q203030",
+    "lineName": "линия Виктория",
+    "lineColor": "#0098D8",
+    "distanceMeters": 3054
+  },
+  {
+    "fromQid": "Q104409457",
+    "toQid": "Q801433",
+    "fromName": "Tottenham Hale tube station",
+    "toName": "Seven Sisters station",
+    "lineQid": "Q203030",
+    "lineName": "линия Виктория",
+    "lineColor": "#0098D8",
+    "distanceMeters": 1088
+  },
+  {
+    "fromQid": "Q1278097",
+    "toQid": "Q477733",
+    "fromName": "Исткот (станция метро)",
+    "toName": "Райслип-мэнор",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 1129
+  },
+  {
+    "fromQid": "Q1278097",
+    "toQid": "Q2120040",
+    "fromName": "Исткот (станция метро)",
+    "toName": "Рейнерс Лейн",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 1804
+  },
+  {
+    "fromQid": "Q1287877",
+    "toQid": "Q729399",
+    "fromName": "Райслип",
+    "toName": "Икенхам",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 1782
+  },
+  {
+    "fromQid": "Q1287877",
+    "toQid": "Q477733",
+    "fromName": "Райслип",
+    "toName": "Райслип-мэнор",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 638
+  },
+  {
+    "fromQid": "Q1347608",
+    "toQid": "Q3296287",
+    "fromName": "Эджвер-роуд",
+    "toName": "Марлибон",
+    "lineQid": "Q19892",
+    "lineName": "линия Бейкерлоо",
+    "lineColor": "#894E25",
+    "distanceMeters": 527
+  },
+  {
+    "fromQid": "Q1447922",
+    "toQid": "Q607324",
+    "fromName": "Мур Парк",
+    "toName": "Кроксли",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 2072
+  },
+  {
+    "fromQid": "Q1486729",
+    "toQid": "Q1885195",
+    "fromName": "Ворик-авеню",
+    "toName": "Мэйде-Вейл",
+    "lineQid": "Q19892",
+    "lineName": "линия Бейкерлоо",
+    "lineColor": "#894E25",
+    "distanceMeters": 715
+  },
+  {
+    "fromQid": "Q1757126",
+    "toQid": "Q570560",
+    "fromName": "Аксбридж",
+    "toName": "Хиллингдон",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 2145
+  },
+  {
+    "fromQid": "Q1885195",
+    "toQid": "Q949382",
+    "fromName": "Мэйде-Вейл",
+    "toName": "Килберн-парк",
+    "lineQid": "Q19892",
+    "lineName": "линия Бейкерлоо",
+    "lineColor": "#894E25",
+    "distanceMeters": 823
+  },
+  {
+    "fromQid": "Q1974740",
+    "toQid": "Q2120040",
+    "fromName": "Западный Харроу",
+    "toName": "Рейнерс Лейн",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 1326
+  },
+  {
+    "fromQid": "Q1974743",
+    "toQid": "Q1974765",
+    "fromName": "Норсвик Парк",
+    "toName": "Прэстон Роад",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 1762
+  },
+  {
+    "fromQid": "Q19819",
+    "toQid": "Q607324",
+    "fromName": "Вэтфорд",
+    "toName": "Кроксли",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 1983
+  },
+  {
+    "fromQid": "Q26448",
+    "toQid": "Q795322",
+    "fromName": "Площадь Пикадилли",
+    "toName": "Чаринг-Кросс (станция метро)",
+    "lineQid": "Q19892",
+    "lineName": "линия Бейкерлоо",
+    "lineColor": "#894E25",
+    "distanceMeters": 700
+  },
+  {
+    "fromQid": "Q570560",
+    "toQid": "Q729399",
+    "fromName": "Хиллингдон",
+    "toName": "Икенхам",
+    "lineQid": "Q19891",
+    "lineName": "линия Метрополитэн",
+    "lineColor": "#9B0058",
+    "distanceMeters": 1063
+  },
+  {
+    "fromQid": "Q730267",
+    "toQid": "Q801454",
+    "fromName": "North Wembley station",
+    "toName": "South Kenton station",
+    "lineQid": "Q19892",
+    "lineName": "линия Бейкерлоо",
+    "lineColor": "#894E25",
+    "distanceMeters": 912
+  },
+  {
+    "fromQid": "Q730267",
+    "toQid": "Q801594",
+    "fromName": "North Wembley station",
+    "toName": "Уэмбли-Централ",
+    "lineQid": "Q19892",
+    "lineName": "линия Бейкерлоо",
+    "lineColor": "#894E25",
+    "distanceMeters": 1227
+  },
+  {
+    "fromQid": "Q800892",
+    "toQid": "Q801474",
+    "fromName": "Harlesden station",
+    "toName": "Stonebridge Park station",
+    "lineQid": "Q19892",
+    "lineName": "линия Бейкерлоо",
+    "lineColor": "#894E25",
+    "distanceMeters": 1503
+  },
+  {
+    "fromQid": "Q800896",
+    "toQid": "Q801594",
+    "fromName": "станция Харроу-энд-Уэлдстоун",
+    "toName": "Уэмбли-Централ",
+    "lineQid": "Q19889",
+    "lineName": "Железная дорога Западного побережья",
+    "lineColor": null,
+    "distanceMeters": 5172
+  },
+  {
+    "fromQid": "Q800896",
+    "toQid": "Q801001",
+    "fromName": "станция Харроу-энд-Уэлдстоун",
+    "toName": "Kenton railway station",
+    "lineQid": "Q19892",
+    "lineName": "линия Бейкерлоо",
+    "lineColor": "#894E25",
+    "distanceMeters": 1724
+  },
+  {
+    "fromQid": "Q800999",
+    "toQid": "Q801347",
+    "fromName": "Кенсал-грин",
+    "toName": "Королевский парк",
+    "lineQid": "Q19892",
+    "lineName": "линия Бейкерлоо",
+    "lineColor": "#894E25",
+    "distanceMeters": 1451
+  },
+  {
+    "fromQid": "Q801001",
+    "toQid": "Q801454",
+    "fromName": "Kenton railway station",
+    "toName": "South Kenton station",
+    "lineQid": "Q19892",
+    "lineName": "линия Бейкерлоо",
+    "lineColor": "#894E25",
+    "distanceMeters": 1412
+  },
+  {
+    "fromQid": "Q801347",
+    "toQid": "Q949382",
+    "fromName": "Королевский парк",
+    "toName": "Килберн-парк",
+    "lineQid": "Q19892",
+    "lineName": "линия Бейкерлоо",
+    "lineColor": "#894E25",
+    "distanceMeters": 759
+  },
+  {
+    "fromQid": "Q801474",
+    "toQid": "Q801594",
+    "fromName": "Stonebridge Park station",
+    "toName": "Уэмбли-Централ",
+    "lineQid": "Q19892",
+    "lineName": "линия Бейкерлоо",
+    "lineColor": "#894E25",
+    "distanceMeters": 1745
+  },
+  {
+    "fromQid": "Q1157204",
+    "toQid": "Q1332680",
+    "fromName": "Dagenham East tube station",
+    "toName": "Elm Park tube station",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 2304
+  },
+  {
+    "fromQid": "Q1157204",
+    "toQid": "Q1157207",
+    "fromName": "Dagenham East tube station",
+    "toName": "Dagenham Heathway tube station",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 1324
+  },
+  {
+    "fromQid": "Q1157207",
+    "toQid": "Q813772",
+    "fromName": "Dagenham Heathway tube station",
+    "toName": "Биконтри",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 1410
+  },
+  {
+    "fromQid": "Q1269975",
+    "toQid": "Q1649850",
+    "fromName": "Ист-Хэм",
+    "toName": "Аптон-парк",
+    "lineQid": "Q211270",
+    "lineName": "линия Хаммерсмит-энд-Сити",
+    "lineColor": "#F4A9BE",
+    "distanceMeters": 1270
+  },
+  {
+    "fromQid": "Q1269975",
+    "toQid": "Q800451",
+    "fromName": "Ист-Хэм",
+    "toName": "Баркинг",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 2082
+  },
+  {
+    "fromQid": "Q1269975",
+    "toQid": "Q1649850",
+    "fromName": "Ист-Хэм",
+    "toName": "Аптон-парк",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 1270
+  },
+  {
+    "fromQid": "Q1269975",
+    "toQid": "Q800451",
+    "fromName": "Ист-Хэм",
+    "toName": "Баркинг",
+    "lineQid": "Q211270",
+    "lineName": "линия Хаммерсмит-энд-Сити",
+    "lineColor": "#F4A9BE",
+    "distanceMeters": 2082
+  },
+  {
+    "fromQid": "Q1326180",
+    "toQid": "Q801601",
+    "fromName": "Плейстоу",
+    "toName": "Вест-Хэм (станция)",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 918
+  },
+  {
+    "fromQid": "Q1326180",
+    "toQid": "Q801601",
+    "fromName": "Плейстоу",
+    "toName": "Вест-Хэм (станция)",
+    "lineQid": "Q211270",
+    "lineName": "линия Хаммерсмит-энд-Сити",
+    "lineColor": "#F4A9BE",
+    "distanceMeters": 918
+  },
+  {
+    "fromQid": "Q1326180",
+    "toQid": "Q1649850",
+    "fromName": "Плейстоу",
+    "toName": "Аптон-парк",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 1255
+  },
+  {
+    "fromQid": "Q1326180",
+    "toQid": "Q1649850",
+    "fromName": "Плейстоу",
+    "toName": "Аптон-парк",
+    "lineQid": "Q211270",
+    "lineName": "линия Хаммерсмит-энд-Сити",
+    "lineColor": "#F4A9BE",
+    "distanceMeters": 1255
+  },
+  {
+    "fromQid": "Q1761206",
+    "toQid": "Q800451",
+    "fromName": "Апни",
+    "toName": "Баркинг",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 1377
+  },
+  {
+    "fromQid": "Q1761206",
+    "toQid": "Q813772",
+    "fromName": "Апни",
+    "toName": "Биконтри",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 1748
+  },
+  {
+    "fromQid": "Q1891699",
+    "toQid": "Q784876",
+    "fromName": "Степни-Грин",
+    "toName": "Майл-Энд",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 987
+  },
+  {
+    "fromQid": "Q1891699",
+    "toQid": "Q784876",
+    "fromName": "Степни-Грин",
+    "toName": "Майл-Энд",
+    "lineQid": "Q211270",
+    "lineName": "линия Хаммерсмит-энд-Сити",
+    "lineColor": "#F4A9BE",
+    "distanceMeters": 987
+  },
+  {
+    "fromQid": "Q784876",
+    "toQid": "Q895388",
+    "fromName": "Майл-Энд",
+    "toName": "Боу-роуд",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 624
+  },
+  {
+    "fromQid": "Q784876",
+    "toQid": "Q895388",
+    "fromName": "Майл-Энд",
+    "toName": "Боу-роуд",
+    "lineQid": "Q211270",
+    "lineName": "линия Хаммерсмит-энд-Сити",
+    "lineColor": "#F4A9BE",
+    "distanceMeters": 624
+  },
+  {
+    "fromQid": "Q801601",
+    "toQid": "Q926679",
+    "fromName": "Вест-Хэм (станция)",
+    "toName": "Бромли-бай-Боу",
+    "lineQid": "Q211270",
+    "lineName": "линия Хаммерсмит-энд-Сити",
+    "lineColor": "#F4A9BE",
+    "distanceMeters": 1221
+  },
+  {
+    "fromQid": "Q801601",
+    "toQid": "Q926679",
+    "fromName": "Вест-Хэм (станция)",
+    "toName": "Бромли-бай-Боу",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 1221
+  },
+  {
+    "fromQid": "Q895388",
+    "toQid": "Q926679",
+    "fromName": "Боу-роуд",
+    "toName": "Бромли-бай-Боу",
+    "lineQid": "Q211270",
+    "lineName": "линия Хаммерсмит-энд-Сити",
+    "lineColor": "#F4A9BE",
+    "distanceMeters": 995
+  },
+  {
+    "fromQid": "Q895388",
+    "toQid": "Q926679",
+    "fromName": "Боу-роуд",
+    "toName": "Бромли-бай-Боу",
+    "lineQid": "Q211265",
+    "lineName": "линия Дистрикт",
+    "lineColor": "#007D32",
+    "distanceMeters": 995
+  },
+  {
+    "fromQid": "Q1026585",
+    "toQid": "Q1624885",
+    "fromName": "Caledonian Road tube station",
+    "toName": "Holloway Road tube station",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 699
+  },
+  {
+    "fromQid": "Q1105305",
+    "toQid": "Q1857872",
+    "fromName": "Cockfosters tube station",
+    "toName": "Oakwood tube station",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 1275
+  },
+  {
+    "fromQid": "Q1272075",
+    "toQid": "Q1663773",
+    "fromName": "North Ealing",
+    "toName": "Парк-Ройал",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 1098
+  },
+  {
+    "fromQid": "Q1277721",
+    "toQid": "Q83842",
+    "fromName": "East Acton tube station",
+    "toName": "North Acton tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 1145
+  },
+  {
+    "fromQid": "Q1277721",
+    "toQid": "Q2120048",
+    "fromName": "East Acton tube station",
+    "toName": "White City tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 1689
+  },
+  {
+    "fromQid": "Q1278097",
+    "toQid": "Q477733",
+    "fromName": "Исткот (станция метро)",
+    "toName": "Райслип-мэнор",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 1129
+  },
+  {
+    "fromQid": "Q1278097",
+    "toQid": "Q2120040",
+    "fromName": "Исткот (станция метро)",
+    "toName": "Рейнерс Лейн",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 1804
+  },
+  {
+    "fromQid": "Q1279102",
+    "toQid": "Q1366462",
+    "fromName": "Гайд Парк Корнер",
+    "toName": "Зелёный Парк",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 820
+  },
+  {
+    "fromQid": "Q1279102",
+    "toQid": "Q1757120",
+    "fromName": "Гайд Парк Корнер",
+    "toName": "Найтсбридж",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 571
+  },
+  {
+    "fromQid": "Q1287877",
+    "toQid": "Q477733",
+    "fromName": "Райслип",
+    "toName": "Райслип-мэнор",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 638
+  },
+  {
+    "fromQid": "Q1287877",
+    "toQid": "Q729399",
+    "fromName": "Райслип",
+    "toName": "Икенхам",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 1782
+  },
+  {
+    "fromQid": "Q1363805",
+    "toQid": "Q83842",
+    "fromName": "West Acton tube station",
+    "toName": "North Acton tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 1586
+  },
+  {
+    "fromQid": "Q1366462",
+    "toQid": "Q26448",
+    "fromName": "Зелёный Парк",
+    "toName": "Площадь Пикадилли",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 660
+  },
+  {
+    "fromQid": "Q1377634",
+    "toQid": "Q1433544",
+    "fromName": "Russell Square tube station",
+    "toName": "Holborn tube station",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 718
+  },
+  {
+    "fromQid": "Q1393332",
+    "toQid": "Q1569388",
+    "fromName": "Fairlop tube station",
+    "toName": "Hainault tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 848
+  },
+  {
+    "fromQid": "Q1393332",
+    "toQid": "Q808290",
+    "fromName": "Fairlop tube station",
+    "toName": "Barkingside tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 1125
+  },
+  {
+    "fromQid": "Q1433544",
+    "toQid": "Q38879",
+    "fromName": "Holborn tube station",
+    "toName": "Covent Garden tube station",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 556
+  },
+  {
+    "fromQid": "Q1433544",
+    "toQid": "Q990658",
+    "fromName": "Holborn tube station",
+    "toName": "Олдвич",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 630
+  },
+  {
+    "fromQid": "Q1488320",
+    "toQid": "Q1768993",
+    "fromName": "Альпертон",
+    "toName": "Садбери-таун",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 1561
+  },
+  {
+    "fromQid": "Q1488320",
+    "toQid": "Q1663773",
+    "fromName": "Альпертон",
+    "toName": "Парк-Ройал",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 1882
+  },
+  {
+    "fromQid": "Q1549573",
+    "toQid": "Q1757107",
+    "fromName": "Manor House tube station",
+    "toName": "Turnpike Lane tube station",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 2221
+  },
+  {
+    "fromQid": "Q1549573",
+    "toQid": "Q21272787",
+    "fromName": "Manor House tube station",
+    "toName": "Finsbury Park tube station",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 983
+  },
+  {
+    "fromQid": "Q1569388",
+    "toQid": "Q646052",
+    "fromName": "Hainault tube station",
+    "toName": "Grange Hill tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 1115
+  },
+  {
+    "fromQid": "Q1624885",
+    "toQid": "Q262548",
+    "fromName": "Holloway Road tube station",
+    "toName": "Arsenal tube station",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 748
+  },
+  {
+    "fromQid": "Q1631346",
+    "toQid": "Q651554",
+    "fromName": "Hounslow East tube station",
+    "toName": "Osterley tube station",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 959
+  },
+  {
+    "fromQid": "Q1757107",
+    "toQid": "Q945882",
+    "fromName": "Turnpike Lane tube station",
+    "toName": "Вуд Грин",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 911
+  },
+  {
+    "fromQid": "Q1757126",
+    "toQid": "Q570560",
+    "fromName": "Аксбридж",
+    "toName": "Хиллингдон",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 2145
+  },
+  {
+    "fromQid": "Q1768993",
+    "toQid": "Q2121603",
+    "fromName": "Садбери-таун",
+    "toName": "Садбери-хилл",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 1593
+  },
+  {
+    "fromQid": "Q1857872",
+    "toQid": "Q286666",
+    "fromName": "Oakwood tube station",
+    "toName": "Southgate tube station",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 1711
+  },
+  {
+    "fromQid": "Q2120040",
+    "toQid": "Q946831",
+    "fromName": "Рейнерс Лейн",
+    "toName": "Южный Харроу",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 1739
+  },
+  {
+    "fromQid": "Q2121603",
+    "toQid": "Q946831",
+    "fromName": "Садбери-хилл",
+    "toName": "Южный Харроу",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 1395
+  },
+  {
+    "fromQid": "Q21272787",
+    "toQid": "Q262548",
+    "fromName": "Finsbury Park tube station",
+    "toName": "Arsenal tube station",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 681
+  },
+  {
+    "fromQid": "Q2538959",
+    "toQid": "Q26448",
+    "fromName": "Leicester Square tube station",
+    "toName": "Площадь Пикадилли",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 486
+  },
+  {
+    "fromQid": "Q2538959",
+    "toQid": "Q38879",
+    "fromName": "Leicester Square tube station",
+    "toName": "Covent Garden tube station",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 311
+  },
+  {
+    "fromQid": "Q286666",
+    "toQid": "Q697151",
+    "fromName": "Southgate tube station",
+    "toName": "Arnos Grove tube station",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 1840
+  },
+  {
+    "fromQid": "Q570560",
+    "toQid": "Q729399",
+    "fromName": "Хиллингдон",
+    "toName": "Икенхам",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 1063
+  },
+  {
+    "fromQid": "Q597571",
+    "toQid": "Q646052",
+    "fromName": "Чигуэлл",
+    "toName": "Grange Hill tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 1252
+  },
+  {
+    "fromQid": "Q2161169",
+    "toQid": "Q597571",
+    "fromName": "Родинг-Вэлли",
+    "toName": "Чигуэлл",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 2188
+  },
+  {
+    "fromQid": "Q697151",
+    "toQid": "Q895162",
+    "fromName": "Arnos Grove tube station",
+    "toName": "Bounds Green tube station",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 1200
+  },
+  {
+    "fromQid": "Q744426",
+    "toQid": "Q808290",
+    "fromName": "Newbury Park tube station",
+    "toName": "Barkingside tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 1147
+  },
+  {
+    "fromQid": "Q1493698",
+    "toQid": "Q744426",
+    "fromName": "Gants Hill tube station",
+    "toName": "Newbury Park tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 1655
+  },
+  {
+    "fromQid": "Q3500092",
+    "toQid": "Q784876",
+    "fromName": "Стратфорд",
+    "toName": "Майл-Энд",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 2807
+  },
+  {
+    "fromQid": "Q784876",
+    "toQid": "Q831397",
+    "fromName": "Майл-Энд",
+    "toName": "Бетнал-Грин",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 1580
+  },
+  {
+    "fromQid": "Q1317971",
+    "toQid": "Q800841",
+    "fromName": "Northolt tube station",
+    "toName": "Greenford station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 1674
+  },
+  {
+    "fromQid": "Q1650871",
+    "toQid": "Q800841",
+    "fromName": "Perivale tube station",
+    "toName": "Greenford station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 1680
+  },
+  {
+    "fromQid": "Q1718915",
+    "toQid": "Q801459",
+    "fromName": "Ruislip Gardens tube station",
+    "toName": "South Ruislip station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 964
+  },
+  {
+    "fromQid": "Q1317971",
+    "toQid": "Q801459",
+    "fromName": "Northolt tube station",
+    "toName": "South Ruislip station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 2289
+  },
+  {
+    "fromQid": "Q1305890",
+    "toQid": "Q83842",
+    "fromName": "Hanger Lane tube station",
+    "toName": "North Acton tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 2404
+  },
+  {
+    "fromQid": "Q895162",
+    "toQid": "Q945882",
+    "fromName": "Bounds Green tube station",
+    "toName": "Вуд Грин",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 1458
+  },
+  {
+    "fromQid": "Q10319641",
+    "toQid": "Q990658",
+    "fromName": "Ватерлоо (станция метро)",
+    "toName": "Олдвич",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 1092
+  },
+  {
+    "fromQid": "Q2600828",
+    "toQid": "Q826120",
+    "fromName": "York Road tube station",
+    "toName": "Кингс-Кросс Сент-Панкрасс",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 911
+  },
+  {
+    "fromQid": "Q1757120",
+    "toQid": "Q926936",
+    "fromName": "Найтсбридж",
+    "toName": "Brompton Road tube station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 755
+  },
+  {
+    "fromQid": "Q926936",
+    "toQid": "Q976035",
+    "fromName": "Brompton Road tube station",
+    "toName": "Южный Кенсингтон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 476
+  },
+  {
+    "fromQid": "Q800451",
+    "toQid": "Q801601",
+    "fromName": "Баркинг",
+    "toName": "Вест-Хэм (станция)",
+    "lineQid": "Q106104076",
+    "lineName": "London, Tilbury and Southend line",
+    "lineColor": null,
+    "distanceMeters": 5456
+  },
+  {
+    "fromQid": "Q1028430",
+    "toQid": "Q1890387",
+    "fromName": "Камден-Таун",
+    "toName": "Морнингтон-Кресент",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 596
+  },
+  {
+    "fromQid": "Q1028430",
+    "toQid": "Q599135",
+    "fromName": "Камден-Таун",
+    "toName": "Чалк-Фарм",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 933
+  },
+  {
+    "fromQid": "Q1028430",
+    "toQid": "Q1378779",
+    "fromName": "Камден-Таун",
+    "toName": "Юстон",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 1362
+  },
+  {
+    "fromQid": "Q1033599",
+    "toQid": "Q1757110",
+    "fromName": "Canons Park tube station",
+    "toName": "Stanmore tube station",
+    "lineQid": "Q961290",
+    "lineName": "Юбилейная линия",
+    "lineColor": "#A1A5A7",
+    "distanceMeters": 1411
+  },
+  {
+    "fromQid": "Q1033599",
+    "toQid": "Q1566247",
+    "fromName": "Canons Park tube station",
+    "toName": "Queensbury tube station",
+    "lineQid": "Q961290",
+    "lineName": "Юбилейная линия",
+    "lineColor": "#A1A5A7",
+    "distanceMeters": 1626
+  },
+  {
+    "fromQid": "Q1095083",
+    "toQid": "Q579345",
+    "fromName": "Clapham South tube station",
+    "toName": "Balham tube station",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 1097
+  },
+  {
+    "fromQid": "Q1108796",
+    "toQid": "Q913515",
+    "fromName": "Колиндейл",
+    "toName": "Бернт-Ок",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 1251
+  },
+  {
+    "fromQid": "Q1108796",
+    "toQid": "Q1308799",
+    "fromName": "Колиндейл",
+    "toName": "Хендон-Сентрал",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 2158
+  },
+  {
+    "fromQid": "Q1109527",
+    "toQid": "Q1974760",
+    "fromName": "Colliers Wood",
+    "toName": "South Wimbledon tube station",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 1034
+  },
+  {
+    "fromQid": "Q1109527",
+    "toQid": "Q685100",
+    "fromName": "Colliers Wood",
+    "toName": "Tooting Broadway tube station",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 1254
+  },
+  {
+    "fromQid": "Q1308799",
+    "toQid": "Q1828818",
+    "fromName": "Хендон-Сентрал",
+    "toName": "Brent Cross tube station",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 1118
+  },
+  {
+    "fromQid": "Q1366438",
+    "toQid": "Q1378779",
+    "fromName": "Уоррен-Стрит",
+    "toName": "Юстон",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 546
+  },
+  {
+    "fromQid": "Q1366438",
+    "toQid": "Q746880",
+    "fromName": "Уоррен-Стрит",
+    "toName": "Goodge Street tube station",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 509
+  },
+  {
+    "fromQid": "Q1378779",
+    "toQid": "Q1890387",
+    "fromName": "Юстон",
+    "toName": "Морнингтон-Кресент",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 768
+  },
+  {
+    "fromQid": "Q1424421",
+    "toQid": "Q579345",
+    "fromName": "Tooting Bec",
+    "toName": "Balham tube station",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 956
+  },
+  {
+    "fromQid": "Q1424421",
+    "toQid": "Q685100",
+    "fromName": "Tooting Bec",
+    "toName": "Tooting Broadway tube station",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 1083
+  },
+  {
+    "fromQid": "Q1573996",
+    "toQid": "Q604060",
+    "fromName": "Хампстед",
+    "toName": "Белсайз-Парк",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 1211
+  },
+  {
+    "fromQid": "Q1573996",
+    "toQid": "Q2167448",
+    "fromName": "Хампстед",
+    "toName": "Golders Green tube station",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 2047
+  },
+  {
+    "fromQid": "Q1566247",
+    "toQid": "Q1742147",
+    "fromName": "Queensbury tube station",
+    "toName": "Кингсберри",
+    "lineQid": "Q961290",
+    "lineName": "Юбилейная линия",
+    "lineColor": "#A1A5A7",
+    "distanceMeters": 1171
+  },
+  {
+    "fromQid": "Q1780856",
+    "toQid": "Q636351",
+    "fromName": "Tufnell Park tube station",
+    "toName": "Archway tube station",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 985
+  },
+  {
+    "fromQid": "Q1828818",
+    "toQid": "Q2167448",
+    "fromName": "Brent Cross tube station",
+    "toName": "Golders Green tube station",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 1414
+  },
+  {
+    "fromQid": "Q1947443",
+    "toQid": "Q1974760",
+    "fromName": "Morden tube station",
+    "toName": "South Wimbledon tube station",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 1465
+  },
+  {
+    "fromQid": "Q2538959",
+    "toQid": "Q795322",
+    "fromName": "Leicester Square tube station",
+    "toName": "Чаринг-Кросс (станция метро)",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 437
+  },
+  {
+    "fromQid": "Q599135",
+    "toQid": "Q604060",
+    "fromName": "Чалк-Фарм",
+    "toName": "Белсайз-Парк",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 1030
+  },
+  {
+    "fromQid": "Q727723",
+    "toQid": "Q913515",
+    "fromName": "Edgware tube station",
+    "toName": "Бернт-Ок",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 1425
+  },
+  {
+    "fromQid": "Q3500092",
+    "toQid": "Q801601",
+    "fromName": "Стратфорд",
+    "toName": "Вест-Хэм (станция)",
+    "lineQid": "Q961290",
+    "lineName": "Юбилейная линия",
+    "lineColor": "#A1A5A7",
+    "distanceMeters": 1610
+  },
+  {
+    "fromQid": "Q1033431",
+    "toQid": "Q801601",
+    "fromName": "Кеннинг Таун (станция)",
+    "toName": "Вест-Хэм (станция)",
+    "lineQid": "Q961290",
+    "lineName": "Юбилейная линия",
+    "lineColor": "#A1A5A7",
+    "distanceMeters": 1653
+  },
+  {
+    "fromQid": "Q1197072",
+    "toQid": "Q1592614",
+    "fromName": "Hatton Cross tube station",
+    "toName": "Heathrow Terminal 4 tube station",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 1836
+  },
+  {
+    "fromQid": "Q1197072",
+    "toQid": "Q763293",
+    "fromName": "Hatton Cross tube station",
+    "toName": "Heathrow Terminals 2 & 3 tube station",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 2073
+  },
+  {
+    "fromQid": "Q1592614",
+    "toQid": "Q763293",
+    "fromName": "Heathrow Terminal 4 tube station",
+    "toName": "Heathrow Terminals 2 & 3 tube station",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 1353
+  },
+  {
+    "fromQid": "Q763293",
+    "toQid": "Q800907",
+    "fromName": "Heathrow Terminals 2 & 3 tube station",
+    "toName": "Хитроу Терминал 5 (станция)",
+    "lineQid": "Q207689",
+    "lineName": "линия Пикадилли",
+    "lineColor": "#0019A8",
+    "distanceMeters": 2462
+  },
+  {
+    "fromQid": "Q1032842",
+    "toQid": "Q1757132",
+    "fromName": "Кэнэри-Уорф",
+    "toName": "Северный Гринвич (станция метро)",
+    "lineQid": "Q961290",
+    "lineName": "Юбилейная линия",
+    "lineColor": "#A1A5A7",
+    "distanceMeters": 1575
+  },
+  {
+    "fromQid": "Q1032842",
+    "toQid": "Q800610",
+    "fromName": "Кэнэри-Уорф",
+    "toName": "Канада-Уотер (станция метро)",
+    "lineQid": "Q961290",
+    "lineName": "Юбилейная линия",
+    "lineColor": "#A1A5A7",
+    "distanceMeters": 2251
+  },
+  {
+    "fromQid": "Q1033431",
+    "toQid": "Q1757132",
+    "fromName": "Кеннинг Таун (станция)",
+    "toName": "Северный Гринвич (станция метро)",
+    "lineQid": "Q961290",
+    "lineName": "Юбилейная линия",
+    "lineColor": "#A1A5A7",
+    "distanceMeters": 1522
+  },
+  {
+    "fromQid": "Q1416721",
+    "toQid": "Q175436",
+    "fromName": "Finchley Central tube station",
+    "toName": "West Finchley tube station",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 989
+  },
+  {
+    "fromQid": "Q1549556",
+    "toQid": "Q962261",
+    "fromName": "Сент-Джонс-Вуд",
+    "toName": "Суис-Котедж",
+    "lineQid": "Q961290",
+    "lineName": "Юбилейная линия",
+    "lineColor": "#A1A5A7",
+    "distanceMeters": 927
+  },
+  {
+    "fromQid": "Q175436",
+    "toQid": "Q1974772",
+    "fromName": "West Finchley tube station",
+    "toName": "Woodside Park tube station",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 977
+  },
+  {
+    "fromQid": "Q1974772",
+    "toQid": "Q2028165",
+    "fromName": "Woodside Park tube station",
+    "toName": "Totteridge and Whetstone tube station",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 1432
+  },
+  {
+    "fromQid": "Q2028165",
+    "toQid": "Q671034",
+    "fromName": "Totteridge and Whetstone tube station",
+    "toName": "High Barnet tube station",
+    "lineQid": "Q214793",
+    "lineName": "Северная линия",
+    "lineColor": "#000000",
+    "distanceMeters": 2414
+  },
+  {
+    "fromQid": "Q800610",
+    "toQid": "Q822041",
+    "fromName": "Канада-Уотер (станция метро)",
+    "toName": "Бермондси (станция метро)",
+    "lineQid": "Q961290",
+    "lineName": "Юбилейная линия",
+    "lineColor": "#A1A5A7",
+    "distanceMeters": 962
+  },
+  {
+    "fromQid": "Q18619174",
+    "toQid": "Q18619284",
+    "fromName": "Battersea Power Station tube station",
+    "toName": "Nine Elms tube station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 937
+  },
+  {
+    "fromQid": "Q104376653",
+    "toQid": "Q800541",
+    "fromName": "Walthamstow Central tube station",
+    "toName": "Blackhorse Road station",
+    "lineQid": "Q203030",
+    "lineName": "линия Виктория",
+    "lineColor": "#0098D8",
+    "distanceMeters": 1551
+  },
+  {
+    "fromQid": "Q104409457",
+    "toQid": "Q800541",
+    "fromName": "Tottenham Hale tube station",
+    "toName": "Blackhorse Road station",
+    "lineQid": "Q203030",
+    "lineName": "линия Виктория",
+    "lineColor": "#0098D8",
+    "distanceMeters": 1289
+  },
+  {
+    "fromQid": "Q1181455",
+    "toQid": "Q1291126",
+    "fromName": "Debden tube station",
+    "toName": "Loughton tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 2021
+  },
+  {
+    "fromQid": "Q1181455",
+    "toQid": "Q1434642",
+    "fromName": "Debden tube station",
+    "toName": "Theydon Bois tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 3226
+  },
+  {
+    "fromQid": "Q1291126",
+    "toQid": "Q999705",
+    "fromName": "Loughton tube station",
+    "toName": "Buckhurst Hill tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 1735
+  },
+  {
+    "fromQid": "Q1305890",
+    "toQid": "Q1650871",
+    "fromName": "Hanger Lane tube station",
+    "toName": "Perivale tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 2248
+  },
+  {
+    "fromQid": "Q1347650",
+    "toQid": "Q1434642",
+    "fromName": "Эппинг",
+    "toName": "Theydon Bois tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 2545
+  },
+  {
+    "fromQid": "Q1473963",
+    "toQid": "Q664375",
+    "fromName": "Пимлико (станция метро)",
+    "toName": "Vauxhall tube station",
+    "lineQid": "Q203030",
+    "lineName": "линия Виктория",
+    "lineColor": "#0098D8",
+    "distanceMeters": 819
+  },
+  {
+    "fromQid": "Q1493698",
+    "toQid": "Q1974732",
+    "fromName": "Gants Hill tube station",
+    "toName": "Redbridge tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 1441
+  },
+  {
+    "fromQid": "Q1718915",
+    "toQid": "Q801602",
+    "fromName": "Ruislip Gardens tube station",
+    "toName": "West Ruislip station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 2108
+  },
+  {
+    "fromQid": "Q1734740",
+    "toQid": "Q1822454",
+    "fromName": "Leyton tube station",
+    "toName": "Leytonstone tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 1602
+  },
+  {
+    "fromQid": "Q1734740",
+    "toQid": "Q3500092",
+    "fromName": "Leyton tube station",
+    "toName": "Стратфорд",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 1614
+  },
+  {
+    "fromQid": "Q1822454",
+    "toQid": "Q2120057",
+    "fromName": "Leytonstone tube station",
+    "toName": "Snaresbrook tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 1668
+  },
+  {
+    "fromQid": "Q1822454",
+    "toQid": "Q663938",
+    "fromName": "Leytonstone tube station",
+    "toName": "Уонстед",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 1632
+  },
+  {
+    "fromQid": "Q1974732",
+    "toQid": "Q663938",
+    "fromName": "Redbridge tube station",
+    "toName": "Уонстед",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 1134
+  },
+  {
+    "fromQid": "Q2120057",
+    "toQid": "Q2120068",
+    "fromName": "Snaresbrook tube station",
+    "toName": "South Woodford tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 1270
+  },
+  {
+    "fromQid": "Q2120068",
+    "toQid": "Q630409",
+    "fromName": "South Woodford tube station",
+    "toName": "Woodford tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 1760
+  },
+  {
+    "fromQid": "Q2161169",
+    "toQid": "Q630409",
+    "fromName": "Родинг-Вэлли",
+    "toName": "Woodford tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 1299
+  },
+  {
+    "fromQid": "Q630409",
+    "toQid": "Q999705",
+    "fromName": "Woodford tube station",
+    "toName": "Buckhurst Hill tube station",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 2364
+  }
+]

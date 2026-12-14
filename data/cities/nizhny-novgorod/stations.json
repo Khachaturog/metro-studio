@@ -1,0 +1,372 @@
+[
+  {
+    "wikidataId": "Q2295801",
+    "nameRu": "Чкаловская",
+    "nameEn": "Chkalovskaya",
+    "lat": 56.310563,
+    "lng": 43.937255,
+    "openedYear": 1985,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Avtozavodskaya",
+      "Автозаводско-Нагорная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A7%D0%BA%D0%B0%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9_%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Chkalovskaya_(Nizhny_Novgorod_Metro)"
+  },
+  {
+    "wikidataId": "Q1986702",
+    "nameRu": "Двигатель Революции",
+    "nameEn": "Dvigatel Revolyutsii",
+    "lat": 56.275833,
+    "lng": 43.920556,
+    "openedYear": 1985,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Avtozavodskaya",
+      "Автозаводско-Нагорная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%94%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%B5%D0%BB%D1%8C_%D0%A0%D0%B5%D0%B2%D0%BE%D0%BB%D1%8E%D1%86%D0%B8%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Dvigatel_Revolyutsii_(Nizhny_Novgorod_Metro)"
+  },
+  {
+    "wikidataId": "Q2625311",
+    "nameRu": "Ленинская",
+    "nameEn": "Leninskaya",
+    "lat": 56.298028,
+    "lng": 43.937533,
+    "openedYear": 1985,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Avtozavodskaya",
+      "Автозаводско-Нагорная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9_%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Leninskaya_(Nizhny_Novgorod_Metro)"
+  },
+  {
+    "wikidataId": "Q1857770",
+    "nameRu": "Московская",
+    "nameEn": "Moskovskaya",
+    "lat": 56.321036,
+    "lng": 43.947106,
+    "openedYear": 1985,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Avtozavodskaya",
+      "Sormovsko-Meshcherskaya line",
+      "Автозаводско-Нагорная линия",
+      "Сормовско-Мещерская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9_%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Moskovskaya_(Nizhny_Novgorod_Metro)"
+  },
+  {
+    "wikidataId": "Q2711335",
+    "nameRu": "Пролетарская",
+    "nameEn": "Proletarskaya",
+    "lat": 56.266389,
+    "lng": 43.913611,
+    "openedYear": 1985,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Avtozavodskaya",
+      "Автозаводско-Нагорная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%BB%D0%B5%D1%82%D0%B0%D1%80%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9_%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Proletarskaya_(Nizhny_Novgorod_Metro)"
+  },
+  {
+    "wikidataId": "Q2199991",
+    "nameRu": "Заречная",
+    "nameEn": "Zarechnaya",
+    "lat": 56.285833,
+    "lng": 43.928056,
+    "openedYear": 1985,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Avtozavodskaya",
+      "Автозаводско-Нагорная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D1%80%D0%B5%D1%87%D0%BD%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9_%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Zarechnaya_(Nizhny_Novgorod_Metro)"
+  },
+  {
+    "wikidataId": "Q2623336",
+    "nameRu": "Автозаводская",
+    "nameEn": "Avtozavodskaya",
+    "lat": 56.258056,
+    "lng": 43.901944,
+    "openedYear": 1987,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Avtozavodskaya",
+      "Автозаводско-Нагорная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D0%B2%D1%82%D0%BE%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9_%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Avtozavodskaya_(Nizhny_Novgorod_Metro)"
+  },
+  {
+    "wikidataId": "Q2623608",
+    "nameRu": "Комсомольская",
+    "nameEn": "Komsomolskaya",
+    "lat": 56.2525,
+    "lng": 43.89,
+    "openedYear": 1987,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Avtozavodskaya",
+      "Автозаводско-Нагорная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D1%81%D0%BE%D0%BC%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9_%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Komsomolskaya_(Nizhny_Novgorod_Metro)"
+  },
+  {
+    "wikidataId": "Q2623783",
+    "nameRu": "Кировская",
+    "nameEn": "Kirovskaya",
+    "lat": 56.247778,
+    "lng": 43.878333,
+    "openedYear": 1989,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Avtozavodskaya",
+      "Автозаводско-Нагорная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B8%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9_%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kirovskaya_(Nizhny_Novgorod_Metro)"
+  },
+  {
+    "wikidataId": "Q2119789",
+    "nameRu": "Парк культуры",
+    "nameEn": "Park Kultury",
+    "lat": 56.241667,
+    "lng": 43.858889,
+    "openedYear": 1989,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Avtozavodskaya",
+      "Автозаводско-Нагорная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%BA_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D1%8B_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9_%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Park_Kultury_(Nizhny_Novgorod_Metro)"
+  },
+  {
+    "wikidataId": "Q2195443",
+    "nameRu": "Бурнаковская",
+    "nameEn": "Burnakovskaya",
+    "lat": 56.327319,
+    "lng": 43.91035,
+    "openedYear": 1993,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Sormovsko-Meshcherskaya line",
+      "Сормовско-Мещерская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D1%83%D1%80%D0%BD%D0%B0%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Burnakovskaya_(Nizhny_Novgorod_Metro)"
+  },
+  {
+    "wikidataId": "Q1969434",
+    "nameRu": "Канавинская",
+    "nameEn": "Kanavinskaya",
+    "lat": 56.3208,
+    "lng": 43.92556,
+    "openedYear": 1993,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Sormovsko-Meshcherskaya line",
+      "Сормовско-Мещерская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BD%D0%B0%D0%B2%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kanavinskaya_(Nizhny_Novgorod_Metro)"
+  },
+  {
+    "wikidataId": "Q2291079",
+    "nameRu": "Буревестник",
+    "nameEn": "Burevestnik",
+    "lat": 56.3333,
+    "lng": 43.8942,
+    "openedYear": 2002,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Sormovsko-Meshcherskaya line",
+      "Сормовско-Мещерская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D1%83%D1%80%D0%B5%D0%B2%D0%B5%D1%81%D1%82%D0%BD%D0%B8%D0%BA_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Burevestnik_(Nizhny_Novgorod_Metro)"
+  },
+  {
+    "wikidataId": "Q676961",
+    "nameRu": "Горьковская",
+    "nameEn": "Gorkovskaya",
+    "lat": 56.313903,
+    "lng": 43.994021,
+    "openedYear": 2012,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Avtozavodskaya",
+      "Автозаводско-Нагорная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9_%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Gorkovskaya_(Nizhny_Novgorod_Metro)"
+  },
+  {
+    "wikidataId": "Q4443666",
+    "nameRu": "Стрелка",
+    "nameEn": "Strelka",
+    "lat": 56.335282,
+    "lng": 43.949535,
+    "openedYear": 2018,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Sormovsko-Meshcherskaya line",
+      "Сормовско-Мещерская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D1%80%D0%B5%D0%BB%D0%BA%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9_%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Strelka_(Nizhny_Novgorod_Metro)"
+  },
+  {
+    "wikidataId": "Q27915634",
+    "nameRu": "Мончегорская",
+    "nameEn": "Monchegorskaya",
+    "lat": 56.2372,
+    "lng": 43.8373,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Avtozavodskaya",
+      "Автозаводско-Нагорная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null
+  },
+  {
+    "wikidataId": "Q4416197",
+    "nameRu": "Сенная",
+    "nameEn": "Sennaya (metro Nizhny Novgorod)",
+    "lat": 56.32175,
+    "lng": 44.041444,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Avtozavodskaya",
+      "Автозаводско-Нагорная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": null
+  },
+  {
+    "wikidataId": "Q4365777",
+    "nameRu": "Площадь Славы",
+    "nameEn": "Slavy Square",
+    "lat": 56.3614,
+    "lng": 43.8627,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Sormovsko-Meshcherskaya line",
+      "Сормовско-Мещерская линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null
+  },
+  {
+    "wikidataId": "Q4429051",
+    "nameRu": "Сормовская",
+    "nameEn": "Sormovskaya (metro station)",
+    "lat": 56.346944,
+    "lng": 43.87,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Sormovsko-Meshcherskaya line",
+      "Сормовско-Мещерская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D1%80%D0%BC%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": null
+  },
+  {
+    "wikidataId": "Q4335341",
+    "nameRu": "Площадь Свободы (станция нижегородского метро)",
+    "nameEn": "Svobody Square (metro station Nizhny Novgorod)",
+    "lat": 56.318241,
+    "lng": 44.014844,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Avtozavodskaya",
+      "Автозаводско-Нагорная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_%D0%A1%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D1%8B_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%9D%D0%B8%D0%B6%D0%BD%D0%B8%D0%B9_%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4)",
+    "wikipediaEn": null
+  },
+  {
+    "wikidataId": "Q4122886",
+    "nameRu": "Волга",
+    "nameEn": "Volga (metro station)",
+    "lat": 56.341667,
+    "lng": 43.931944,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Sormovsko-Meshcherskaya line",
+      "Сормовско-Мещерская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%B3%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": null
+  },
+  {
+    "wikidataId": "Q4538653",
+    "nameRu": "Ярмарка",
+    "nameEn": "Yarmarka",
+    "lat": 56.3282,
+    "lng": 43.96427,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Sormovsko-Meshcherskaya line",
+      "Сормовско-Мещерская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%AF%D1%80%D0%BC%D0%B0%D1%80%D0%BA%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": null
+  },
+  {
+    "wikidataId": "Q4104138",
+    "nameRu": "Варя",
+    "nameEn": "Варя",
+    "lat": 56.339722,
+    "lng": 43.881389,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Sormovsko-Meshcherskaya line",
+      "Сормовско-Мещерская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": null
+  }
+]

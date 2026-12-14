@@ -1,0 +1,276 @@
+[
+  {
+    "wikidataId": "Q2184567",
+    "nameRu": "Студенческая",
+    "nameEn": "Studencheskaya",
+    "lat": 54.988889,
+    "lng": 82.90625,
+    "openedYear": 1985,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Leninskaya Line",
+      "Ленинская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Studencheskaya_(Novosibirsk_Metro)"
+  },
+  {
+    "wikidataId": "Q2178961",
+    "nameRu": "Красный проспект",
+    "nameEn": "Krasny Prospekt",
+    "lat": 55.041111,
+    "lng": 82.9175,
+    "openedYear": 1986,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Leninskaya Line",
+      "Ленинская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Krasny_Prospekt_station"
+  },
+  {
+    "wikidataId": "Q1121692",
+    "nameRu": "Октябрьская",
+    "nameEn": "Oktyabrskaya",
+    "lat": 55.018889,
+    "lng": 82.939167,
+    "openedYear": 1986,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Leninskaya Line",
+      "Ленинская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Oktyabrskaya_(Novosibirsk_Metro)"
+  },
+  {
+    "wikidataId": "Q2626644",
+    "nameRu": "Площадь Ленина",
+    "nameEn": "Ploshchad Lenina",
+    "lat": 55.03,
+    "lng": 82.920556,
+    "openedYear": 1986,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Leninskaya Line",
+      "Ленинская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ploshchad_Lenina_(Novosibirsk_Metro)"
+  },
+  {
+    "wikidataId": "Q1854829",
+    "nameRu": "Речной вокзал",
+    "nameEn": "Rechnoy Vokzal",
+    "lat": 55.009333,
+    "lng": 82.940194,
+    "openedYear": 1986,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Leninskaya Line",
+      "Ленинская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D1%87%D0%BD%D0%BE%D0%B9_%D0%B2%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Rechnoy_Vokzal_(Novosibirsk_Metro)"
+  },
+  {
+    "wikidataId": "Q1913884",
+    "nameRu": "Площадь Гарина-Михайловского",
+    "nameEn": "Ploshchad Garina-Mikhaylovskogo",
+    "lat": 55.035833,
+    "lng": 82.9,
+    "openedYear": 1987,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Dzerzhinskaya Line",
+      "Дзержинская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_%D0%93%D0%B0%D1%80%D0%B8%D0%BD%D0%B0-%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ploshchad_Garina-Mikhaylovskogo_station"
+  },
+  {
+    "wikidataId": "Q2360679",
+    "nameRu": "Сибирская",
+    "nameEn": "Sibirskaya",
+    "lat": 55.042222,
+    "lng": 82.920897,
+    "openedYear": 1987,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Dzerzhinskaya Line",
+      "Дзержинская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Sibirskaya_station"
+  },
+  {
+    "wikidataId": "Q2209314",
+    "nameRu": "Площадь Маркса",
+    "nameEn": "Ploshchad Marksa",
+    "lat": 54.983056,
+    "lng": 82.893333,
+    "openedYear": 1991,
+    "annualRidership": 14344500,
+    "dailyRidership": 39300,
+    "lines": [
+      "Leninskaya Line",
+      "Ленинская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_%D0%9C%D0%B0%D1%80%D0%BA%D1%81%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ploshchad_Marksa_station",
+    "ridershipYear": 2010,
+    "ridershipSource": "Official operator stats (via en.wikipedia.org Infobox)"
+  },
+  {
+    "wikidataId": "Q2278516",
+    "nameRu": "Гагаринская",
+    "nameEn": "Gagarinskaya",
+    "lat": 55.050556,
+    "lng": 82.914722,
+    "openedYear": 1992,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Leninskaya Line",
+      "Ленинская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Gagarinskaya_(Novosibirsk_Metro)"
+  },
+  {
+    "wikidataId": "Q2164511",
+    "nameRu": "Заельцовская",
+    "nameEn": "Zayeltsovskaya",
+    "lat": 55.059333,
+    "lng": 82.912872,
+    "openedYear": 1992,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Leninskaya Line",
+      "Ленинская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%B5%D0%BB%D1%8C%D1%86%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Zayeltsovskaya_station"
+  },
+  {
+    "wikidataId": "Q2418957",
+    "nameRu": "Маршала Покрышкина",
+    "nameEn": "Marshala Pokryshkina",
+    "lat": 55.043556,
+    "lng": 82.934908,
+    "openedYear": 2000,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Dzerzhinskaya Line",
+      "Дзержинская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BB%D0%B0_%D0%9F%D0%BE%D0%BA%D1%80%D1%8B%D1%88%D0%BA%D0%B8%D0%BD%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Marshala_Pokryshkina_station"
+  },
+  {
+    "wikidataId": "Q2626869",
+    "nameRu": "Берёзовая роща",
+    "nameEn": "Beryozovaya Roshcha",
+    "lat": 55.043333,
+    "lng": 82.953056,
+    "openedYear": 2005,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Dzerzhinskaya Line",
+      "Дзержинская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D1%80%D1%91%D0%B7%D0%BE%D0%B2%D0%B0%D1%8F_%D1%80%D0%BE%D1%89%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Beryozovaya_Roshcha_station"
+  },
+  {
+    "wikidataId": "Q2626859",
+    "nameRu": "Золотая Нива",
+    "nameEn": "Zolotaya Niva",
+    "lat": 55.037617,
+    "lng": 82.976636,
+    "openedYear": 2010,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Dzerzhinskaya Line",
+      "Дзержинская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%97%D0%BE%D0%BB%D0%BE%D1%82%D0%B0%D1%8F_%D0%9D%D0%B8%D0%B2%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Zolotaya_Niva_station"
+  },
+  {
+    "wikidataId": "Q4438108",
+    "nameRu": "Спортивная",
+    "nameEn": "Sportivnaya",
+    "lat": 54.9969,
+    "lng": 82.9206,
+    "openedYear": 2025,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Leninskaya Line",
+      "Ленинская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%BE%D1%80%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Sportivnaya_(Novosibirsk_Metro)"
+  },
+  {
+    "wikidataId": "Q4152826",
+    "nameRu": "Гусинобродская",
+    "nameEn": "Gusinobrodskaya",
+    "lat": 55.0361,
+    "lng": 83.0022,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Dzerzhinskaya Line",
+      "Дзержинская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%93%D1%83%D1%81%D0%B8%D0%BD%D0%BE%D0%B1%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": null
+  },
+  {
+    "wikidataId": "Q4124050",
+    "nameRu": "Волочаевская",
+    "nameEn": "Volochayevskaya",
+    "lat": 55.0386,
+    "lng": 83.02,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Dzerzhinskaya Line",
+      "Дзержинская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%BE%D1%87%D0%B0%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": null
+  },
+  {
+    "wikidataId": "Q4365790",
+    "nameRu": "Площадь Станиславского",
+    "nameEn": "Площадь Станиславского",
+    "lat": 54.9819,
+    "lng": 82.8719,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Leninskaya Line",
+      "Ленинская линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null
+  }
+]

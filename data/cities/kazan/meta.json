@@ -1,0 +1,41 @@
+{
+  "slug": "kazan",
+  "nameRu": "Казань",
+  "nameEn": "Kazan",
+  "country": "Russia",
+  "region": "russia",
+  "networkQid": "Q493770",
+  "systemNameRu": "Казанский метрополитен",
+  "systemNameEn": "Kazan Metro",
+  "openedYear": 2005,
+  "officialMapUrl": "https://kazanmetro.ru/",
+  "wikiUrl": "https://ru.wikipedia.org/wiki/Список_станций_Казанского_метрополитена",
+  "commonsQuery": "filetype:svg Kazan Metro map",
+  "style": {
+    "grid": "octolinear",
+    "font": "Sans-serif",
+    "stationMarker": "circle",
+    "transferMarker": "none"
+  },
+  "stats": {
+    "stationsCollected": 14,
+    "withCoordinates": 14,
+    "withOpenedYear": 11,
+    "withRidership": 0,
+    "edgesCollected": 11,
+    "linesCollected": 2
+  },
+  "referenceMap": {
+    "file": "data/references/kazan.png",
+    "commonsTitle": "File:Kasaner Metro.svg",
+    "originalSvgUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Kasaner_Metro.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sizeKb": 323
+  },
+  "error": null,
+  "cityQid": "Q900",
+  "systemRidership": {
+    "annualMillions": 39,
+    "dailyThousands": 107,
+    "source": "МУП Метроэлектротранс Казань"
+  }
+}

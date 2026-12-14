@@ -1,0 +1,17 @@
+{
+  "name": "Metro Studio",
+  "short_name": "Metro Studio",
+  "description": "Интерактивный конструктор и векторный редактор схем метро мира",
+  "start_url": "/metro/",
+  "scope": "/metro/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#E42313",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

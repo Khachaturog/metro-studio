@@ -1,0 +1,102 @@
+[
+  {
+    "fromQid": "Q2061891",
+    "toQid": "Q2828847",
+    "fromName": "Барекамуцюн",
+    "toName": "Ачапняк",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1244
+  },
+  {
+    "fromQid": "Q2061891",
+    "toQid": "Q3289683",
+    "fromName": "Барекамуцюн",
+    "toName": "Маршал Баграмян",
+    "lineQid": "Q10318696",
+    "lineName": "линия 1 (ереванский метрополитен)",
+    "lineColor": "#FF0000",
+    "distanceMeters": 1210
+  },
+  {
+    "fromQid": "Q3289683",
+    "toQid": "Q3572188",
+    "fromName": "Маршал Баграмян",
+    "toName": "Еритасардакан",
+    "lineQid": "Q10318696",
+    "lineName": "линия 1 (ереванский метрополитен)",
+    "lineColor": "#FF0000",
+    "distanceMeters": 1392
+  },
+  {
+    "fromQid": "Q3390443",
+    "toQid": "Q3572188",
+    "fromName": "Площадь Республики",
+    "toName": "Еритасардакан",
+    "lineQid": "Q10318696",
+    "lineName": "линия 1 (ереванский метрополитен)",
+    "lineColor": "#FF0000",
+    "distanceMeters": 1047
+  },
+  {
+    "fromQid": "Q3390443",
+    "toQid": "Q3576098",
+    "fromName": "Площадь Республики",
+    "toName": "Зоравар Андраник",
+    "lineQid": "Q10318696",
+    "lineName": "линия 1 (ереванский метрополитен)",
+    "lineColor": "#FF0000",
+    "distanceMeters": 783
+  },
+  {
+    "fromQid": "Q3473832",
+    "toQid": "Q4145969",
+    "fromName": "Сасунци Давид",
+    "toName": "Горцаранаин",
+    "lineQid": "Q10318696",
+    "lineName": "линия 1 (ереванский метрополитен)",
+    "lineColor": "#FF0000",
+    "distanceMeters": 1807
+  },
+  {
+    "fromQid": "Q3473832",
+    "toQid": "Q3576098",
+    "fromName": "Сасунци Давид",
+    "toName": "Зоравар Андраник",
+    "lineQid": "Q10318696",
+    "lineName": "линия 1 (ереванский метрополитен)",
+    "lineColor": "#FF0000",
+    "distanceMeters": 1908
+  },
+  {
+    "fromQid": "Q4145969",
+    "toQid": "Q2629954",
+    "fromName": "Горцаранаин",
+    "toName": "Шенгавит",
+    "lineQid": "Q10318696",
+    "lineName": "Линия 1 (Основная)",
+    "lineColor": "#E42313",
+    "distanceMeters": 1700
+  },
+  {
+    "fromQid": "Q2629954",
+    "toQid": "Q2498675",
+    "fromName": "Шенгавит",
+    "toName": "Площадь Гарегина Нжде",
+    "lineQid": "Q10318696",
+    "lineName": "Линия 1 (Основная)",
+    "lineColor": "#E42313",
+    "distanceMeters": 450
+  },
+  {
+    "fromQid": "Q2629954",
+    "toQid": "Q3918517",
+    "fromName": "Шенгавит",
+    "toName": "Чарбах",
+    "lineQid": "yerevan-charbakh",
+    "lineName": "Ветка Чарбах",
+    "lineColor": "#F58220",
+    "distanceMeters": 2050
+  }
+]

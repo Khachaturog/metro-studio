@@ -1,0 +1,394 @@
+import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
+import { ChevronDown, Pencil, Trash2 } from 'lucide-react';
+
+export interface DropdownOption {
+  value: string;
+  label: string;
+  badges?: string[];
+  preview?: React.ReactNode;
+  onEdit?: () => void;
+  onDelete?: () => void;
+}
+
+export interface DropdownGroup {
+  label: string;
+  options: DropdownOption[];
+}
+
+interface DropdownSelectProps {
+  value: string;
+  displayLabel?: string;
+  options?: DropdownOption[];
+  groups?: DropdownGroup[];
+  onChange: (value: string) => void;
+  title?: string;
+  disabled?: boolean;
+  compact?: boolean;
+  minWidth?: number;
+  menuMinWidth?: number;
+  alignRight?: boolean;
+  fullWidth?: boolean;
+}
+
+/**
+ * Custom dropdown select that ALWAYS opens strictly BELOW the trigger button
+ * so the currently selected value remains visible.
+ * Supports rich SVG previews and hover edit buttons per item.
+ */
+export const DropdownSelect: React.FC<DropdownSelectProps> = ({
+  value,
+  displayLabel,
+  options,
+  groups,
+  onChange,
+  title,
+  disabled = false,
+  compact = false,
+  minWidth,
+  menuMinWidth,
+  alignRight = false,
+  fullWidth = false,
+}) => {
+  const [open, setOpen] = useState(false);
+  const [hoveredVal, setHoveredVal] = useState<string | null>(null);
+  const [menuPos, setMenuPos] = useState<{
+    top: number;
+    left: number;
+    minWidth: number;
+    maxHeight: number;
+  } | null>(null);
+  const rootRef = useRef<HTMLDivElement>(null);
+  const menuRef = useRef<HTMLDivElement>(null);
+
+  const computePos = (menuWidth?: number, menuHeight?: number) => {
+    if (!rootRef.current) return;
+    const rect = rootRef.current.getBoundingClientRect();
+    const minW = Math.max(Math.ceil(rect.width), menuMinWidth ?? 0);
+    const actualW = menuWidth ? Math.max(menuWidth, minW) : minW;
+    const vw = window.innerWidth;
+    const vh = window.innerHeight;
+    const pad = 12;
+
+    let left = alignRight ? rect.right - actualW : rect.left;
+    if (left + actualW > vw - pad) {
+      left = rect.right - actualW;
+    }
+    if (left + actualW > vw - pad) {
+      left = vw - pad - actualW;
+    }
+    if (left < pad) left = pad;
+
+    const spaceBelow = vh - rect.bottom - pad - 4;
+    const spaceAbove = rect.top - pad - 4;
+    const estH = menuHeight ?? 280;
+    let top = rect.bottom + 4;
+    let maxHeight = Math.max(120, Math.min(vh - 76, spaceBelow));
+    if (spaceBelow < Math.min(estH, 180) && spaceAbove > spaceBelow) {
+      maxHeight = Math.max(120, Math.min(vh - 76, spaceAbove));
+      const usedH = menuHeight ? Math.min(menuHeight, maxHeight) : Math.min(estH, maxHeight);
+      top = Math.max(pad, rect.top - 4 - usedH);
+    }
+
+    setMenuPos({
+      top: Math.round(top),
+      left: Math.round(left),
+      minWidth: minW,
+      maxHeight: Math.round(maxHeight),
+    });
+  };
+
+  const toggleOpen = () => {
+    setOpen((prev) => {
+      const next = !prev;
+      if (next) {
+        computePos();
+      }
+      return next;
+    });
+  };
+
+  useLayoutEffect(() => {
+    if (!open || !menuRef.current) return;
+    const mRect = menuRef.current.getBoundingClientRect();
+    computePos(Math.ceil(mRect.width), Math.ceil(mRect.height));
+  }, [open]);
+
+  useEffect(() => {
+    if (!open) return;
+    const onPointerDown = (e: MouseEvent) => {
+      const target = e.target as Node;
+      if (
+        rootRef.current &&
+        !rootRef.current.contains(target) &&
+        (!menuRef.current || !menuRef.current.contains(target))
+      ) {
+        setOpen(false);
+      }
+    };
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setOpen(false);
+    };
+    const onViewportChange = (e: Event) => {
+      if (menuRef.current && e.target instanceof Node && menuRef.current.contains(e.target)) {
+        return;
+      }
+      if (menuRef.current) {
+        const mRect = menuRef.current.getBoundingClientRect();
+        computePos(Math.ceil(mRect.width), Math.ceil(mRect.height));
+      } else {
+        computePos();
+      }
+    };
+    window.addEventListener('mousedown', onPointerDown);
+    window.addEventListener('keydown', onKeyDown);
+    window.addEventListener('resize', onViewportChange);
+    window.addEventListener('scroll', onViewportChange, true);
+    return () => {
+      window.removeEventListener('mousedown', onPointerDown);
+      window.removeEventListener('keydown', onKeyDown);
+      window.removeEventListener('resize', onViewportChange);
+      window.removeEventListener('scroll', onViewportChange, true);
+    };
+  }, [open]);
+
+  const allOptions: DropdownOption[] = [
+    ...(options || []),
+    ...(groups ? groups.flatMap((g) => g.options) : []),
+  ];
+  const activeOption = allOptions.find((o) => o.value === value);
+  const shownText = displayLabel ?? activeOption?.label ?? value;
+
+  const renderItem = (opt: DropdownOption, dense: boolean) => {
+    const isSelected = opt.value === value;
+    const isHovered = hoveredVal === opt.value;
+    return (
+      <div
+        key={opt.value}
+        style={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          gap: 6,
+          width: '100%',
+          padding: dense ? '5px 8px' : '6px 9px',
+          borderRadius: 6,
+          background: isSelected ? '#FEF2F2' : isHovered ? '#F8FAFC' : 'transparent',
+          color: isSelected ? '#E42313' : '#0F172A',
+          fontSize: 12,
+          fontWeight: isSelected ? 600 : 400,
+          cursor: 'pointer',
+          whiteSpace: 'nowrap',
+        }}
+        onMouseEnter={() => setHoveredVal(opt.value)}
+        onMouseLeave={() => setHoveredVal((v) => (v === opt.value ? null : v))}
+        onClick={() => {
+          onChange(opt.value);
+          setOpen(false);
+        }}
+      >
+        <span style={{ display: 'inline-flex', alignItems: 'center', gap: 7, minWidth: 0, flex: 1 }}>
+          {opt.preview && (
+            <span style={{ display: 'inline-flex', alignItems: 'center', flexShrink: 0 }}>
+              {opt.preview}
+            </span>
+          )}
+          <span style={{ overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+            {opt.label}
+          </span>
+        </span>
+        <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4, flexShrink: 0 }}>
+          {opt.badges && opt.badges.length > 0 && (
+            <span style={{ display: 'inline-flex', alignItems: 'center', gap: 3 }}>
+              {opt.badges.map((b, bi) => (
+                <span
+                  key={bi}
+                  style={{
+                    fontSize: 12,
+                    fontWeight: 600,
+                    color: '#64748B',
+                    background: '#F1F5F9',
+                    border: '1px solid #E2E8F0',
+                    borderRadius: 4,
+                    padding: '1px 5px',
+                    lineHeight: 1.3,
+                  }}
+                >
+                  {b}
+                </span>
+              ))}
+            </span>
+          )}
+          {opt.onEdit && (
+            <button
+              type="button"
+              className="icon-mini-btn"
+              style={{
+                width: 22,
+                height: 22,
+                opacity: isHovered || isSelected ? 1 : 0.4,
+                transition: 'opacity 0.12s ease',
+              }}
+              title="Редактировать"
+              onClick={(e) => {
+                e.stopPropagation();
+                setOpen(false);
+                opt.onEdit?.();
+              }}
+            >
+              <Pencil size={11} />
+            </button>
+          )}
+          {opt.onDelete && (
+            <button
+              type="button"
+              className="icon-mini-btn"
+              style={{
+                width: 22,
+                height: 22,
+                color: '#DC2626',
+                opacity: isHovered ? 1 : 0.35,
+                transition: 'opacity 0.12s ease',
+              }}
+              title="Удалить"
+              onClick={(e) => {
+                e.stopPropagation();
+                setOpen(false);
+                opt.onDelete?.();
+              }}
+            >
+              <Trash2 size={11} />
+            </button>
+          )}
+        </span>
+      </div>
+    );
+  };
+
+  return (
+    <div
+      ref={rootRef}
+      style={{
+        position: 'relative',
+        display: fullWidth ? 'flex' : 'inline-flex',
+        width: fullWidth ? '100%' : undefined,
+        minWidth: fullWidth ? 0 : minWidth,
+        maxWidth: '100%',
+        textTransform: 'none',
+        letterSpacing: 0,
+      }}
+      title={title}
+    >
+      <button
+        type="button"
+        disabled={disabled}
+        className="select-input"
+        onClick={toggleOpen}
+        style={{
+          display: 'inline-flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          gap: 6,
+          width: '100%',
+          minWidth: 0,
+          overflow: 'hidden',
+          height: compact ? 28 : 32,
+          padding: compact ? '0 8px' : '0 10px',
+          fontSize: compact ? 12 : 12.5,
+          cursor: disabled ? 'not-allowed' : 'pointer',
+          textAlign: 'left',
+          whiteSpace: 'nowrap',
+        }}
+      >
+        <span
+          style={{
+            display: 'inline-flex',
+            alignItems: 'center',
+            gap: 6,
+            overflow: 'hidden',
+            minWidth: 0,
+            flex: 1,
+          }}
+        >
+          {activeOption?.preview && (
+            <span style={{ display: 'inline-flex', alignItems: 'center', flexShrink: 0 }}>
+              {activeOption.preview}
+            </span>
+          )}
+          <span style={{ overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+            {shownText}
+          </span>
+        </span>
+        <ChevronDown
+          size={compact ? 11 : 13}
+          style={{
+            flexShrink: 0,
+            opacity: 0.6,
+            transform: open ? 'rotate(180deg)' : undefined,
+            transition: 'transform 0.14s ease',
+          }}
+        />
+      </button>
+
+      {open &&
+        menuPos &&
+        createPortal(
+          <div
+            ref={menuRef}
+            onMouseDown={(e) => e.stopPropagation()}
+            style={{
+              position: 'fixed',
+              top: menuPos.top,
+              left: menuPos.left,
+              minWidth: menuPos.minWidth,
+              maxWidth: 'min(300px, calc(100vw - 24px))',
+              width: 'max-content',
+              boxSizing: 'border-box',
+              maxHeight: menuPos.maxHeight,
+              overflowY: 'auto',
+              background: '#FFFFFF',
+              border: '1px solid var(--ui-border)',
+              borderRadius: 10,
+              boxShadow: '0 12px 32px rgba(15, 23, 42, 0.16)',
+              padding: 5,
+              zIndex: 9999,
+              textTransform: 'none',
+              letterSpacing: 0,
+            }}
+          >
+            {options && options.map((opt) => renderItem(opt, false))}
+
+            {groups &&
+              groups.map((grp, gIdx) => {
+                if (grp.options.length === 0) return null;
+                return (
+                  <div
+                    key={grp.label}
+                    style={{
+                      marginTop: gIdx > 0 ? 4 : 0,
+                      paddingTop: gIdx > 0 ? 4 : 0,
+                      borderTop: gIdx > 0 ? '1px solid #F1F5F9' : undefined,
+                    }}
+                  >
+                    <div
+                      style={{
+                        padding: '4px 8px 3px',
+                        fontSize: 12,
+                        fontWeight: 700,
+                        textTransform: 'uppercase',
+                        letterSpacing: 0.5,
+                        color: '#94A3B8',
+                      }}
+                    >
+                      {grp.label}
+                    </div>
+                    {grp.options.map((opt) => renderItem(opt, true))}
+                  </div>
+                );
+              })}
+          </div>,
+          document.body
+        )}
+    </div>
+  );
+};

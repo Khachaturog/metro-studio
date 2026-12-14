@@ -1,0 +1,2802 @@
+[
+  {
+    "fromQid": "Q2058037",
+    "toQid": "Q2480862",
+    "fromName": "Cartagena",
+    "toName": "Parque de las Avenidas",
+    "lineQid": "Q1826683",
+    "lineName": "Линия 7 (Мадридский метрополитен)",
+    "lineColor": "#FAA64A",
+    "distanceMeters": 773
+  },
+  {
+    "fromQid": "Q2058037",
+    "toQid": "Q730768",
+    "fromName": "Cartagena",
+    "toName": "Avenida de América",
+    "lineQid": "Q1826683",
+    "lineName": "Линия 7 (Мадридский метрополитен)",
+    "lineColor": "#FAA64A",
+    "distanceMeters": 283
+  },
+  {
+    "fromQid": "Q2480862",
+    "toQid": "Q2696985",
+    "fromName": "Parque de las Avenidas",
+    "toName": "Barrio de la Concepción",
+    "lineQid": "Q1826683",
+    "lineName": "Линия 7 (Мадридский метрополитен)",
+    "lineColor": "#FAA64A",
+    "distanceMeters": 958
+  },
+  {
+    "fromQid": "Q2480917",
+    "toQid": "Q2481405",
+    "fromName": "García Noblejas",
+    "toName": "Ascao",
+    "lineQid": "Q1826683",
+    "lineName": "Линия 7 (Мадридский метрополитен)",
+    "lineColor": "#FAA64A",
+    "distanceMeters": 672
+  },
+  {
+    "fromQid": "Q2480917",
+    "toQid": "Q2481349",
+    "fromName": "García Noblejas",
+    "toName": "Simancas",
+    "lineQid": "Q1826683",
+    "lineName": "Линия 7 (Мадридский метрополитен)",
+    "lineColor": "#FAA64A",
+    "distanceMeters": 645
+  },
+  {
+    "fromQid": "Q2481349",
+    "toQid": "Q2482075",
+    "fromName": "Simancas",
+    "toName": "San Blas",
+    "lineQid": "Q1826683",
+    "lineName": "Линия 7 (Мадридский метрополитен)",
+    "lineColor": "#FAA64A",
+    "distanceMeters": 863
+  },
+  {
+    "fromQid": "Q2481405",
+    "toQid": "Q384453",
+    "fromName": "Ascao",
+    "toName": "Pueblo Nuevo",
+    "lineQid": "Q1826683",
+    "lineName": "Линия 7 (Мадридский метрополитен)",
+    "lineColor": "#FAA64A",
+    "distanceMeters": 623
+  },
+  {
+    "fromQid": "Q2244081",
+    "toQid": "Q2482052",
+    "fromName": "Estadio Metropolitano",
+    "toName": "Las Musas",
+    "lineQid": "Q1826683",
+    "lineName": "Линия 7 (Мадридский метрополитен)",
+    "lineColor": "#FAA64A",
+    "distanceMeters": 638
+  },
+  {
+    "fromQid": "Q2482052",
+    "toQid": "Q2482075",
+    "fromName": "Las Musas",
+    "toName": "San Blas",
+    "lineQid": "Q1826683",
+    "lineName": "Линия 7 (Мадридский метрополитен)",
+    "lineColor": "#FAA64A",
+    "distanceMeters": 872
+  },
+  {
+    "fromQid": "Q2696985",
+    "toQid": "Q384453",
+    "fromName": "Barrio de la Concepción",
+    "toName": "Pueblo Nuevo",
+    "lineQid": "Q1826683",
+    "lineName": "Линия 7 (Мадридский метрополитен)",
+    "lineColor": "#FAA64A",
+    "distanceMeters": 813
+  },
+  {
+    "fromQid": "Q2697462",
+    "toQid": "Q8779308",
+    "fromName": "Pitis",
+    "toName": "Arroyofresno",
+    "lineQid": "Q1826683",
+    "lineName": "Линия 7 (Мадридский метрополитен)",
+    "lineColor": "#FAA64A",
+    "distanceMeters": 518
+  },
+  {
+    "fromQid": "Q2056442",
+    "toQid": "Q730768",
+    "fromName": "Gregorio Marañón",
+    "toName": "Avenida de América",
+    "lineQid": "Q1826683",
+    "lineName": "Линия 7 (Мадридский метрополитен)",
+    "lineColor": "#FAA64A",
+    "distanceMeters": 1371
+  },
+  {
+    "fromQid": "Q1113361",
+    "toQid": "Q2479784",
+    "fromName": "Иглесия",
+    "toName": "Бильбао",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 707
+  },
+  {
+    "fromQid": "Q1113361",
+    "toQid": "Q2479349",
+    "fromName": "Иглесия",
+    "toName": "Риос-Росас",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 816
+  },
+  {
+    "fromQid": "Q1766008",
+    "toQid": "Q2729745",
+    "fromName": "Соль",
+    "toName": "Гран Виа",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 397
+  },
+  {
+    "fromQid": "Q1766008",
+    "toQid": "Q2736048",
+    "fromName": "Соль",
+    "toName": "Опера",
+    "lineQid": "Q1826679",
+    "lineName": "Линия 2",
+    "lineColor": "#CD031D",
+    "distanceMeters": 533
+  },
+  {
+    "fromQid": "Q1766008",
+    "toQid": "Q2474438",
+    "fromName": "Соль",
+    "toName": "Тирсо-де-Молина",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 499
+  },
+  {
+    "fromQid": "Q1766008",
+    "toQid": "Q2056503",
+    "fromName": "Соль",
+    "toName": "Севилья",
+    "lineQid": "Q1826679",
+    "lineName": "Линия 2",
+    "lineColor": "#CD031D",
+    "distanceMeters": 464
+  },
+  {
+    "fromQid": "Q1890537",
+    "toQid": "Q2055810",
+    "fromName": "Argüelles",
+    "toName": "San Bernardo",
+    "lineQid": "Q1826677",
+    "lineName": "Линия 4",
+    "lineColor": "#944248",
+    "distanceMeters": 897
+  },
+  {
+    "fromQid": "Q19950924",
+    "toQid": "Q2463399",
+    "fromName": "Chamartín",
+    "toName": "Пласа-де-Кастилья",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 960
+  },
+  {
+    "fromQid": "Q19950924",
+    "toQid": "Q2244021",
+    "fromName": "Chamartín",
+    "toName": "Бамбу",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 616
+  },
+  {
+    "fromQid": "Q1766021",
+    "toQid": "Q2014690",
+    "fromName": "La Elipa",
+    "toName": "Ventas",
+    "lineQid": "Q1826679",
+    "lineName": "Линия 2",
+    "lineColor": "#CD031D",
+    "distanceMeters": 1248
+  },
+  {
+    "fromQid": "Q2014690",
+    "toQid": "Q2056869",
+    "fromName": "Ventas",
+    "toName": "Manuel Becerra",
+    "lineQid": "Q1826679",
+    "lineName": "Линия 2",
+    "lineColor": "#CD031D",
+    "distanceMeters": 571
+  },
+  {
+    "fromQid": "Q2016175",
+    "toQid": "Q9161733",
+    "fromName": "Художественная станция",
+    "toName": "Аточа",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 373
+  },
+  {
+    "fromQid": "Q2016175",
+    "toQid": "Q2473940",
+    "fromName": "Художественная станция",
+    "toName": "Антон-Мартин",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 682
+  },
+  {
+    "fromQid": "Q2055525",
+    "toQid": "Q664440",
+    "fromName": "Estrecho",
+    "toName": "Alvarado",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 405
+  },
+  {
+    "fromQid": "Q2055525",
+    "toQid": "Q515413",
+    "fromName": "Estrecho",
+    "toName": "Tetuán",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 836
+  },
+  {
+    "fromQid": "Q2055658",
+    "toQid": "Q2479567",
+    "fromName": "Diego de León",
+    "toName": "Lista",
+    "lineQid": "Q1826677",
+    "lineName": "Линия 4",
+    "lineColor": "#944248",
+    "distanceMeters": 625
+  },
+  {
+    "fromQid": "Q2055658",
+    "toQid": "Q730768",
+    "fromName": "Diego de León",
+    "toName": "Avenida de América",
+    "lineQid": "Q1826677",
+    "lineName": "Линия 4",
+    "lineColor": "#944248",
+    "distanceMeters": 426
+  },
+  {
+    "fromQid": "Q2055810",
+    "toQid": "Q2479784",
+    "fromName": "San Bernardo",
+    "toName": "Бильбао",
+    "lineQid": "Q1826677",
+    "lineName": "Линия 4",
+    "lineColor": "#944248",
+    "distanceMeters": 330
+  },
+  {
+    "fromQid": "Q2055810",
+    "toQid": "Q2219895",
+    "fromName": "San Bernardo",
+    "toName": "Noviciado",
+    "lineQid": "Q1826679",
+    "lineName": "Линия 2",
+    "lineColor": "#CD031D",
+    "distanceMeters": 678
+  },
+  {
+    "fromQid": "Q2055810",
+    "toQid": "Q747162",
+    "fromName": "San Bernardo",
+    "toName": "Quevedo",
+    "lineQid": "Q1826679",
+    "lineName": "Линия 2",
+    "lineColor": "#CD031D",
+    "distanceMeters": 389
+  },
+  {
+    "fromQid": "Q2055837",
+    "toQid": "Q515413",
+    "fromName": "Valdeacederas",
+    "toName": "Tetuán",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 486
+  },
+  {
+    "fromQid": "Q2055837",
+    "toQid": "Q2463399",
+    "fromName": "Valdeacederas",
+    "toName": "Пласа-де-Кастилья",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 627
+  },
+  {
+    "fromQid": "Q2056503",
+    "toQid": "Q2481227",
+    "fromName": "Севилья",
+    "toName": "Banco de España",
+    "lineQid": "Q1826679",
+    "lineName": "Линия 2",
+    "lineColor": "#CD031D",
+    "distanceMeters": 295
+  },
+  {
+    "fromQid": "Q2056525",
+    "toQid": "Q2481187",
+    "fromName": "Prosperidad",
+    "toName": "Alfonso XIII",
+    "lineQid": "Q1826677",
+    "lineName": "Линия 4",
+    "lineColor": "#944248",
+    "distanceMeters": 735
+  },
+  {
+    "fromQid": "Q2056525",
+    "toQid": "Q730768",
+    "fromName": "Prosperidad",
+    "toName": "Avenida de América",
+    "lineQid": "Q1826677",
+    "lineName": "Линия 4",
+    "lineColor": "#944248",
+    "distanceMeters": 603
+  },
+  {
+    "fromQid": "Q2056869",
+    "toQid": "Q955699",
+    "fromName": "Manuel Becerra",
+    "toName": "Goya",
+    "lineQid": "Q1826679",
+    "lineName": "Линия 2",
+    "lineColor": "#CD031D",
+    "distanceMeters": 667
+  },
+  {
+    "fromQid": "Q2056874",
+    "toQid": "Q582040",
+    "fromName": "Retiro",
+    "toName": "Príncipe de Vergara",
+    "lineQid": "Q1826679",
+    "lineName": "Линия 2",
+    "lineColor": "#CD031D",
+    "distanceMeters": 545
+  },
+  {
+    "fromQid": "Q2056874",
+    "toQid": "Q2481227",
+    "fromName": "Retiro",
+    "toName": "Banco de España",
+    "lineQid": "Q1826679",
+    "lineName": "Линия 2",
+    "lineColor": "#CD031D",
+    "distanceMeters": 792
+  },
+  {
+    "fromQid": "Q2125964",
+    "toQid": "Q2219895",
+    "fromName": "Santo Domingo",
+    "toName": "Noviciado",
+    "lineQid": "Q1826679",
+    "lineName": "Линия 2",
+    "lineColor": "#CD031D",
+    "distanceMeters": 475
+  },
+  {
+    "fromQid": "Q2125964",
+    "toQid": "Q2736048",
+    "fromName": "Santo Domingo",
+    "toName": "Опера",
+    "lineQid": "Q1826679",
+    "lineName": "Линия 2",
+    "lineColor": "#CD031D",
+    "distanceMeters": 237
+  },
+  {
+    "fromQid": "Q2420839",
+    "toQid": "Q2479455",
+    "fromName": "Куатро-Каминос",
+    "toName": "Canal",
+    "lineQid": "Q1826679",
+    "lineName": "Линия 2",
+    "lineColor": "#CD031D",
+    "distanceMeters": 952
+  },
+  {
+    "fromQid": "Q2420839",
+    "toQid": "Q664440",
+    "fromName": "Куатро-Каминос",
+    "toName": "Alvarado",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 353
+  },
+  {
+    "fromQid": "Q2420839",
+    "toQid": "Q2479349",
+    "fromName": "Куатро-Каминос",
+    "toName": "Риос-Росас",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 596
+  },
+  {
+    "fromQid": "Q2473940",
+    "toQid": "Q2474438",
+    "fromName": "Антон-Мартин",
+    "toName": "Тирсо-де-Молина",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 449
+  },
+  {
+    "fromQid": "Q2479001",
+    "toQid": "Q2479769",
+    "fromName": "Менендес-Пелайо",
+    "toName": "Пасифико",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 588
+  },
+  {
+    "fromQid": "Q2479001",
+    "toQid": "Q9161733",
+    "fromName": "Менендес-Пелайо",
+    "toName": "Аточа",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 770
+  },
+  {
+    "fromQid": "Q2479031",
+    "toQid": "Q2479851",
+    "fromName": "Portazgo",
+    "toName": "Buenos Aires",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 550
+  },
+  {
+    "fromQid": "Q2479031",
+    "toQid": "Q2696516",
+    "fromName": "Portazgo",
+    "toName": "Nueva Numancia",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 399
+  },
+  {
+    "fromQid": "Q2479039",
+    "toQid": "Q2696516",
+    "fromName": "Puente de Vallecas",
+    "toName": "Nueva Numancia",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 621
+  },
+  {
+    "fromQid": "Q2479039",
+    "toQid": "Q2479769",
+    "fromName": "Puente de Vallecas",
+    "toName": "Пасифико",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 619
+  },
+  {
+    "fromQid": "Q2479567",
+    "toQid": "Q955699",
+    "fromName": "Lista",
+    "toName": "Goya",
+    "lineQid": "Q1826677",
+    "lineName": "Линия 4",
+    "lineColor": "#944248",
+    "distanceMeters": 529
+  },
+  {
+    "fromQid": "Q2479784",
+    "toQid": "Q2479844",
+    "fromName": "Бильбао",
+    "toName": "Трибуналь",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 423
+  },
+  {
+    "fromQid": "Q2479784",
+    "toQid": "Q2481198",
+    "fromName": "Бильбао",
+    "toName": "Alonso Martínez",
+    "lineQid": "Q1826677",
+    "lineName": "Линия 4",
+    "lineColor": "#944248",
+    "distanceMeters": 571
+  },
+  {
+    "fromQid": "Q2479844",
+    "toQid": "Q2729745",
+    "fromName": "Трибуналь",
+    "toName": "Гран Виа",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 603
+  },
+  {
+    "fromQid": "Q2481170",
+    "toQid": "Q2481179",
+    "fromName": "Velázquez",
+    "toName": "Serrano",
+    "lineQid": "Q1826677",
+    "lineName": "Линия 4",
+    "lineColor": "#944248",
+    "distanceMeters": 316
+  },
+  {
+    "fromQid": "Q2481170",
+    "toQid": "Q955699",
+    "fromName": "Velázquez",
+    "toName": "Goya",
+    "lineQid": "Q1826677",
+    "lineName": "Линия 4",
+    "lineColor": "#944248",
+    "distanceMeters": 627
+  },
+  {
+    "fromQid": "Q2481179",
+    "toQid": "Q2481248",
+    "fromName": "Serrano",
+    "toName": "Colón",
+    "lineQid": "Q1826677",
+    "lineName": "Линия 4",
+    "lineColor": "#944248",
+    "distanceMeters": 369
+  },
+  {
+    "fromQid": "Q2481187",
+    "toQid": "Q526358",
+    "fromName": "Alfonso XIII",
+    "toName": "Avenida de la Paz",
+    "lineQid": "Q1826677",
+    "lineName": "Линия 4",
+    "lineColor": "#944248",
+    "distanceMeters": 718
+  },
+  {
+    "fromQid": "Q2481198",
+    "toQid": "Q2481248",
+    "fromName": "Alonso Martínez",
+    "toName": "Colón",
+    "lineQid": "Q1826677",
+    "lineName": "Линия 4",
+    "lineColor": "#944248",
+    "distanceMeters": 466
+  },
+  {
+    "fromQid": "Q2481243",
+    "toQid": "Q2481371",
+    "fromName": "Esperanza",
+    "toName": "Arturo Soria",
+    "lineQid": "Q1826677",
+    "lineName": "Линия 4",
+    "lineColor": "#944248",
+    "distanceMeters": 994
+  },
+  {
+    "fromQid": "Q2481243",
+    "toQid": "Q2481265",
+    "fromName": "Esperanza",
+    "toName": "Canillas",
+    "lineQid": "Q1826677",
+    "lineName": "Линия 4",
+    "lineColor": "#944248",
+    "distanceMeters": 968
+  },
+  {
+    "fromQid": "Q2481371",
+    "toQid": "Q526358",
+    "fromName": "Arturo Soria",
+    "toName": "Avenida de la Paz",
+    "lineQid": "Q1826677",
+    "lineName": "Линия 4",
+    "lineColor": "#944248",
+    "distanceMeters": 605
+  },
+  {
+    "fromQid": "Q582040",
+    "toQid": "Q955699",
+    "fromName": "Príncipe de Vergara",
+    "toName": "Goya",
+    "lineQid": "Q1826679",
+    "lineName": "Линия 2",
+    "lineColor": "#CD031D",
+    "distanceMeters": 422
+  },
+  {
+    "fromQid": "Q2479455",
+    "toQid": "Q747162",
+    "fromName": "Canal",
+    "toName": "Quevedo",
+    "lineQid": "Q1826679",
+    "lineName": "Линия 2",
+    "lineColor": "#CD031D",
+    "distanceMeters": 534
+  },
+  {
+    "fromQid": "Q1766008",
+    "toQid": "Q388743",
+    "fromName": "Соль",
+    "toName": "Лавапьес",
+    "lineQid": "Q1826673",
+    "lineName": "Линия 3",
+    "lineColor": "#FFE114",
+    "distanceMeters": 934
+  },
+  {
+    "fromQid": "Q1766008",
+    "toQid": "Q2055072",
+    "fromName": "Соль",
+    "toName": "Кальяо",
+    "lineQid": "Q1826673",
+    "lineName": "Линия 3",
+    "lineColor": "#FFE114",
+    "distanceMeters": 429
+  },
+  {
+    "fromQid": "Q1890537",
+    "toQid": "Q2449141",
+    "fromName": "Argüelles",
+    "toName": "Moncloa",
+    "lineQid": "Q1826673",
+    "lineName": "Линия 3",
+    "lineColor": "#FFE114",
+    "distanceMeters": 501
+  },
+  {
+    "fromQid": "Q1890537",
+    "toQid": "Q2378663",
+    "fromName": "Argüelles",
+    "toName": "Ventura Rodríguez",
+    "lineQid": "Q1826673",
+    "lineName": "Линия 3",
+    "lineColor": "#FFE114",
+    "distanceMeters": 435
+  },
+  {
+    "fromQid": "Q2055072",
+    "toQid": "Q776249",
+    "fromName": "Кальяо",
+    "toName": "Plaza de España",
+    "lineQid": "Q1826673",
+    "lineName": "Линия 3",
+    "lineColor": "#FFE114",
+    "distanceMeters": 598
+  },
+  {
+    "fromQid": "Q2056839",
+    "toQid": "Q543261",
+    "fromName": "Legazpi",
+    "toName": "Almendrales",
+    "lineQid": "Q1826673",
+    "lineName": "Линия 3",
+    "lineColor": "#FFE114",
+    "distanceMeters": 909
+  },
+  {
+    "fromQid": "Q2056839",
+    "toQid": "Q3306947",
+    "fromName": "Legazpi",
+    "toName": "Delicias",
+    "lineQid": "Q1826673",
+    "lineName": "Линия 3",
+    "lineColor": "#FFE114",
+    "distanceMeters": 814
+  },
+  {
+    "fromQid": "Q2060846",
+    "toQid": "Q528905",
+    "fromName": "Cuatro Vientos",
+    "toName": "Joaquín Vilumbrales",
+    "lineQid": "Q1760090",
+    "lineName": "Madrid Metro Line 10",
+    "lineColor": "#084594",
+    "distanceMeters": 3382
+  },
+  {
+    "fromQid": "Q2060846",
+    "toQid": "Q2482246",
+    "fromName": "Cuatro Vientos",
+    "toName": "Aviación Española",
+    "lineQid": "Q1760090",
+    "lineName": "Madrid Metro Line 10",
+    "lineColor": "#084594",
+    "distanceMeters": 936
+  },
+  {
+    "fromQid": "Q2305840",
+    "toQid": "Q388743",
+    "fromName": "Embajadores",
+    "toName": "Лавапьес",
+    "lineQid": "Q1826673",
+    "lineName": "Линия 3",
+    "lineColor": "#FFE114",
+    "distanceMeters": 456
+  },
+  {
+    "fromQid": "Q2305840",
+    "toQid": "Q2481204",
+    "fromName": "Embajadores",
+    "toName": "Palos de la Frontera",
+    "lineQid": "Q1826673",
+    "lineName": "Линия 3",
+    "lineColor": "#FFE114",
+    "distanceMeters": 732
+  },
+  {
+    "fromQid": "Q2378663",
+    "toQid": "Q776249",
+    "fromName": "Ventura Rodríguez",
+    "toName": "Plaza de España",
+    "lineQid": "Q1826673",
+    "lineName": "Линия 3",
+    "lineColor": "#FFE114",
+    "distanceMeters": 475
+  },
+  {
+    "fromQid": "Q19950924",
+    "toQid": "Q2463399",
+    "fromName": "Chamartín",
+    "toName": "Пласа-де-Кастилья",
+    "lineQid": "Q1760090",
+    "lineName": "Madrid Metro Line 10",
+    "lineColor": "#084594",
+    "distanceMeters": 960
+  },
+  {
+    "fromQid": "Q2463399",
+    "toQid": "Q2482024",
+    "fromName": "Пласа-де-Кастилья",
+    "toName": "Cuzco",
+    "lineQid": "Q1760090",
+    "lineName": "Madrid Metro Line 10",
+    "lineColor": "#084594",
+    "distanceMeters": 947
+  },
+  {
+    "fromQid": "Q2479844",
+    "toQid": "Q2481198",
+    "fromName": "Трибуналь",
+    "toName": "Alonso Martínez",
+    "lineQid": "Q1760090",
+    "lineName": "Madrid Metro Line 10",
+    "lineColor": "#084594",
+    "distanceMeters": 504
+  },
+  {
+    "fromQid": "Q2479844",
+    "toQid": "Q776249",
+    "fromName": "Трибуналь",
+    "toName": "Plaza de España",
+    "lineQid": "Q1760090",
+    "lineName": "Madrid Metro Line 10",
+    "lineColor": "#084594",
+    "distanceMeters": 896
+  },
+  {
+    "fromQid": "Q2056442",
+    "toQid": "Q2481198",
+    "fromName": "Gregorio Marañón",
+    "toName": "Alonso Martínez",
+    "lineQid": "Q1760090",
+    "lineName": "Madrid Metro Line 10",
+    "lineColor": "#084594",
+    "distanceMeters": 1251
+  },
+  {
+    "fromQid": "Q2481204",
+    "toQid": "Q3306947",
+    "fromName": "Palos de la Frontera",
+    "toName": "Delicias",
+    "lineQid": "Q1826673",
+    "lineName": "Линия 3",
+    "lineColor": "#FFE114",
+    "distanceMeters": 523
+  },
+  {
+    "fromQid": "Q2482024",
+    "toQid": "Q2704346",
+    "fromName": "Cuzco",
+    "toName": "Santiago Bernabéu",
+    "lineQid": "Q1760090",
+    "lineName": "Madrid Metro Line 10",
+    "lineColor": "#084594",
+    "distanceMeters": 710
+  },
+  {
+    "fromQid": "Q19950924",
+    "toQid": "Q2482166",
+    "fromName": "Chamartín",
+    "toName": "Бегонья",
+    "lineQid": "Q1760090",
+    "lineName": "Madrid Metro Line 10",
+    "lineColor": "#084594",
+    "distanceMeters": 769
+  },
+  {
+    "fromQid": "Q2059161",
+    "toQid": "Q2482166",
+    "fromName": "Fuencarral",
+    "toName": "Бегонья",
+    "lineQid": "Q1760090",
+    "lineName": "Madrid Metro Line 10",
+    "lineColor": "#084594",
+    "distanceMeters": 1756
+  },
+  {
+    "fromQid": "Q1902898",
+    "toQid": "Q2527066",
+    "fromName": "Lago",
+    "toName": "Принсипе-Пио",
+    "lineQid": "Q1760090",
+    "lineName": "Madrid Metro Line 10",
+    "lineColor": "#084594",
+    "distanceMeters": 1473
+  },
+  {
+    "fromQid": "Q2527066",
+    "toQid": "Q776249",
+    "fromName": "Принсипе-Пио",
+    "toName": "Plaza de España",
+    "lineQid": "Q1760090",
+    "lineName": "Madrid Metro Line 10",
+    "lineColor": "#084594",
+    "distanceMeters": 686
+  },
+  {
+    "fromQid": "Q2704346",
+    "toQid": "Q2705508",
+    "fromName": "Santiago Bernabéu",
+    "toName": "Нуэвос-Министериос",
+    "lineQid": "Q1760090",
+    "lineName": "Madrid Metro Line 10",
+    "lineColor": "#084594",
+    "distanceMeters": 649
+  },
+  {
+    "fromQid": "Q2056442",
+    "toQid": "Q2705508",
+    "fromName": "Gregorio Marañón",
+    "toName": "Нуэвос-Министериос",
+    "lineQid": "Q1760090",
+    "lineName": "Madrid Metro Line 10",
+    "lineColor": "#084594",
+    "distanceMeters": 888
+  },
+  {
+    "fromQid": "Q1890537",
+    "toQid": "Q2527066",
+    "fromName": "Argüelles",
+    "toName": "Принсипе-Пио",
+    "lineQid": "Q514227",
+    "lineName": "Линия 6 (Мадридский метрополитен)",
+    "lineColor": "#A0A5A7",
+    "distanceMeters": 1046
+  },
+  {
+    "fromQid": "Q1890537",
+    "toQid": "Q2449141",
+    "fromName": "Argüelles",
+    "toName": "Moncloa",
+    "lineQid": "Q514227",
+    "lineName": "Линия 6 (Мадридский метрополитен)",
+    "lineColor": "#A0A5A7",
+    "distanceMeters": 501
+  },
+  {
+    "fromQid": "Q2004752",
+    "toQid": "Q2055817",
+    "fromName": "Sainz de Baranda",
+    "toName": "Conde de Casal",
+    "lineQid": "Q514227",
+    "lineName": "Линия 6 (Мадридский метрополитен)",
+    "lineColor": "#A0A5A7",
+    "distanceMeters": 915
+  },
+  {
+    "fromQid": "Q2004752",
+    "toQid": "Q2479913",
+    "fromName": "Sainz de Baranda",
+    "toName": "O'Donnell",
+    "lineQid": "Q514227",
+    "lineName": "Линия 6 (Мадридский метрополитен)",
+    "lineColor": "#A0A5A7",
+    "distanceMeters": 880
+  },
+  {
+    "fromQid": "Q2055658",
+    "toQid": "Q2056869",
+    "fromName": "Diego de León",
+    "toName": "Manuel Becerra",
+    "lineQid": "Q514227",
+    "lineName": "Линия 6 (Мадридский метрополитен)",
+    "lineColor": "#A0A5A7",
+    "distanceMeters": 904
+  },
+  {
+    "fromQid": "Q2055658",
+    "toQid": "Q730768",
+    "fromName": "Diego de León",
+    "toName": "Avenida de América",
+    "lineQid": "Q514227",
+    "lineName": "Линия 6 (Мадридский метрополитен)",
+    "lineColor": "#A0A5A7",
+    "distanceMeters": 426
+  },
+  {
+    "fromQid": "Q2055817",
+    "toQid": "Q2479769",
+    "fromName": "Conde de Casal",
+    "toName": "Пасифико",
+    "lineQid": "Q514227",
+    "lineName": "Линия 6 (Мадридский метрополитен)",
+    "lineColor": "#A0A5A7",
+    "distanceMeters": 734
+  },
+  {
+    "fromQid": "Q2056461",
+    "toQid": "Q2056839",
+    "fromName": "Arganzuela-Planetario",
+    "toName": "Legazpi",
+    "lineQid": "Q514227",
+    "lineName": "Линия 6 (Мадридский метрополитен)",
+    "lineColor": "#A0A5A7",
+    "distanceMeters": 586
+  },
+  {
+    "fromQid": "Q2056839",
+    "toQid": "Q643209",
+    "fromName": "Legazpi",
+    "toName": "Usera",
+    "lineQid": "Q514227",
+    "lineName": "Линия 6 (Мадридский метрополитен)",
+    "lineColor": "#A0A5A7",
+    "distanceMeters": 1119
+  },
+  {
+    "fromQid": "Q2056869",
+    "toQid": "Q2479913",
+    "fromName": "Manuel Becerra",
+    "toName": "O'Donnell",
+    "lineQid": "Q514227",
+    "lineName": "Линия 6 (Мадридский метрополитен)",
+    "lineColor": "#A0A5A7",
+    "distanceMeters": 545
+  },
+  {
+    "fromQid": "Q2057416",
+    "toQid": "Q2482116",
+    "fromName": "Oporto",
+    "toName": "Opañel",
+    "lineQid": "Q514227",
+    "lineName": "Линия 6 (Мадридский метрополитен)",
+    "lineColor": "#A0A5A7",
+    "distanceMeters": 757
+  },
+  {
+    "fromQid": "Q2057416",
+    "toQid": "Q2482395",
+    "fromName": "Oporto",
+    "toName": "Carpetana",
+    "lineQid": "Q514227",
+    "lineName": "Линия 6 (Мадридский метрополитен)",
+    "lineColor": "#A0A5A7",
+    "distanceMeters": 923
+  },
+  {
+    "fromQid": "Q2420839",
+    "toQid": "Q2705508",
+    "fromName": "Куатро-Каминос",
+    "toName": "Нуэвос-Министериос",
+    "lineQid": "Q514227",
+    "lineName": "Линия 6 (Мадридский метрополитен)",
+    "lineColor": "#A0A5A7",
+    "distanceMeters": 1032
+  },
+  {
+    "fromQid": "Q2420839",
+    "toQid": "Q2482402",
+    "fromName": "Куатро-Каминос",
+    "toName": "Guzmán el Bueno",
+    "lineQid": "Q514227",
+    "lineName": "Линия 6 (Мадридский метрополитен)",
+    "lineColor": "#A0A5A7",
+    "distanceMeters": 703
+  },
+  {
+    "fromQid": "Q2449141",
+    "toQid": "Q2482378",
+    "fromName": "Moncloa",
+    "toName": "Ciudad Universitaria",
+    "lineQid": "Q514227",
+    "lineName": "Линия 6 (Мадридский метрополитен)",
+    "lineColor": "#A0A5A7",
+    "distanceMeters": 1190
+  },
+  {
+    "fromQid": "Q2018370",
+    "toQid": "Q2462831",
+    "fromName": "Pinar del Rey",
+    "toName": "Colombia",
+    "lineQid": "Q1475527",
+    "lineName": "Линия 8",
+    "lineColor": "#F27CA2",
+    "distanceMeters": 2705
+  },
+  {
+    "fromQid": "Q2462831",
+    "toQid": "Q2705508",
+    "fromName": "Colombia",
+    "toName": "Нуэвос-Министериос",
+    "lineQid": "Q1475527",
+    "lineName": "Линия 8",
+    "lineColor": "#F27CA2",
+    "distanceMeters": 1686
+  },
+  {
+    "fromQid": "Q2479342",
+    "toQid": "Q730768",
+    "fromName": "República Argentina",
+    "toName": "Avenida de América",
+    "lineQid": "Q514227",
+    "lineName": "Линия 6 (Мадридский метрополитен)",
+    "lineColor": "#A0A5A7",
+    "distanceMeters": 1080
+  },
+  {
+    "fromQid": "Q2479342",
+    "toQid": "Q2705508",
+    "fromName": "República Argentina",
+    "toName": "Нуэвос-Министериос",
+    "lineQid": "Q514227",
+    "lineName": "Линия 6 (Мадридский метрополитен)",
+    "lineColor": "#A0A5A7",
+    "distanceMeters": 599
+  },
+  {
+    "fromQid": "Q2479769",
+    "toQid": "Q2479775",
+    "fromName": "Пасифико",
+    "toName": "Méndez Álvaro",
+    "lineQid": "Q514227",
+    "lineName": "Линия 6 (Мадридский метрополитен)",
+    "lineColor": "#A0A5A7",
+    "distanceMeters": 691
+  },
+  {
+    "fromQid": "Q2056461",
+    "toQid": "Q2479775",
+    "fromName": "Arganzuela-Planetario",
+    "toName": "Méndez Álvaro",
+    "lineQid": "Q514227",
+    "lineName": "Линия 6 (Мадридский метрополитен)",
+    "lineColor": "#A0A5A7",
+    "distanceMeters": 923
+  },
+  {
+    "fromQid": "Q2482116",
+    "toQid": "Q782113",
+    "fromName": "Opañel",
+    "toName": "Plaza Elíptica",
+    "lineQid": "Q514227",
+    "lineName": "Линия 6 (Мадридский метрополитен)",
+    "lineColor": "#A0A5A7",
+    "distanceMeters": 496
+  },
+  {
+    "fromQid": "Q2482135",
+    "toQid": "Q957660",
+    "fromName": "Laguna",
+    "toName": "Лусеро",
+    "lineQid": "Q514227",
+    "lineName": "Линия 6 (Мадридский метрополитен)",
+    "lineColor": "#A0A5A7",
+    "distanceMeters": 661
+  },
+  {
+    "fromQid": "Q2482135",
+    "toQid": "Q2482395",
+    "fromName": "Laguna",
+    "toName": "Carpetana",
+    "lineQid": "Q514227",
+    "lineName": "Линия 6 (Мадридский метрополитен)",
+    "lineColor": "#A0A5A7",
+    "distanceMeters": 786
+  },
+  {
+    "fromQid": "Q2527066",
+    "toQid": "Q2736048",
+    "fromName": "Принсипе-Пио",
+    "toName": "Опера",
+    "lineQid": "Q1496137",
+    "lineName": "Ramal",
+    "lineColor": "#0E4A97",
+    "distanceMeters": 888
+  },
+  {
+    "fromQid": "Q2482152",
+    "toQid": "Q2527066",
+    "fromName": "Puerta del Ángel",
+    "toName": "Принсипе-Пио",
+    "lineQid": "Q514227",
+    "lineName": "Линия 6 (Мадридский метрополитен)",
+    "lineColor": "#A0A5A7",
+    "distanceMeters": 1125
+  },
+  {
+    "fromQid": "Q3585564",
+    "toQid": "Q510707",
+    "fromName": "Alcorcón Central",
+    "toName": "Parque Lisboa",
+    "lineQid": "Q1558864",
+    "lineName": "Madrid Metro Line 12",
+    "lineColor": "#A49A00",
+    "distanceMeters": 886
+  },
+  {
+    "fromQid": "Q2482424",
+    "toQid": "Q3585564",
+    "fromName": "Parque Oeste",
+    "toName": "Alcorcón Central",
+    "lineQid": "Q1558864",
+    "lineName": "Madrid Metro Line 12",
+    "lineColor": "#A49A00",
+    "distanceMeters": 1558
+  },
+  {
+    "fromQid": "Q643209",
+    "toQid": "Q782113",
+    "fromName": "Usera",
+    "toName": "Plaza Elíptica",
+    "lineQid": "Q514227",
+    "lineName": "Линия 6 (Мадридский метрополитен)",
+    "lineColor": "#A0A5A7",
+    "distanceMeters": 944
+  },
+  {
+    "fromQid": "Q2484433",
+    "toQid": "Q782113",
+    "fromName": "Abrantes",
+    "toName": "Plaza Elíptica",
+    "lineQid": "Q608251",
+    "lineName": "Madrid Metro Line 11",
+    "lineColor": "#008B43",
+    "distanceMeters": 876
+  },
+  {
+    "fromQid": "Q1115250",
+    "toQid": "Q2056515",
+    "fromName": "La Latina",
+    "toName": "Puerta de Toledo",
+    "lineQid": "Q1568028",
+    "lineName": "Линия 5 (Мадридский метрополитен)",
+    "lineColor": "#96BF0D",
+    "distanceMeters": 566
+  },
+  {
+    "fromQid": "Q1115250",
+    "toQid": "Q2736048",
+    "fromName": "La Latina",
+    "toName": "Опера",
+    "lineQid": "Q1568028",
+    "lineName": "Линия 5 (Мадридский метрополитен)",
+    "lineColor": "#96BF0D",
+    "distanceMeters": 771
+  },
+  {
+    "fromQid": "Q1902898",
+    "toQid": "Q2059269",
+    "fromName": "Lago",
+    "toName": "Batán",
+    "lineQid": "Q1760090",
+    "lineName": "Madrid Metro Line 10",
+    "lineColor": "#084594",
+    "distanceMeters": 1807
+  },
+  {
+    "fromQid": "Q2004333",
+    "toQid": "Q730768",
+    "fromName": "Cruz del Rayo",
+    "toName": "Avenida de América",
+    "lineQid": "Q1759707",
+    "lineName": "Madrid Metro Line 9",
+    "lineColor": "#A93094",
+    "distanceMeters": 888
+  },
+  {
+    "fromQid": "Q2004333",
+    "toQid": "Q2464246",
+    "fromName": "Cruz del Rayo",
+    "toName": "Concha Espina",
+    "lineQid": "Q1759707",
+    "lineName": "Madrid Metro Line 9",
+    "lineColor": "#A93094",
+    "distanceMeters": 578
+  },
+  {
+    "fromQid": "Q2004752",
+    "toQid": "Q2464797",
+    "fromName": "Sainz de Baranda",
+    "toName": "Estrella",
+    "lineQid": "Q1759707",
+    "lineName": "Madrid Metro Line 9",
+    "lineColor": "#A93094",
+    "distanceMeters": 774
+  },
+  {
+    "fromQid": "Q2004752",
+    "toQid": "Q2464739",
+    "fromName": "Sainz de Baranda",
+    "toName": "Ibiza",
+    "lineQid": "Q1759707",
+    "lineName": "Madrid Metro Line 9",
+    "lineColor": "#A93094",
+    "distanceMeters": 852
+  },
+  {
+    "fromQid": "Q2014690",
+    "toQid": "Q2480869",
+    "fromName": "Ventas",
+    "toName": "El Carmen",
+    "lineQid": "Q1568028",
+    "lineName": "Линия 5 (Мадридский метрополитен)",
+    "lineColor": "#96BF0D",
+    "distanceMeters": 524
+  },
+  {
+    "fromQid": "Q2014690",
+    "toQid": "Q2055658",
+    "fromName": "Ventas",
+    "toName": "Diego de León",
+    "lineQid": "Q1568028",
+    "lineName": "Линия 5 (Мадридский метрополитен)",
+    "lineColor": "#96BF0D",
+    "distanceMeters": 1036
+  },
+  {
+    "fromQid": "Q2054883",
+    "toQid": "Q384453",
+    "fromName": "Ciudad Lineal",
+    "toName": "Pueblo Nuevo",
+    "lineQid": "Q1568028",
+    "lineName": "Линия 5 (Мадридский метрополитен)",
+    "lineColor": "#96BF0D",
+    "distanceMeters": 480
+  },
+  {
+    "fromQid": "Q2054883",
+    "toQid": "Q2481009",
+    "fromName": "Ciudad Lineal",
+    "toName": "Suanzes",
+    "lineQid": "Q1568028",
+    "lineName": "Линия 5 (Мадридский метрополитен)",
+    "lineColor": "#96BF0D",
+    "distanceMeters": 1021
+  },
+  {
+    "fromQid": "Q2055072",
+    "toQid": "Q2736048",
+    "fromName": "Кальяо",
+    "toName": "Опера",
+    "lineQid": "Q1568028",
+    "lineName": "Линия 5 (Мадридский метрополитен)",
+    "lineColor": "#96BF0D",
+    "distanceMeters": 383
+  },
+  {
+    "fromQid": "Q2055072",
+    "toQid": "Q2729745",
+    "fromName": "Кальяо",
+    "toName": "Гран Виа",
+    "lineQid": "Q1568028",
+    "lineName": "Линия 5 (Мадридский метрополитен)",
+    "lineColor": "#96BF0D",
+    "distanceMeters": 337
+  },
+  {
+    "fromQid": "Q2055658",
+    "toQid": "Q782924",
+    "fromName": "Diego de León",
+    "toName": "Núñez de Balboa",
+    "lineQid": "Q1568028",
+    "lineName": "Линия 5 (Мадридский метрополитен)",
+    "lineColor": "#96BF0D",
+    "distanceMeters": 466
+  },
+  {
+    "fromQid": "Q2056493",
+    "toQid": "Q2056948",
+    "fromName": "Pirámides",
+    "toName": "Marqués de Vadillo",
+    "lineQid": "Q1568028",
+    "lineName": "Линия 5 (Мадридский метрополитен)",
+    "lineColor": "#96BF0D",
+    "distanceMeters": 680
+  },
+  {
+    "fromQid": "Q2056493",
+    "toQid": "Q2483969",
+    "fromName": "Pirámides",
+    "toName": "Acacias",
+    "lineQid": "Q1568028",
+    "lineName": "Линия 5 (Мадридский метрополитен)",
+    "lineColor": "#96BF0D",
+    "distanceMeters": 420
+  },
+  {
+    "fromQid": "Q2056497",
+    "toQid": "Q930999",
+    "fromName": "Torre Arias",
+    "toName": "Canillejas",
+    "lineQid": "Q1568028",
+    "lineName": "Линия 5 (Мадридский метрополитен)",
+    "lineColor": "#96BF0D",
+    "distanceMeters": 946
+  },
+  {
+    "fromQid": "Q2056497",
+    "toQid": "Q2481009",
+    "fromName": "Torre Arias",
+    "toName": "Suanzes",
+    "lineQid": "Q1568028",
+    "lineName": "Линия 5 (Мадридский метрополитен)",
+    "lineColor": "#96BF0D",
+    "distanceMeters": 866
+  },
+  {
+    "fromQid": "Q2056515",
+    "toQid": "Q2483969",
+    "fromName": "Puerta de Toledo",
+    "toName": "Acacias",
+    "lineQid": "Q1568028",
+    "lineName": "Линия 5 (Мадридский метрополитен)",
+    "lineColor": "#96BF0D",
+    "distanceMeters": 484
+  },
+  {
+    "fromQid": "Q2056760",
+    "toQid": "Q616210",
+    "fromName": "Carabanchel",
+    "toName": "Vista Alegre",
+    "lineQid": "Q1568028",
+    "lineName": "Линия 5 (Мадридский метрополитен)",
+    "lineColor": "#96BF0D",
+    "distanceMeters": 421
+  },
+  {
+    "fromQid": "Q2056760",
+    "toQid": "Q2058271",
+    "fromName": "Carabanchel",
+    "toName": "Eugenia de Montijo",
+    "lineQid": "Q1568028",
+    "lineName": "Линия 5 (Мадридский метрополитен)",
+    "lineColor": "#96BF0D",
+    "distanceMeters": 493
+  },
+  {
+    "fromQid": "Q2056886",
+    "toQid": "Q782924",
+    "fromName": "Rubén Darío",
+    "toName": "Núñez de Balboa",
+    "lineQid": "Q1568028",
+    "lineName": "Линия 5 (Мадридский метрополитен)",
+    "lineColor": "#96BF0D",
+    "distanceMeters": 772
+  },
+  {
+    "fromQid": "Q2056886",
+    "toQid": "Q2481198",
+    "fromName": "Rubén Darío",
+    "toName": "Alonso Martínez",
+    "lineQid": "Q1568028",
+    "lineName": "Линия 5 (Мадридский метрополитен)",
+    "lineColor": "#96BF0D",
+    "distanceMeters": 866
+  },
+  {
+    "fromQid": "Q2056948",
+    "toQid": "Q2696501",
+    "fromName": "Marqués de Vadillo",
+    "toName": "Urgel",
+    "lineQid": "Q1568028",
+    "lineName": "Линия 5 (Мадридский метрополитен)",
+    "lineColor": "#96BF0D",
+    "distanceMeters": 797
+  },
+  {
+    "fromQid": "Q2057416",
+    "toQid": "Q616210",
+    "fromName": "Oporto",
+    "toName": "Vista Alegre",
+    "lineQid": "Q1568028",
+    "lineName": "Линия 5 (Мадридский метрополитен)",
+    "lineColor": "#96BF0D",
+    "distanceMeters": 672
+  },
+  {
+    "fromQid": "Q2057416",
+    "toQid": "Q2696501",
+    "fromName": "Oporto",
+    "toName": "Urgel",
+    "lineQid": "Q1568028",
+    "lineName": "Линия 5 (Мадридский метрополитен)",
+    "lineColor": "#96BF0D",
+    "distanceMeters": 880
+  },
+  {
+    "fromQid": "Q2057577",
+    "toQid": "Q2481364",
+    "fromName": "Empalme",
+    "toName": "Campamento",
+    "lineQid": "Q1568028",
+    "lineName": "Линия 5 (Мадридский метрополитен)",
+    "lineColor": "#96BF0D",
+    "distanceMeters": 469
+  },
+  {
+    "fromQid": "Q2057577",
+    "toQid": "Q2058531",
+    "fromName": "Empalme",
+    "toName": "Aluche Interchange",
+    "lineQid": "Q1568028",
+    "lineName": "Линия 5 (Мадридский метрополитен)",
+    "lineColor": "#96BF0D",
+    "distanceMeters": 740
+  },
+  {
+    "fromQid": "Q2058271",
+    "toQid": "Q2058531",
+    "fromName": "Eugenia de Montijo",
+    "toName": "Aluche Interchange",
+    "lineQid": "Q1568028",
+    "lineName": "Линия 5 (Мадридский метрополитен)",
+    "lineColor": "#96BF0D",
+    "distanceMeters": 975
+  },
+  {
+    "fromQid": "Q2059161",
+    "toQid": "Q608766",
+    "fromName": "Fuencarral",
+    "toName": "Tres Olivos",
+    "lineQid": "Q1760090",
+    "lineName": "Madrid Metro Line 10",
+    "lineColor": "#084594",
+    "distanceMeters": 691
+  },
+  {
+    "fromQid": "Q2059269",
+    "toQid": "Q568579",
+    "fromName": "Batán",
+    "toName": "Casa de Campo",
+    "lineQid": "Q1760090",
+    "lineName": "Madrid Metro Line 10",
+    "lineColor": "#084594",
+    "distanceMeters": 858
+  },
+  {
+    "fromQid": "Q2462763",
+    "toQid": "Q3858791",
+    "fromName": "Herrera Oria",
+    "toName": "Mirasierra",
+    "lineQid": "Q1759707",
+    "lineName": "Madrid Metro Line 9",
+    "lineColor": "#A93094",
+    "distanceMeters": 973
+  },
+  {
+    "fromQid": "Q2462763",
+    "toQid": "Q2463533",
+    "fromName": "Herrera Oria",
+    "toName": "Barrio del Pilar",
+    "lineQid": "Q1759707",
+    "lineName": "Madrid Metro Line 9",
+    "lineColor": "#A93094",
+    "distanceMeters": 953
+  },
+  {
+    "fromQid": "Q2462831",
+    "toQid": "Q2464246",
+    "fromName": "Colombia",
+    "toName": "Concha Espina",
+    "lineQid": "Q1759707",
+    "lineName": "Madrid Metro Line 9",
+    "lineColor": "#A93094",
+    "distanceMeters": 547
+  },
+  {
+    "fromQid": "Q2462831",
+    "toQid": "Q2635957",
+    "fromName": "Colombia",
+    "toName": "Pío XII",
+    "lineQid": "Q1759707",
+    "lineName": "Madrid Metro Line 9",
+    "lineColor": "#A93094",
+    "distanceMeters": 718
+  },
+  {
+    "fromQid": "Q2463399",
+    "toQid": "Q927753",
+    "fromName": "Пласа-де-Кастилья",
+    "toName": "Duque de Pastrana",
+    "lineQid": "Q1759707",
+    "lineName": "Madrid Metro Line 9",
+    "lineColor": "#A93094",
+    "distanceMeters": 839
+  },
+  {
+    "fromQid": "Q2463399",
+    "toQid": "Q3192875",
+    "fromName": "Пласа-де-Кастилья",
+    "toName": "Ventilla",
+    "lineQid": "Q1759707",
+    "lineName": "Madrid Metro Line 9",
+    "lineColor": "#A93094",
+    "distanceMeters": 626
+  },
+  {
+    "fromQid": "Q2463533",
+    "toQid": "Q3192875",
+    "fromName": "Barrio del Pilar",
+    "toName": "Ventilla",
+    "lineQid": "Q1759707",
+    "lineName": "Madrid Metro Line 9",
+    "lineColor": "#A93094",
+    "distanceMeters": 1039
+  },
+  {
+    "fromQid": "Q2464739",
+    "toQid": "Q582040",
+    "fromName": "Ibiza",
+    "toName": "Príncipe de Vergara",
+    "lineQid": "Q1759707",
+    "lineName": "Madrid Metro Line 9",
+    "lineColor": "#A93094",
+    "distanceMeters": 500
+  },
+  {
+    "fromQid": "Q2464797",
+    "toQid": "Q2479812",
+    "fromName": "Estrella",
+    "toName": "Vinateros",
+    "lineQid": "Q1759707",
+    "lineName": "Madrid Metro Line 9",
+    "lineColor": "#A93094",
+    "distanceMeters": 797
+  },
+  {
+    "fromQid": "Q2479437",
+    "toQid": "Q2696095",
+    "fromName": "Pavones",
+    "toName": "Valdebernardo",
+    "lineQid": "Q1759707",
+    "lineName": "Madrid Metro Line 9",
+    "lineColor": "#A93094",
+    "distanceMeters": 1130
+  },
+  {
+    "fromQid": "Q2479437",
+    "toQid": "Q649362",
+    "fromName": "Pavones",
+    "toName": "Artilleros",
+    "lineQid": "Q1759707",
+    "lineName": "Madrid Metro Line 9",
+    "lineColor": "#A93094",
+    "distanceMeters": 768
+  },
+  {
+    "fromQid": "Q2479812",
+    "toQid": "Q649362",
+    "fromName": "Vinateros",
+    "toName": "Artilleros",
+    "lineQid": "Q1759707",
+    "lineName": "Madrid Metro Line 9",
+    "lineColor": "#A93094",
+    "distanceMeters": 1069
+  },
+  {
+    "fromQid": "Q2480845",
+    "toQid": "Q2480869",
+    "fromName": "Quintana",
+    "toName": "El Carmen",
+    "lineQid": "Q1568028",
+    "lineName": "Линия 5 (Мадридский метрополитен)",
+    "lineColor": "#96BF0D",
+    "distanceMeters": 886
+  },
+  {
+    "fromQid": "Q2480845",
+    "toQid": "Q384453",
+    "fromName": "Quintana",
+    "toName": "Pueblo Nuevo",
+    "lineQid": "Q1568028",
+    "lineName": "Линия 5 (Мадридский метрополитен)",
+    "lineColor": "#96BF0D",
+    "distanceMeters": 444
+  },
+  {
+    "fromQid": "Q2481198",
+    "toQid": "Q3676061",
+    "fromName": "Alonso Martínez",
+    "toName": "Chueca",
+    "lineQid": "Q1568028",
+    "lineName": "Линия 5 (Мадридский метрополитен)",
+    "lineColor": "#96BF0D",
+    "distanceMeters": 539
+  },
+  {
+    "fromQid": "Q2481364",
+    "toQid": "Q568579",
+    "fromName": "Campamento",
+    "toName": "Casa de Campo",
+    "lineQid": "Q1568028",
+    "lineName": "Линия 5 (Мадридский метрополитен)",
+    "lineColor": "#96BF0D",
+    "distanceMeters": 1094
+  },
+  {
+    "fromQid": "Q2635957",
+    "toQid": "Q927753",
+    "fromName": "Pío XII",
+    "toName": "Duque de Pastrana",
+    "lineQid": "Q1759707",
+    "lineName": "Madrid Metro Line 9",
+    "lineColor": "#A93094",
+    "distanceMeters": 624
+  },
+  {
+    "fromQid": "Q2729745",
+    "toQid": "Q3676061",
+    "fromName": "Гран Виа",
+    "toName": "Chueca",
+    "lineQid": "Q1568028",
+    "lineName": "Линия 5 (Мадридский метрополитен)",
+    "lineColor": "#96BF0D",
+    "distanceMeters": 472
+  },
+  {
+    "fromQid": "Q582040",
+    "toQid": "Q782924",
+    "fromName": "Príncipe de Vergara",
+    "toName": "Núñez de Balboa",
+    "lineQid": "Q1759707",
+    "lineName": "Madrid Metro Line 9",
+    "lineColor": "#A93094",
+    "distanceMeters": 1124
+  },
+  {
+    "fromQid": "Q730768",
+    "toQid": "Q782924",
+    "fromName": "Avenida de América",
+    "toName": "Núñez de Balboa",
+    "lineQid": "Q1759707",
+    "lineName": "Madrid Metro Line 9",
+    "lineColor": "#A93094",
+    "distanceMeters": 729
+  },
+  {
+    "fromQid": "Q2056510",
+    "toQid": "Q930999",
+    "fromName": "El Capricho",
+    "toName": "Canillejas",
+    "lineQid": "Q1568028",
+    "lineName": "Линия 5 (Мадридский метрополитен)",
+    "lineColor": "#96BF0D",
+    "distanceMeters": 1306
+  },
+  {
+    "fromQid": "Q10948342",
+    "toQid": "Q2484454",
+    "fromName": "Fuenlabrada Central",
+    "toName": "Parque de los Estados",
+    "lineQid": "Q1558864",
+    "lineName": "Madrid Metro Line 12",
+    "lineColor": "#A49A00",
+    "distanceMeters": 1153
+  },
+  {
+    "fromQid": "Q10948342",
+    "toQid": "Q2484940",
+    "fromName": "Fuenlabrada Central",
+    "toName": "Parque Europa",
+    "lineQid": "Q1558864",
+    "lineName": "Madrid Metro Line 12",
+    "lineColor": "#A49A00",
+    "distanceMeters": 688
+  },
+  {
+    "fromQid": "Q10948997",
+    "toQid": "Q2484393",
+    "fromName": "Leganés Central",
+    "toName": "San Nicasio",
+    "lineQid": "Q1558864",
+    "lineName": "Madrid Metro Line 12",
+    "lineColor": "#A49A00",
+    "distanceMeters": 889
+  },
+  {
+    "fromQid": "Q10948997",
+    "toQid": "Q2485068",
+    "fromName": "Leganés Central",
+    "toName": "Hospital Severo Ochoa",
+    "lineQid": "Q1558864",
+    "lineName": "Madrid Metro Line 12",
+    "lineColor": "#A49A00",
+    "distanceMeters": 849
+  },
+  {
+    "fromQid": "Q2018370",
+    "toQid": "Q2597956",
+    "fromName": "Pinar del Rey",
+    "toName": "Mar de Cristal",
+    "lineQid": "Q1475527",
+    "lineName": "Линия 8",
+    "lineColor": "#F27CA2",
+    "distanceMeters": 815
+  },
+  {
+    "fromQid": "Q2056510",
+    "toQid": "Q2403543",
+    "fromName": "El Capricho",
+    "toName": "Alameda de Osuna",
+    "lineQid": "Q1568028",
+    "lineName": "Линия 5 (Мадридский метрополитен)",
+    "lineColor": "#96BF0D",
+    "distanceMeters": 705
+  },
+  {
+    "fromQid": "Q2061686",
+    "toQid": "Q2482617",
+    "fromName": "San Francisco",
+    "toName": "Carabanchel Alto",
+    "lineQid": "Q608251",
+    "lineName": "Madrid Metro Line 11",
+    "lineColor": "#008B43",
+    "distanceMeters": 1211
+  },
+  {
+    "fromQid": "Q2061686",
+    "toQid": "Q2482414",
+    "fromName": "San Francisco",
+    "toName": "Pan Bendito",
+    "lineQid": "Q608251",
+    "lineName": "Madrid Metro Line 11",
+    "lineColor": "#008B43",
+    "distanceMeters": 469
+  },
+  {
+    "fromQid": "Q2473865",
+    "toQid": "Q2477093",
+    "fromName": "Feria de Madrid",
+    "toName": "Aeropuerto T1-T2-T3",
+    "lineQid": "Q1475527",
+    "lineName": "Линия 8",
+    "lineColor": "#F27CA2",
+    "distanceMeters": 3782
+  },
+  {
+    "fromQid": "Q2473865",
+    "toQid": "Q2597956",
+    "fromName": "Feria de Madrid",
+    "toName": "Mar de Cristal",
+    "lineQid": "Q1475527",
+    "lineName": "Линия 8",
+    "lineColor": "#F27CA2",
+    "distanceMeters": 2033
+  },
+  {
+    "fromQid": "Q2474414",
+    "toQid": "Q2477093",
+    "fromName": "Barajas",
+    "toName": "Aeropuerto T1-T2-T3",
+    "lineQid": "Q1475527",
+    "lineName": "Линия 8",
+    "lineColor": "#F27CA2",
+    "distanceMeters": 1314
+  },
+  {
+    "fromQid": "Q2474414",
+    "toQid": "Q2605805",
+    "fromName": "Barajas",
+    "toName": "Aeropuerto T4",
+    "lineQid": "Q1475527",
+    "lineName": "Линия 8",
+    "lineColor": "#F27CA2",
+    "distanceMeters": 1953
+  },
+  {
+    "fromQid": "Q2482103",
+    "toQid": "Q2482152",
+    "fromName": "Alto de Extremadura",
+    "toName": "Puerta del Ángel",
+    "lineQid": "Q514227",
+    "lineName": "Линия 6 (Мадридский метрополитен)",
+    "lineColor": "#A0A5A7",
+    "distanceMeters": 992
+  },
+  {
+    "fromQid": "Q2482103",
+    "toQid": "Q957660",
+    "fromName": "Alto de Extremadura",
+    "toName": "Лусеро",
+    "lineQid": "Q514227",
+    "lineName": "Линия 6 (Мадридский метрополитен)",
+    "lineColor": "#A0A5A7",
+    "distanceMeters": 831
+  },
+  {
+    "fromQid": "Q2482378",
+    "toQid": "Q2482382",
+    "fromName": "Ciudad Universitaria",
+    "toName": "Vicente Aleixandre",
+    "lineQid": "Q514227",
+    "lineName": "Линия 6 (Мадридский метрополитен)",
+    "lineColor": "#A0A5A7",
+    "distanceMeters": 709
+  },
+  {
+    "fromQid": "Q2482382",
+    "toQid": "Q2482402",
+    "fromName": "Vicente Aleixandre",
+    "toName": "Guzmán el Bueno",
+    "lineQid": "Q514227",
+    "lineName": "Линия 6 (Мадридский метрополитен)",
+    "lineColor": "#A0A5A7",
+    "distanceMeters": 594
+  },
+  {
+    "fromQid": "Q2482414",
+    "toQid": "Q2484433",
+    "fromName": "Pan Bendito",
+    "toName": "Abrantes",
+    "lineQid": "Q608251",
+    "lineName": "Madrid Metro Line 11",
+    "lineColor": "#008B43",
+    "distanceMeters": 900
+  },
+  {
+    "fromQid": "Q2482419",
+    "toQid": "Q684862",
+    "fromName": "Universidad Rey Juan Carlos",
+    "toName": "Móstoles",
+    "lineQid": "Q1558864",
+    "lineName": "Madrid Metro Line 12",
+    "lineColor": "#A49A00",
+    "distanceMeters": 1026
+  },
+  {
+    "fromQid": "Q2482419",
+    "toQid": "Q2482424",
+    "fromName": "Universidad Rey Juan Carlos",
+    "toName": "Parque Oeste",
+    "lineQid": "Q1558864",
+    "lineName": "Madrid Metro Line 12",
+    "lineColor": "#A49A00",
+    "distanceMeters": 2289
+  },
+  {
+    "fromQid": "Q2482617",
+    "toQid": "Q2484416",
+    "fromName": "Carabanchel Alto",
+    "toName": "La Peseta",
+    "lineQid": "Q608251",
+    "lineName": "Madrid Metro Line 11",
+    "lineColor": "#008B43",
+    "distanceMeters": 918
+  },
+  {
+    "fromQid": "Q2484393",
+    "toQid": "Q2484406",
+    "fromName": "San Nicasio",
+    "toName": "Puerta del Sur",
+    "lineQid": "Q1558864",
+    "lineName": "Madrid Metro Line 12",
+    "lineColor": "#A49A00",
+    "distanceMeters": 3243
+  },
+  {
+    "fromQid": "Q2484406",
+    "toQid": "Q510707",
+    "fromName": "Puerta del Sur",
+    "toName": "Parque Lisboa",
+    "lineQid": "Q1558864",
+    "lineName": "Madrid Metro Line 12",
+    "lineColor": "#A49A00",
+    "distanceMeters": 918
+  },
+  {
+    "fromQid": "Q2484416",
+    "toQid": "Q3820855",
+    "fromName": "La Peseta",
+    "toName": "La Fortuna",
+    "lineQid": "Q608251",
+    "lineName": "Madrid Metro Line 11",
+    "lineColor": "#008B43",
+    "distanceMeters": 1889
+  },
+  {
+    "fromQid": "Q2484422",
+    "toQid": "Q2484947",
+    "fromName": "Hospital de Móstoles",
+    "toName": "Manuela Malasaña",
+    "lineQid": "Q1558864",
+    "lineName": "Madrid Metro Line 12",
+    "lineColor": "#A49A00",
+    "distanceMeters": 1224
+  },
+  {
+    "fromQid": "Q2484422",
+    "toQid": "Q2484445",
+    "fromName": "Hospital de Móstoles",
+    "toName": "Pradillo",
+    "lineQid": "Q1558864",
+    "lineName": "Madrid Metro Line 12",
+    "lineColor": "#A49A00",
+    "distanceMeters": 1013
+  },
+  {
+    "fromQid": "Q2484445",
+    "toQid": "Q684862",
+    "fromName": "Pradillo",
+    "toName": "Móstoles",
+    "lineQid": "Q1558864",
+    "lineName": "Madrid Metro Line 12",
+    "lineColor": "#A49A00",
+    "distanceMeters": 772
+  },
+  {
+    "fromQid": "Q2484454",
+    "toQid": "Q2484959",
+    "fromName": "Parque de los Estados",
+    "toName": "Arroyo Culebro",
+    "lineQid": "Q1558864",
+    "lineName": "Madrid Metro Line 12",
+    "lineColor": "#A49A00",
+    "distanceMeters": 2557
+  },
+  {
+    "fromQid": "Q2484526",
+    "toQid": "Q2485042",
+    "fromName": "Julián Besteiro",
+    "toName": "El Carrascal",
+    "lineQid": "Q1558864",
+    "lineName": "Madrid Metro Line 12",
+    "lineColor": "#A49A00",
+    "distanceMeters": 1070
+  },
+  {
+    "fromQid": "Q2484526",
+    "toQid": "Q2486887",
+    "fromName": "Julián Besteiro",
+    "toName": "Casa del Reloj",
+    "lineQid": "Q1558864",
+    "lineName": "Madrid Metro Line 12",
+    "lineColor": "#A49A00",
+    "distanceMeters": 1079
+  },
+  {
+    "fromQid": "Q2484940",
+    "toQid": "Q576330",
+    "fromName": "Parque Europa",
+    "toName": "Hospital de Fuenlabrada",
+    "lineQid": "Q1558864",
+    "lineName": "Madrid Metro Line 12",
+    "lineColor": "#A49A00",
+    "distanceMeters": 867
+  },
+  {
+    "fromQid": "Q2484947",
+    "toQid": "Q2484967",
+    "fromName": "Manuela Malasaña",
+    "toName": "Loranca",
+    "lineQid": "Q1558864",
+    "lineName": "Madrid Metro Line 12",
+    "lineColor": "#A49A00",
+    "distanceMeters": 2635
+  },
+  {
+    "fromQid": "Q2484959",
+    "toQid": "Q602081",
+    "fromName": "Arroyo Culebro",
+    "toName": "Conservatorio",
+    "lineQid": "Q1558864",
+    "lineName": "Madrid Metro Line 12",
+    "lineColor": "#A49A00",
+    "distanceMeters": 1074
+  },
+  {
+    "fromQid": "Q2484967",
+    "toQid": "Q576330",
+    "fromName": "Loranca",
+    "toName": "Hospital de Fuenlabrada",
+    "lineQid": "Q1558864",
+    "lineName": "Madrid Metro Line 12",
+    "lineColor": "#A49A00",
+    "distanceMeters": 2152
+  },
+  {
+    "fromQid": "Q2484972",
+    "toQid": "Q602081",
+    "fromName": "Alonso de Mendoza",
+    "toName": "Conservatorio",
+    "lineQid": "Q1558864",
+    "lineName": "Madrid Metro Line 12",
+    "lineColor": "#A49A00",
+    "distanceMeters": 1141
+  },
+  {
+    "fromQid": "Q2484972",
+    "toQid": "Q2485075",
+    "fromName": "Alonso de Mendoza",
+    "toName": "Getafe Central",
+    "lineQid": "Q1558864",
+    "lineName": "Madrid Metro Line 12",
+    "lineColor": "#A49A00",
+    "distanceMeters": 1060
+  },
+  {
+    "fromQid": "Q2485042",
+    "toQid": "Q2485050",
+    "fromName": "El Carrascal",
+    "toName": "El Bercial",
+    "lineQid": "Q1558864",
+    "lineName": "Madrid Metro Line 12",
+    "lineColor": "#A49A00",
+    "distanceMeters": 1185
+  },
+  {
+    "fromQid": "Q2485050",
+    "toQid": "Q2485060",
+    "fromName": "El Bercial",
+    "toName": "Los Espartales-Coliseum",
+    "lineQid": "Q1558864",
+    "lineName": "Madrid Metro Line 12",
+    "lineColor": "#A49A00",
+    "distanceMeters": 1142
+  },
+  {
+    "fromQid": "Q2485060",
+    "toQid": "Q2778422",
+    "fromName": "Los Espartales-Coliseum",
+    "toName": "El Casar",
+    "lineQid": "Q1558864",
+    "lineName": "Madrid Metro Line 12",
+    "lineColor": "#A49A00",
+    "distanceMeters": 969
+  },
+  {
+    "fromQid": "Q2485068",
+    "toQid": "Q2486887",
+    "fromName": "Hospital Severo Ochoa",
+    "toName": "Casa del Reloj",
+    "lineQid": "Q1558864",
+    "lineName": "Madrid Metro Line 12",
+    "lineColor": "#A49A00",
+    "distanceMeters": 906
+  },
+  {
+    "fromQid": "Q2485075",
+    "toQid": "Q592352",
+    "fromName": "Getafe Central",
+    "toName": "Juan de la Cierva",
+    "lineQid": "Q1558864",
+    "lineName": "Madrid Metro Line 12",
+    "lineColor": "#A49A00",
+    "distanceMeters": 1018
+  },
+  {
+    "fromQid": "Q2778422",
+    "toQid": "Q592352",
+    "fromName": "El Casar",
+    "toName": "Juan de la Cierva",
+    "lineQid": "Q1558864",
+    "lineName": "Madrid Metro Line 12",
+    "lineColor": "#A49A00",
+    "distanceMeters": 1295
+  },
+  {
+    "fromQid": "Q2042482",
+    "toQid": "Q2057787",
+    "fromName": "Ciudad de los Ángeles",
+    "toName": "San Fermín-Orcasur",
+    "lineQid": "Q1826673",
+    "lineName": "Линия 3",
+    "lineColor": "#FFE114",
+    "distanceMeters": 1092
+  },
+  {
+    "fromQid": "Q2042482",
+    "toQid": "Q2056616",
+    "fromName": "Ciudad de los Ángeles",
+    "toName": "Villaverde Bajo-Cruce",
+    "lineQid": "Q1826673",
+    "lineName": "Линия 3",
+    "lineColor": "#FFE114",
+    "distanceMeters": 1002
+  },
+  {
+    "fromQid": "Q2055499",
+    "toQid": "Q2479404",
+    "fromName": "Rivas Futura",
+    "toName": "Rivas-Urbanizaciones",
+    "lineQid": "Q1759707",
+    "lineName": "Madrid Metro Line 9",
+    "lineColor": "#A93094",
+    "distanceMeters": 3390
+  },
+  {
+    "fromQid": "Q2055499",
+    "toQid": "Q2479389",
+    "fromName": "Rivas Futura",
+    "toName": "Rivas Vaciamadrid",
+    "lineQid": "Q1759707",
+    "lineName": "Madrid Metro Line 9",
+    "lineColor": "#A93094",
+    "distanceMeters": 1491
+  },
+  {
+    "fromQid": "Q2055844",
+    "toQid": "Q2479062",
+    "fromName": "Arganda del Rey",
+    "toName": "La Poveda",
+    "lineQid": "Q1759707",
+    "lineName": "Madrid Metro Line 9",
+    "lineColor": "#A93094",
+    "distanceMeters": 3076
+  },
+  {
+    "fromQid": "Q2056478",
+    "toQid": "Q2480338",
+    "fromName": "San Cristóbal",
+    "toName": "Villaverde Alto",
+    "lineQid": "Q1826673",
+    "lineName": "Линия 3",
+    "lineColor": "#FFE114",
+    "distanceMeters": 1576
+  },
+  {
+    "fromQid": "Q2056478",
+    "toQid": "Q2056616",
+    "fromName": "San Cristóbal",
+    "toName": "Villaverde Bajo-Cruce",
+    "lineQid": "Q1826673",
+    "lineName": "Линия 3",
+    "lineColor": "#FFE114",
+    "distanceMeters": 1062
+  },
+  {
+    "fromQid": "Q2057787",
+    "toQid": "Q929500",
+    "fromName": "San Fermín-Orcasur",
+    "toName": "Hospital 12 de Octubre",
+    "lineQid": "Q1826673",
+    "lineName": "Линия 3",
+    "lineColor": "#FFE114",
+    "distanceMeters": 585
+  },
+  {
+    "fromQid": "Q2058996",
+    "toQid": "Q2244102",
+    "fromName": "Montecarmelo",
+    "toName": "Las Tablas",
+    "lineQid": "Q1760090",
+    "lineName": "Madrid Metro Line 10",
+    "lineColor": "#084594",
+    "distanceMeters": 2278
+  },
+  {
+    "fromQid": "Q2058996",
+    "toQid": "Q608766",
+    "fromName": "Montecarmelo",
+    "toName": "Tres Olivos",
+    "lineQid": "Q1760090",
+    "lineName": "Madrid Metro Line 10",
+    "lineColor": "#084594",
+    "distanceMeters": 460
+  },
+  {
+    "fromQid": "Q2059004",
+    "toQid": "Q2243993",
+    "fromName": "Reyes Católicos",
+    "toName": "Hospital Infanta Sofía",
+    "lineQid": "Q1760090",
+    "lineName": "Madrid Metro Line 10",
+    "lineColor": "#084594",
+    "distanceMeters": 1459
+  },
+  {
+    "fromQid": "Q2059004",
+    "toQid": "Q3636954",
+    "fromName": "Reyes Católicos",
+    "toName": "Baunatal",
+    "lineQid": "Q1760090",
+    "lineName": "Madrid Metro Line 10",
+    "lineColor": "#084594",
+    "distanceMeters": 1086
+  },
+  {
+    "fromQid": "Q2059047",
+    "toQid": "Q8779955",
+    "fromName": "La Moraleja",
+    "toName": "La Granja",
+    "lineQid": "Q1760090",
+    "lineName": "Madrid Metro Line 10",
+    "lineColor": "#084594",
+    "distanceMeters": 2009
+  },
+  {
+    "fromQid": "Q2059047",
+    "toQid": "Q3849824",
+    "fromName": "La Moraleja",
+    "toName": "Marqués de la Valdavia",
+    "lineQid": "Q1760090",
+    "lineName": "Madrid Metro Line 10",
+    "lineColor": "#084594",
+    "distanceMeters": 1025
+  },
+  {
+    "fromQid": "Q2059170",
+    "toQid": "Q2479404",
+    "fromName": "Puerta de Arganda",
+    "toName": "Rivas-Urbanizaciones",
+    "lineQid": "Q1759707",
+    "lineName": "Madrid Metro Line 9",
+    "lineColor": "#A93094",
+    "distanceMeters": 5636
+  },
+  {
+    "fromQid": "Q2059170",
+    "toQid": "Q2479793",
+    "fromName": "Puerta de Arganda",
+    "toName": "San Cipriano",
+    "lineQid": "Q1759707",
+    "lineName": "Madrid Metro Line 9",
+    "lineColor": "#A93094",
+    "distanceMeters": 610
+  },
+  {
+    "fromQid": "Q2060520",
+    "toQid": "Q2482246",
+    "fromName": "Colonia Jardín",
+    "toName": "Aviación Española",
+    "lineQid": "Q1760090",
+    "lineName": "Madrid Metro Line 10",
+    "lineColor": "#084594",
+    "distanceMeters": 1679
+  },
+  {
+    "fromQid": "Q2060520",
+    "toQid": "Q568579",
+    "fromName": "Colonia Jardín",
+    "toName": "Casa de Campo",
+    "lineQid": "Q1760090",
+    "lineName": "Madrid Metro Line 10",
+    "lineColor": "#084594",
+    "distanceMeters": 1336
+  },
+  {
+    "fromQid": "Q2244021",
+    "toQid": "Q921800",
+    "fromName": "Бамбу",
+    "toName": "Pinar de Chamartín",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 896
+  },
+  {
+    "fromQid": "Q2244102",
+    "toQid": "Q3941077",
+    "fromName": "Las Tablas",
+    "toName": "Ronda de la Comunicación",
+    "lineQid": "Q1760090",
+    "lineName": "Madrid Metro Line 10",
+    "lineColor": "#084594",
+    "distanceMeters": 934
+  },
+  {
+    "fromQid": "Q2479062",
+    "toQid": "Q2479389",
+    "fromName": "La Poveda",
+    "toName": "Rivas Vaciamadrid",
+    "lineQid": "Q1759707",
+    "lineName": "Madrid Metro Line 9",
+    "lineColor": "#A93094",
+    "distanceMeters": 3807
+  },
+  {
+    "fromQid": "Q2479465",
+    "toQid": "Q2479851",
+    "fromName": "Alto del Arenal",
+    "toName": "Buenos Aires",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 678
+  },
+  {
+    "fromQid": "Q2479465",
+    "toQid": "Q2479837",
+    "fromName": "Alto del Arenal",
+    "toName": "Miguel Hernández",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 471
+  },
+  {
+    "fromQid": "Q2479478",
+    "toQid": "Q630441",
+    "fromName": "Sierra de Guadalupe-Universidad",
+    "toName": "Villa de Vallecas",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 410
+  },
+  {
+    "fromQid": "Q2479478",
+    "toQid": "Q2479837",
+    "fromName": "Sierra de Guadalupe-Universidad",
+    "toName": "Miguel Hernández",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 1468
+  },
+  {
+    "fromQid": "Q2479793",
+    "toQid": "Q2479859",
+    "fromName": "San Cipriano",
+    "toName": "Vicálvaro",
+    "lineQid": "Q1759707",
+    "lineName": "Madrid Metro Line 9",
+    "lineColor": "#A93094",
+    "distanceMeters": 552
+  },
+  {
+    "fromQid": "Q2479859",
+    "toQid": "Q2696095",
+    "fromName": "Vicálvaro",
+    "toName": "Valdebernardo",
+    "lineQid": "Q1759707",
+    "lineName": "Madrid Metro Line 9",
+    "lineColor": "#A93094",
+    "distanceMeters": 1239
+  },
+  {
+    "fromQid": "Q2480338",
+    "toQid": "Q2778422",
+    "fromName": "Villaverde Alto",
+    "toName": "El Casar",
+    "lineQid": "Q1826673",
+    "lineName": "Линия 3",
+    "lineColor": "#FFE114",
+    "distanceMeters": 2542
+  },
+  {
+    "fromQid": "Q2484406",
+    "toQid": "Q528905",
+    "fromName": "Puerta del Sur",
+    "toName": "Joaquín Vilumbrales",
+    "lineQid": "Q1760090",
+    "lineName": "Madrid Metro Line 10",
+    "lineColor": "#084594",
+    "distanceMeters": 638
+  },
+  {
+    "fromQid": "Q3636954",
+    "toQid": "Q580146",
+    "fromName": "Baunatal",
+    "toName": "Manuel de Falla",
+    "lineQid": "Q1760090",
+    "lineName": "Madrid Metro Line 10",
+    "lineColor": "#084594",
+    "distanceMeters": 1077
+  },
+  {
+    "fromQid": "Q3820879",
+    "toQid": "Q3827256",
+    "fromName": "La Gavia",
+    "toName": "Las Suertes",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 1290
+  },
+  {
+    "fromQid": "Q3820879",
+    "toQid": "Q934059",
+    "fromName": "La Gavia",
+    "toName": "Congosto",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 635
+  },
+  {
+    "fromQid": "Q3827256",
+    "toQid": "Q667797",
+    "fromName": "Las Suertes",
+    "toName": "Valdecarros",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 644
+  },
+  {
+    "fromQid": "Q3849824",
+    "toQid": "Q580146",
+    "fromName": "Marqués de la Valdavia",
+    "toName": "Manuel de Falla",
+    "lineQid": "Q1760090",
+    "lineName": "Madrid Metro Line 10",
+    "lineColor": "#084594",
+    "distanceMeters": 1324
+  },
+  {
+    "fromQid": "Q3941077",
+    "toQid": "Q8779955",
+    "fromName": "Ronda de la Comunicación",
+    "toName": "La Granja",
+    "lineQid": "Q1760090",
+    "lineName": "Madrid Metro Line 10",
+    "lineColor": "#084594",
+    "distanceMeters": 1401
+  },
+  {
+    "fromQid": "Q543261",
+    "toQid": "Q929500",
+    "fromName": "Almendrales",
+    "toName": "Hospital 12 de Octubre",
+    "lineQid": "Q1826673",
+    "lineName": "Линия 3",
+    "lineColor": "#FFE114",
+    "distanceMeters": 944
+  },
+  {
+    "fromQid": "Q630441",
+    "toQid": "Q934059",
+    "fromName": "Villa de Vallecas",
+    "toName": "Congosto",
+    "lineQid": "Q1826675",
+    "lineName": "Линия 1",
+    "lineColor": "#30A3DC",
+    "distanceMeters": 818
+  },
+  {
+    "fromQid": "Q10948094",
+    "toQid": "Q2244064",
+    "fromName": "Coslada Central",
+    "toName": "La Rambla",
+    "lineQid": "Q1826683",
+    "lineName": "Линия 7 (Мадридский метрополитен)",
+    "lineColor": "#FAA64A",
+    "distanceMeters": 1210
+  },
+  {
+    "fromQid": "Q10948094",
+    "toQid": "Q2244272",
+    "fromName": "Coslada Central",
+    "toName": "Barrio del Puerto",
+    "lineQid": "Q1826683",
+    "lineName": "Линия 7 (Мадридский метрополитен)",
+    "lineColor": "#FAA64A",
+    "distanceMeters": 628
+  },
+  {
+    "fromQid": "Q1766021",
+    "toQid": "Q3820626",
+    "fromName": "La Elipa",
+    "toName": "La Almudena",
+    "lineQid": "Q1826679",
+    "lineName": "Линия 2",
+    "lineColor": "#CD031D",
+    "distanceMeters": 978
+  },
+  {
+    "fromQid": "Q2056442",
+    "toQid": "Q2481218",
+    "fromName": "Gregorio Marañón",
+    "toName": "Alonso Cano",
+    "lineQid": "Q1826683",
+    "lineName": "Линия 7 (Мадридский метрополитен)",
+    "lineColor": "#FAA64A",
+    "distanceMeters": 658
+  },
+  {
+    "fromQid": "Q2056542",
+    "toQid": "Q2481002",
+    "fromName": "Hortaleza",
+    "toName": "Parque de Santa María",
+    "lineQid": "Q1826677",
+    "lineName": "Линия 4",
+    "lineColor": "#944248",
+    "distanceMeters": 627
+  },
+  {
+    "fromQid": "Q2056542",
+    "toQid": "Q3844841",
+    "fromName": "Hortaleza",
+    "toName": "Manoteras",
+    "lineQid": "Q1826677",
+    "lineName": "Линия 4",
+    "lineColor": "#944248",
+    "distanceMeters": 935
+  },
+  {
+    "fromQid": "Q2058644",
+    "toQid": "Q2244064",
+    "fromName": "San Fernando",
+    "toName": "La Rambla",
+    "lineQid": "Q1826683",
+    "lineName": "Линия 7 (Мадридский метрополитен)",
+    "lineColor": "#FAA64A",
+    "distanceMeters": 1098
+  },
+  {
+    "fromQid": "Q2058644",
+    "toQid": "Q2058848",
+    "fromName": "San Fernando",
+    "toName": "Jarama",
+    "lineQid": "Q1826683",
+    "lineName": "Линия 7 (Мадридский метрополитен)",
+    "lineColor": "#FAA64A",
+    "distanceMeters": 885
+  },
+  {
+    "fromQid": "Q2058663",
+    "toQid": "Q2482040",
+    "fromName": "Peñagrande",
+    "toName": "Antonio Machado",
+    "lineQid": "Q1826683",
+    "lineName": "Линия 7 (Мадридский метрополитен)",
+    "lineColor": "#FAA64A",
+    "distanceMeters": 651
+  },
+  {
+    "fromQid": "Q2058663",
+    "toQid": "Q2482086",
+    "fromName": "Peñagrande",
+    "toName": "Avenida de la Ilustración",
+    "lineQid": "Q1826683",
+    "lineName": "Линия 7 (Мадридский метрополитен)",
+    "lineColor": "#FAA64A",
+    "distanceMeters": 480
+  },
+  {
+    "fromQid": "Q2058848",
+    "toQid": "Q2059021",
+    "fromName": "Jarama",
+    "toName": "Henares",
+    "lineQid": "Q1826683",
+    "lineName": "Линия 7 (Мадридский метрополитен)",
+    "lineColor": "#FAA64A",
+    "distanceMeters": 628
+  },
+  {
+    "fromQid": "Q2059021",
+    "toQid": "Q3786852",
+    "fromName": "Henares",
+    "toName": "Hospital del Henares",
+    "lineQid": "Q1826683",
+    "lineName": "Линия 7 (Мадридский метрополитен)",
+    "lineColor": "#FAA64A",
+    "distanceMeters": 626
+  },
+  {
+    "fromQid": "Q2244081",
+    "toQid": "Q2244272",
+    "fromName": "Estadio Metropolitano",
+    "toName": "Barrio del Puerto",
+    "lineQid": "Q1826683",
+    "lineName": "Линия 7 (Мадридский метрополитен)",
+    "lineColor": "#FAA64A",
+    "distanceMeters": 2875
+  },
+  {
+    "fromQid": "Q2479455",
+    "toQid": "Q966680",
+    "fromName": "Canal",
+    "toName": "Islas Filipinas",
+    "lineQid": "Q1826683",
+    "lineName": "Линия 7 (Мадридский метрополитен)",
+    "lineColor": "#FAA64A",
+    "distanceMeters": 821
+  },
+  {
+    "fromQid": "Q2479455",
+    "toQid": "Q2481218",
+    "fromName": "Canal",
+    "toName": "Alonso Cano",
+    "lineQid": "Q1826683",
+    "lineName": "Линия 7 (Мадридский метрополитен)",
+    "lineColor": "#FAA64A",
+    "distanceMeters": 430
+  },
+  {
+    "fromQid": "Q2481002",
+    "toQid": "Q2481355",
+    "fromName": "Parque de Santa María",
+    "toName": "San Lorenzo",
+    "lineQid": "Q1826677",
+    "lineName": "Линия 4",
+    "lineColor": "#944248",
+    "distanceMeters": 550
+  },
+  {
+    "fromQid": "Q2481265",
+    "toQid": "Q2597956",
+    "fromName": "Canillas",
+    "toName": "Mar de Cristal",
+    "lineQid": "Q1826677",
+    "lineName": "Линия 4",
+    "lineColor": "#944248",
+    "distanceMeters": 671
+  },
+  {
+    "fromQid": "Q2481355",
+    "toQid": "Q2597956",
+    "fromName": "San Lorenzo",
+    "toName": "Mar de Cristal",
+    "lineQid": "Q1826677",
+    "lineName": "Линия 4",
+    "lineColor": "#944248",
+    "distanceMeters": 582
+  },
+  {
+    "fromQid": "Q2482040",
+    "toQid": "Q2482098",
+    "fromName": "Antonio Machado",
+    "toName": "Valdezarza",
+    "lineQid": "Q1826683",
+    "lineName": "Линия 7 (Мадридский метрополитен)",
+    "lineColor": "#FAA64A",
+    "distanceMeters": 621
+  },
+  {
+    "fromQid": "Q2482086",
+    "toQid": "Q2482146",
+    "fromName": "Avenida de la Ilustración",
+    "toName": "Lacoma",
+    "lineQid": "Q1826683",
+    "lineName": "Линия 7 (Мадридский метрополитен)",
+    "lineColor": "#FAA64A",
+    "distanceMeters": 679
+  },
+  {
+    "fromQid": "Q2482098",
+    "toQid": "Q774677",
+    "fromName": "Valdezarza",
+    "toName": "Francos Rodríguez",
+    "lineQid": "Q1826683",
+    "lineName": "Линия 7 (Мадридский метрополитен)",
+    "lineColor": "#FAA64A",
+    "distanceMeters": 915
+  },
+  {
+    "fromQid": "Q2482146",
+    "toQid": "Q8779308",
+    "fromName": "Lacoma",
+    "toName": "Arroyofresno",
+    "lineQid": "Q1826683",
+    "lineName": "Линия 7 (Мадридский метрополитен)",
+    "lineColor": "#FAA64A",
+    "distanceMeters": 657
+  },
+  {
+    "fromQid": "Q2482402",
+    "toQid": "Q966680",
+    "fromName": "Guzmán el Bueno",
+    "toName": "Islas Filipinas",
+    "lineQid": "Q1826683",
+    "lineName": "Линия 7 (Мадридский метрополитен)",
+    "lineColor": "#FAA64A",
+    "distanceMeters": 821
+  },
+  {
+    "fromQid": "Q2482402",
+    "toQid": "Q774677",
+    "fromName": "Guzmán el Bueno",
+    "toName": "Francos Rodríguez",
+    "lineQid": "Q1826683",
+    "lineName": "Линия 7 (Мадридский метрополитен)",
+    "lineColor": "#FAA64A",
+    "distanceMeters": 1212
+  },
+  {
+    "fromQid": "Q3613056",
+    "toQid": "Q955065",
+    "fromName": "Alsacia",
+    "toName": "Avenida de Guadalajara",
+    "lineQid": "Q1826679",
+    "lineName": "Линия 2",
+    "lineColor": "#CD031D",
+    "distanceMeters": 1064
+  },
+  {
+    "fromQid": "Q3613056",
+    "toQid": "Q3820626",
+    "fromName": "Alsacia",
+    "toName": "La Almudena",
+    "lineQid": "Q1826679",
+    "lineName": "Линия 2",
+    "lineColor": "#CD031D",
+    "distanceMeters": 1444
+  },
+  {
+    "fromQid": "Q3827253",
+    "toQid": "Q955065",
+    "fromName": "Las Rosas",
+    "toName": "Avenida de Guadalajara",
+    "lineQid": "Q1826679",
+    "lineName": "Линия 2",
+    "lineColor": "#CD031D",
+    "distanceMeters": 721
+  },
+  {
+    "fromQid": "Q3844841",
+    "toQid": "Q921800",
+    "fromName": "Manoteras",
+    "toName": "Pinar de Chamartín",
+    "lineQid": "Q1826677",
+    "lineName": "Линия 4",
+    "lineColor": "#944248",
+    "distanceMeters": 503
+  },
+  {
+    "fromQid": "Q3858791",
+    "toQid": "Q5846080",
+    "fromName": "Mirasierra",
+    "toName": "Paco de Lucía",
+    "lineQid": "Q1759707",
+    "lineName": "Madrid Metro Line 9",
+    "lineColor": "#A93094",
+    "distanceMeters": 1135
+  }
+]

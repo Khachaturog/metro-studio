@@ -1,0 +1,32 @@
+[
+  {
+    "fromQid": "Q2180438",
+    "toQid": "Q2424871",
+    "fromName": "Московская",
+    "toName": "Гагаринская",
+    "lineQid": "Q4349061",
+    "lineName": "Первая линия",
+    "lineColor": "#DD0000",
+    "distanceMeters": 1203
+  },
+  {
+    "fromQid": "Q2180438",
+    "toQid": "Q2428799",
+    "fromName": "Московская",
+    "toName": "Российская",
+    "lineQid": "Q4349061",
+    "lineName": "Первая линия",
+    "lineColor": "#DD0000",
+    "distanceMeters": 1268
+  },
+  {
+    "fromQid": "Q2428799",
+    "toQid": "Q4060383",
+    "fromName": "Российская",
+    "toName": "Алабинская",
+    "lineQid": "Q4349061",
+    "lineName": "Первая линия",
+    "lineColor": "#DD0000",
+    "distanceMeters": 979
+  }
+]

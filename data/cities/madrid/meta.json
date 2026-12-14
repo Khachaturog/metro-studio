@@ -1,0 +1,40 @@
+{
+  "slug": "madrid",
+  "nameRu": "Мадрид",
+  "nameEn": "Madrid",
+  "country": "Spain",
+  "region": "world",
+  "networkQid": "Q191987",
+  "systemNameRu": "Мадридский метрополитен",
+  "systemNameEn": "Madrid Metro",
+  "openedYear": 1919,
+  "officialMapUrl": "https://www.metromadrid.es/en/travel-in-the-metro/metro-de-madrid-maps",
+  "wikiUrl": "https://en.wikipedia.org/wiki/List_of_Madrid_Metro_stations",
+  "commonsQuery": "filetype:svg Madrid Metro map",
+  "style": {
+    "grid": "strict-90-45-diagram",
+    "font": "Metro Sans",
+    "stationMarker": "square-tick",
+    "transferMarker": "pill"
+  },
+  "stats": {
+    "stationsCollected": 245,
+    "withCoordinates": 245,
+    "withOpenedYear": 243,
+    "withRidership": 0,
+    "edgesCollected": 280,
+    "linesCollected": 16
+  },
+  "referenceMap": {
+    "file": "data/references/madrid.png",
+    "commonsTitle": "File:Madrid Metro Map.svg",
+    "originalSvgUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Madrid_Metro_Map.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sizeKb": 1534
+  },
+  "error": null,
+  "systemRidership": {
+    "annualMillions": 660,
+    "dailyThousands": 1810,
+    "source": "Metro de Madrid"
+  }
+}

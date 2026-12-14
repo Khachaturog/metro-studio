@@ -1,0 +1,116 @@
+[
+  {
+    "wikidataId": "Q13224",
+    "nameRu": "Линия 1",
+    "nameEn": "Paris Métro Line 1",
+    "color": "#FFBE00"
+  },
+  {
+    "wikidataId": "Q50718",
+    "nameRu": "Линия 2",
+    "nameEn": "Paris Métro Line 2",
+    "color": "#0055C8"
+  },
+  {
+    "wikidataId": "Q50753",
+    "nameRu": "Линия 9",
+    "nameEn": "Paris Métro Line 9",
+    "color": "#D2D200"
+  },
+  {
+    "wikidataId": "Q50756",
+    "nameRu": "Линия 11",
+    "nameEn": "Paris Métro Line 11",
+    "color": "#6E491E"
+  },
+  {
+    "wikidataId": "Q50754",
+    "nameRu": "Линия 10",
+    "nameEn": "Paris Métro Line 10",
+    "color": "#DC9600"
+  },
+  {
+    "wikidataId": "Q50759",
+    "nameRu": "Линия 13",
+    "nameEn": "Paris Métro Line 13",
+    "color": "#82C8E6"
+  },
+  {
+    "wikidataId": "Q50761",
+    "nameRu": "Линия 14",
+    "nameEn": "Paris Métro Line 14",
+    "color": "#640082"
+  },
+  {
+    "wikidataId": "Q50757",
+    "nameRu": "Линия 12",
+    "nameEn": "Paris Métro Line 12",
+    "color": "#00643C"
+  },
+  {
+    "wikidataId": "Q50748",
+    "nameRu": "Линия 7",
+    "nameEn": "Paris Métro Line 7",
+    "color": "#FF82B4"
+  },
+  {
+    "wikidataId": "Q50751",
+    "nameRu": "Линия 8",
+    "nameEn": "Paris Métro Line 8",
+    "color": "#D282BE"
+  },
+  {
+    "wikidataId": "Q50749",
+    "nameRu": "Линия 7-бис",
+    "nameEn": "Paris Métro Line 7bis",
+    "color": "#82DC73"
+  },
+  {
+    "wikidataId": "Q50743",
+    "nameRu": "Линия 4",
+    "nameEn": "Paris Métro Line 4",
+    "color": "#A0006E"
+  },
+  {
+    "wikidataId": "Q50741",
+    "nameRu": "Линия 3",
+    "nameEn": "Paris Métro Line 3",
+    "color": "#6E6E00"
+  },
+  {
+    "wikidataId": "Q50742",
+    "nameRu": "Линия 3-бис",
+    "nameEn": "Paris Métro Line 3bis",
+    "color": "#82C8E6"
+  },
+  {
+    "wikidataId": "Q50746",
+    "nameRu": "Линия 6",
+    "nameEn": "Paris Métro Line 6",
+    "color": "#82DC73"
+  },
+  {
+    "wikidataId": "Q50745",
+    "nameRu": "Линия 5",
+    "nameEn": "Paris Métro Line 5",
+    "color": "#FF5A00"
+  },
+  {
+    "wikidataId": "Q3240151",
+    "nameRu": "Линия 15",
+    "nameEn": "Paris Métro Line 15",
+    "color": "#A50034"
+  },
+  {
+    "wikidataId": "Q16655715",
+    "nameRu": "Линия 16",
+    "nameEn": "Paris Métro Line 16",
+    "color": "#FF82B4"
+  },
+  {
+    "wikidataId": "Q16655720",
+    "nameRu": "Линия 17",
+    "nameEn": "Paris Métro Line 17",
+    "color": "#D2D200"
+  }
+]

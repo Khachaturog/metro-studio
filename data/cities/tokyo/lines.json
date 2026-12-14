@@ -1,0 +1,164 @@
+[
+  {
+    "wikidataId": "Q720653",
+    "nameRu": "Линия Асакуса (Toei)",
+    "nameEn": "Asakusa Line",
+    "color": "#EF5BA1"
+  },
+  {
+    "wikidataId": "Q384995",
+    "nameRu": "Линия Оимати (Токю)",
+    "nameEn": "Tōkyū Ōimachi Line",
+    "color": "#FFA500"
+  },
+  {
+    "wikidataId": "Q384862",
+    "nameRu": "Линия Оэдо (Toei)",
+    "nameEn": "Toei Ōedo Line",
+    "color": "#CF035A"
+  },
+  {
+    "wikidataId": "Q520772",
+    "nameRu": "Линия Намбоку",
+    "nameEn": "Namboku Line",
+    "color": "#00AD9C"
+  },
+  {
+    "wikidataId": "Q135176",
+    "nameRu": "Линия Одавара",
+    "nameEn": "Odakyū Odawara Line",
+    "color": "#0D82C7"
+  },
+  {
+    "wikidataId": "Q225095",
+    "nameRu": "Rinkai Line",
+    "nameEn": "Rinkai Line",
+    "color": "#00389E"
+  },
+  {
+    "wikidataId": "Q741145",
+    "nameRu": "Линия Кэйё",
+    "nameEn": "Keiyō Line",
+    "color": "#DC143C"
+  },
+  {
+    "wikidataId": "Q787305",
+    "nameRu": "Линия Юракутё",
+    "nameEn": "Yūrakuchō Line",
+    "color": "#BB8B38"
+  },
+  {
+    "wikidataId": "Q906598",
+    "nameRu": "Tōbu Isesaki Line",
+    "nameEn": "Tōbu Isesaki Line",
+    "color": "#FF0000"
+  },
+  {
+    "wikidataId": "Q841584",
+    "nameRu": "Линия Осиагэ",
+    "nameEn": "Keisei Oshiage Line",
+    "color": "#005AAA"
+  },
+  {
+    "wikidataId": "Q1064840",
+    "nameRu": "Seibu Yurakucho Line",
+    "nameEn": "Seibu Yurakucho Line",
+    "color": "#FF8C00"
+  },
+  {
+    "wikidataId": "Q1374506",
+    "nameRu": "Линия Мита",
+    "nameEn": "Mita Line",
+    "color": "#0080C6"
+  },
+  {
+    "wikidataId": "Q1191079",
+    "nameRu": "Линия Юрикамомэ",
+    "nameEn": "Yurikamome",
+    "color": "#1662B8"
+  },
+  {
+    "wikidataId": "Q1192468",
+    "nameRu": "Линия Тоёко",
+    "nameEn": "Tōkyū Tōyoko Line",
+    "color": "#DC143C"
+  },
+  {
+    "wikidataId": "Q1376030",
+    "nameRu": "Линия Хандзомон",
+    "nameEn": "Hanzōmon Line",
+    "color": "#8F75D6"
+  },
+  {
+    "wikidataId": "Q1190086",
+    "nameRu": "Линия Дэнъэнтоси (Токю)",
+    "nameEn": "Tōkyū Den'en-Toshi Line",
+    "color": "#00B395"
+  },
+  {
+    "wikidataId": "Q1147054",
+    "nameRu": "Линия Тодзай",
+    "nameEn": "Tōzai Line",
+    "color": "#019BBF"
+  },
+  {
+    "wikidataId": "Q1191364",
+    "nameRu": "Линия Собу",
+    "nameEn": "Sōbu Main Line",
+    "color": "#FFC20D"
+  },
+  {
+    "wikidataId": "Q1377699",
+    "nameRu": "Tsukuba Express",
+    "nameEn": "Tsukuba Express",
+    "color": "#000084"
+  },
+  {
+    "wikidataId": "Q1075089",
+    "nameRu": "Линия Тиёда (Tokyo Metro)",
+    "nameEn": "Chiyoda Line",
+    "color": "#00A650"
+  },
+  {
+    "wikidataId": "Q1147028",
+    "nameRu": "Линия Маруноути",
+    "nameEn": "Marunouchi Line",
+    "color": "#F62F36"
+  },
+  {
+    "wikidataId": "Q1073046",
+    "nameRu": "Линия Гиндза",
+    "nameEn": "Ginza Line",
+    "color": "#FF9501"
+  },
+  {
+    "wikidataId": "Q1078110",
+    "nameRu": "Линия Тюо",
+    "nameEn": "Chūō Main Line",
+    "color": "#0B8E0E"
+  },
+  {
+    "wikidataId": "Q1374502",
+    "nameRu": "Линия Синдзюку",
+    "nameEn": "Shinjuku Line",
+    "color": "#B0BF1E"
+  },
+  {
+    "wikidataId": "Q1196223",
+    "nameRu": "Линия Хибия",
+    "nameEn": "Hibiya Line",
+    "color": "#A0ACAD"
+  },
+  {
+    "wikidataId": "Q1332908",
+    "nameRu": "Линия Фукутосин",
+    "nameEn": "Fukutoshin Line",
+    "color": "#9C5D31"
+  },
+  {
+    "wikidataId": "Q1369263",
+    "nameRu": "Линия Дзёбан",
+    "nameEn": "Jōban Line",
+    "color": "#0000FF"
+  }
+]

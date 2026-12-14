@@ -1,0 +1,20 @@
+[
+  {
+    "wikidataId": "Q3832654",
+    "nameRu": "Красная линия",
+    "nameEn": "Red line",
+    "color": "#EE1D23"
+  },
+  {
+    "wikidataId": "Q3832656",
+    "nameRu": "Зелёная линия",
+    "nameEn": "Green line",
+    "color": "#00AB5B"
+  },
+  {
+    "wikidataId": "Q25547220",
+    "nameRu": "Фиолетовая линия Бакинского метрополитена",
+    "nameEn": "Purple line",
+    "color": "#8E177C"
+  }
+]

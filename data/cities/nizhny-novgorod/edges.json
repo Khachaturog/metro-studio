@@ -1,0 +1,242 @@
+[
+  {
+    "fromQid": "Q2119789",
+    "toQid": "Q27915634",
+    "fromName": "Парк культуры",
+    "toName": "Мончегорская",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1424
+  },
+  {
+    "fromQid": "Q2291079",
+    "toQid": "Q4104138",
+    "fromName": "Буревестник",
+    "toName": "Варя",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1065
+  },
+  {
+    "fromQid": "Q4104138",
+    "toQid": "Q4429051",
+    "fromName": "Варя",
+    "toName": "Сормовская",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1067
+  },
+  {
+    "fromQid": "Q4122886",
+    "toQid": "Q4443666",
+    "fromName": "Волга",
+    "toName": "Стрелка",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1296
+  },
+  {
+    "fromQid": "Q4335341",
+    "toQid": "Q676961",
+    "fromName": "Площадь Свободы (станция нижегородского метро)",
+    "toName": "Горьковская",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1372
+  },
+  {
+    "fromQid": "Q4335341",
+    "toQid": "Q4416197",
+    "fromName": "Площадь Свободы (станция нижегородского метро)",
+    "toName": "Сенная",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1686
+  },
+  {
+    "fromQid": "Q4365777",
+    "toQid": "Q4429051",
+    "fromName": "Площадь Славы",
+    "toName": "Сормовская",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1669
+  },
+  {
+    "fromQid": "Q1857770",
+    "toQid": "Q4538653",
+    "fromName": "Московская",
+    "toName": "Ярмарка",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1325
+  },
+  {
+    "fromQid": "Q4443666",
+    "toQid": "Q4538653",
+    "fromName": "Стрелка",
+    "toName": "Ярмарка",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1202
+  },
+  {
+    "fromQid": "Q1857770",
+    "toQid": "Q2295801",
+    "fromName": "Московская",
+    "toName": "Чкаловская",
+    "lineQid": "Q1771534",
+    "lineName": "Автозаводско-Нагорная линия",
+    "lineColor": "#F11013",
+    "distanceMeters": 1313
+  },
+  {
+    "fromQid": "Q1857770",
+    "toQid": "Q1969434",
+    "fromName": "Московская",
+    "toName": "Канавинская",
+    "lineQid": "Q1771527",
+    "lineName": "Сормовско-Мещерская линия",
+    "lineColor": "#137CB5",
+    "distanceMeters": 1329
+  },
+  {
+    "fromQid": "Q1857770",
+    "toQid": "Q4443666",
+    "fromName": "Московская",
+    "toName": "Стрелка",
+    "lineQid": "Q1771527",
+    "lineName": "Сормовско-Мещерская линия",
+    "lineColor": "#137CB5",
+    "distanceMeters": 1591
+  },
+  {
+    "fromQid": "Q1857770",
+    "toQid": "Q676961",
+    "fromName": "Московская",
+    "toName": "Горьковская",
+    "lineQid": "Q1771534",
+    "lineName": "Автозаводско-Нагорная линия",
+    "lineColor": "#F11013",
+    "distanceMeters": 3000
+  },
+  {
+    "fromQid": "Q1969434",
+    "toQid": "Q2195443",
+    "fromName": "Канавинская",
+    "toName": "Бурнаковская",
+    "lineQid": "Q1771527",
+    "lineName": "Сормовско-Мещерская линия",
+    "lineColor": "#137CB5",
+    "distanceMeters": 1185
+  },
+  {
+    "fromQid": "Q1986702",
+    "toQid": "Q2711335",
+    "fromName": "Двигатель Революции",
+    "toName": "Пролетарская",
+    "lineQid": "Q1771534",
+    "lineName": "Автозаводско-Нагорная линия",
+    "lineColor": "#F11013",
+    "distanceMeters": 1134
+  },
+  {
+    "fromQid": "Q1986702",
+    "toQid": "Q2199991",
+    "fromName": "Двигатель Революции",
+    "toName": "Заречная",
+    "lineQid": "Q1771534",
+    "lineName": "Автозаводско-Нагорная линия",
+    "lineColor": "#F11013",
+    "distanceMeters": 1204
+  },
+  {
+    "fromQid": "Q2119789",
+    "toQid": "Q2623783",
+    "fromName": "Парк культуры",
+    "toName": "Кировская",
+    "lineQid": "Q1771534",
+    "lineName": "Автозаводско-Нагорная линия",
+    "lineColor": "#F11013",
+    "distanceMeters": 1380
+  },
+  {
+    "fromQid": "Q2195443",
+    "toQid": "Q2291079",
+    "fromName": "Бурнаковская",
+    "toName": "Буревестник",
+    "lineQid": "Q1771527",
+    "lineName": "Сормовско-Мещерская линия",
+    "lineColor": "#137CB5",
+    "distanceMeters": 1197
+  },
+  {
+    "fromQid": "Q2199991",
+    "toQid": "Q2625311",
+    "fromName": "Заречная",
+    "toName": "Ленинская",
+    "lineQid": "Q1771534",
+    "lineName": "Автозаводско-Нагорная линия",
+    "lineColor": "#F11013",
+    "distanceMeters": 1477
+  },
+  {
+    "fromQid": "Q2295801",
+    "toQid": "Q2625311",
+    "fromName": "Чкаловская",
+    "toName": "Ленинская",
+    "lineQid": "Q1771534",
+    "lineName": "Автозаводско-Нагорная линия",
+    "lineColor": "#F11013",
+    "distanceMeters": 1394
+  },
+  {
+    "fromQid": "Q2623336",
+    "toQid": "Q2623608",
+    "fromName": "Автозаводская",
+    "toName": "Комсомольская",
+    "lineQid": "Q1771534",
+    "lineName": "Автозаводско-Нагорная линия",
+    "lineColor": "#F11013",
+    "distanceMeters": 962
+  },
+  {
+    "fromQid": "Q2623336",
+    "toQid": "Q2711335",
+    "fromName": "Автозаводская",
+    "toName": "Пролетарская",
+    "lineQid": "Q1771534",
+    "lineName": "Автозаводско-Нагорная линия",
+    "lineColor": "#F11013",
+    "distanceMeters": 1174
+  },
+  {
+    "fromQid": "Q2623608",
+    "toQid": "Q2623783",
+    "fromName": "Комсомольская",
+    "toName": "Кировская",
+    "lineQid": "Q1771534",
+    "lineName": "Автозаводско-Нагорная линия",
+    "lineColor": "#F11013",
+    "distanceMeters": 892
+  },
+  {
+    "fromQid": "Q4335341",
+    "toQid": "Q676961",
+    "fromName": "Площадь Свободы (станция нижегородского метро)",
+    "toName": "Горьковская",
+    "lineQid": "Q1771534",
+    "lineName": "Автозаводско-Нагорная линия",
+    "lineColor": "#F11013",
+    "distanceMeters": 1372
+  }
+]

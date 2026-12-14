@@ -1,0 +1,14 @@
+[
+  {
+    "wikidataId": "Q10318696",
+    "nameRu": "Линия 1 (Основная)",
+    "nameEn": "Line 1 (Yerevan Metro)",
+    "color": "#E42313"
+  },
+  {
+    "wikidataId": "yerevan-charbakh",
+    "nameRu": "Ветка Чарбах",
+    "nameEn": "Charbakh Branch",
+    "color": "#F58220"
+  }
+]

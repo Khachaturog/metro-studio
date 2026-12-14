@@ -1,0 +1,782 @@
+[
+  {
+    "fromQid": "Q22697156",
+    "toQid": "Q4244554",
+    "fromName": "Юго-Восточная",
+    "toName": "Кудрово",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 3648
+  },
+  {
+    "fromQid": "Q1509584",
+    "toQid": "Q2280581",
+    "fromName": "Площадь Восстания",
+    "toName": "Чернышевская",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1442
+  },
+  {
+    "fromQid": "Q2315672",
+    "toQid": "Q2316707",
+    "fromName": "Академическая",
+    "toName": "Гражданский проспект",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2735
+  },
+  {
+    "fromQid": "Q2424515",
+    "toQid": "Q4453513",
+    "fromName": "Спасская",
+    "toName": "Театральная",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1140
+  },
+  {
+    "fromQid": "Q1970610",
+    "toQid": "Q2426945",
+    "fromName": "Бухарестская",
+    "toName": "Волковская",
+    "lineQid": "Q1579583",
+    "lineName": "Фрунзенско-Приморская линия",
+    "lineColor": "#6E0A78",
+    "distanceMeters": 1513
+  },
+  {
+    "fromQid": "Q1970610",
+    "toQid": "Q1971134",
+    "fromName": "Бухарестская",
+    "toName": "Международная",
+    "lineQid": "Q1579583",
+    "lineName": "Фрунзенско-Приморская линия",
+    "lineColor": "#6E0A78",
+    "distanceMeters": 1619
+  },
+  {
+    "fromQid": "Q1971134",
+    "toQid": "Q4381356",
+    "fromName": "Международная",
+    "toName": "Проспект Славы",
+    "lineQid": "Q1579583",
+    "lineName": "Фрунзенско-Приморская линия",
+    "lineColor": "#6E0A78",
+    "distanceMeters": 1546
+  },
+  {
+    "fromQid": "Q2310323",
+    "toQid": "Q2321839",
+    "fromName": "Звенигородская",
+    "toName": "Обводный канал",
+    "lineQid": "Q1579583",
+    "lineName": "Фрунзенско-Приморская линия",
+    "lineColor": "#6E0A78",
+    "distanceMeters": 1176
+  },
+  {
+    "fromQid": "Q2310323",
+    "toQid": "Q2315663",
+    "fromName": "Звенигородская",
+    "toName": "Садовая",
+    "lineQid": "Q1579583",
+    "lineName": "Фрунзенско-Приморская линия",
+    "lineColor": "#6E0A78",
+    "distanceMeters": 954
+  },
+  {
+    "fromQid": "Q2315663",
+    "toQid": "Q2477938",
+    "fromName": "Садовая",
+    "toName": "Адмиралтейская",
+    "lineQid": "Q1579583",
+    "lineName": "Фрунзенско-Приморская линия",
+    "lineColor": "#6E0A78",
+    "distanceMeters": 1069
+  },
+  {
+    "fromQid": "Q2321839",
+    "toQid": "Q2426945",
+    "fromName": "Обводный канал",
+    "toName": "Волковская",
+    "lineQid": "Q1579583",
+    "lineName": "Фрунзенско-Приморская линия",
+    "lineColor": "#6E0A78",
+    "distanceMeters": 2150
+  },
+  {
+    "fromQid": "Q2352075",
+    "toQid": "Q2455482",
+    "fromName": "Спортивная",
+    "toName": "Чкаловская",
+    "lineQid": "Q1579583",
+    "lineName": "Фрунзенско-Приморская линия",
+    "lineColor": "#6E0A78",
+    "distanceMeters": 1001
+  },
+  {
+    "fromQid": "Q2352075",
+    "toQid": "Q2477938",
+    "fromName": "Спортивная",
+    "toName": "Адмиралтейская",
+    "lineQid": "Q1579583",
+    "lineName": "Фрунзенско-Приморская линия",
+    "lineColor": "#6E0A78",
+    "distanceMeters": 2229
+  },
+  {
+    "fromQid": "Q2455482",
+    "toQid": "Q2711654",
+    "fromName": "Чкаловская",
+    "toName": "Крестовский остров",
+    "lineQid": "Q1579583",
+    "lineName": "Фрунзенско-Приморская линия",
+    "lineColor": "#6E0A78",
+    "distanceMeters": 2171
+  },
+  {
+    "fromQid": "Q4170756",
+    "toQid": "Q4381356",
+    "fromName": "Дунайская",
+    "toName": "Проспект Славы",
+    "lineQid": "Q1579583",
+    "lineName": "Фрунзенско-Приморская линия",
+    "lineColor": "#6E0A78",
+    "distanceMeters": 2178
+  },
+  {
+    "fromQid": "Q4170756",
+    "toQid": "Q4528147",
+    "fromName": "Дунайская",
+    "toName": "Шушары",
+    "lineQid": "Q1579583",
+    "lineName": "Фрунзенско-Приморская линия",
+    "lineColor": "#6E0A78",
+    "distanceMeters": 2582
+  },
+  {
+    "fromQid": "Q1251119",
+    "toQid": "Q2535646",
+    "fromName": "Достоевская",
+    "toName": "Лиговский проспект",
+    "lineQid": "Q1784097",
+    "lineName": "Лахтинско-Правобережная линия",
+    "lineColor": "#EA7125",
+    "distanceMeters": 985
+  },
+  {
+    "fromQid": "Q1251119",
+    "toQid": "Q2424515",
+    "fromName": "Достоевская",
+    "toName": "Спасская",
+    "lineQid": "Q1784097",
+    "lineName": "Лахтинско-Правобережная линия",
+    "lineColor": "#EA7125",
+    "distanceMeters": 1590
+  },
+  {
+    "fromQid": "Q1860079",
+    "toQid": "Q2535646",
+    "fromName": "Площадь Александра Невского-2",
+    "toName": "Лиговский проспект",
+    "lineQid": "Q1784097",
+    "lineName": "Лахтинско-Правобережная линия",
+    "lineColor": "#EA7125",
+    "distanceMeters": 1599
+  },
+  {
+    "fromQid": "Q1860079",
+    "toQid": "Q2503771",
+    "fromName": "Площадь Александра Невского-2",
+    "toName": "Новочеркасская",
+    "lineQid": "Q1784097",
+    "lineName": "Лахтинско-Правобережная линия",
+    "lineColor": "#EA7125",
+    "distanceMeters": 1696
+  },
+  {
+    "fromQid": "Q2205836",
+    "toQid": "Q2570734",
+    "fromName": "Ладожская",
+    "toName": "Проспект Большевиков",
+    "lineQid": "Q1784097",
+    "lineName": "Лахтинско-Правобережная линия",
+    "lineColor": "#EA7125",
+    "distanceMeters": 2069
+  },
+  {
+    "fromQid": "Q2205836",
+    "toQid": "Q2503771",
+    "fromName": "Ладожская",
+    "toName": "Новочеркасская",
+    "lineQid": "Q1784097",
+    "lineName": "Лахтинско-Правобережная линия",
+    "lineColor": "#EA7125",
+    "distanceMeters": 1579
+  },
+  {
+    "fromQid": "Q2424515",
+    "toQid": "Q4092997",
+    "fromName": "Спасская",
+    "toName": "Горный институт",
+    "lineQid": "Q1784097",
+    "lineName": "Лахтинско-Правобережная линия",
+    "lineColor": "#EA7125",
+    "distanceMeters": 3226
+  },
+  {
+    "fromQid": "Q2352075",
+    "toQid": "Q2455482",
+    "fromName": "Спортивная",
+    "toName": "Чкаловская",
+    "lineQid": "Q1784097",
+    "lineName": "Лахтинско-Правобережная линия",
+    "lineColor": "#EA7125",
+    "distanceMeters": 1001
+  },
+  {
+    "fromQid": "Q2566876",
+    "toQid": "Q2711531",
+    "fromName": "Комендантский проспект",
+    "toName": "Старая Деревня",
+    "lineQid": "Q1784097",
+    "lineName": "Лахтинско-Правобережная линия",
+    "lineColor": "#EA7125",
+    "distanceMeters": 2267
+  },
+  {
+    "fromQid": "Q2570734",
+    "toQid": "Q2711640",
+    "fromName": "Проспект Большевиков",
+    "toName": "Улица Дыбенко",
+    "lineQid": "Q1784097",
+    "lineName": "Лахтинско-Правобережная линия",
+    "lineColor": "#EA7125",
+    "distanceMeters": 1667
+  },
+  {
+    "fromQid": "Q2455482",
+    "toQid": "Q2711654",
+    "fromName": "Чкаловская",
+    "toName": "Крестовский остров",
+    "lineQid": "Q1784097",
+    "lineName": "Лахтинско-Правобережная линия",
+    "lineColor": "#EA7125",
+    "distanceMeters": 2171
+  },
+  {
+    "fromQid": "Q4092997",
+    "toQid": "Q4453513",
+    "fromName": "Горный институт",
+    "toName": "Театральная",
+    "lineQid": "Q1784097",
+    "lineName": "Лахтинско-Правобережная линия",
+    "lineColor": "#EA7125",
+    "distanceMeters": 2114
+  },
+  {
+    "fromQid": "Q4384339",
+    "toQid": "Q4533660",
+    "fromName": "Путиловская",
+    "toName": "Юго-Западная",
+    "lineQid": "Q4239044",
+    "lineName": "Красносельско-Калининская линия",
+    "lineColor": "#85554A",
+    "distanceMeters": 2974
+  },
+  {
+    "fromQid": "Q2424515",
+    "toQid": "Q4453513",
+    "fromName": "Спасская",
+    "toName": "Театральная",
+    "lineQid": "Q1784097",
+    "lineName": "Лахтинско-Правобережная линия",
+    "lineColor": "#EA7125",
+    "distanceMeters": 1140
+  },
+  {
+    "fromQid": "Q1281082",
+    "toQid": "Q2711214",
+    "fromName": "Площадь Александра Невского-1",
+    "toName": "Елизаровская",
+    "lineQid": "Q1509576",
+    "lineName": "Невско-Василеостровская линия",
+    "lineColor": "#159A4B",
+    "distanceMeters": 3752
+  },
+  {
+    "fromQid": "Q1281082",
+    "toQid": "Q1886055",
+    "fromName": "Площадь Александра Невского-1",
+    "toName": "Маяковская",
+    "lineQid": "Q1509576",
+    "lineName": "Невско-Василеостровская линия",
+    "lineColor": "#159A4B",
+    "distanceMeters": 1673
+  },
+  {
+    "fromQid": "Q1461960",
+    "toQid": "Q2280543",
+    "fromName": "Технологический институт",
+    "toName": "Балтийская",
+    "lineQid": "Q519861",
+    "lineName": "Кировско-Выборгская линия",
+    "lineColor": "#D6083B",
+    "distanceMeters": 1474
+  },
+  {
+    "fromQid": "Q1461960",
+    "toQid": "Q2079447",
+    "fromName": "Технологический институт",
+    "toName": "Пушкинская",
+    "lineQid": "Q519861",
+    "lineName": "Кировско-Выборгская линия",
+    "lineColor": "#D6083B",
+    "distanceMeters": 780
+  },
+  {
+    "fromQid": "Q1461960",
+    "toQid": "Q2315687",
+    "fromName": "Технологический институт",
+    "toName": "Фрунзенская",
+    "lineQid": "Q1459627",
+    "lineName": "Московско-Петроградская линия",
+    "lineColor": "#0078C9",
+    "distanceMeters": 1126
+  },
+  {
+    "fromQid": "Q1461960",
+    "toQid": "Q2278336",
+    "fromName": "Технологический институт",
+    "toName": "Сенная площадь",
+    "lineQid": "Q1459627",
+    "lineName": "Московско-Петроградская линия",
+    "lineColor": "#0078C9",
+    "distanceMeters": 1069
+  },
+  {
+    "fromQid": "Q1509584",
+    "toQid": "Q745199",
+    "fromName": "Площадь Восстания",
+    "toName": "Владимирская",
+    "lineQid": "Q519861",
+    "lineName": "Кировско-Выборгская линия",
+    "lineColor": "#D6083B",
+    "distanceMeters": 828
+  },
+  {
+    "fromQid": "Q1509584",
+    "toQid": "Q2280581",
+    "fromName": "Площадь Восстания",
+    "toName": "Чернышевская",
+    "lineQid": "Q519861",
+    "lineName": "Кировско-Выборгская линия",
+    "lineColor": "#D6083B",
+    "distanceMeters": 1442
+  },
+  {
+    "fromQid": "Q1526483",
+    "toQid": "Q2278336",
+    "fromName": "Невский проспект",
+    "toName": "Сенная площадь",
+    "lineQid": "Q1459627",
+    "lineName": "Московско-Петроградская линия",
+    "lineColor": "#0078C9",
+    "distanceMeters": 1116
+  },
+  {
+    "fromQid": "Q1526483",
+    "toQid": "Q970832",
+    "fromName": "Невский проспект",
+    "toName": "Горьковская",
+    "lineQid": "Q1459627",
+    "lineName": "Московско-Петроградская линия",
+    "lineColor": "#0078C9",
+    "distanceMeters": 2505
+  },
+  {
+    "fromQid": "Q1538679",
+    "toQid": "Q1886055",
+    "fromName": "Гостиный двор",
+    "toName": "Маяковская",
+    "lineQid": "Q1509576",
+    "lineName": "Невско-Василеостровская линия",
+    "lineColor": "#159A4B",
+    "distanceMeters": 1358
+  },
+  {
+    "fromQid": "Q1538679",
+    "toQid": "Q640755",
+    "fromName": "Гостиный двор",
+    "toName": "Василеостровская",
+    "lineQid": "Q1509576",
+    "lineName": "Невско-Василеостровская линия",
+    "lineColor": "#159A4B",
+    "distanceMeters": 3263
+  },
+  {
+    "fromQid": "Q1827075",
+    "toQid": "Q1838062",
+    "fromName": "Лесная",
+    "toName": "Площадь Мужества",
+    "lineQid": "Q519861",
+    "lineName": "Кировско-Выборгская линия",
+    "lineColor": "#D6083B",
+    "distanceMeters": 2057
+  },
+  {
+    "fromQid": "Q1827075",
+    "toQid": "Q579642",
+    "fromName": "Лесная",
+    "toName": "Выборгская",
+    "lineQid": "Q519861",
+    "lineName": "Кировско-Выборгская линия",
+    "lineColor": "#D6083B",
+    "distanceMeters": 1540
+  },
+  {
+    "fromQid": "Q1838062",
+    "toQid": "Q2262861",
+    "fromName": "Площадь Мужества",
+    "toName": "Политехническая",
+    "lineQid": "Q519861",
+    "lineName": "Кировско-Выборгская линия",
+    "lineColor": "#D6083B",
+    "distanceMeters": 1056
+  },
+  {
+    "fromQid": "Q1900080",
+    "toQid": "Q82393",
+    "fromName": "Петроградская",
+    "toName": "Чёрная речка",
+    "lineQid": "Q1459627",
+    "lineName": "Московско-Петроградская линия",
+    "lineColor": "#0078C9",
+    "distanceMeters": 2206
+  },
+  {
+    "fromQid": "Q1900080",
+    "toQid": "Q970832",
+    "fromName": "Петроградская",
+    "toName": "Горьковская",
+    "lineQid": "Q1459627",
+    "lineName": "Московско-Петроградская линия",
+    "lineColor": "#0078C9",
+    "distanceMeters": 1206
+  },
+  {
+    "fromQid": "Q1905556",
+    "toQid": "Q2280543",
+    "fromName": "Нарвская",
+    "toName": "Балтийская",
+    "lineQid": "Q519861",
+    "lineName": "Кировско-Выборгская линия",
+    "lineColor": "#D6083B",
+    "distanceMeters": 1526
+  },
+  {
+    "fromQid": "Q1905556",
+    "toQid": "Q2188273",
+    "fromName": "Нарвская",
+    "toName": "Кировский завод",
+    "lineQid": "Q519861",
+    "lineName": "Кировско-Выборгская линия",
+    "lineColor": "#D6083B",
+    "distanceMeters": 2499
+  },
+  {
+    "fromQid": "Q1967220",
+    "toQid": "Q2089886",
+    "fromName": "Проспект Ветеранов",
+    "toName": "Ленинский проспект",
+    "lineQid": "Q519861",
+    "lineName": "Кировско-Выборгская линия",
+    "lineColor": "#D6083B",
+    "distanceMeters": 1381
+  },
+  {
+    "fromQid": "Q2016654",
+    "toQid": "Q3020311",
+    "fromName": "Автово",
+    "toName": "Дачное",
+    "lineQid": "Q519861",
+    "lineName": "Кировско-Выборгская линия",
+    "lineColor": "#D6083B",
+    "distanceMeters": 1422
+  },
+  {
+    "fromQid": "Q2016654",
+    "toQid": "Q2188273",
+    "fromName": "Автово",
+    "toName": "Кировский завод",
+    "lineQid": "Q519861",
+    "lineName": "Кировско-Выборгская линия",
+    "lineColor": "#D6083B",
+    "distanceMeters": 1376
+  },
+  {
+    "fromQid": "Q2016654",
+    "toQid": "Q2089886",
+    "fromName": "Автово",
+    "toName": "Ленинский проспект",
+    "lineQid": "Q519861",
+    "lineName": "Кировско-Выборгская линия",
+    "lineColor": "#D6083B",
+    "distanceMeters": 1813
+  },
+  {
+    "fromQid": "Q2053224",
+    "toQid": "Q304248",
+    "fromName": "Купчино",
+    "toName": "Звёздная",
+    "lineQid": "Q1459627",
+    "lineName": "Московско-Петроградская линия",
+    "lineColor": "#0078C9",
+    "distanceMeters": 1516
+  },
+  {
+    "fromQid": "Q2059086",
+    "toQid": "Q2321113",
+    "fromName": "Пролетарская",
+    "toName": "Обухово",
+    "lineQid": "Q1509576",
+    "lineName": "Невско-Василеостровская линия",
+    "lineColor": "#159A4B",
+    "distanceMeters": 1962
+  },
+  {
+    "fromQid": "Q2059086",
+    "toQid": "Q2710207",
+    "fromName": "Пролетарская",
+    "toName": "Ломоносовская",
+    "lineQid": "Q1509576",
+    "lineName": "Невско-Василеостровская линия",
+    "lineColor": "#159A4B",
+    "distanceMeters": 2251
+  },
+  {
+    "fromQid": "Q2079447",
+    "toQid": "Q745199",
+    "fromName": "Пушкинская",
+    "toName": "Владимирская",
+    "lineQid": "Q519861",
+    "lineName": "Кировско-Выборгская линия",
+    "lineColor": "#D6083B",
+    "distanceMeters": 1275
+  },
+  {
+    "fromQid": "Q2148112",
+    "toQid": "Q2315696",
+    "fromName": "Московские ворота",
+    "toName": "Электросила",
+    "lineQid": "Q1459627",
+    "lineName": "Московско-Петроградская линия",
+    "lineColor": "#0078C9",
+    "distanceMeters": 1402
+  },
+  {
+    "fromQid": "Q2148112",
+    "toQid": "Q2315687",
+    "fromName": "Московские ворота",
+    "toName": "Фрунзенская",
+    "lineQid": "Q1459627",
+    "lineName": "Московско-Петроградская линия",
+    "lineColor": "#0078C9",
+    "distanceMeters": 1610
+  },
+  {
+    "fromQid": "Q2241386",
+    "toQid": "Q2430311",
+    "fromName": "Озерки",
+    "toName": "Проспект Просвещения",
+    "lineQid": "Q1459627",
+    "lineName": "Московско-Петроградская линия",
+    "lineColor": "#0078C9",
+    "distanceMeters": 1702
+  },
+  {
+    "fromQid": "Q2241386",
+    "toQid": "Q2734724",
+    "fromName": "Озерки",
+    "toName": "Удельная",
+    "lineQid": "Q1459627",
+    "lineName": "Московско-Петроградская линия",
+    "lineColor": "#0078C9",
+    "distanceMeters": 2301
+  },
+  {
+    "fromQid": "Q2262861",
+    "toQid": "Q2315672",
+    "fromName": "Политехническая",
+    "toName": "Академическая",
+    "lineQid": "Q519861",
+    "lineName": "Кировско-Выборгская линия",
+    "lineColor": "#D6083B",
+    "distanceMeters": 1460
+  },
+  {
+    "fromQid": "Q2280581",
+    "toQid": "Q2430298",
+    "fromName": "Чернышевская",
+    "toName": "Площадь Ленина",
+    "lineQid": "Q519861",
+    "lineName": "Кировско-Выборгская линия",
+    "lineColor": "#D6083B",
+    "distanceMeters": 1416
+  },
+  {
+    "fromQid": "Q2315672",
+    "toQid": "Q2316707",
+    "fromName": "Академическая",
+    "toName": "Гражданский проспект",
+    "lineQid": "Q519861",
+    "lineName": "Кировско-Выборгская линия",
+    "lineColor": "#D6083B",
+    "distanceMeters": 2735
+  },
+  {
+    "fromQid": "Q2315696",
+    "toQid": "Q2454785",
+    "fromName": "Электросила",
+    "toName": "Парк Победы",
+    "lineQid": "Q1459627",
+    "lineName": "Московско-Петроградская линия",
+    "lineColor": "#0078C9",
+    "distanceMeters": 1312
+  },
+  {
+    "fromQid": "Q2321113",
+    "toQid": "Q2536740",
+    "fromName": "Обухово",
+    "toName": "Рыбацкое",
+    "lineQid": "Q1509576",
+    "lineName": "Невско-Василеостровская линия",
+    "lineColor": "#159A4B",
+    "distanceMeters": 3088
+  },
+  {
+    "fromQid": "Q2430298",
+    "toQid": "Q579642",
+    "fromName": "Площадь Ленина",
+    "toName": "Выборгская",
+    "lineQid": "Q519861",
+    "lineName": "Кировско-Выборгская линия",
+    "lineColor": "#D6083B",
+    "distanceMeters": 1617
+  },
+  {
+    "fromQid": "Q2430311",
+    "toQid": "Q2454808",
+    "fromName": "Проспект Просвещения",
+    "toName": "Парнас",
+    "lineQid": "Q1459627",
+    "lineName": "Московско-Петроградская линия",
+    "lineColor": "#0078C9",
+    "distanceMeters": 1723
+  },
+  {
+    "fromQid": "Q2454785",
+    "toQid": "Q2454798",
+    "fromName": "Парк Победы",
+    "toName": "Московская",
+    "lineQid": "Q1459627",
+    "lineName": "Московско-Петроградская линия",
+    "lineColor": "#0078C9",
+    "distanceMeters": 1702
+  },
+  {
+    "fromQid": "Q2454798",
+    "toQid": "Q304248",
+    "fromName": "Московская",
+    "toName": "Звёздная",
+    "lineQid": "Q1459627",
+    "lineName": "Московско-Петроградская линия",
+    "lineColor": "#0078C9",
+    "distanceMeters": 2601
+  },
+  {
+    "fromQid": "Q2542458",
+    "toQid": "Q4324285",
+    "fromName": "Приморская",
+    "toName": "Зенит",
+    "lineQid": "Q1509576",
+    "lineName": "Невско-Василеостровская линия",
+    "lineColor": "#159A4B",
+    "distanceMeters": 2916
+  },
+  {
+    "fromQid": "Q2542458",
+    "toQid": "Q640755",
+    "fromName": "Приморская",
+    "toName": "Василеостровская",
+    "lineQid": "Q1509576",
+    "lineName": "Невско-Василеостровская линия",
+    "lineColor": "#159A4B",
+    "distanceMeters": 2549
+  },
+  {
+    "fromQid": "Q2566876",
+    "toQid": "Q2711531",
+    "fromName": "Комендантский проспект",
+    "toName": "Старая Деревня",
+    "lineQid": "Q1579583",
+    "lineName": "Фрунзенско-Приморская линия",
+    "lineColor": "#6E0A78",
+    "distanceMeters": 2267
+  },
+  {
+    "fromQid": "Q2710207",
+    "toQid": "Q2711214",
+    "fromName": "Ломоносовская",
+    "toName": "Елизаровская",
+    "lineQid": "Q1509576",
+    "lineName": "Невско-Василеостровская линия",
+    "lineColor": "#159A4B",
+    "distanceMeters": 2208
+  },
+  {
+    "fromQid": "Q2711531",
+    "toQid": "Q2711654",
+    "fromName": "Старая Деревня",
+    "toName": "Крестовский остров",
+    "lineQid": "Q1579583",
+    "lineName": "Фрунзенско-Приморская линия",
+    "lineColor": "#6E0A78",
+    "distanceMeters": 1997
+  },
+  {
+    "fromQid": "Q2734724",
+    "toQid": "Q748709",
+    "fromName": "Удельная",
+    "toName": "Пионерская",
+    "lineQid": "Q1459627",
+    "lineName": "Московско-Петроградская линия",
+    "lineColor": "#0078C9",
+    "distanceMeters": 1893
+  },
+  {
+    "fromQid": "Q4324285",
+    "toQid": "Q4473867",
+    "fromName": "Зенит",
+    "toName": "Беговая",
+    "lineQid": "Q1509576",
+    "lineName": "Невско-Василеостровская линия",
+    "lineColor": "#159A4B",
+    "distanceMeters": 1749
+  },
+  {
+    "fromQid": "Q748709",
+    "toQid": "Q82393",
+    "fromName": "Пионерская",
+    "toName": "Чёрная речка",
+    "lineQid": "Q1459627",
+    "lineName": "Московско-Петроградская линия",
+    "lineColor": "#0078C9",
+    "distanceMeters": 1904
+  }
+]

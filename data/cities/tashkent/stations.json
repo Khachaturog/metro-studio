@@ -1,0 +1,563 @@
+[
+  {
+    "wikidataId": "Q4515926",
+    "nameRu": "Чиланзар",
+    "nameEn": "Chilonzor",
+    "lat": 41.274547,
+    "lng": 69.204739,
+    "openedYear": 1977,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Chilonzor Line",
+      "Чиланзарская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B8%D0%BB%D0%B0%D0%BD%D0%B7%D0%B0%D1%80_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Chilonzor_(Tashkent_Metro)",
+    "nameLocal": "Chilonzor (metro bekati)"
+  },
+  {
+    "wikidataId": "Q4099275",
+    "nameRu": "Дружба Народов",
+    "nameEn": "Halklar Dustligi (metro)",
+    "lat": 41.311881,
+    "lng": 69.241392,
+    "openedYear": 1977,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Chilonzor Line",
+      "Чиланзарская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%94%D1%80%D1%83%D0%B6%D0%B1%D0%B0_%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%BE%D0%B2_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Xalqlar_Do%CA%BBstligi_(Tashkent_Metro)",
+    "nameLocal": "Xalqlar doʻstligi"
+  },
+  {
+    "wikidataId": "Q4293549",
+    "nameRu": "Миллий бог",
+    "nameEn": "Milly Bogh",
+    "lat": 41.304281,
+    "lng": 69.235414,
+    "openedYear": 1977,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Chilonzor Line",
+      "Чиланзарская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%BB%D0%B8%D0%B9_%D0%B1%D0%BE%D0%B3_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Milliy_Bog_(Tashkent_Metro)",
+    "nameLocal": "Milliy bogʻ (metro bekati)"
+  },
+  {
+    "wikidataId": "Q4295611",
+    "nameRu": "Мирзо Улугбек",
+    "nameEn": "Mirzo Ulugbek",
+    "lat": 41.282081,
+    "lng": 69.212453,
+    "openedYear": 1977,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Chilonzor Line",
+      "Чиланзарская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D1%80%D0%B7%D0%BE_%D0%A3%D0%BB%D1%83%D0%B3%D0%B1%D0%B5%D0%BA_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Mirzo_Ulugbek_(Tashkent_Metro)",
+    "nameLocal": "Mirzo Ulugʻbek (metro bekati)"
+  },
+  {
+    "wikidataId": "Q4308514",
+    "nameRu": "Мустакиллик майдони",
+    "nameEn": "Mustakillik Square (metro)",
+    "lat": 41.31495,
+    "lng": 69.27106,
+    "openedYear": 1977,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Chilonzor Line",
+      "Чиланзарская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D1%81%D1%82%D0%B0%D0%BA%D0%B8%D0%BB%D0%BB%D0%B8%D0%BA_%D0%BC%D0%B0%D0%B9%D0%B4%D0%BE%D0%BD%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Mustaqilliq_Maidoni_(Tashkent_Metro)",
+    "nameLocal": "Mustaqillik maydoni (metro bekati)"
+  },
+  {
+    "wikidataId": "Q2001497",
+    "nameRu": "Пахтакор",
+    "nameEn": "Pakhtakor",
+    "lat": 41.31779,
+    "lng": 69.25508,
+    "openedYear": 1977,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Chilonzor Line",
+      "Чиланзарская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%85%D1%82%D0%B0%D0%BA%D0%BE%D1%80_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Paxtakor_(Tashkent_Metro)",
+    "nameLocal": "Paxtakor"
+  },
+  {
+    "wikidataId": "Q4100729",
+    "nameRu": "Буюк Ипак Йули",
+    "nameEn": "Buyuk Ipak Yuli",
+    "lat": 41.326344,
+    "lng": 69.327769,
+    "openedYear": 1980,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Chilonzor Line",
+      "Чиланзарская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D1%83%D1%8E%D0%BA_%D0%98%D0%BF%D0%B0%D0%BA_%D0%B9%D1%83%D0%BB%D0%B8",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Buyuk_Ipak_Yoli_(Tashkent_Metro)",
+    "nameLocal": "Buyuk Ipak yoʻli (metro bekati)"
+  },
+  {
+    "wikidataId": "Q4384777",
+    "nameRu": "Пушкинская",
+    "nameEn": "Pushkin",
+    "lat": 41.321708,
+    "lng": 69.311244,
+    "openedYear": 1980,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Chilonzor Line",
+      "Чиланзарская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Pushkin_(Tashkent_Metro)",
+    "nameLocal": "Pushkin (metro bekati)"
+  },
+  {
+    "wikidataId": "Q4062480",
+    "nameRu": "Алишера Навои",
+    "nameEn": "Alisher Navoi",
+    "lat": 41.321125,
+    "lng": 69.254714,
+    "openedYear": 1984,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Oʻzbekiston Line",
+      "Узбекистанская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D0%BB%D0%B8%D1%88%D0%B5%D1%80%D0%B0_%D0%9D%D0%B0%D0%B2%D0%BE%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Alisher_Navoiy_(Tashkent_Metro)",
+    "nameLocal": "Alisher Navoiy (metro bekati)"
+  },
+  {
+    "wikidataId": "Q4235056",
+    "nameRu": "Космонавтлар",
+    "nameEn": "Kosmonavtlar",
+    "lat": 41.305022,
+    "lng": 69.265344,
+    "openedYear": 1984,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Oʻzbekiston Line",
+      "Узбекистанская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D0%BC%D0%BE%D0%BD%D0%B0%D0%B2%D1%82%D0%BB%D0%B0%D1%80",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kosmonavtlar_(Tashkent_Metro)",
+    "nameLocal": "Kosmonavtlar (metro bekati)"
+  },
+  {
+    "wikidataId": "Q4058725",
+    "nameRu": "Айбек",
+    "nameEn": "Oybek",
+    "lat": 41.298686,
+    "lng": 69.273333,
+    "openedYear": 1984,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Oʻzbekiston Line",
+      "Узбекистанская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D0%B9%D0%B1%D0%B5%D0%BA_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Oybek_(Tashkent_Metro)",
+    "nameLocal": "Oybek (metro bekati)"
+  },
+  {
+    "wikidataId": "Q4120994",
+    "nameRu": "Ташкент",
+    "nameEn": "Tashkent",
+    "lat": 41.292136,
+    "lng": 69.28615,
+    "openedYear": 1984,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Oʻzbekiston Line",
+      "Узбекистанская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Toshkent_(Tashkent_Metro)",
+    "nameLocal": "Toshkent"
+  },
+  {
+    "wikidataId": "Q2452951",
+    "nameRu": "Чорсу",
+    "nameEn": "Chorsu",
+    "lat": 41.325239,
+    "lng": 69.232064,
+    "openedYear": 1989,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Oʻzbekiston Line",
+      "Узбекистанская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A7%D0%BE%D1%80%D1%81%D1%83_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Chorsu_(Tashkent_Metro)",
+    "nameLocal": "Chorsu"
+  },
+  {
+    "wikidataId": "Q4134283",
+    "nameRu": "Гафура Гуляма",
+    "nameEn": "Gafur Ghulyam",
+    "lat": 41.327831,
+    "lng": 69.246981,
+    "openedYear": 1989,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Oʻzbekiston Line",
+      "Узбекистанская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D1%84%D1%83%D1%80%D0%B0_%D0%93%D1%83%D0%BB%D1%8F%D0%BC%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Gafur_Gulom_(Tashkent_Metro)",
+    "nameLocal": "Gʻafur Gʻulom (metro bekati)"
+  },
+  {
+    "wikidataId": "Q4085250",
+    "nameRu": "Беруни",
+    "nameEn": "Beruniy",
+    "lat": 41.345428,
+    "lng": 69.206767,
+    "openedYear": 1991,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Oʻzbekiston Line",
+      "Узбекистанская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D1%80%D1%83%D0%BD%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Beruniy_(Tashkent_Metro)",
+    "nameLocal": "Beruniy"
+  },
+  {
+    "wikidataId": "Q4457872",
+    "nameRu": "Тинчлик",
+    "nameEn": "Tinchlik",
+    "lat": 41.331861,
+    "lng": 69.219925,
+    "openedYear": 1991,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Oʻzbekiston Line",
+      "Узбекистанская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B8%D0%BD%D1%87%D0%BB%D0%B8%D0%BA_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Tinchlik_(Tashkent_Metro)",
+    "nameLocal": "Tinchlik (metro bekati)"
+  },
+  {
+    "wikidataId": "Q4054555",
+    "nameRu": "Абдулла Кодирий",
+    "nameEn": "Abdullah Kadiri",
+    "lat": 41.319411,
+    "lng": 69.282458,
+    "openedYear": 2001,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Yunusobod Line",
+      "Юнусабадская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D0%B1%D0%B4%D1%83%D0%BB%D0%BB%D0%B0_%D0%9A%D0%BE%D0%B4%D0%B8%D1%80%D0%B8%D0%B9_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Abdulla_Qodirii_(Tashkent_Metro)",
+    "nameLocal": "Abdulla Qodiriy (metro bekati)"
+  },
+  {
+    "wikidataId": "Q4074926",
+    "nameRu": "Бадамзар",
+    "nameEn": "Bodomzor",
+    "lat": 41.3462,
+    "lng": 69.28595,
+    "openedYear": 2001,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Yunusobod Line",
+      "Юнусабадская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%B4%D0%B0%D0%BC%D0%B7%D0%B0%D1%80_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Bodomzor_(Tashkent_Metro)",
+    "nameLocal": "Bodomzor (metro bekati)"
+  },
+  {
+    "wikidataId": "Q4294045",
+    "nameRu": "Минг Урик",
+    "nameEn": "Mingurik",
+    "lat": 41.298992,
+    "lng": 69.273019,
+    "openedYear": 2001,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Yunusobod Line",
+      "Юнусабадская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BD%D0%B3_%D0%A3%D1%80%D0%B8%D0%BA_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ming_O%CA%BBrik_station",
+    "nameLocal": "Mingoʻrik (metro bekati)"
+  },
+  {
+    "wikidataId": "Q4295164",
+    "nameRu": "Минор",
+    "nameEn": "Minor",
+    "lat": 41.328094,
+    "lng": 69.283661,
+    "openedYear": 2001,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Yunusobod Line",
+      "Юнусабадская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BD%D0%BE%D1%80_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Minor_(Tashkent_Metro)",
+    "nameLocal": "Minor (metro bekati)"
+  },
+  {
+    "wikidataId": "Q4494388",
+    "nameRu": "Шахристан",
+    "nameEn": "Shahristan",
+    "lat": 41.353836,
+    "lng": 69.288197,
+    "openedYear": 2001,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Yunusobod Line",
+      "Юнусабадская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D1%85%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BD_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Shahriston_(Tashkent_Metro)",
+    "nameLocal": "Shahriston (metro bekati)"
+  },
+  {
+    "wikidataId": "Q97344259",
+    "nameRu": "Куйлюк",
+    "nameEn": "Kuylyuk",
+    "lat": 41.237391,
+    "lng": 69.327458,
+    "openedYear": 2020,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "The thirtieth anniversary of Uzbekistan's independence Line",
+      "Линия Тридцатилетия независимости Узбекистана"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%B9%D0%BB%D1%8E%D0%BA_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Qo%CA%BByliq_(Tashkent_Metro)",
+    "nameLocal": "Qoʻyliq (metro bekati)"
+  },
+  {
+    "wikidataId": "Q65160455",
+    "nameRu": "Олмос",
+    "nameEn": "Olmos",
+    "lat": 41.281982,
+    "lng": 69.360324,
+    "openedYear": 2020,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "The thirtieth anniversary of Uzbekistan's independence Line",
+      "Линия Тридцатилетия независимости Узбекистана"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BB%D0%BC%D0%BE%D1%81_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Olmos_(Tashkent_Metro)",
+    "nameLocal": "Iltifot (metro bekati)"
+  },
+  {
+    "wikidataId": "Q97344269",
+    "nameRu": "Рохат",
+    "nameEn": "Rohat",
+    "lat": 41.265536,
+    "lng": 69.36492,
+    "openedYear": 2020,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "The thirtieth anniversary of Uzbekistan's independence Line",
+      "Линия Тридцатилетия независимости Узбекистана"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D1%85%D0%B0%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Rohat_(Tashkent_Metro)",
+    "nameLocal": "Rohat (metro bekati)"
+  },
+  {
+    "wikidataId": "Q12831211",
+    "nameRu": "Сергели",
+    "nameEn": "Sergeli",
+    "lat": 41.221042,
+    "lng": 69.208555,
+    "openedYear": 2020,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Chilonzor Line",
+      "Чиланзарская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%BB%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Sirg%CA%BBali",
+    "nameLocal": "Sirgʻali (metro bekati)"
+  },
+  {
+    "wikidataId": "Q10276199",
+    "nameRu": "Туркистон",
+    "nameEn": "Turkiston",
+    "lat": 41.37751,
+    "lng": 69.29602,
+    "openedYear": 2020,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Yunusobod Line",
+      "Юнусабадская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D1%80%D0%BA%D0%B8%D1%81%D1%82%D0%BE%D0%BD_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Turkiston_(Tashkent_Metro)",
+    "nameLocal": "Turkiston"
+  },
+  {
+    "wikidataId": "Q97344283",
+    "nameRu": "Янгиобод",
+    "nameEn": "Yangiobod",
+    "lat": 41.255464,
+    "lng": 69.358087,
+    "openedYear": 2020,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "The thirtieth anniversary of Uzbekistan's independence Line",
+      "Линия Тридцатилетия независимости Узбекистана"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BD%D0%B3%D0%B8%D0%BE%D0%B1%D0%BE%D0%B4_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Yangiobod_(Tashkent_Metro)",
+    "nameLocal": "Yangiobod (metro bekati)"
+  },
+  {
+    "wikidataId": "Q97344240",
+    "nameRu": "Яшнобод",
+    "nameEn": "Yashnobod",
+    "lat": 41.297759,
+    "lng": 69.349739,
+    "openedYear": 2020,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "The thirtieth anniversary of Uzbekistan's independence Line",
+      "Линия Тридцатилетия независимости Узбекистана"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%AF%D1%88%D0%BD%D0%B0%D0%B1%D0%B0%D0%B4_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Yashnobod_(Tashkent_Metro)",
+    "nameLocal": "Ohangaron (metro bekati)"
+  },
+  {
+    "wikidataId": "Q12832415",
+    "nameRu": "Юнусабад",
+    "nameEn": "Yunusobod",
+    "lat": 41.36664,
+    "lng": 69.29211,
+    "openedYear": 2020,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Yunusobod Line",
+      "Юнусабадская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%AE%D0%BD%D1%83%D1%81%D0%B0%D0%B1%D0%B0%D0%B4_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Yunusobod_(Tashkent_Metro)",
+    "nameLocal": "Yunusobod (metro bekati)"
+  },
+  {
+    "wikidataId": "Q117868791",
+    "nameRu": "Хонобод",
+    "nameEn": "Honobod",
+    "lat": 41.23001,
+    "lng": 69.270435,
+    "openedYear": 2023,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "The thirtieth anniversary of Uzbekistan's independence Line",
+      "Линия Тридцатилетия независимости Узбекистана"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A5%D0%BE%D0%BD%D0%BE%D0%B1%D0%BE%D0%B4_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Xonobod_(Tashkent_Metro)",
+    "nameLocal": "Xonobod (metro bekati)"
+  },
+  {
+    "wikidataId": "Q117865934",
+    "nameRu": "Киёт",
+    "nameEn": "Kiyot",
+    "lat": 41.24447,
+    "lng": 69.299643,
+    "openedYear": 2023,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "The thirtieth anniversary of Uzbekistan's independence Line",
+      "Линия Тридцатилетия независимости Узбекистана"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B8%D1%91%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Qiyot_(Tashkent_Metro)",
+    "nameLocal": "Qiyot"
+  },
+  {
+    "wikidataId": "Q117865916",
+    "nameRu": "Матонат",
+    "nameEn": "Matonat",
+    "lat": 41.244451,
+    "lng": 69.308345,
+    "openedYear": 2023,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "The thirtieth anniversary of Uzbekistan's independence Line",
+      "Линия Тридцатилетия независимости Узбекистана"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%82%D0%BE%D0%BD%D0%B0%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Matonat_(Tashkent_Metro)",
+    "nameLocal": "Matonat (metro bekati)"
+  },
+  {
+    "wikidataId": "Q117868715",
+    "nameRu": "Толарик",
+    "nameEn": "Tolaryk",
+    "lat": 41.244498,
+    "lng": 69.284877,
+    "openedYear": 2023,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "The thirtieth anniversary of Uzbekistan's independence Line",
+      "Линия Тридцатилетия независимости Узбекистана"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D0%BB%D0%B0%D1%80%D0%B8%D0%BA_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Tolariq_(Tashkent_Metro)",
+    "nameLocal": "Tolariq (metro bekati)"
+  }
+]

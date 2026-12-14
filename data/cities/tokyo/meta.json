@@ -1,0 +1,46 @@
+{
+  "slug": "tokyo",
+  "nameRu": "Токио",
+  "nameEn": "Tokyo",
+  "country": "Japan",
+  "region": "world",
+  "networkQid": "Q232297",
+  "systemNameRu": "Токийский метрополитен (Tokyo Metro)",
+  "systemNameEn": "Tokyo Metro",
+  "openedYear": 1927,
+  "officialMapUrl": "https://www.tokyometro.jp/en/subwaymap/",
+  "wikiUrl": "https://en.wikipedia.org/wiki/List_of_Tokyo_Metro_stations",
+  "commonsQuery": "filetype:svg Tokyo Subway Linemap en",
+  "style": {
+    "grid": "soft-octolinear",
+    "font": "Shin Go / Frutiger",
+    "stationMarker": "coded-circle-pill",
+    "transferMarker": "white-capsule"
+  },
+  "stats": {
+    "stationsCollected": 111,
+    "withCoordinates": 111,
+    "withOpenedYear": 110,
+    "withRidership": 98,
+    "edgesCollected": 86,
+    "linesCollected": 27
+  },
+  "referenceMap": {
+    "file": "data/references/tokyo.png",
+    "commonsTitle": "File:Tokyo Subway Linemap en.svg",
+    "originalSvgUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Tokyo_Subway_Linemap_en.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sizeKb": 2017
+  },
+  "error": null,
+  "cityQid": "Q1490",
+  "systemRidership": {
+    "annualMillions": 2400,
+    "dailyThousands": 6500,
+    "source": "Tokyo Metro"
+  },
+  "ridershipDataset": {
+    "source": "Tokyo Metro (FY2025) & Toei Subway (FY2024)",
+    "year": 2025,
+    "matchedStations": 98
+  }
+}

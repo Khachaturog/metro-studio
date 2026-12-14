@@ -1,0 +1,46 @@
+{
+  "slug": "saint-petersburg",
+  "nameRu": "Санкт-Петербург",
+  "nameEn": "Saint Petersburg",
+  "country": "Russia",
+  "region": "russia",
+  "networkQid": "Q250229",
+  "systemNameRu": "Петербургский метрополитен",
+  "systemNameEn": "Saint Petersburg Metro",
+  "openedYear": 1955,
+  "officialMapUrl": "https://www.metro.spb.ru/map.html",
+  "wikiUrl": "https://ru.wikipedia.org/wiki/Список_станций_Петербургского_метрополитена",
+  "commonsQuery": "filetype:svg Saint Petersburg Metro map ru",
+  "style": {
+    "grid": "octolinear",
+    "font": "PT Sans / Helios",
+    "stationMarker": "circle-dot",
+    "transferMarker": "connected-circles"
+  },
+  "stats": {
+    "stationsCollected": 88,
+    "withCoordinates": 88,
+    "withOpenedYear": 74,
+    "withRidership": 64,
+    "edgesCollected": 78,
+    "linesCollected": 6
+  },
+  "referenceMap": {
+    "file": "data/references/saint-petersburg.png",
+    "commonsTitle": "File:Blue Line SPb Metro map Snitovsky version.svg",
+    "originalSvgUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Blue_Line_SPb_Metro_map_Snitovsky_version.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sizeKb": 460
+  },
+  "error": null,
+  "cityQid": "Q656",
+  "systemRidership": {
+    "annualMillions": 690,
+    "dailyThousands": 1900,
+    "source": "ГУП Петербургский метрополитен"
+  },
+  "ridershipDataset": {
+    "source": "ГУП «Петербургский метрополитен» (официальная статистика)",
+    "year": 2018,
+    "matchedStations": 64
+  }
+}

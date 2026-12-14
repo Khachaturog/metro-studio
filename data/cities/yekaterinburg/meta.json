@@ -1,0 +1,41 @@
+{
+  "slug": "yekaterinburg",
+  "nameRu": "Екатеринбург",
+  "nameEn": "Yekaterinburg",
+  "country": "Russia",
+  "region": "russia",
+  "networkQid": "Q750455",
+  "systemNameRu": "Екатеринбургский метрополитен",
+  "systemNameEn": "Yekaterinburg Metro",
+  "openedYear": 1991,
+  "officialMapUrl": "https://metro-ektb.ru/",
+  "wikiUrl": "https://ru.wikipedia.org/wiki/Список_станций_Екатеринбургского_метрополитена",
+  "commonsQuery": "filetype:svg Yekaterinburg Metro map",
+  "style": {
+    "grid": "vertical-linear",
+    "font": "Sans-serif",
+    "stationMarker": "circle",
+    "transferMarker": "none"
+  },
+  "stats": {
+    "stationsCollected": 10,
+    "withCoordinates": 10,
+    "withOpenedYear": 9,
+    "withRidership": 0,
+    "edgesCollected": 8,
+    "linesCollected": 1
+  },
+  "referenceMap": {
+    "file": "data/references/yekaterinburg.png",
+    "commonsTitle": "File:Jekaterinburg Metro Map.svg",
+    "originalSvgUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Jekaterinburg_Metro_Map.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sizeKb": 634
+  },
+  "error": null,
+  "cityQid": "Q887",
+  "systemRidership": {
+    "annualMillions": 46,
+    "dailyThousands": 126,
+    "source": "ЕМУП Екатеринбургский метрополитен"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "almaty",
+  "nameRu": "Алматы",
+  "nameEn": "Almaty",
+  "country": "Kazakhstan",
+  "region": "cis",
+  "networkQid": "Q487586",
+  "systemNameRu": "Алматинский метрополитен",
+  "systemNameEn": "Almaty Metro",
+  "openedYear": 2011,
+  "officialMapUrl": "https://metroalmaty.kz/",
+  "wikiUrl": "https://ru.wikipedia.org/wiki/Список_станций_Алматинского_метрополитена",
+  "commonsQuery": "filetype:svg Almaty Metro map",
+  "style": {
+    "grid": "octolinear",
+    "font": "Sans-serif",
+    "stationMarker": "circle",
+    "transferMarker": "none"
+  },
+  "stats": {
+    "stationsCollected": 11,
+    "withCoordinates": 11,
+    "withOpenedYear": 11,
+    "withRidership": 0,
+    "edgesCollected": 10,
+    "linesCollected": 1
+  },
+  "referenceMap": {
+    "file": "data/references/almaty.png",
+    "commonsTitle": "File:Almaty-metro-map-ru.svg",
+    "originalSvgUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Almaty-metro-map-ru.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sizeKb": 720
+  },
+  "error": null,
+  "cityQid": "Q35493",
+  "systemRidership": {
+    "annualMillions": 26,
+    "dailyThousands": 71,
+    "source": "КГП Метрополитен Алматы"
+  }
+}

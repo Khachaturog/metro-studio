@@ -1,0 +1,182 @@
+[
+  {
+    "fromQid": "Q27156738",
+    "toQid": "Q27156748",
+    "fromName": "Переспа",
+    "toName": "Комаровская",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 755
+  },
+  {
+    "fromQid": "Q27156748",
+    "toQid": "Q27156764",
+    "fromName": "Комаровская",
+    "toName": "Парк Дружбы Народов (станция метро)",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1266
+  },
+  {
+    "fromQid": "Q27156738",
+    "toQid": "Q4365831",
+    "fromName": "Переспа",
+    "toName": "Юбилейная площадь",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1802
+  },
+  {
+    "fromQid": "Q13032782",
+    "toQid": "Q4317004",
+    "fromName": "Аэродромная",
+    "toName": "Неморшанский сад",
+    "lineQid": "Q2889805",
+    "lineName": "Зеленолужская линия",
+    "lineColor": "#32CD32",
+    "distanceMeters": 2114
+  },
+  {
+    "fromQid": "Q13032785",
+    "toQid": "Q4365831",
+    "fromName": "Площадь Франтишка Богушевича",
+    "toName": "Юбилейная площадь",
+    "lineQid": "Q2889805",
+    "lineName": "Зеленолужская линия",
+    "lineColor": "#32CD32",
+    "distanceMeters": 944
+  },
+  {
+    "fromQid": "Q13032785",
+    "toQid": "Q3179335",
+    "fromName": "Площадь Франтишка Богушевича",
+    "toName": "Вокзальная",
+    "lineQid": "Q2889805",
+    "lineName": "Зеленолужская линия",
+    "lineColor": "#32CD32",
+    "distanceMeters": 948
+  },
+  {
+    "fromQid": "Q1988573",
+    "toQid": "Q2368263",
+    "fromName": "Грушевка",
+    "toName": "Институт культуры",
+    "lineQid": "Q28604",
+    "lineName": "Московская линия",
+    "lineColor": "#000080",
+    "distanceMeters": 1655
+  },
+  {
+    "fromQid": "Q1988573",
+    "toQid": "Q1988673",
+    "fromName": "Грушевка",
+    "toName": "Михалово",
+    "lineQid": "Q28604",
+    "lineName": "Московская линия",
+    "lineColor": "#000080",
+    "distanceMeters": 1611
+  },
+  {
+    "fromQid": "Q1988673",
+    "toQid": "Q1988702",
+    "fromName": "Михалово",
+    "toName": "Петровщина",
+    "lineQid": "Q28604",
+    "lineName": "Московская линия",
+    "lineColor": "#000080",
+    "distanceMeters": 1506
+  },
+  {
+    "fromQid": "Q1988702",
+    "toQid": "Q1992961",
+    "fromName": "Петровщина",
+    "toName": "Малиновка",
+    "lineQid": "Q28604",
+    "lineName": "Московская линия",
+    "lineColor": "#000080",
+    "distanceMeters": 1828
+  },
+  {
+    "fromQid": "Q2368178",
+    "toQid": "Q2446367",
+    "fromName": "Купаловская",
+    "toName": "Первомайская",
+    "lineQid": "Q2638932",
+    "lineName": "Автозаводская линия",
+    "lineColor": "#EE1E26",
+    "distanceMeters": 961
+  },
+  {
+    "fromQid": "Q2368186",
+    "toQid": "Q2368263",
+    "fromName": "Площадь Ленина",
+    "toName": "Институт культуры",
+    "lineQid": "Q28604",
+    "lineName": "Московская линия",
+    "lineColor": "#000080",
+    "distanceMeters": 891
+  },
+  {
+    "fromQid": "Q2368186",
+    "toQid": "Q2625749",
+    "fromName": "Площадь Ленина",
+    "toName": "Октябрьская",
+    "lineQid": "Q28604",
+    "lineName": "Московская линия",
+    "lineColor": "#000080",
+    "distanceMeters": 1487
+  },
+  {
+    "fromQid": "Q2442805",
+    "toQid": "Q2445504",
+    "fromName": "Молодёжная",
+    "toName": "Фрунзенская",
+    "lineQid": "Q2638932",
+    "lineName": "Автозаводская линия",
+    "lineColor": "#EE1E26",
+    "distanceMeters": 1207
+  },
+  {
+    "fromQid": "Q2442831",
+    "toQid": "Q2444858",
+    "fromName": "Кунцевщина",
+    "toName": "Каменная горка",
+    "lineQid": "Q2638932",
+    "lineName": "Автозаводская линия",
+    "lineColor": "#EE1E26",
+    "distanceMeters": 1330
+  },
+  {
+    "fromQid": "Q2442831",
+    "toQid": "Q2444837",
+    "fromName": "Кунцевщина",
+    "toName": "Спортивная",
+    "lineQid": "Q2638932",
+    "lineName": "Автозаводская линия",
+    "lineColor": "#EE1E26",
+    "distanceMeters": 1562
+  },
+  {
+    "fromQid": "Q27156748",
+    "toQid": "Q27156764",
+    "fromName": "Комаровская",
+    "toName": "Парк Дружбы Народов (станция метро)",
+    "lineQid": "Q2889805",
+    "lineName": "Зеленолужская линия",
+    "lineColor": "#32CD32",
+    "distanceMeters": 1266
+  },
+  {
+    "fromQid": "Q4317004",
+    "toQid": "Q4424074",
+    "fromName": "Неморшанский сад",
+    "toName": "Слуцкий Гостинец",
+    "lineQid": "Q2889805",
+    "lineName": "Зеленолужская линия",
+    "lineColor": "#32CD32",
+    "distanceMeters": 899
+  }
+]

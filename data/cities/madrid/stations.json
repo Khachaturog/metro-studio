@@ -1,0 +1,4170 @@
+[
+  {
+    "wikidataId": "Q2479784",
+    "nameRu": "Бильбао",
+    "nameEn": "Bilbao",
+    "lat": 40.4291,
+    "lng": -3.70214,
+    "openedYear": 1919,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Madrid Metro Line 4",
+      "Линия 1",
+      "Линия 4"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D0%B8%D0%BB%D1%8C%D0%B1%D0%B0%D0%BE_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Bilbao_(Madrid_Metro)",
+    "nameLocal": "Bilbao"
+  },
+  {
+    "wikidataId": "Q482378",
+    "nameRu": "Chamberí",
+    "nameEn": "Chamberí",
+    "lat": 40.4323,
+    "lng": -3.69772,
+    "openedYear": 1919,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Линия 1"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Chamber%C3%AD_(Madrid_Metro)",
+    "nameLocal": "Chamberí"
+  },
+  {
+    "wikidataId": "Q2420839",
+    "nameRu": "Куатро-Каминос",
+    "nameEn": "Cuatro Caminos",
+    "lat": 40.446956,
+    "lng": -3.703975,
+    "openedYear": 1919,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Madrid Metro Line 2",
+      "Madrid Metro Line 6",
+      "Линия 1",
+      "Линия 2",
+      "Линия 6 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%B0%D1%82%D1%80%D0%BE-%D0%9A%D0%B0%D0%BC%D0%B8%D0%BD%D0%BE%D1%81",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Cuatro_Caminos_(Madrid_Metro)",
+    "nameLocal": "Cuatro Caminos"
+  },
+  {
+    "wikidataId": "Q2729745",
+    "nameRu": "Гран Виа",
+    "nameEn": "Gran Vía",
+    "lat": 40.42,
+    "lng": -3.701667,
+    "openedYear": 1919,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Madrid Metro Line 5",
+      "Линия 1",
+      "Линия 5 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D0%BD-%D0%92%D0%B8%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Gran_V%C3%ADa_(Madrid_Metro)",
+    "nameLocal": "Gran Vía"
+  },
+  {
+    "wikidataId": "Q1113361",
+    "nameRu": "Иглесия",
+    "nameEn": "Iglesia",
+    "lat": 40.4349,
+    "lng": -3.69872,
+    "openedYear": 1919,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Линия 1"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%98%D0%B3%D0%BB%D0%B5%D1%81%D0%B8%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Iglesia_(Madrid_Metro)",
+    "nameLocal": "Iglesia"
+  },
+  {
+    "wikidataId": "Q2479349",
+    "nameRu": "Риос-Росас",
+    "nameEn": "Ríos Rosas",
+    "lat": 40.4419,
+    "lng": -3.70162,
+    "openedYear": 1919,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Линия 1"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B8%D0%BE%D1%81-%D0%A0%D0%BE%D1%81%D0%B0%D1%81_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/R%C3%ADos_Rosas_(Madrid_Metro)",
+    "nameLocal": "Ríos Rosas"
+  },
+  {
+    "wikidataId": "Q1766008",
+    "nameRu": "Соль",
+    "nameEn": "Sol",
+    "lat": 40.416667,
+    "lng": -3.703333,
+    "openedYear": 1919,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Madrid Metro Line 2",
+      "Madrid Metro Line 3",
+      "Линия 1",
+      "Линия 2",
+      "Линия 3"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D0%BB%D1%8C_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Sol_(Madrid_Metro)",
+    "nameLocal": "Sol"
+  },
+  {
+    "wikidataId": "Q2479844",
+    "nameRu": "Трибуналь",
+    "nameEn": "Tribunal",
+    "lat": 40.4254,
+    "lng": -3.70098,
+    "openedYear": 1919,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Madrid Metro Line 10",
+      "Линия 1"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B8%D0%B1%D1%83%D0%BD%D0%B0%D0%BB%D1%8C_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Tribunal_(Madrid_Metro)",
+    "nameLocal": "Tribunal"
+  },
+  {
+    "wikidataId": "Q2473940",
+    "nameRu": "Антон-Мартин",
+    "nameEn": "Antón Martín",
+    "lat": 40.4121,
+    "lng": -3.69937,
+    "openedYear": 1921,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Линия 1"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D1%82%D0%BE%D0%BD-%D0%9C%D0%B0%D1%80%D1%82%D0%B8%D0%BD_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ant%C3%B3n_Mart%C3%ADn_(Madrid_Metro)",
+    "nameLocal": "Antón Martín"
+  },
+  {
+    "wikidataId": "Q2016175",
+    "nameRu": "Художественная станция",
+    "nameEn": "Estación del Arte",
+    "lat": 40.408889,
+    "lng": -3.6925,
+    "openedYear": 1921,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Линия 1"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A5%D1%83%D0%B4%D0%BE%D0%B6%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Estaci%C3%B3n_del_Arte_(Madrid_Metro)",
+    "nameLocal": "Estación del Arte"
+  },
+  {
+    "wikidataId": "Q2474438",
+    "nameRu": "Тирсо-де-Молина",
+    "nameEn": "Tirso de Molina",
+    "lat": 40.4123,
+    "lng": -3.70467,
+    "openedYear": 1921,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Линия 1"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B8%D1%80%D1%81%D0%BE-%D0%B4%D0%B5-%D0%9C%D0%BE%D0%BB%D0%B8%D0%BD%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Tirso_de_Molina_(Madrid_Metro)",
+    "nameLocal": "Tirso de Molina"
+  },
+  {
+    "wikidataId": "Q2479001",
+    "nameRu": "Менендес-Пелайо",
+    "nameEn": "Menéndez Pelayo",
+    "lat": 40.4045,
+    "lng": -3.68061,
+    "openedYear": 1923,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Линия 1"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%BD%D0%B5%D0%BD%D0%B4%D0%B5%D1%81-%D0%9F%D0%B5%D0%BB%D0%B0%D0%B9%D0%BE_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Men%C3%A9ndez_Pelayo_(Madrid_Metro)",
+    "nameLocal": "Menéndez Pelayo"
+  },
+  {
+    "wikidataId": "Q2479769",
+    "nameRu": "Пасифико",
+    "nameEn": "Pacífico",
+    "lat": 40.4013,
+    "lng": -3.67508,
+    "openedYear": 1923,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Madrid Metro Line 6",
+      "Линия 1",
+      "Линия 6 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%81%D0%B8%D1%84%D0%B8%D0%BA%D0%BE_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Pac%C3%ADfico_(Madrid_Metro)",
+    "nameLocal": "Pacífico"
+  },
+  {
+    "wikidataId": "Q2479039",
+    "nameRu": "Puente de Vallecas",
+    "nameEn": "Puente de Vallecas",
+    "lat": 40.3982,
+    "lng": -3.66901,
+    "openedYear": 1923,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Линия 1"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Puente_de_Vallecas_(Madrid_Metro)",
+    "nameLocal": "Puente de Vallecas"
+  },
+  {
+    "wikidataId": "Q2481227",
+    "nameRu": "Banco de España",
+    "nameEn": "Banco de España",
+    "lat": 40.4192,
+    "lng": -3.69501,
+    "openedYear": 1924,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 2",
+      "Линия 2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Banco_de_Espa%C3%B1a_(Madrid_Metro)",
+    "nameLocal": "Banco de España"
+  },
+  {
+    "wikidataId": "Q955699",
+    "nameRu": "Goya",
+    "nameEn": "Goya",
+    "lat": 40.42444,
+    "lng": -3.67556,
+    "openedYear": 1924,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 2",
+      "Madrid Metro Line 4",
+      "Линия 2",
+      "Линия 4"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Goya_(Madrid_Metro)",
+    "nameLocal": "Goya"
+  },
+  {
+    "wikidataId": "Q2056869",
+    "nameRu": "Manuel Becerra",
+    "nameEn": "Manuel Becerra",
+    "lat": 40.4279,
+    "lng": -3.66912,
+    "openedYear": 1924,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 2",
+      "Madrid Metro Line 6",
+      "Линия 2",
+      "Линия 6 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Manuel_Becerra_(Madrid_Metro)",
+    "nameLocal": "Manuel Becerra"
+  },
+  {
+    "wikidataId": "Q582040",
+    "nameRu": "Príncipe de Vergara",
+    "nameEn": "Príncipe de Vergara",
+    "lat": 40.4229,
+    "lng": -3.68012,
+    "openedYear": 1924,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 2",
+      "Madrid Metro Line 9",
+      "Линия 2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Pr%C3%ADncipe_de_Vergara_(Madrid_Metro)",
+    "nameLocal": "Príncipe de Vergara"
+  },
+  {
+    "wikidataId": "Q2056874",
+    "nameRu": "Retiro",
+    "nameEn": "Retiro",
+    "lat": 40.4207,
+    "lng": -3.68587,
+    "openedYear": 1924,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 2",
+      "Линия 2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Retiro_(Madrid_Metro)",
+    "nameLocal": "Retiro"
+  },
+  {
+    "wikidataId": "Q2056503",
+    "nameRu": "Севилья",
+    "nameEn": "Sevilla",
+    "lat": 40.4182,
+    "lng": -3.69824,
+    "openedYear": 1924,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 2",
+      "Линия 2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Sevilla_(Madrid_Metro)",
+    "nameLocal": "Sevilla"
+  },
+  {
+    "wikidataId": "Q2014690",
+    "nameRu": "Ventas",
+    "nameEn": "Ventas",
+    "lat": 40.4309,
+    "lng": -3.66364,
+    "openedYear": 1924,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 2",
+      "Madrid Metro Line 5",
+      "Линия 2",
+      "Линия 5 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ventas_(Madrid_Metro)",
+    "nameLocal": "Ventas"
+  },
+  {
+    "wikidataId": "Q2219895",
+    "nameRu": "Noviciado",
+    "nameEn": "Noviciado",
+    "lat": 40.424242,
+    "lng": -3.707438,
+    "openedYear": 1925,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 2",
+      "Линия 2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Noviciado_(Madrid_Metro)",
+    "nameLocal": "Noviciado"
+  },
+  {
+    "wikidataId": "Q2527066",
+    "nameRu": "Принсипе-Пио",
+    "nameEn": "Príncipe Pío",
+    "lat": 40.4214,
+    "lng": -3.71889,
+    "openedYear": 1925,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 10",
+      "Madrid Metro Line 6",
+      "Ramal",
+      "Линия 6 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Pr%C3%ADncipe_P%C3%ADo_(Madrid_Metro)",
+    "nameLocal": "Príncipe Pío"
+  },
+  {
+    "wikidataId": "Q747162",
+    "nameRu": "Quevedo",
+    "nameEn": "Quevedo",
+    "lat": 40.433611,
+    "lng": -3.704722,
+    "openedYear": 1925,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 2",
+      "Линия 2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Quevedo_(Madrid_Metro)",
+    "nameLocal": "Quevedo"
+  },
+  {
+    "wikidataId": "Q2055810",
+    "nameRu": "San Bernardo",
+    "nameEn": "San Bernardo",
+    "lat": 40.4302,
+    "lng": -3.70576,
+    "openedYear": 1925,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 2",
+      "Madrid Metro Line 4",
+      "Линия 2",
+      "Линия 4"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/San_Bernardo_(Madrid_Metro)",
+    "nameLocal": "San Bernardo"
+  },
+  {
+    "wikidataId": "Q2125964",
+    "nameRu": "Santo Domingo",
+    "nameEn": "Santo Domingo",
+    "lat": 40.42,
+    "lng": -3.70806,
+    "openedYear": 1925,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 2",
+      "Линия 2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Santo_Domingo_(Madrid_Metro)",
+    "nameLocal": "Santo Domingo"
+  },
+  {
+    "wikidataId": "Q2736048",
+    "nameRu": "Опера",
+    "nameEn": "Ópera",
+    "lat": 40.4181,
+    "lng": -3.70934,
+    "openedYear": 1925,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 2",
+      "Madrid Metro Line 5",
+      "Ramal",
+      "Линия 2",
+      "Линия 5 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%9C%D0%B0%D0%B4%D1%80%D0%B8%D0%B4)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/%C3%93pera_(Madrid_Metro)",
+    "nameLocal": "Ópera"
+  },
+  {
+    "wikidataId": "Q664440",
+    "nameRu": "Alvarado",
+    "nameEn": "Alvarado",
+    "lat": 40.4501,
+    "lng": -3.70336,
+    "openedYear": 1929,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Линия 1"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Alvarado_(Madrid_Metro)",
+    "nameLocal": "Alvarado"
+  },
+  {
+    "wikidataId": "Q2055525",
+    "nameRu": "Estrecho",
+    "nameEn": "Estrecho",
+    "lat": 40.453733,
+    "lng": -3.702961,
+    "openedYear": 1929,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Линия 1"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Estrecho_(Madrid_Metro)",
+    "nameLocal": "Estrecho"
+  },
+  {
+    "wikidataId": "Q515413",
+    "nameRu": "Tetuán",
+    "nameEn": "Tetuán",
+    "lat": 40.460419,
+    "lng": -3.698433,
+    "openedYear": 1929,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Линия 1"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Tetu%C3%A1n_(Madrid_Metro)",
+    "nameLocal": "Tetuán"
+  },
+  {
+    "wikidataId": "Q2055658",
+    "nameRu": "Diego de León",
+    "nameEn": "Diego de León",
+    "lat": 40.4348,
+    "lng": -3.67476,
+    "openedYear": 1932,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 4",
+      "Madrid Metro Line 5",
+      "Madrid Metro Line 6",
+      "Линия 4",
+      "Линия 5 (Мадридский метрополитен)",
+      "Линия 6 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Diego_de_Le%C3%B3n_(Madrid_Metro)",
+    "nameLocal": "Diego de León"
+  },
+  {
+    "wikidataId": "Q2479567",
+    "nameRu": "Lista",
+    "nameEn": "Lista",
+    "lat": 40.4292,
+    "lng": -3.67542,
+    "openedYear": 1932,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 4",
+      "Линия 4"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Lista_(Madrid_Metro)",
+    "nameLocal": "Lista"
+  },
+  {
+    "wikidataId": "Q2305840",
+    "nameRu": "Embajadores",
+    "nameEn": "Embajadores",
+    "lat": 40.404639,
+    "lng": -3.702583,
+    "openedYear": 1936,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 3",
+      "Линия 3"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Embajadores_(Madrid_Metro)",
+    "nameLocal": "Embajadores"
+  },
+  {
+    "wikidataId": "Q388743",
+    "nameRu": "Лавапьес",
+    "nameEn": "Lavapiés",
+    "lat": 40.4085,
+    "lng": -3.70076,
+    "openedYear": 1936,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 3",
+      "Линия 3"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Lavapi%C3%A9s_(Madrid_Metro)",
+    "nameLocal": "Lavapiés"
+  },
+  {
+    "wikidataId": "Q1890537",
+    "nameRu": "Argüelles",
+    "nameEn": "Argüelles",
+    "lat": 40.4306,
+    "lng": -3.71634,
+    "openedYear": 1941,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 3",
+      "Madrid Metro Line 4",
+      "Madrid Metro Line 6",
+      "Линия 3",
+      "Линия 4",
+      "Линия 6 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Arg%C3%BCelles_(Madrid_Metro)",
+    "nameLocal": "Argüelles"
+  },
+  {
+    "wikidataId": "Q2055072",
+    "nameRu": "Кальяо",
+    "nameEn": "Callao",
+    "lat": 40.4201,
+    "lng": -3.70565,
+    "openedYear": 1941,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 3",
+      "Madrid Metro Line 5",
+      "Линия 3",
+      "Линия 5 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Callao_(Madrid_Metro)",
+    "nameLocal": "Callao"
+  },
+  {
+    "wikidataId": "Q776249",
+    "nameRu": "Plaza de España",
+    "nameEn": "Plaza de España",
+    "lat": 40.4234,
+    "lng": -3.71123,
+    "openedYear": 1941,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 10",
+      "Madrid Metro Line 3",
+      "Линия 3"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Plaza_de_Espa%C3%B1a_(Madrid_Metro)",
+    "nameLocal": "Plaza de España"
+  },
+  {
+    "wikidataId": "Q2378663",
+    "nameRu": "Ventura Rodríguez",
+    "nameEn": "Ventura Rodríguez",
+    "lat": 40.4272,
+    "lng": -3.7138,
+    "openedYear": 1941,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 3",
+      "Линия 3"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ventura_Rodr%C3%ADguez_(Madrid_Metro)",
+    "nameLocal": "Ventura Rodríguez"
+  },
+  {
+    "wikidataId": "Q2481198",
+    "nameRu": "Alonso Martínez",
+    "nameEn": "Alonso Martínez",
+    "lat": 40.427529,
+    "lng": -3.695719,
+    "openedYear": 1944,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 10",
+      "Madrid Metro Line 4",
+      "Madrid Metro Line 5",
+      "Линия 4",
+      "Линия 5 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Alonso_Mart%C3%ADnez_(Madrid_Metro)",
+    "nameLocal": "Alonso Martínez"
+  },
+  {
+    "wikidataId": "Q2481248",
+    "nameRu": "Colón",
+    "nameEn": "Colón",
+    "lat": 40.4254,
+    "lng": -3.69098,
+    "openedYear": 1944,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 4",
+      "Линия 4"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Col%C3%B3n_(Madrid_Metro)",
+    "nameLocal": "Colón"
+  },
+  {
+    "wikidataId": "Q2481179",
+    "nameRu": "Serrano",
+    "nameEn": "Serrano",
+    "lat": 40.4254,
+    "lng": -3.68662,
+    "openedYear": 1944,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 4",
+      "Линия 4"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Serrano_(Madrid_Metro)",
+    "nameLocal": "Serrano"
+  },
+  {
+    "wikidataId": "Q2481170",
+    "nameRu": "Velázquez",
+    "nameEn": "Velázquez",
+    "lat": 40.425,
+    "lng": -3.68293,
+    "openedYear": 1944,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 4",
+      "Линия 4"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Vel%C3%A1zquez_(Madrid_Metro)",
+    "nameLocal": "Velázquez"
+  },
+  {
+    "wikidataId": "Q3306947",
+    "nameRu": "Delicias",
+    "nameEn": "Delicias",
+    "lat": 40.3984,
+    "lng": -3.69422,
+    "openedYear": 1949,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 3",
+      "Линия 3"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Delicias_(Madrid_Metro)",
+    "nameLocal": "Delicias"
+  },
+  {
+    "wikidataId": "Q2481204",
+    "nameRu": "Palos de la Frontera",
+    "nameEn": "Palos de la Frontera",
+    "lat": 40.4031,
+    "lng": -3.69418,
+    "openedYear": 1949,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 3",
+      "Линия 3"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Palos_de_la_Frontera_(Madrid_Metro)",
+    "nameLocal": "Palos de la Frontera"
+  },
+  {
+    "wikidataId": "Q2056839",
+    "nameRu": "Legazpi",
+    "nameEn": "Legazpi",
+    "lat": 40.3911,
+    "lng": -3.695,
+    "openedYear": 1951,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 3",
+      "Madrid Metro Line 6",
+      "Линия 3",
+      "Линия 6 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Legazpi_(Madrid_Metro)",
+    "nameLocal": "Legazpi"
+  },
+  {
+    "wikidataId": "Q2058531",
+    "nameRu": "Aluche Interchange",
+    "nameEn": "Aluche Interchange",
+    "lat": 40.385694,
+    "lng": -3.76075,
+    "openedYear": 1961,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 5",
+      "Линия 5 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Aluche_(Madrid_Metro)",
+    "nameLocal": "Intercambiador de Aluche"
+  },
+  {
+    "wikidataId": "Q2059269",
+    "nameRu": "Batán",
+    "nameEn": "Batán",
+    "lat": 40.4078,
+    "lng": -3.75312,
+    "openedYear": 1961,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 10"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Bat%C3%A1n_(Madrid_Metro)",
+    "nameLocal": "Batán"
+  },
+  {
+    "wikidataId": "Q2481364",
+    "nameRu": "Campamento",
+    "nameEn": "Campamento",
+    "lat": 40.3948,
+    "lng": -3.7681,
+    "openedYear": 1961,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 5",
+      "Линия 5 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Campamento_(Madrid_Metro)",
+    "nameLocal": "Campamento"
+  },
+  {
+    "wikidataId": "Q2056760",
+    "nameRu": "Carabanchel",
+    "nameEn": "Carabanchel",
+    "lat": 40.3879,
+    "lng": -3.74465,
+    "openedYear": 1961,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 5",
+      "Линия 5 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Carabanchel_(Madrid_Metro)",
+    "nameLocal": "Carabanchel"
+  },
+  {
+    "wikidataId": "Q2057577",
+    "nameRu": "Empalme",
+    "nameEn": "Empalme",
+    "lat": 40.3908,
+    "lng": -3.76636,
+    "openedYear": 1961,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 5",
+      "Линия 5 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Empalme_(Madrid_Metro)",
+    "nameLocal": "Empalme"
+  },
+  {
+    "wikidataId": "Q1902898",
+    "nameRu": "Lago",
+    "nameEn": "Lago",
+    "lat": 40.41639,
+    "lng": -3.735,
+    "openedYear": 1961,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 10"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Lago_(Madrid_Metro)",
+    "nameLocal": "Lago"
+  },
+  {
+    "wikidataId": "Q2463399",
+    "nameRu": "Пласа-де-Кастилья",
+    "nameEn": "Plaza de Castilla",
+    "lat": 40.4669,
+    "lng": -3.6892,
+    "openedYear": 1961,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Madrid Metro Line 10",
+      "Madrid Metro Line 9",
+      "Линия 1"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Plaza_de_Castilla_(Madrid_Metro)",
+    "nameLocal": "Plaza de Castilla"
+  },
+  {
+    "wikidataId": "Q2055837",
+    "nameRu": "Valdeacederas",
+    "nameEn": "Valdeacederas",
+    "lat": 40.4643,
+    "lng": -3.69578,
+    "openedYear": 1961,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Линия 1"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Valdeacederas_(Madrid_Metro)",
+    "nameLocal": "Valdeacederas"
+  },
+  {
+    "wikidataId": "Q2696516",
+    "nameRu": "Nueva Numancia",
+    "nameEn": "Nueva Numancia",
+    "lat": 40.395,
+    "lng": -3.663,
+    "openedYear": 1962,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Линия 1"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Nueva_Numancia_(Madrid_Metro)",
+    "nameLocal": "Nueva Numancia"
+  },
+  {
+    "wikidataId": "Q2479031",
+    "nameRu": "Portazgo",
+    "nameEn": "Portazgo",
+    "lat": 40.393,
+    "lng": -3.65909,
+    "openedYear": 1962,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Линия 1"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Portazgo_(Madrid_Metro)",
+    "nameLocal": "Portazgo"
+  },
+  {
+    "wikidataId": "Q2449141",
+    "nameRu": "Moncloa",
+    "nameEn": "Moncloa",
+    "lat": 40.43444,
+    "lng": -3.71944,
+    "openedYear": 1963,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 3",
+      "Madrid Metro Line 6",
+      "Линия 3",
+      "Линия 6 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Moncloa_(Madrid_Metro)",
+    "nameLocal": "Estación de Moncloa"
+  },
+  {
+    "wikidataId": "Q2054883",
+    "nameRu": "Ciudad Lineal",
+    "nameEn": "Ciudad Lineal",
+    "lat": 40.438,
+    "lng": -3.63815,
+    "openedYear": 1964,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 5",
+      "Линия 5 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ciudad_Lineal_(Madrid_Metro)",
+    "nameLocal": "Ciudad Lineal"
+  },
+  {
+    "wikidataId": "Q2480869",
+    "nameRu": "El Carmen",
+    "nameEn": "El Carmen",
+    "lat": 40.4319,
+    "lng": -3.65759,
+    "openedYear": 1964,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 5",
+      "Линия 5 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/El_Carmen_(Madrid_Metro)",
+    "nameLocal": "El Carmen"
+  },
+  {
+    "wikidataId": "Q2697462",
+    "nameRu": "Pitis",
+    "nameEn": "Pitis",
+    "lat": 40.4951,
+    "lng": -3.72664,
+    "openedYear": 1964,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 7",
+      "Линия 7 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Pitis_(Madrid_Metro)",
+    "nameLocal": "Pitis"
+  },
+  {
+    "wikidataId": "Q384453",
+    "nameRu": "Pueblo Nuevo",
+    "nameEn": "Pueblo Nuevo",
+    "lat": 40.435631,
+    "lng": -3.642892,
+    "openedYear": 1964,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 5",
+      "Madrid Metro Line 7",
+      "Линия 5 (Мадридский метрополитен)",
+      "Линия 7 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Pueblo_Nuevo_(Madrid_Metro)",
+    "nameLocal": "Pueblo Nuevo"
+  },
+  {
+    "wikidataId": "Q2480845",
+    "nameRu": "Quintana",
+    "nameEn": "Quintana",
+    "lat": 40.4335,
+    "lng": -3.64733,
+    "openedYear": 1964,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 5",
+      "Линия 5 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Quintana_(Madrid_Metro)",
+    "nameLocal": "Quintana"
+  },
+  {
+    "wikidataId": "Q2483969",
+    "nameRu": "Acacias",
+    "nameEn": "Acacias",
+    "lat": 40.40392,
+    "lng": -3.70679,
+    "openedYear": 1968,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 5",
+      "Линия 5 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Acacias_(Madrid_Metro)",
+    "nameLocal": "Acacias"
+  },
+  {
+    "wikidataId": "Q1115250",
+    "nameRu": "La Latina",
+    "nameEn": "La Latina",
+    "lat": 40.411203,
+    "lng": -3.708453,
+    "openedYear": 1968,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 5",
+      "Линия 5 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/La_Latina_(Madrid_Metro)",
+    "nameLocal": "La Latina"
+  },
+  {
+    "wikidataId": "Q2056948",
+    "nameRu": "Marqués de Vadillo",
+    "nameEn": "Marqués de Vadillo",
+    "lat": 40.3975,
+    "lng": -3.71602,
+    "openedYear": 1968,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 5",
+      "Линия 5 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Marqu%C3%A9s_de_Vadillo_(Madrid_Metro)",
+    "nameLocal": "Marqués de Vadillo"
+  },
+  {
+    "wikidataId": "Q2057416",
+    "nameRu": "Oporto",
+    "nameEn": "Oporto",
+    "lat": 40.3885,
+    "lng": -3.7319,
+    "openedYear": 1968,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 5",
+      "Madrid Metro Line 6",
+      "Линия 5 (Мадридский метрополитен)",
+      "Линия 6 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Oporto_(Madrid_Metro)",
+    "nameLocal": "Oporto"
+  },
+  {
+    "wikidataId": "Q2056493",
+    "nameRu": "Pirámides",
+    "nameEn": "Pirámides",
+    "lat": 40.4025,
+    "lng": -3.711389,
+    "openedYear": 1968,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 5",
+      "Линия 5 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Pir%C3%A1mides_(Madrid_Metro)",
+    "nameLocal": "Pirámides"
+  },
+  {
+    "wikidataId": "Q2056515",
+    "nameRu": "Puerta de Toledo",
+    "nameEn": "Puerta de Toledo",
+    "lat": 40.4066,
+    "lng": -3.7113,
+    "openedYear": 1968,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 5",
+      "Линия 5 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Puerta_de_Toledo_(Madrid_Metro)",
+    "nameLocal": "Puerta de Toledo"
+  },
+  {
+    "wikidataId": "Q2696501",
+    "nameRu": "Urgel",
+    "nameEn": "Urgel",
+    "lat": 40.3933,
+    "lng": -3.72364,
+    "openedYear": 1968,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 5",
+      "Линия 5 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Urgel_(Madrid_Metro)",
+    "nameLocal": "Urgel"
+  },
+  {
+    "wikidataId": "Q616210",
+    "nameRu": "Vista Alegre",
+    "nameEn": "Vista Alegre",
+    "lat": 40.388808,
+    "lng": -3.739819,
+    "openedYear": 1968,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 5",
+      "Линия 5 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Vista_Alegre_(Madrid_Metro)",
+    "nameLocal": "Vista Alegre"
+  },
+  {
+    "wikidataId": "Q3676061",
+    "nameRu": "Chueca",
+    "nameEn": "Chueca",
+    "lat": 40.4229,
+    "lng": -3.69759,
+    "openedYear": 1970,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 5",
+      "Линия 5 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Chueca_(Madrid_Metro)",
+    "nameLocal": "Chueca"
+  },
+  {
+    "wikidataId": "Q782924",
+    "nameRu": "Núñez de Balboa",
+    "nameEn": "Núñez de Balboa",
+    "lat": 40.433,
+    "lng": -3.67973,
+    "openedYear": 1970,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 5",
+      "Madrid Metro Line 9",
+      "Линия 5 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/N%C3%BA%C3%B1ez_de_Balboa_(Madrid_Metro)",
+    "nameLocal": "Núñez de Balboa"
+  },
+  {
+    "wikidataId": "Q2056886",
+    "nameRu": "Rubén Darío",
+    "nameEn": "Rubén Darío",
+    "lat": 40.4333,
+    "lng": -3.68884,
+    "openedYear": 1970,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 5",
+      "Линия 5 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Rub%C3%A9n_Dar%C3%ADo_(Madrid_Metro)",
+    "nameLocal": "Rubén Darío"
+  },
+  {
+    "wikidataId": "Q2481187",
+    "nameRu": "Alfonso XIII",
+    "nameEn": "Alfonso XIII",
+    "lat": 40.4483,
+    "lng": -3.66789,
+    "openedYear": 1973,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 4",
+      "Линия 4"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Alfonso_XIII_(Madrid_Metro)",
+    "nameLocal": "Alfonso XIII"
+  },
+  {
+    "wikidataId": "Q730768",
+    "nameRu": "Avenida de América",
+    "nameEn": "Avenida de América",
+    "lat": 40.438611,
+    "lng": -3.675278,
+    "openedYear": 1973,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 4",
+      "Madrid Metro Line 6",
+      "Madrid Metro Line 7",
+      "Madrid Metro Line 9",
+      "Линия 4",
+      "Линия 6 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Avenida_de_Am%C3%A9rica_(Madrid_Metro)",
+    "nameLocal": "Avenida de América"
+  },
+  {
+    "wikidataId": "Q2056525",
+    "nameRu": "Prosperidad",
+    "nameEn": "Prosperidad",
+    "lat": 40.444,
+    "lng": -3.67448,
+    "openedYear": 1973,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 4",
+      "Линия 4"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Prosperidad_(Madrid_Metro)",
+    "nameLocal": "Prosperidad"
+  },
+  {
+    "wikidataId": "Q2481405",
+    "nameRu": "Ascao",
+    "nameEn": "Ascao",
+    "lat": 40.4302,
+    "lng": -3.64107,
+    "openedYear": 1974,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 7",
+      "Линия 7 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ascao_(Madrid_Metro)",
+    "nameLocal": "Ascao"
+  },
+  {
+    "wikidataId": "Q2480917",
+    "nameRu": "García Noblejas",
+    "nameEn": "García Noblejas",
+    "lat": 40.4289,
+    "lng": -3.63332,
+    "openedYear": 1974,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 7",
+      "Линия 7 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Garc%C3%ADa_Noblejas_(Madrid_Metro)",
+    "nameLocal": "García Noblejas"
+  },
+  {
+    "wikidataId": "Q2482052",
+    "nameRu": "Las Musas",
+    "nameEn": "Las Musas",
+    "lat": 40.4331,
+    "lng": -3.60768,
+    "openedYear": 1974,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 7",
+      "Линия 7 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Las_Musas_(Madrid_Metro)",
+    "nameLocal": "Las Musas"
+  },
+  {
+    "wikidataId": "Q2482075",
+    "nameRu": "San Blas",
+    "nameEn": "San Blas",
+    "lat": 40.4281,
+    "lng": -3.61562,
+    "openedYear": 1974,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 7",
+      "Линия 7 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/San_Blas_(Madrid_Metro)",
+    "nameLocal": "San Blas"
+  },
+  {
+    "wikidataId": "Q2481349",
+    "nameRu": "Simancas",
+    "nameEn": "Simancas",
+    "lat": 40.4279,
+    "lng": -3.62581,
+    "openedYear": 1974,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 7",
+      "Линия 7 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Simancas_(Madrid_Metro)",
+    "nameLocal": "Simancas"
+  },
+  {
+    "wikidataId": "Q2696985",
+    "nameRu": "Barrio de la Concepción",
+    "nameEn": "Barrio de la Concepción",
+    "lat": 40.438556,
+    "lng": -3.651694,
+    "openedYear": 1975,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 7",
+      "Линия 7 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Barrio_de_la_Concepci%C3%B3n_(Madrid_Metro)",
+    "nameLocal": "Barrio de la Concepción"
+  },
+  {
+    "wikidataId": "Q2058037",
+    "nameRu": "Cartagena",
+    "nameEn": "Cartagena",
+    "lat": 40.43934,
+    "lng": -3.67208,
+    "openedYear": 1975,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 7",
+      "Линия 7 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Cartagena_(Madrid_Metro)",
+    "nameLocal": "Cartagena"
+  },
+  {
+    "wikidataId": "Q2480862",
+    "nameRu": "Parque de las Avenidas",
+    "nameEn": "Parque de las Avenidas",
+    "lat": 40.4395,
+    "lng": -3.66295,
+    "openedYear": 1975,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 7",
+      "Линия 7 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Parque_de_las_Avenidas_(Madrid_Metro)",
+    "nameLocal": "Parque de las Avenidas"
+  },
+  {
+    "wikidataId": "Q3585564",
+    "nameRu": "Alcorcón Central",
+    "nameEn": "Alcorcón Central",
+    "lat": 40.350092,
+    "lng": -3.831717,
+    "openedYear": 1976,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 12"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Alcorc%C3%B3n_Central_(Madrid_Metro)",
+    "nameLocal": "Alcorcón Central"
+  },
+  {
+    "wikidataId": "Q2060846",
+    "nameRu": "Cuatro Vientos",
+    "nameEn": "Cuatro Vientos",
+    "lat": 40.3776,
+    "lng": -3.79164,
+    "openedYear": 1976,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 10"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Cuatro_Vientos_(Madrid_Metro)",
+    "nameLocal": "Cuatro Vientos"
+  },
+  {
+    "wikidataId": "Q2481371",
+    "nameRu": "Arturo Soria",
+    "nameEn": "Arturo Soria",
+    "lat": 40.4558,
+    "lng": -3.65617,
+    "openedYear": 1979,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 4",
+      "Линия 4"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Arturo_Soria_(Madrid_Metro)",
+    "nameLocal": "Arturo Soria"
+  },
+  {
+    "wikidataId": "Q526358",
+    "nameRu": "Avenida de la Paz",
+    "nameEn": "Avenida de la Paz",
+    "lat": 40.4533,
+    "lng": -3.66252,
+    "openedYear": 1979,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 4",
+      "Линия 4"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Avenida_de_la_Paz_(Madrid_Metro)",
+    "nameLocal": "Avenida de la Paz"
+  },
+  {
+    "wikidataId": "Q2055817",
+    "nameRu": "Conde de Casal",
+    "nameEn": "Conde de Casal",
+    "lat": 40.4069,
+    "lng": -3.6705,
+    "openedYear": 1979,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 6",
+      "Линия 6 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Conde_de_Casal_(Madrid_Metro)",
+    "nameLocal": "Conde de Casal"
+  },
+  {
+    "wikidataId": "Q2481243",
+    "nameRu": "Esperanza",
+    "nameEn": "Esperanza",
+    "lat": 40.4594,
+    "lng": -3.64542,
+    "openedYear": 1979,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 4",
+      "Линия 4"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Esperanza_(Madrid_Metro)",
+    "nameLocal": "Esperanza"
+  },
+  {
+    "wikidataId": "Q2705508",
+    "nameRu": "Нуэвос-Министериос",
+    "nameEn": "Nuevos Ministerios",
+    "lat": 40.446278,
+    "lng": -3.691814,
+    "openedYear": 1979,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 10",
+      "Madrid Metro Line 6",
+      "Madrid Metro Line 8",
+      "Madrid–Barcelona railway",
+      "Madrid–Valencia railway",
+      "Risa tunnels"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Nuevos_Ministerios_(Madrid_Metro)",
+    "nameLocal": "estación de Nuevos Ministerios"
+  },
+  {
+    "wikidataId": "Q2479913",
+    "nameRu": "O'Donnell",
+    "nameEn": "O'Donnell",
+    "lat": 40.423,
+    "lng": -3.66894,
+    "openedYear": 1979,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 6",
+      "Линия 6 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/O%27Donnell_(Madrid_Metro)",
+    "nameLocal": "O'Donnell"
+  },
+  {
+    "wikidataId": "Q2479342",
+    "nameRu": "República Argentina",
+    "nameEn": "República Argentina",
+    "lat": 40.444944,
+    "lng": -3.684958,
+    "openedYear": 1979,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 6",
+      "Линия 6 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Rep%C3%BAblica_Argentina_(Madrid_Metro)",
+    "nameLocal": "República Argentina"
+  },
+  {
+    "wikidataId": "Q2004752",
+    "nameRu": "Sainz de Baranda",
+    "nameEn": "Sainz de Baranda",
+    "lat": 40.4151,
+    "lng": -3.66958,
+    "openedYear": 1979,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 6",
+      "Madrid Metro Line 9",
+      "Линия 6 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Sainz_de_Baranda_(Madrid_Metro)",
+    "nameLocal": "Sainz de Baranda"
+  },
+  {
+    "wikidataId": "Q649362",
+    "nameRu": "Artilleros",
+    "nameEn": "Artilleros",
+    "lat": 40.405229,
+    "lng": -3.64174,
+    "openedYear": 1980,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Artilleros_(Madrid_Metro)",
+    "nameLocal": "Artilleros"
+  },
+  {
+    "wikidataId": "Q930999",
+    "nameRu": "Canillejas",
+    "nameEn": "Canillejas",
+    "lat": 40.44911,
+    "lng": -3.60858,
+    "openedYear": 1980,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 5",
+      "Линия 5 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Canillejas_(Madrid_Metro)",
+    "nameLocal": "Canillejas"
+  },
+  {
+    "wikidataId": "Q2464797",
+    "nameRu": "Estrella",
+    "nameEn": "Estrella",
+    "lat": 40.4115,
+    "lng": -3.66175,
+    "openedYear": 1980,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Estrella_(Madrid_Metro)",
+    "nameLocal": "Estrella"
+  },
+  {
+    "wikidataId": "Q2479437",
+    "nameRu": "Pavones",
+    "nameEn": "Pavones",
+    "lat": 40.400514,
+    "lng": -3.635117,
+    "openedYear": 1980,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Pavones_(Madrid_Metro)",
+    "nameLocal": "Pavones"
+  },
+  {
+    "wikidataId": "Q2481009",
+    "nameRu": "Suanzes",
+    "nameEn": "Suanzes",
+    "lat": 40.44083,
+    "lng": -3.62667,
+    "openedYear": 1980,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 5",
+      "Линия 5 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Suanzes_(Madrid_Metro)",
+    "nameLocal": "Suanzes"
+  },
+  {
+    "wikidataId": "Q2056497",
+    "nameRu": "Torre Arias",
+    "nameEn": "Torre Arias",
+    "lat": 40.44362,
+    "lng": -3.61712,
+    "openedYear": 1980,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 5",
+      "Линия 5 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Torre_Arias_(Madrid_Metro)",
+    "nameLocal": "Torre Arias"
+  },
+  {
+    "wikidataId": "Q2479812",
+    "nameRu": "Vinateros",
+    "nameEn": "Vinateros",
+    "lat": 40.4103,
+    "lng": -3.65247,
+    "openedYear": 1980,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Vinateros_(Madrid_Metro)",
+    "nameLocal": "Vinateros"
+  },
+  {
+    "wikidataId": "Q2479775",
+    "nameRu": "Méndez Álvaro",
+    "nameEn": "Méndez Álvaro",
+    "lat": 40.395556,
+    "lng": -3.678194,
+    "openedYear": 1981,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 6",
+      "Линия 6 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/M%C3%A9ndez_%C3%81lvaro_(Madrid_Metro)",
+    "nameLocal": "Méndez Álvaro"
+  },
+  {
+    "wikidataId": "Q2482116",
+    "nameRu": "Opañel",
+    "nameEn": "Opañel",
+    "lat": 40.3874,
+    "lng": -3.72308,
+    "openedYear": 1981,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 6",
+      "Линия 6 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Opa%C3%B1el_(Madrid_Metro)",
+    "nameLocal": "Opañel"
+  },
+  {
+    "wikidataId": "Q782113",
+    "nameRu": "Plaza Elíptica",
+    "nameEn": "Plaza Elíptica",
+    "lat": 40.38535,
+    "lng": -3.71788,
+    "openedYear": 1981,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 11",
+      "Madrid Metro Line 6",
+      "Линия 6 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Plaza_El%C3%ADptica_(Madrid_Metro)",
+    "nameLocal": "Plaza Elíptica"
+  },
+  {
+    "wikidataId": "Q643209",
+    "nameRu": "Usera",
+    "nameEn": "Usera",
+    "lat": 40.3867,
+    "lng": -3.70688,
+    "openedYear": 1981,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 6",
+      "Линия 6 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Usera_(Madrid_Metro)",
+    "nameLocal": "Usera"
+  },
+  {
+    "wikidataId": "Q2482166",
+    "nameRu": "Бегонья",
+    "nameEn": "Begoña",
+    "lat": 40.4804,
+    "lng": -3.68587,
+    "openedYear": 1982,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 10"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Bego%C3%B1a_(Madrid_Metro)",
+    "nameLocal": "Begoña"
+  },
+  {
+    "wikidataId": "Q19950924",
+    "nameRu": "Chamartín",
+    "nameEn": "Chamartín",
+    "lat": 40.47394,
+    "lng": -3.68264,
+    "openedYear": 1982,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Madrid Metro Line 10",
+      "Линия 1"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "Chamartín"
+  },
+  {
+    "wikidataId": "Q2482024",
+    "nameRu": "Cuzco",
+    "nameEn": "Cuzco",
+    "lat": 40.4584,
+    "lng": -3.68982,
+    "openedYear": 1982,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 10"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Cuzco_(Madrid_Metro)",
+    "nameLocal": "Cuzco"
+  },
+  {
+    "wikidataId": "Q2059161",
+    "nameRu": "Fuencarral",
+    "nameEn": "Fuencarral",
+    "lat": 40.4952,
+    "lng": -3.69312,
+    "openedYear": 1982,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 10"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Fuencarral_(Madrid_Metro)",
+    "nameLocal": "Fuencarral"
+  },
+  {
+    "wikidataId": "Q2704346",
+    "nameRu": "Santiago Bernabéu",
+    "nameEn": "Santiago Bernabéu",
+    "lat": 40.452058,
+    "lng": -3.690753,
+    "openedYear": 1982,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 10"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Santiago_Bernab%C3%A9u_(Madrid_Metro)",
+    "nameLocal": "Santiago Bernabéu"
+  },
+  {
+    "wikidataId": "Q2463533",
+    "nameRu": "Barrio del Pilar",
+    "nameEn": "Barrio del Pilar",
+    "lat": 40.4769,
+    "lng": -3.70316,
+    "openedYear": 1983,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Barrio_del_Pilar_(Madrid_Metro)",
+    "nameLocal": "Barrio del Pilar"
+  },
+  {
+    "wikidataId": "Q2482395",
+    "nameRu": "Carpetana",
+    "nameEn": "Carpetana",
+    "lat": 40.3925,
+    "lng": -3.74145,
+    "openedYear": 1983,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 6",
+      "Линия 6 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Carpetana_(Madrid_Metro)",
+    "nameLocal": "Carpetana"
+  },
+  {
+    "wikidataId": "Q2462831",
+    "nameRu": "Colombia",
+    "nameEn": "Colombia",
+    "lat": 40.4563,
+    "lng": -3.67686,
+    "openedYear": 1983,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 8",
+      "Madrid Metro Line 9",
+      "Линия 8"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Colombia_(Madrid_Metro)",
+    "nameLocal": "Colombia"
+  },
+  {
+    "wikidataId": "Q2464246",
+    "nameRu": "Concha Espina",
+    "nameEn": "Concha Espina",
+    "lat": 40.4514,
+    "lng": -3.67742,
+    "openedYear": 1983,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Concha_Espina_(Madrid_Metro)",
+    "nameLocal": "Concha Espina"
+  },
+  {
+    "wikidataId": "Q2004333",
+    "nameRu": "Cruz del Rayo",
+    "nameEn": "Cruz del Rayo",
+    "lat": 40.44625,
+    "lng": -3.678347,
+    "openedYear": 1983,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Cruz_del_Rayo_(Madrid_Metro)",
+    "nameLocal": "Cruz del Rayo"
+  },
+  {
+    "wikidataId": "Q927753",
+    "nameRu": "Duque de Pastrana",
+    "nameEn": "Duque de Pastrana",
+    "lat": 40.4676,
+    "lng": -3.67933,
+    "openedYear": 1983,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Duque_de_Pastrana_(Madrid_Metro)",
+    "nameLocal": "Duque de Pastrana"
+  },
+  {
+    "wikidataId": "Q2462763",
+    "nameRu": "Herrera Oria",
+    "nameEn": "Herrera Oria",
+    "lat": 40.4848,
+    "lng": -3.70752,
+    "openedYear": 1983,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Herrera_Oria_(Madrid_Metro)",
+    "nameLocal": "Herrera Oria"
+  },
+  {
+    "wikidataId": "Q2482135",
+    "nameRu": "Laguna",
+    "nameEn": "Laguna",
+    "lat": 40.3992,
+    "lng": -3.74439,
+    "openedYear": 1983,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 6",
+      "Линия 6 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Laguna_(Madrid_Metro)",
+    "nameLocal": "Laguna"
+  },
+  {
+    "wikidataId": "Q2635957",
+    "nameRu": "Pío XII",
+    "nameEn": "Pío XII",
+    "lat": 40.4627,
+    "lng": -3.67574,
+    "openedYear": 1983,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/P%C3%ADo_XII_(Madrid_Metro)",
+    "nameLocal": "Pío XII"
+  },
+  {
+    "wikidataId": "Q3192875",
+    "nameRu": "Ventilla",
+    "nameEn": "Ventilla",
+    "lat": 40.4694,
+    "lng": -3.69583,
+    "openedYear": 1983,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ventilla_(Madrid_Metro)",
+    "nameLocal": "Ventilla"
+  },
+  {
+    "wikidataId": "Q2464739",
+    "nameRu": "Ibiza",
+    "nameEn": "Ibiza",
+    "lat": 40.418561,
+    "lng": -3.678553,
+    "openedYear": 1986,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ibiza_(Madrid_Metro)",
+    "nameLocal": "Ibiza"
+  },
+  {
+    "wikidataId": "Q2482378",
+    "nameRu": "Ciudad Universitaria",
+    "nameEn": "Ciudad Universitaria",
+    "lat": 40.4436,
+    "lng": -3.72672,
+    "openedYear": 1987,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 6",
+      "Линия 6 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ciudad_Universitaria_(Madrid_Metro)",
+    "nameLocal": "Ciudad Universitaria"
+  },
+  {
+    "wikidataId": "Q2482402",
+    "nameRu": "Guzmán el Bueno",
+    "nameEn": "Guzmán el Bueno",
+    "lat": 40.4463,
+    "lng": -3.71224,
+    "openedYear": 1987,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 6",
+      "Madrid Metro Line 7",
+      "Линия 6 (Мадридский метрополитен)",
+      "Линия 7 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Guzm%C3%A1n_el_Bueno_(Madrid_Metro)",
+    "nameLocal": "Guzmán el Bueno"
+  },
+  {
+    "wikidataId": "Q2482382",
+    "nameRu": "Vicente Aleixandre",
+    "nameEn": "Vicente Aleixandre",
+    "lat": 40.4465,
+    "lng": -3.71926,
+    "openedYear": 1987,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 6",
+      "Линия 6 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Vicente_Aleixandre_(Madrid_Metro)",
+    "nameLocal": "Vicente Aleixandre"
+  },
+  {
+    "wikidataId": "Q9161733",
+    "nameRu": "Аточа",
+    "nameEn": "Atocha",
+    "lat": 40.4066,
+    "lng": -3.68928,
+    "openedYear": 1988,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Линия 1"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D1%82%D0%BE%D1%87%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": null,
+    "nameLocal": "Atocha"
+  },
+  {
+    "wikidataId": "Q2479465",
+    "nameRu": "Alto del Arenal",
+    "nameEn": "Alto del Arenal",
+    "lat": 40.3898,
+    "lng": -3.64523,
+    "openedYear": 1994,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Линия 1"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Alto_del_Arenal_(Madrid_Metro)",
+    "nameLocal": "Alto del Arenal"
+  },
+  {
+    "wikidataId": "Q2479851",
+    "nameRu": "Buenos Aires",
+    "nameEn": "Buenos Aires",
+    "lat": 40.3914,
+    "lng": -3.65295,
+    "openedYear": 1994,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Линия 1"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Buenos_Aires_(Madrid_Metro)",
+    "nameLocal": "Buenos Aires"
+  },
+  {
+    "wikidataId": "Q2479837",
+    "nameRu": "Miguel Hernández",
+    "nameEn": "Miguel Hernández",
+    "lat": 40.3875,
+    "lng": -3.64056,
+    "openedYear": 1994,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Линия 1"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Miguel_Hern%C3%A1ndez_(Madrid_Metro)",
+    "nameLocal": "Miguel Hernández"
+  },
+  {
+    "wikidataId": "Q2482103",
+    "nameRu": "Alto de Extremadura",
+    "nameEn": "Alto de Extremadura",
+    "lat": 40.410114,
+    "lng": -3.738034,
+    "openedYear": 1995,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 6",
+      "Линия 6 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Alto_de_Extremadura_(Madrid_Metro)",
+    "nameLocal": "Alto de Extremadura"
+  },
+  {
+    "wikidataId": "Q957660",
+    "nameRu": "Лусеро",
+    "nameEn": "Lucero",
+    "lat": 40.4051,
+    "lng": -3.74531,
+    "openedYear": 1995,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 6",
+      "Линия 6 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Lucero_(Madrid_Metro)",
+    "nameLocal": "Lucero"
+  },
+  {
+    "wikidataId": "Q2482152",
+    "nameRu": "Puerta del Ángel",
+    "nameEn": "Puerta del Ángel",
+    "lat": 40.4135,
+    "lng": -3.7272,
+    "openedYear": 1995,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 6",
+      "Линия 6 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Puerta_del_%C3%81ngel_(Madrid_Metro)",
+    "nameLocal": "Puerta del Ángel"
+  },
+  {
+    "wikidataId": "Q2484433",
+    "nameRu": "Abrantes",
+    "nameEn": "Abrantes",
+    "lat": 40.3816,
+    "lng": -3.72697,
+    "openedYear": 1998,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 11"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Abrantes_(Madrid_Metro)",
+    "nameLocal": "Abrantes"
+  },
+  {
+    "wikidataId": "Q2481218",
+    "nameRu": "Alonso Cano",
+    "nameEn": "Alonso Cano",
+    "lat": 40.4383,
+    "lng": -3.69924,
+    "openedYear": 1998,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 7",
+      "Линия 7 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Alonso_Cano_(Madrid_Metro)",
+    "nameLocal": "Alonso Cano"
+  },
+  {
+    "wikidataId": "Q2479455",
+    "nameRu": "Canal",
+    "nameEn": "Canal",
+    "lat": 40.4384,
+    "lng": -3.70432,
+    "openedYear": 1998,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 2",
+      "Madrid Metro Line 7",
+      "Линия 2",
+      "Линия 7 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Canal_(Madrid_Metro)",
+    "nameLocal": "Canal"
+  },
+  {
+    "wikidataId": "Q2481265",
+    "nameRu": "Canillas",
+    "nameEn": "Canillas",
+    "lat": 40.4638,
+    "lng": -3.63555,
+    "openedYear": 1998,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 4",
+      "Линия 4"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Canillas_(Madrid_Metro)",
+    "nameLocal": "Canillas"
+  },
+  {
+    "wikidataId": "Q2473865",
+    "nameRu": "Feria de Madrid",
+    "nameEn": "Feria de Madrid",
+    "lat": 40.4639,
+    "lng": -3.61616,
+    "openedYear": 1998,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 8",
+      "Линия 8"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Feria_de_Madrid_(Madrid_Metro)",
+    "nameLocal": "Feria de Madrid"
+  },
+  {
+    "wikidataId": "Q2056442",
+    "nameRu": "Gregorio Marañón",
+    "nameEn": "Gregorio Marañón",
+    "lat": 40.4383,
+    "lng": -3.69147,
+    "openedYear": 1998,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 10",
+      "Madrid Metro Line 7",
+      "Линия 7 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Gregorio_Mara%C3%B1%C3%B3n_(Madrid_Metro)",
+    "nameLocal": "Gregorio Marañón"
+  },
+  {
+    "wikidataId": "Q2597956",
+    "nameRu": "Mar de Cristal",
+    "nameEn": "Mar de Cristal",
+    "lat": 40.46917,
+    "lng": -3.63917,
+    "openedYear": 1998,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 4",
+      "Madrid Metro Line 8",
+      "Линия 4",
+      "Линия 8"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Mar_de_Cristal_(Madrid_Metro)",
+    "nameLocal": "Mar de Cristal"
+  },
+  {
+    "wikidataId": "Q2482414",
+    "nameRu": "Pan Bendito",
+    "nameEn": "Pan Bendito",
+    "lat": 40.3758,
+    "lng": -3.73438,
+    "openedYear": 1998,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 11"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Pan_Bendito_(Madrid_Metro)",
+    "nameLocal": "Pan Bendito"
+  },
+  {
+    "wikidataId": "Q2481002",
+    "nameRu": "Parque de Santa María",
+    "nameEn": "Parque de Santa María",
+    "lat": 40.4768,
+    "lng": -3.64523,
+    "openedYear": 1998,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 4",
+      "Линия 4"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Parque_de_Santa_Mar%C3%ADa_(Madrid_Metro)",
+    "nameLocal": "Parque de Santa María"
+  },
+  {
+    "wikidataId": "Q2059170",
+    "nameRu": "Puerta de Arganda",
+    "nameEn": "Puerta de Arganda",
+    "lat": 40.401217,
+    "lng": -3.596,
+    "openedYear": 1998,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Puerta_de_Arganda_(Madrid_Metro)",
+    "nameLocal": "Puerta de Arganda"
+  },
+  {
+    "wikidataId": "Q2479793",
+    "nameRu": "San Cipriano",
+    "nameEn": "San Cipriano",
+    "lat": 40.4038,
+    "lng": -3.60236,
+    "openedYear": 1998,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/San_Cipriano_(Madrid_Metro)",
+    "nameLocal": "San Cipriano"
+  },
+  {
+    "wikidataId": "Q2481355",
+    "nameRu": "San Lorenzo",
+    "nameEn": "San Lorenzo",
+    "lat": 40.4744,
+    "lng": -3.63954,
+    "openedYear": 1998,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 4",
+      "Линия 4"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/San_Lorenzo_(Madrid_Metro)",
+    "nameLocal": "San Lorenzo"
+  },
+  {
+    "wikidataId": "Q2696095",
+    "nameRu": "Valdebernardo",
+    "nameEn": "Valdebernardo",
+    "lat": 40.399133,
+    "lng": -3.621892,
+    "openedYear": 1998,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Valdebernardo_(Madrid_Metro)",
+    "nameLocal": "Valdebernardo"
+  },
+  {
+    "wikidataId": "Q2479859",
+    "nameRu": "Vicálvaro",
+    "nameEn": "Vicálvaro",
+    "lat": 40.4042,
+    "lng": -3.60886,
+    "openedYear": 1998,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Vic%C3%A1lvaro_(Madrid_Metro)",
+    "nameLocal": "Vicálvaro"
+  },
+  {
+    "wikidataId": "Q2477093",
+    "nameRu": "Aeropuerto T1-T2-T3",
+    "nameEn": "Aeropuerto T1-T2-T3",
+    "lat": 40.46791,
+    "lng": -3.57176,
+    "openedYear": 1999,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 8",
+      "Линия 8"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Aeropuerto_T1-T2-T3_(Madrid_Metro)",
+    "nameLocal": "Aeropuerto T1-T2-T3"
+  },
+  {
+    "wikidataId": "Q2482040",
+    "nameRu": "Antonio Machado",
+    "nameEn": "Antonio Machado",
+    "lat": 40.47025,
+    "lng": -3.7176,
+    "openedYear": 1999,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 7",
+      "Линия 7 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Antonio_Machado_(Madrid_Metro)",
+    "nameLocal": "Antonio Machado"
+  },
+  {
+    "wikidataId": "Q2055844",
+    "nameRu": "Arganda del Rey",
+    "nameEn": "Arganda del Rey",
+    "lat": 40.3035,
+    "lng": -3.44742,
+    "openedYear": 1999,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Arganda_del_Rey_(Madrid_Metro)",
+    "nameLocal": "Arganda del Rey"
+  },
+  {
+    "wikidataId": "Q2482086",
+    "nameRu": "Avenida de la Ilustración",
+    "nameEn": "Avenida de la Ilustración",
+    "lat": 40.4798,
+    "lng": -3.71881,
+    "openedYear": 1999,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 7",
+      "Линия 7 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Avenida_de_la_Ilustraci%C3%B3n_(Madrid_Metro)",
+    "nameLocal": "Avenida de la Ilustración"
+  },
+  {
+    "wikidataId": "Q2474414",
+    "nameRu": "Barajas",
+    "nameEn": "Barajas",
+    "lat": 40.4761,
+    "lng": -3.58296,
+    "openedYear": 1999,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 8",
+      "Линия 8"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Barajas_(Madrid_Metro)",
+    "nameLocal": "Barajas"
+  },
+  {
+    "wikidataId": "Q934059",
+    "nameRu": "Congosto",
+    "nameEn": "Congosto",
+    "lat": 40.3724,
+    "lng": -3.61879,
+    "openedYear": 1999,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Линия 1"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Congosto_(Madrid_Metro)",
+    "nameLocal": "Congosto"
+  },
+  {
+    "wikidataId": "Q2058271",
+    "nameRu": "Eugenia de Montijo",
+    "nameEn": "Eugenia de Montijo",
+    "lat": 40.3852,
+    "lng": -3.74926,
+    "openedYear": 1999,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 5",
+      "Линия 5 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Eugenia_de_Montijo_(Madrid_Metro)",
+    "nameLocal": "Eugenia de Montijo"
+  },
+  {
+    "wikidataId": "Q774677",
+    "nameRu": "Francos Rodríguez",
+    "nameEn": "Francos Rodríguez",
+    "lat": 40.4572,
+    "lng": -3.71186,
+    "openedYear": 1999,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 7",
+      "Линия 7 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Francos_Rodr%C3%ADguez_(Madrid_Metro)",
+    "nameLocal": "Francos Rodríguez"
+  },
+  {
+    "wikidataId": "Q966680",
+    "nameRu": "Islas Filipinas",
+    "nameEn": "Islas Filipinas",
+    "lat": 40.43904,
+    "lng": -3.71398,
+    "openedYear": 1999,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 7",
+      "Линия 7 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Islas_Filipinas_(Madrid_Metro)",
+    "nameLocal": "Islas Filipinas"
+  },
+  {
+    "wikidataId": "Q2479062",
+    "nameRu": "La Poveda",
+    "nameEn": "La Poveda",
+    "lat": 40.319,
+    "lng": -3.47747,
+    "openedYear": 1999,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/La_Poveda_(Madrid_Metro)",
+    "nameLocal": "La Poveda"
+  },
+  {
+    "wikidataId": "Q2482146",
+    "nameRu": "Lacoma",
+    "nameEn": "Lacoma",
+    "lat": 40.485,
+    "lng": -3.72301,
+    "openedYear": 1999,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 7",
+      "Линия 7 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Lacoma_(Madrid_Metro)",
+    "nameLocal": "Lacoma"
+  },
+  {
+    "wikidataId": "Q2058663",
+    "nameRu": "Peñagrande",
+    "nameEn": "Peñagrande",
+    "lat": 40.476,
+    "lng": -3.716125,
+    "openedYear": 1999,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 7",
+      "Линия 7 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Pe%C3%B1agrande_(Madrid_Metro)",
+    "nameLocal": "Peñagrande"
+  },
+  {
+    "wikidataId": "Q2479389",
+    "nameRu": "Rivas Vaciamadrid",
+    "nameEn": "Rivas Vaciamadrid",
+    "lat": 40.3284,
+    "lng": -3.52065,
+    "openedYear": 1999,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Rivas_Vaciamadrid_(Madrid_Metro)",
+    "nameLocal": "Rivas Vaciamadrid"
+  },
+  {
+    "wikidataId": "Q2479404",
+    "nameRu": "Rivas-Urbanizaciones",
+    "nameEn": "Rivas-Urbanizaciones",
+    "lat": 40.3667,
+    "lng": -3.54728,
+    "openedYear": 1999,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Rivas_Urbanizaciones_(Madrid_Metro)",
+    "nameLocal": "Rivas-Urbanizaciones"
+  },
+  {
+    "wikidataId": "Q2479478",
+    "nameRu": "Sierra de Guadalupe-Universidad",
+    "nameEn": "Sierra de Guadalupe-Universidad",
+    "lat": 40.3821,
+    "lng": -3.62474,
+    "openedYear": 1999,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Линия 1"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Sierra_de_Guadalupe_(Madrid_Metro)",
+    "nameLocal": "Sierra de Guadalupe-Universidad"
+  },
+  {
+    "wikidataId": "Q2482098",
+    "nameRu": "Valdezarza",
+    "nameEn": "Valdezarza",
+    "lat": 40.4648,
+    "lng": -3.71602,
+    "openedYear": 1999,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 7",
+      "Линия 7 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Valdezarza_(Madrid_Metro)",
+    "nameLocal": "Valdezarza"
+  },
+  {
+    "wikidataId": "Q630441",
+    "nameRu": "Villa de Vallecas",
+    "nameEn": "Villa de Vallecas",
+    "lat": 40.3795,
+    "lng": -3.6213,
+    "openedYear": 1999,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Линия 1"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Villa_de_Vallecas_(Madrid_Metro)",
+    "nameLocal": "Villa de Vallecas"
+  },
+  {
+    "wikidataId": "Q568579",
+    "nameRu": "Casa de Campo",
+    "nameEn": "Casa de Campo",
+    "lat": 40.4031,
+    "lng": -3.76116,
+    "openedYear": 2002,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 10",
+      "Madrid Metro Line 5",
+      "Линия 5 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Casa_de_Campo_(Madrid_Metro)",
+    "nameLocal": "Casa de Campo"
+  },
+  {
+    "wikidataId": "Q2060520",
+    "nameRu": "Colonia Jardín",
+    "nameEn": "Colonia Jardín",
+    "lat": 40.397,
+    "lng": -3.77475,
+    "openedYear": 2002,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 10",
+      "Metro Ligero Line 2",
+      "Metro Ligero Line 3"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Colonia_Jard%C3%ADn_(Madrid_Metro)",
+    "nameLocal": "Colonia Jardín"
+  },
+  {
+    "wikidataId": "Q2484972",
+    "nameRu": "Alonso de Mendoza",
+    "nameEn": "Alonso de Mendoza",
+    "lat": 40.300575,
+    "lng": -3.736294,
+    "openedYear": 2003,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 12"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Alonso_de_Mendoza_(Madrid_Metro)",
+    "nameLocal": "Alonso de Mendoza"
+  },
+  {
+    "wikidataId": "Q2484959",
+    "nameRu": "Arroyo Culebro",
+    "nameEn": "Arroyo Culebro",
+    "lat": 40.28871,
+    "lng": -3.75692,
+    "openedYear": 2003,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 12"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Arroyo_Culebro_(Madrid_Metro)",
+    "nameLocal": "Arroyo Culebro"
+  },
+  {
+    "wikidataId": "Q2486887",
+    "nameRu": "Casa del Reloj",
+    "nameEn": "Casa del Reloj",
+    "lat": 40.326569,
+    "lng": -3.7594,
+    "openedYear": 2003,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 12"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Casa_del_Reloj_(Madrid_Metro)",
+    "nameLocal": "Casa del Reloj"
+  },
+  {
+    "wikidataId": "Q602081",
+    "nameRu": "Conservatorio",
+    "nameEn": "Conservatorio",
+    "lat": 40.2933,
+    "lng": -3.74578,
+    "openedYear": 2003,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 12"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Conservatorio_(Madrid_Metro)",
+    "nameLocal": "Conservatorio"
+  },
+  {
+    "wikidataId": "Q2485050",
+    "nameRu": "El Bercial",
+    "nameEn": "El Bercial",
+    "lat": 40.329444,
+    "lng": -3.73,
+    "openedYear": 2003,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 12"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/El_Bercial_(Madrid_Metro)",
+    "nameLocal": "El Bercial"
+  },
+  {
+    "wikidataId": "Q2485042",
+    "nameRu": "El Carrascal",
+    "nameEn": "El Carrascal",
+    "lat": 40.336667,
+    "lng": -3.740278,
+    "openedYear": 2003,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 12"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/El_Carrascal_(Madrid_Metro)",
+    "nameLocal": "El Carrascal"
+  },
+  {
+    "wikidataId": "Q2778422",
+    "nameRu": "El Casar",
+    "nameEn": "El Casar",
+    "lat": 40.318528,
+    "lng": -3.709778,
+    "openedYear": 2003,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 12",
+      "Madrid Metro Line 3",
+      "Линия 3"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/El_Casar_(Madrid_Metro)",
+    "nameLocal": "estación de El Casar"
+  },
+  {
+    "wikidataId": "Q10948342",
+    "nameRu": "Fuenlabrada Central",
+    "nameEn": "Fuenlabrada Central",
+    "lat": 40.2824,
+    "lng": -3.79927,
+    "openedYear": 2003,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 12"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Fuenlabrada_Central_(Madrid_Metro)",
+    "nameLocal": "Fuenlabrada Central"
+  },
+  {
+    "wikidataId": "Q2485075",
+    "nameRu": "Getafe Central",
+    "nameEn": "Getafe Central",
+    "lat": 40.309944,
+    "lng": -3.734,
+    "openedYear": 2003,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 12"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Getafe_Central_(Madrid_Metro)",
+    "nameLocal": "Getafe Central"
+  },
+  {
+    "wikidataId": "Q2485068",
+    "nameRu": "Hospital Severo Ochoa",
+    "nameEn": "Hospital Severo Ochoa",
+    "lat": 40.3217,
+    "lng": -3.76797,
+    "openedYear": 2003,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 12"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hospital_Severo_Ochoa_(Madrid_Metro)",
+    "nameLocal": "Hospital Severo Ochoa"
+  },
+  {
+    "wikidataId": "Q576330",
+    "nameRu": "Hospital de Fuenlabrada",
+    "nameEn": "Hospital de Fuenlabrada",
+    "lat": 40.285764,
+    "lng": -3.816569,
+    "openedYear": 2003,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 12"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hospital_de_Fuenlabrada_(Madrid_Metro)",
+    "nameLocal": "Hospital de Fuenlabrada"
+  },
+  {
+    "wikidataId": "Q2484422",
+    "nameRu": "Hospital de Móstoles",
+    "nameEn": "Hospital de Móstoles",
+    "lat": 40.3165,
+    "lng": -3.87468,
+    "openedYear": 2003,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 12"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hospital_de_M%C3%B3stoles_(Madrid_Metro)",
+    "nameLocal": "Hospital de Móstoles"
+  },
+  {
+    "wikidataId": "Q528905",
+    "nameRu": "Joaquín Vilumbrales",
+    "nameEn": "Joaquín Vilumbrales",
+    "lat": 40.3497,
+    "lng": -3.80752,
+    "openedYear": 2003,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 10"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Joaqu%C3%ADn_Vilumbrales_(Madrid_Metro)",
+    "nameLocal": "Joaquín Vilumbrales"
+  },
+  {
+    "wikidataId": "Q592352",
+    "nameRu": "Juan de la Cierva",
+    "nameEn": "Juan de la Cierva",
+    "lat": 40.3118,
+    "lng": -3.72224,
+    "openedYear": 2003,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 12"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Juan_de_la_Cierva_(Madrid_Metro)",
+    "nameLocal": "Juan de la Cierva"
+  },
+  {
+    "wikidataId": "Q2484526",
+    "nameRu": "Julián Besteiro",
+    "nameEn": "Julián Besteiro",
+    "lat": 40.3348,
+    "lng": -3.75266,
+    "openedYear": 2003,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 12"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Juli%C3%A1n_Besteiro_(Madrid_Metro)",
+    "nameLocal": "Julián Besteiro"
+  },
+  {
+    "wikidataId": "Q10948997",
+    "nameRu": "Leganés Central",
+    "nameEn": "Leganés Central",
+    "lat": 40.3289,
+    "lng": -3.77129,
+    "openedYear": 2003,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 12"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Legan%C3%A9s_Central_(Madrid_Metro)",
+    "nameLocal": "Leganés Central"
+  },
+  {
+    "wikidataId": "Q2484967",
+    "nameRu": "Loranca",
+    "nameEn": "Loranca",
+    "lat": 40.2965,
+    "lng": -3.83768,
+    "openedYear": 2003,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 12"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Loranca_(Madrid_Metro)",
+    "nameLocal": "Loranca"
+  },
+  {
+    "wikidataId": "Q2485060",
+    "nameRu": "Los Espartales-Coliseum",
+    "nameEn": "Los Espartales-Coliseum",
+    "lat": 40.324306,
+    "lng": -3.718333,
+    "openedYear": 2003,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 12"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Los_Espartales_(Madrid_Metro)",
+    "nameLocal": "Los Espartales-Coliseum"
+  },
+  {
+    "wikidataId": "Q2484947",
+    "nameRu": "Manuela Malasaña",
+    "nameEn": "Manuela Malasaña",
+    "lat": 40.3091,
+    "lng": -3.86399,
+    "openedYear": 2003,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 12"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Manuela_Malasa%C3%B1a_(Madrid_Metro)",
+    "nameLocal": "Manuela Malasaña"
+  },
+  {
+    "wikidataId": "Q684862",
+    "nameRu": "Móstoles",
+    "nameEn": "Móstoles",
+    "lat": 40.328583,
+    "lng": -3.863639,
+    "openedYear": 2003,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 12"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/M%C3%B3stoles_Central_(Madrid_Metro)",
+    "nameLocal": "Móstoles"
+  },
+  {
+    "wikidataId": "Q2484940",
+    "nameRu": "Parque Europa",
+    "nameEn": "Parque Europa",
+    "lat": 40.2854,
+    "lng": -3.80636,
+    "openedYear": 2003,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 12"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Parque_Europa_(Madrid_Metro)",
+    "nameLocal": "Parque Europa"
+  },
+  {
+    "wikidataId": "Q510707",
+    "nameRu": "Parque Lisboa",
+    "nameEn": "Parque Lisboa",
+    "lat": 40.3497,
+    "lng": -3.82127,
+    "openedYear": 2003,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 12"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Parque_Lisboa_(Madrid_Metro)",
+    "nameLocal": "Parque Lisboa"
+  },
+  {
+    "wikidataId": "Q2482424",
+    "nameRu": "Parque Oeste",
+    "nameEn": "Parque Oeste",
+    "lat": 40.346,
+    "lng": -3.8493,
+    "openedYear": 2003,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 12"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Parque_Oeste_(Madrid_Metro)",
+    "nameLocal": "Parque Oeste"
+  },
+  {
+    "wikidataId": "Q2484454",
+    "nameRu": "Parque de los Estados",
+    "nameEn": "Parque de los Estados",
+    "lat": 40.2868,
+    "lng": -3.78696,
+    "openedYear": 2003,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 12"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Parque_de_los_Estados_(Madrid_Metro)",
+    "nameLocal": "Parque de los Estados"
+  },
+  {
+    "wikidataId": "Q2484445",
+    "nameRu": "Pradillo",
+    "nameEn": "Pradillo",
+    "lat": 40.3217,
+    "lng": -3.864869,
+    "openedYear": 2003,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 12"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Pradillo_(Madrid_Metro)",
+    "nameLocal": "Pradillo"
+  },
+  {
+    "wikidataId": "Q2484406",
+    "nameRu": "Puerta del Sur",
+    "nameEn": "Puerta del Sur",
+    "lat": 40.3452,
+    "lng": -3.81219,
+    "openedYear": 2003,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 10",
+      "Madrid Metro Line 12"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Puerta_del_Sur_(Madrid_Metro)",
+    "nameLocal": "Puerta del Sur"
+  },
+  {
+    "wikidataId": "Q2484393",
+    "nameRu": "San Nicasio",
+    "nameEn": "San Nicasio",
+    "lat": 40.3361,
+    "lng": -3.77584,
+    "openedYear": 2003,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 12"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/San_Nicasio_(Madrid_Metro)",
+    "nameLocal": "San Nicasio"
+  },
+  {
+    "wikidataId": "Q2482419",
+    "nameRu": "Universidad Rey Juan Carlos",
+    "nameEn": "Universidad Rey Juan Carlos",
+    "lat": 40.3351,
+    "lng": -3.87221,
+    "openedYear": 2003,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 12"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Universidad_Rey_Juan_Carlos_(Madrid_Metro)",
+    "nameLocal": "Universidad Rey Juan Carlos"
+  },
+  {
+    "wikidataId": "Q2403543",
+    "nameRu": "Alameda de Osuna",
+    "nameEn": "Alameda de Osuna",
+    "lat": 40.45758,
+    "lng": -3.58797,
+    "openedYear": 2006,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 5",
+      "Линия 5 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Alameda_de_Osuna_(Madrid_Metro)",
+    "nameLocal": "Alameda de Osuna"
+  },
+  {
+    "wikidataId": "Q2482246",
+    "nameRu": "Aviación Española",
+    "nameEn": "Aviación Española",
+    "lat": 40.3836,
+    "lng": -3.78389,
+    "openedYear": 2006,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 10"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Aviaci%C3%B3n_Espa%C3%B1ola_(Madrid_Metro)",
+    "nameLocal": "Aviación Española"
+  },
+  {
+    "wikidataId": "Q2482617",
+    "nameRu": "Carabanchel Alto",
+    "nameEn": "Carabanchel Alto",
+    "lat": 40.3705,
+    "lng": -3.75281,
+    "openedYear": 2006,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 11"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Carabanchel_Alto_(Madrid_Metro)",
+    "nameLocal": "Carabanchel Alto"
+  },
+  {
+    "wikidataId": "Q2056510",
+    "nameRu": "El Capricho",
+    "nameEn": "El Capricho",
+    "lat": 40.45337,
+    "lng": -3.5942,
+    "openedYear": 2006,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 5",
+      "Линия 5 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/El_Capricho_(Madrid_Metro)",
+    "nameLocal": "El Capricho"
+  },
+  {
+    "wikidataId": "Q2484416",
+    "nameRu": "La Peseta",
+    "nameEn": "La Peseta",
+    "lat": 40.3627,
+    "lng": -3.75635,
+    "openedYear": 2006,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 11"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/La_Peseta_(Madrid_Metro)",
+    "nameLocal": "La Peseta"
+  },
+  {
+    "wikidataId": "Q2061686",
+    "nameRu": "San Francisco",
+    "nameEn": "San Francisco",
+    "lat": 40.3736,
+    "lng": -3.73911,
+    "openedYear": 2006,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 11"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/San_Francisco_(Madrid_Metro)",
+    "nameLocal": "San Francisco"
+  },
+  {
+    "wikidataId": "Q2605805",
+    "nameRu": "Aeropuerto T4",
+    "nameEn": "Aeropuerto T4",
+    "lat": 40.4915,
+    "lng": -3.59407,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 8",
+      "Линия 8"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Aeropuerto_T4_(Madrid_Metro)",
+    "nameLocal": "Aeropuerto T4"
+  },
+  {
+    "wikidataId": "Q543261",
+    "nameRu": "Almendrales",
+    "nameEn": "Almendrales",
+    "lat": 40.3833,
+    "lng": -3.6982,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 3",
+      "Линия 3"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Almendrales_(Madrid_Metro)",
+    "nameLocal": "Almendrales"
+  },
+  {
+    "wikidataId": "Q2056461",
+    "nameRu": "Arganzuela-Planetario",
+    "nameEn": "Arganzuela-Planetario",
+    "lat": 40.3932,
+    "lng": -3.68865,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 6",
+      "Линия 6 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Arganzuela-Planetario_(Madrid_Metro)",
+    "nameLocal": "Arganzuela-Planetario"
+  },
+  {
+    "wikidataId": "Q2244021",
+    "nameRu": "Бамбу",
+    "nameEn": "Bambú",
+    "lat": 40.476814,
+    "lng": -3.676419,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Линия 1"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Bamb%C3%BA_(Madrid_Metro)",
+    "nameLocal": "Bambú"
+  },
+  {
+    "wikidataId": "Q2244272",
+    "nameRu": "Barrio del Puerto",
+    "nameEn": "Barrio del Puerto",
+    "lat": 40.4226,
+    "lng": -3.56929,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 7",
+      "Линия 7 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Barrio_del_Puerto_(Madrid_Metro)",
+    "nameLocal": "Barrio del Puerto"
+  },
+  {
+    "wikidataId": "Q3636954",
+    "nameRu": "Baunatal",
+    "nameEn": "Baunatal",
+    "lat": 40.5543,
+    "lng": -3.63511,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 10"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Baunatal_(Madrid_Metro)",
+    "nameLocal": "Baunatal"
+  },
+  {
+    "wikidataId": "Q2042482",
+    "nameRu": "Ciudad de los Ángeles",
+    "nameEn": "Ciudad de los Ángeles",
+    "lat": 40.36,
+    "lng": -3.69389,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 3",
+      "Линия 3"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ciudad_de_los_%C3%81ngeles_(Madrid_Metro)",
+    "nameLocal": "Ciudad de los Ángeles"
+  },
+  {
+    "wikidataId": "Q10948094",
+    "nameRu": "Coslada Central",
+    "nameEn": "Coslada Central",
+    "lat": 40.424,
+    "lng": -3.5621,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 7",
+      "Линия 7 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Coslada_Central_(Madrid_Metro)",
+    "nameLocal": "Coslada Central"
+  },
+  {
+    "wikidataId": "Q2244081",
+    "nameRu": "Estadio Metropolitano",
+    "nameEn": "Estadio Metropolitano",
+    "lat": 40.433394,
+    "lng": -3.60015,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 7",
+      "Линия 7 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Estadio_Metropolitano_(Madrid_Metro)",
+    "nameLocal": "Estadio Metropolitano"
+  },
+  {
+    "wikidataId": "Q2059021",
+    "nameRu": "Henares",
+    "nameEn": "Henares",
+    "lat": 40.417778,
+    "lng": -3.527178,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 7",
+      "Линия 7 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Henares_(Madrid_Metro)",
+    "nameLocal": "Henares"
+  },
+  {
+    "wikidataId": "Q2056542",
+    "nameRu": "Hortaleza",
+    "nameEn": "Hortaleza",
+    "lat": 40.47473,
+    "lng": -3.65213,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 4",
+      "Линия 4"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hortaleza_(Madrid_Metro)",
+    "nameLocal": "Hortaleza"
+  },
+  {
+    "wikidataId": "Q929500",
+    "nameRu": "Hospital 12 de Octubre",
+    "nameEn": "Hospital 12 de Octubre",
+    "lat": 40.375,
+    "lng": -3.69583,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 3",
+      "Линия 3"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hospital_12_de_Octubre_(Madrid_Metro)",
+    "nameLocal": "Hospital 12 de Octubre"
+  },
+  {
+    "wikidataId": "Q2243993",
+    "nameRu": "Hospital Infanta Sofía",
+    "nameEn": "Hospital Infanta Sofía",
+    "lat": 40.5598,
+    "lng": -3.61146,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 10"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hospital_Infanta_Sof%C3%ADa_(Madrid_Metro)",
+    "nameLocal": "Hospital Infanta Sofía"
+  },
+  {
+    "wikidataId": "Q2058848",
+    "nameRu": "Jarama",
+    "nameEn": "Jarama",
+    "lat": 40.4231,
+    "lng": -3.5247,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 7",
+      "Линия 7 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Jarama_(Madrid_Metro)",
+    "nameLocal": "Jarama"
+  },
+  {
+    "wikidataId": "Q1766021",
+    "nameRu": "La Elipa",
+    "nameEn": "La Elipa",
+    "lat": 40.427,
+    "lng": -3.64982,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 2",
+      "Линия 2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/La_Elipa_(Madrid_Metro)",
+    "nameLocal": "La Elipa"
+  },
+  {
+    "wikidataId": "Q3820879",
+    "nameRu": "La Gavia",
+    "nameEn": "La Gavia",
+    "lat": 40.369222,
+    "lng": -3.612556,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Линия 1"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/La_Gavia_(Madrid_Metro)",
+    "nameLocal": "La Gavia"
+  },
+  {
+    "wikidataId": "Q8779955",
+    "nameRu": "La Granja",
+    "nameEn": "La Granja",
+    "lat": 40.5277,
+    "lng": -3.65861,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 10"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/La_Granja_(Madrid_Metro)",
+    "nameLocal": "La Granja"
+  },
+  {
+    "wikidataId": "Q2059047",
+    "nameRu": "La Moraleja",
+    "nameEn": "La Moraleja",
+    "lat": 40.5319,
+    "lng": -3.63549,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 10"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/La_Moraleja_(Madrid_Metro)",
+    "nameLocal": "La Moraleja"
+  },
+  {
+    "wikidataId": "Q2244064",
+    "nameRu": "La Rambla",
+    "nameEn": "La Rambla",
+    "lat": 40.4254,
+    "lng": -3.54792,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 7",
+      "Линия 7 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/La_Rambla_(Madrid_Metro)",
+    "nameLocal": "La Rambla"
+  },
+  {
+    "wikidataId": "Q3827256",
+    "nameRu": "Las Suertes",
+    "nameEn": "Las Suertes",
+    "lat": 40.363239,
+    "lng": -3.599511,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Линия 1"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Las_Suertes_(Madrid_Metro)",
+    "nameLocal": "Las Suertes"
+  },
+  {
+    "wikidataId": "Q2244102",
+    "nameRu": "Las Tablas",
+    "nameEn": "Las Tablas",
+    "lat": 40.5088,
+    "lng": -3.66941,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 10",
+      "Metro Ligero Line 1"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Las_Tablas_(Madrid_Metro)",
+    "nameLocal": "Las Tablas"
+  },
+  {
+    "wikidataId": "Q3844841",
+    "nameRu": "Manoteras",
+    "nameEn": "Manoteras",
+    "lat": 40.4768,
+    "lng": -3.66284,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 4",
+      "Линия 4"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Manoteras_(Madrid_Metro)",
+    "nameLocal": "Manoteras"
+  },
+  {
+    "wikidataId": "Q580146",
+    "nameRu": "Manuel de Falla",
+    "nameEn": "Manuel de Falla",
+    "lat": 40.5505,
+    "lng": -3.64684,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 10"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Manuel_de_Falla_(Madrid_Metro)",
+    "nameLocal": "Manuel de Falla"
+  },
+  {
+    "wikidataId": "Q3849824",
+    "nameRu": "Marqués de la Valdavia",
+    "nameEn": "Marqués de la Valdavia",
+    "lat": 40.541,
+    "lng": -3.6374,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 10"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Marqu%C3%A9s_de_la_Valdavia_(Madrid_Metro)",
+    "nameLocal": "Marqués de la Valdavia"
+  },
+  {
+    "wikidataId": "Q2058996",
+    "nameRu": "Montecarmelo",
+    "nameEn": "Montecarmelo",
+    "lat": 40.505306,
+    "lng": -3.695958,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 10"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Montecarmelo_(Madrid_Metro)",
+    "nameLocal": "Montecarmelo"
+  },
+  {
+    "wikidataId": "Q921800",
+    "nameRu": "Pinar de Chamartín",
+    "nameEn": "Pinar de Chamartín",
+    "lat": 40.480181,
+    "lng": -3.666792,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Madrid Metro Line 4",
+      "Metro Ligero Line 1",
+      "Линия 1",
+      "Линия 4"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Pinar_de_Chamart%C3%ADn_(Madrid_Metro)",
+    "nameLocal": "Pinar de Chamartín"
+  },
+  {
+    "wikidataId": "Q2018370",
+    "nameRu": "Pinar del Rey",
+    "nameEn": "Pinar del Rey",
+    "lat": 40.4677,
+    "lng": -3.64861,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 8",
+      "Линия 8"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Pinar_del_Rey_(Madrid_Metro)",
+    "nameLocal": "Pinar del Rey"
+  },
+  {
+    "wikidataId": "Q2059004",
+    "nameRu": "Reyes Católicos",
+    "nameEn": "Reyes Católicos",
+    "lat": 40.5503,
+    "lng": -3.62338,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 10"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Reyes_Cat%C3%B3licos_(Madrid_Metro)",
+    "nameLocal": "Reyes Católicos"
+  },
+  {
+    "wikidataId": "Q3941077",
+    "nameRu": "Ronda de la Comunicación",
+    "nameEn": "Ronda de la Comunicación",
+    "lat": 40.5155,
+    "lng": -3.66274,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 10"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ronda_de_la_Comunicaci%C3%B3n_(Madrid_Metro)",
+    "nameLocal": "Ronda de la Comunicación"
+  },
+  {
+    "wikidataId": "Q2056478",
+    "nameRu": "San Cristóbal",
+    "nameEn": "San Cristóbal",
+    "lat": 40.3415,
+    "lng": -3.69327,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 3",
+      "Линия 3"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_(Madrid_Metro)",
+    "nameLocal": "San Cristóbal"
+  },
+  {
+    "wikidataId": "Q2057787",
+    "nameRu": "San Fermín-Orcasur",
+    "nameEn": "San Fermín-Orcasur",
+    "lat": 40.3698,
+    "lng": -3.69478,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 3",
+      "Линия 3"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/San_Ferm%C3%ADn-Orcasur_(Madrid_Metro)",
+    "nameLocal": "San Fermín-Orcasur"
+  },
+  {
+    "wikidataId": "Q2058644",
+    "nameRu": "San Fernando",
+    "nameEn": "San Fernando",
+    "lat": 40.4239,
+    "lng": -3.5351,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 7",
+      "Линия 7 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/San_Fernando_(Madrid_Metro)",
+    "nameLocal": "San Fernando"
+  },
+  {
+    "wikidataId": "Q608766",
+    "nameRu": "Tres Olivos",
+    "nameEn": "Tres Olivos",
+    "lat": 40.5012,
+    "lng": -3.69525,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 10"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Tres_Olivos_(Madrid_Metro)",
+    "nameLocal": "Tres Olivos"
+  },
+  {
+    "wikidataId": "Q667797",
+    "nameRu": "Valdecarros",
+    "nameEn": "Valdecarros",
+    "lat": 40.3601,
+    "lng": -3.59313,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 1",
+      "Линия 1"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Valdecarros_(Madrid_Metro)",
+    "nameLocal": "Valdecarros"
+  },
+  {
+    "wikidataId": "Q2480338",
+    "nameRu": "Villaverde Alto",
+    "nameEn": "Villaverde Alto",
+    "lat": 40.341333,
+    "lng": -3.711861,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 3",
+      "Линия 3"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Villaverde_Alto_(Madrid_Metro)",
+    "nameLocal": "Villaverde Alto"
+  },
+  {
+    "wikidataId": "Q2056616",
+    "nameRu": "Villaverde Bajo-Cruce",
+    "nameEn": "Villaverde Bajo-Cruce",
+    "lat": 40.35104,
+    "lng": -3.69267,
+    "openedYear": 2007,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 3",
+      "Линия 3"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Villaverde_Bajo-Cruce_(Madrid_Metro)",
+    "nameLocal": "Villaverde Bajo-Cruce"
+  },
+  {
+    "wikidataId": "Q3786852",
+    "nameRu": "Hospital del Henares",
+    "nameEn": "Hospital del Henares",
+    "lat": 40.4176,
+    "lng": -3.53457,
+    "openedYear": 2008,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 7",
+      "Линия 7 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hospital_del_Henares_(Madrid_Metro)",
+    "nameLocal": "Hospital del Henares"
+  },
+  {
+    "wikidataId": "Q2055499",
+    "nameRu": "Rivas Futura",
+    "nameEn": "Rivas Futura",
+    "lat": 40.3414,
+    "lng": -3.52496,
+    "openedYear": 2008,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Rivas_Futura_(Madrid_Metro)",
+    "nameLocal": "Rivas Futura"
+  },
+  {
+    "wikidataId": "Q3820855",
+    "nameRu": "La Fortuna",
+    "nameEn": "La Fortuna",
+    "lat": 40.358,
+    "lng": -3.77777,
+    "openedYear": 2010,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 11"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/La_Fortuna_(Madrid_Metro)",
+    "nameLocal": "La Fortuna"
+  },
+  {
+    "wikidataId": "Q3613056",
+    "nameRu": "Alsacia",
+    "nameEn": "Alsacia",
+    "lat": 40.41844,
+    "lng": -3.623515,
+    "openedYear": 2011,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 2",
+      "Линия 2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Alsacia_(Madrid_Metro)",
+    "nameLocal": "Alsacia"
+  },
+  {
+    "wikidataId": "Q955065",
+    "nameRu": "Avenida de Guadalajara",
+    "nameEn": "Avenida de Guadalajara",
+    "lat": 40.4222,
+    "lng": -3.61196,
+    "openedYear": 2011,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 2",
+      "Линия 2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Avenida_de_Guadalajara_(Madrid_Metro)",
+    "nameLocal": "Avenida de Guadalajara"
+  },
+  {
+    "wikidataId": "Q3820626",
+    "nameRu": "La Almudena",
+    "nameEn": "La Almudena",
+    "lat": 40.4236,
+    "lng": -3.639165,
+    "openedYear": 2011,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 2",
+      "Линия 2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/La_Almudena_(Madrid_Metro)",
+    "nameLocal": "La Almudena"
+  },
+  {
+    "wikidataId": "Q3827253",
+    "nameRu": "Las Rosas",
+    "nameEn": "Las Rosas",
+    "lat": 40.4238,
+    "lng": -3.60371,
+    "openedYear": 2011,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 2",
+      "Линия 2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Las_Rosas_(Madrid_Metro)",
+    "nameLocal": "Las Rosas"
+  },
+  {
+    "wikidataId": "Q3858791",
+    "nameRu": "Mirasierra",
+    "nameEn": "Mirasierra",
+    "lat": 40.4907,
+    "lng": -3.71602,
+    "openedYear": 2011,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Mirasierra_(Madrid_Metro)",
+    "nameLocal": "Mirasierra"
+  },
+  {
+    "wikidataId": "Q5846080",
+    "nameRu": "Paco de Lucía",
+    "nameEn": "Paco de Lucía",
+    "lat": 40.4997,
+    "lng": -3.7097,
+    "openedYear": 2015,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Paco_de_Luc%C3%ADa_(Madrid_Metro)",
+    "nameLocal": "Paco de Lucía"
+  },
+  {
+    "wikidataId": "Q8779308",
+    "nameRu": "Arroyofresno",
+    "nameEn": "Arroyofresno",
+    "lat": 40.49048,
+    "lng": -3.7259,
+    "openedYear": 2019,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 7",
+      "Линия 7 (Мадридский метрополитен)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Arroyofresno_(Madrid_Metro)",
+    "nameLocal": "Arroyofresno"
+  },
+  {
+    "wikidataId": "Q115860832",
+    "nameRu": "Comillas",
+    "nameEn": "Comillas",
+    "lat": 40.392687,
+    "lng": -3.713289,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 11"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "Comillas"
+  },
+  {
+    "wikidataId": "Q115843138",
+    "nameRu": "Madrid Río",
+    "nameEn": "Madrid Río",
+    "lat": 40.396944,
+    "lng": -3.706667,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Madrid Metro Line 11"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "Madrid Río"
+  }
+]

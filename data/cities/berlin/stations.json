@@ -1,0 +1,3103 @@
+[
+  {
+    "wikidataId": "Q374881",
+    "nameRu": "Бюловштрассе",
+    "nameEn": "Bülowstraße metro station",
+    "lat": 52.497553,
+    "lng": 13.363419,
+    "openedYear": 1902,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U2",
+      "линия U2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/B%C3%BClowstra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Bülowstraße"
+  },
+  {
+    "wikidataId": "Q658361",
+    "nameRu": "Эрнст-Ройтер-плац",
+    "nameEn": "Ernst-Reuter-Platz metro station",
+    "lat": 52.511944,
+    "lng": 13.322222,
+    "openedYear": 1902,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U2",
+      "линия U2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ernst-Reuter-Platz_station",
+    "nameLocal": "U-Bahnhof Ernst-Reuter-Platz"
+  },
+  {
+    "wikidataId": "Q597759",
+    "nameRu": "Гёрлицер-Банхоф",
+    "nameEn": "Görlitzer Bahnhof",
+    "lat": 52.4992,
+    "lng": 13.428,
+    "openedYear": 1902,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U1",
+      "U3",
+      "линия U1",
+      "линия U3"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/G%C3%B6rlitzer_Bahnhof_(Berlin_U-Bahn)",
+    "nameLocal": "U-Bahnhof Görlitzer Bahnhof"
+  },
+  {
+    "wikidataId": "Q658302",
+    "nameRu": "Халлешес Тор",
+    "nameEn": "Hallesches Tor",
+    "lat": 52.497778,
+    "lng": 13.391111,
+    "openedYear": 1902,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U1",
+      "U6",
+      "линия U1",
+      "линия U6"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hallesches_Tor_station",
+    "nameLocal": "U-Bahnhof Hallesches Tor"
+  },
+  {
+    "wikidataId": "Q819768",
+    "nameRu": "Котбуссер Тор",
+    "nameEn": "Kottbusser Tor station",
+    "lat": 52.499167,
+    "lng": 13.418056,
+    "openedYear": 1902,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U1",
+      "U3",
+      "U8",
+      "линия U1",
+      "линия U3",
+      "линия U8"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%82%D0%B1%D1%83%D1%81%D1%81%D0%B5%D1%80_%D0%A2%D0%BE%D1%80_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F_U8)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kottbusser_Tor_station",
+    "nameLocal": "U-Bahnhof Kottbusser Tor"
+  },
+  {
+    "wikidataId": "Q704716",
+    "nameRu": "Мёкернбрюке",
+    "nameEn": "Möckernbrücke U-Bahn station",
+    "lat": 52.499167,
+    "lng": 13.382778,
+    "openedYear": 1902,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U1",
+      "U3",
+      "U7",
+      "линия U1",
+      "линия U3",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D1%91%D0%BA%D0%B5%D1%80%D0%BD%D0%B1%D1%80%D1%8E%D0%BA%D0%BA%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F_U7)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/M%C3%B6ckernbr%C3%BCcke_station",
+    "nameLocal": "U-Bahnhof Möckernbrücke"
+  },
+  {
+    "wikidataId": "Q571039",
+    "nameRu": "Ноллендорфплац",
+    "nameEn": "Nollendorfplatz metro station",
+    "lat": 52.499167,
+    "lng": 13.353889,
+    "openedYear": 1902,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U1",
+      "U2",
+      "U3",
+      "U4",
+      "линия U1",
+      "линия U2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Nollendorfplatz_station",
+    "nameLocal": "U-Bahnhof Nollendorfplatz"
+  },
+  {
+    "wikidataId": "Q3909578",
+    "nameRu": "Потсдамская площадь",
+    "nameEn": "Potsdamer Platz metro station",
+    "lat": 52.5092,
+    "lng": 13.3782,
+    "openedYear": 1902,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U2",
+      "линия U2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "U-Bahnhof Potsdamer Platz"
+  },
+  {
+    "wikidataId": "Q689797",
+    "nameRu": "Принценштрассе",
+    "nameEn": "Prinzenstraße",
+    "lat": 52.498333,
+    "lng": 13.406111,
+    "openedYear": 1902,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U1",
+      "U3",
+      "линия U1",
+      "линия U3"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Prinzenstra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Prinzenstraße"
+  },
+  {
+    "wikidataId": "Q602282",
+    "nameRu": "Шлезишес Тор",
+    "nameEn": "Schlesisches Tor",
+    "lat": 52.500833,
+    "lng": 13.441667,
+    "openedYear": 1902,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U1",
+      "U3",
+      "линия U1",
+      "линия U3"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Schlesisches_Tor_station",
+    "nameLocal": "U-Bahnhof Schlesisches Tor"
+  },
+  {
+    "wikidataId": "Q10276232",
+    "nameRu": "Варшауэр штрассе",
+    "nameEn": "Warschauer Straße metro station",
+    "lat": 52.5051,
+    "lng": 13.4491,
+    "openedYear": 1902,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U1",
+      "U3",
+      "линия U1",
+      "линия U3"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Warschauer_Stra%C3%9Fe_station_(Berlin_U-Bahn)",
+    "nameLocal": "U-Bahnhof Warschauer Straße"
+  },
+  {
+    "wikidataId": "Q692727",
+    "nameRu": "Виттенбергплац",
+    "nameEn": "Wittenbergplatz metro station",
+    "lat": 52.501944,
+    "lng": 13.343056,
+    "openedYear": 1902,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U1",
+      "U2",
+      "U3",
+      "линия U1",
+      "линия U2",
+      "линия U3"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D1%82%D1%82%D0%B5%D0%BD%D0%B1%D0%B5%D1%80%D0%B3%D0%BF%D0%BB%D0%B0%D1%86_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Wittenbergplatz_station",
+    "nameLocal": "U-Bahnhof Wittenbergplatz"
+  },
+  {
+    "wikidataId": "Q869501",
+    "nameRu": "Дойче Опера",
+    "nameEn": "Deutsche Oper",
+    "lat": 52.511944,
+    "lng": 13.310556,
+    "openedYear": 1906,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U2",
+      "линия U2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Deutsche_Oper_station",
+    "nameLocal": "U-Bahnhof Deutsche Oper"
+  },
+  {
+    "wikidataId": "Q662201",
+    "nameRu": "Рихард-Вагнер-Плац",
+    "nameEn": "Richard-Wagner-Platz metro station",
+    "lat": 52.5175,
+    "lng": 13.306389,
+    "openedYear": 1906,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B8%D1%85%D0%B0%D1%80%D0%B4-%D0%92%D0%B0%D0%B3%D0%BD%D0%B5%D1%80-%D0%9F%D0%BB%D0%B0%D1%86_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Richard-Wagner-Platz_station",
+    "nameLocal": "U-Bahnhof Richard-Wagner-Platz"
+  },
+  {
+    "wikidataId": "Q4024764",
+    "nameRu": "Зоологишер-Гартен",
+    "nameEn": "Zoologischer Garten metro station",
+    "lat": 52.505867,
+    "lng": 13.333024,
+    "openedYear": 1906,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U2",
+      "U9",
+      "линия U2",
+      "линия U9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "U-Bahnhof Zoologischer Garten"
+  },
+  {
+    "wikidataId": "Q658391",
+    "nameRu": "Anton-Wilhelm-Amo-Straße metro station",
+    "nameEn": "Anton-Wilhelm-Amo-Straße metro station",
+    "lat": 52.51167,
+    "lng": 13.38472,
+    "openedYear": 1908,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U2",
+      "линия U2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Anton-Wilhelm-Amo-Stra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Anton-Wilhelm-Amo-Straße"
+  },
+  {
+    "wikidataId": "Q656523",
+    "nameRu": "Хаусфогтайплац",
+    "nameEn": "Hausvogteiplatz station",
+    "lat": 52.513056,
+    "lng": 13.396667,
+    "openedYear": 1908,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U2",
+      "линия U2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hausvogteiplatz_station",
+    "nameLocal": "U-Bahnhof Hausvogteiplatz"
+  },
+  {
+    "wikidataId": "Q656409",
+    "nameRu": "Kaiserdamm",
+    "nameEn": "Kaiserdamm",
+    "lat": 52.51,
+    "lng": 13.2822,
+    "openedYear": 1908,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U2",
+      "линия U2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kaiserdamm_station",
+    "nameLocal": "U-Bahnhof Kaiserdamm"
+  },
+  {
+    "wikidataId": "Q657879",
+    "nameRu": "Софи-Шарлотте-Плац",
+    "nameEn": "Sophie-Charlotte-Platz",
+    "lat": 52.510833,
+    "lng": 13.296667,
+    "openedYear": 1908,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U2",
+      "линия U2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Sophie-Charlotte-Platz_station",
+    "nameLocal": "U-Bahnhof Sophie-Charlotte-Platz"
+  },
+  {
+    "wikidataId": "Q569489",
+    "nameRu": "Шпиттельмаркт",
+    "nameEn": "Spittelmarkt station",
+    "lat": 52.511111,
+    "lng": 13.403611,
+    "openedYear": 1908,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U2",
+      "линия U2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Spittelmarkt_station",
+    "nameLocal": "U-Bahnhof Spittelmarkt"
+  },
+  {
+    "wikidataId": "Q660066",
+    "nameRu": "Штадтмитте",
+    "nameEn": "Stadtmitte station",
+    "lat": 52.5122,
+    "lng": 13.3894,
+    "openedYear": 1908,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U2",
+      "U6",
+      "линия U2",
+      "линия U6"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Stadtmitte_station_(Berlin_U-Bahn)",
+    "nameLocal": "U-Bahnhof Stadtmitte"
+  },
+  {
+    "wikidataId": "Q657857",
+    "nameRu": "Theodor-Heuss-Platz",
+    "nameEn": "Theodor-Heuss-Platz",
+    "lat": 52.509722,
+    "lng": 13.273056,
+    "openedYear": 1908,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U2",
+      "линия U2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Theodor-Heuss-Platz_station",
+    "nameLocal": "U-Bahnhof Theodor-Heuss-Platz"
+  },
+  {
+    "wikidataId": "Q668574",
+    "nameRu": "Байеришер Плац",
+    "nameEn": "Bayerischer Platz station",
+    "lat": 52.488333,
+    "lng": 13.340278,
+    "openedYear": 1910,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U4",
+      "U7",
+      "линия U4",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%B9%D0%B5%D1%80%D0%B8%D1%88%D0%B5%D1%80_%D0%9F%D0%BB%D0%B0%D1%86_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F_U7)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Bayerischer_Platz_station",
+    "nameLocal": "U-Bahnhof Bayerischer Platz"
+  },
+  {
+    "wikidataId": "Q10275871",
+    "nameRu": "Innsbrucker Platz metro station",
+    "nameEn": "Innsbrucker Platz metro station",
+    "lat": 52.4786,
+    "lng": 13.3439,
+    "openedYear": 1910,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U4",
+      "линия U4"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "U-Bahnhof Innsbrucker Platz"
+  },
+  {
+    "wikidataId": "Q570926",
+    "nameRu": "Ратхаус-Шёнеберг",
+    "nameEn": "Rathaus Schöneberg",
+    "lat": 52.483117,
+    "lng": 13.341931,
+    "openedYear": 1910,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U4",
+      "линия U4"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Rathaus_Sch%C3%B6neberg_station",
+    "nameLocal": "U-Bahnhof Rathaus Schöneberg"
+  },
+  {
+    "wikidataId": "Q178685",
+    "nameRu": "Виктория-Луизе-Плац",
+    "nameEn": "Viktoria-Luise-Platz",
+    "lat": 52.496161,
+    "lng": 13.342703,
+    "openedYear": 1910,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U4",
+      "линия U4"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Viktoria-Luise-Platz_station",
+    "nameLocal": "U-Bahnhof Viktoria-Luise-Platz"
+  },
+  {
+    "wikidataId": "Q678372",
+    "nameRu": "Глайсдрайэкк",
+    "nameEn": "Gleisdreieck",
+    "lat": 52.49952,
+    "lng": 13.37409,
+    "openedYear": 1912,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U1",
+      "U2",
+      "U3",
+      "линия U1",
+      "линия U2",
+      "линия U3"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Gleisdreieck_station",
+    "nameLocal": "U-Bahnhof Gleisdreieck"
+  },
+  {
+    "wikidataId": "Q17173458",
+    "nameRu": "Александерплац",
+    "nameEn": "Alexanderplatz u-bahn station",
+    "lat": 52.5214,
+    "lng": 13.4119,
+    "openedYear": 1913,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U2",
+      "U8",
+      "линия U2",
+      "линия U8"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D0%B5%D1%80%D0%BF%D0%BB%D0%B0%D1%86_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F_U8)",
+    "wikipediaEn": null,
+    "nameLocal": "U-Bahnhof Alexanderplatz"
+  },
+  {
+    "wikidataId": "Q571339",
+    "nameRu": "Брайтенбахплац",
+    "nameEn": "Breitenbachplatz metro station",
+    "lat": 52.466389,
+    "lng": 13.308056,
+    "openedYear": 1913,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U3",
+      "линия U3"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D0%B9%D1%82%D0%B5%D0%BD%D0%B1%D0%B0%D1%85%D0%BF%D0%BB%D0%B0%D1%86_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Breitenbachplatz_station",
+    "nameLocal": "U-Bahnhof Breitenbachplatz"
+  },
+  {
+    "wikidataId": "Q668585",
+    "nameRu": "Далем-дорф",
+    "nameEn": "Dahlem-Dorf",
+    "lat": 52.456944,
+    "lng": 13.289444,
+    "openedYear": 1913,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U3",
+      "линия U3"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%94%D0%B0%D0%BB%D0%B5%D0%BC-%D0%B4%D0%BE%D1%80%D1%84_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Dahlem-Dorf_station",
+    "nameLocal": "U-Bahnhof Dahlem-Dorf"
+  },
+  {
+    "wikidataId": "Q571382",
+    "nameRu": "Эберсвальдер-штрассе",
+    "nameEn": "Eberswalder Straße metro station",
+    "lat": 52.541667,
+    "lng": 13.412222,
+    "openedYear": 1913,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U2",
+      "линия U2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Eberswalder_Stra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Eberswalder Straße"
+  },
+  {
+    "wikidataId": "Q21777502",
+    "nameRu": "Фербеллинер Плац (станция метро, линия U3)",
+    "nameEn": "Fehrbelliner Platz (U3)",
+    "lat": 52.490839,
+    "lng": 13.315525,
+    "openedYear": 1913,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U3",
+      "линия U3"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B5%D1%80%D0%B1%D0%B5%D0%BB%D0%BB%D0%B8%D0%BD%D0%B5%D1%80_%D0%9F%D0%BB%D0%B0%D1%86_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F_U3)",
+    "wikipediaEn": null,
+    "nameLocal": "U-Bahnhof Fehrbelliner Platz (U3)"
+  },
+  {
+    "wikidataId": "Q571331",
+    "nameRu": "Тильплац",
+    "nameEn": "Freie Universität (Thielplatz) metro station",
+    "lat": 52.451111,
+    "lng": 13.282222,
+    "openedYear": 1913,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U3",
+      "линия U3"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B8%D0%BB%D1%8C%D0%BF%D0%BB%D0%B0%D1%86_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Freie_Universit%C3%A4t_(Thielplatz)_station",
+    "nameLocal": "U-Bahnhof Freie Universität (Thielplatz)"
+  },
+  {
+    "wikidataId": "Q21777872",
+    "nameRu": "Хайдельбергер Плац",
+    "nameEn": "Heidelberger Platz",
+    "lat": 52.479808,
+    "lng": 13.313236,
+    "openedYear": 1913,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U3",
+      "линия U3"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D0%B9%D0%B4%D0%B5%D0%BB%D1%8C%D0%B1%D0%B5%D1%80%D0%B3%D0%B5%D1%80_%D0%9F%D0%BB%D0%B0%D1%86_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": null,
+    "nameLocal": "U-Bahnhof Heidelberger Platz"
+  },
+  {
+    "wikidataId": "Q571570",
+    "nameRu": "Хоэнцоллернплац",
+    "nameEn": "Hohenzollernplatz",
+    "lat": 52.493889,
+    "lng": 13.325,
+    "openedYear": 1913,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U3",
+      "линия U3"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A5%D0%BE%D1%8D%D0%BD%D1%86%D0%BE%D0%BB%D0%BB%D0%B5%D1%80%D0%BD%D0%BF%D0%BB%D0%B0%D1%86_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%91%D0%B5%D1%80%D0%BB%D0%B8%D0%BD)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hohenzollernplatz_station_(Berlin_U-Bahn)",
+    "nameLocal": "U-Bahnhof Hohenzollernplatz"
+  },
+  {
+    "wikidataId": "Q657893",
+    "nameRu": "Клостерштрассе",
+    "nameEn": "Klosterstraße station",
+    "lat": 52.516111,
+    "lng": 13.412222,
+    "openedYear": 1913,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U2",
+      "линия U2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Klosterstra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Klosterstraße"
+  },
+  {
+    "wikidataId": "Q657871",
+    "nameRu": "Мэркишес Музеум",
+    "nameEn": "Märkisches Museum station",
+    "lat": 52.511944,
+    "lng": 13.408889,
+    "openedYear": 1913,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U2",
+      "линия U2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/M%C3%A4rkisches_Museum_station",
+    "nameLocal": "U-Bahnhof Märkisches Museum"
+  },
+  {
+    "wikidataId": "Q202101",
+    "nameRu": "Nürnberger Platz",
+    "nameEn": "Nürnberger Platz",
+    "lat": 52.4983,
+    "lng": 13.3347,
+    "openedYear": 1913,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U3",
+      "линия U3"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/N%C3%BCrnberger_Platz_station",
+    "nameLocal": "U-Bahnhof Nürnberger Platz"
+  },
+  {
+    "wikidataId": "Q656441",
+    "nameRu": "Olympia-Stadion station",
+    "nameEn": "Olympia-Stadion station",
+    "lat": 52.517222,
+    "lng": 13.25,
+    "openedYear": 1913,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U2",
+      "линия U2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Olympia-Stadion_station_(Berlin_U-Bahn)",
+    "nameLocal": "U-Bahnhof Olympia-Stadion"
+  },
+  {
+    "wikidataId": "Q571324",
+    "nameRu": "Подбельскиаллее",
+    "nameEn": "Podbielskiallee",
+    "lat": 52.464444,
+    "lng": 13.296389,
+    "openedYear": 1913,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U3",
+      "линия U3"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B4%D0%B1%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B0%D0%BB%D0%BB%D0%B5%D0%B5",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Podbielskiallee_station",
+    "nameLocal": "U-Bahnhof Podbielskiallee"
+  },
+  {
+    "wikidataId": "Q658790",
+    "nameRu": "Роза-Люксембург-Плац",
+    "nameEn": "Rosa-Luxemburg-Platz station",
+    "lat": 52.528333,
+    "lng": 13.410278,
+    "openedYear": 1913,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U2",
+      "линия U2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Rosa-Luxemburg-Platz_station",
+    "nameLocal": "U-Bahnhof Rosa-Luxemburg-Platz"
+  },
+  {
+    "wikidataId": "Q167147",
+    "nameRu": "Рюдесхаймер Плац",
+    "nameEn": "Rüdesheimer Platz",
+    "lat": 52.473333,
+    "lng": 13.314444,
+    "openedYear": 1913,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U3",
+      "линия U3"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A0%D1%8E%D0%B4%D0%B5%D1%81%D1%85%D0%B0%D0%B9%D0%BC%D0%B5%D1%80_%D0%9F%D0%BB%D0%B0%D1%86_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/R%C3%BCdesheimer_Platz_station",
+    "nameLocal": "U-Bahnhof Rüdesheimer Platz"
+  },
+  {
+    "wikidataId": "Q47014936",
+    "nameRu": "Schönhauser Allee (metro station)",
+    "nameEn": "Schönhauser Allee (metro station)",
+    "lat": 52.549329,
+    "lng": 13.413706,
+    "openedYear": 1913,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U2",
+      "линия U2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Sch%C3%B6nhauser_Allee_(Berlin_U-Bahn)",
+    "nameLocal": "U-Bahnhof Schönhauser Allee"
+  },
+  {
+    "wikidataId": "Q32661454",
+    "nameRu": "Зенефельдерплац",
+    "nameEn": "U-Bahnhof Senefelderplatz",
+    "lat": 52.53242,
+    "lng": 13.412743,
+    "openedYear": 1913,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U2",
+      "линия U2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Senefelderplatz_station",
+    "nameLocal": "U-Bahnhof Senefelderplatz"
+  },
+  {
+    "wikidataId": "Q568224",
+    "nameRu": "Уландштрассе",
+    "nameEn": "Uhlandstraße",
+    "lat": 52.5025,
+    "lng": 13.325556,
+    "openedYear": 1913,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U1",
+      "линия U1"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Uhlandstra%C3%9Fe_station_(Berlin_U-Bahn)",
+    "nameLocal": "U-Bahnhof Uhlandstraße"
+  },
+  {
+    "wikidataId": "Q656431",
+    "nameRu": "Neu-Westend",
+    "nameEn": "Neu-Westend",
+    "lat": 52.515556,
+    "lng": 13.261111,
+    "openedYear": 1922,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U2",
+      "линия U2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Neu-Westend_station",
+    "nameLocal": "U-Bahnhof Neu-Westend"
+  },
+  {
+    "wikidataId": "Q571479",
+    "nameRu": "Францёзише Штрассе",
+    "nameEn": "Französische Straße metro station",
+    "lat": 52.514722,
+    "lng": 13.389167,
+    "openedYear": 1923,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U6",
+      "линия U6"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Franz%C3%B6sische_Stra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Französische Straße"
+  },
+  {
+    "wikidataId": "Q3753274",
+    "nameRu": "Friedrichstraße metro station",
+    "nameEn": "Friedrichstraße metro station",
+    "lat": 52.520111,
+    "lng": 13.388306,
+    "openedYear": 1923,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U6",
+      "линия U6"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "U-Bahnhof Friedrichstraße"
+  },
+  {
+    "wikidataId": "Q201849",
+    "nameRu": "Kochstraße",
+    "nameEn": "Kochstraße",
+    "lat": 52.505897,
+    "lng": 13.390611,
+    "openedYear": 1923,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U6",
+      "линия U6"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kochstra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Kochstraße"
+  },
+  {
+    "wikidataId": "Q1960809",
+    "nameRu": "Leopoldplatz metro station",
+    "nameEn": "Leopoldplatz metro station",
+    "lat": 52.5465,
+    "lng": 13.3591,
+    "openedYear": 1923,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U6",
+      "U9",
+      "линия U6",
+      "линия U9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Leopoldplatz_station",
+    "nameLocal": "U-Bahnhof Leopoldplatz"
+  },
+  {
+    "wikidataId": "Q554399",
+    "nameRu": "Naturkundemuseum metro station",
+    "nameEn": "Naturkundemuseum metro station",
+    "lat": 52.531111,
+    "lng": 13.3825,
+    "openedYear": 1923,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U6",
+      "линия U6"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Naturkundemuseum_station",
+    "nameLocal": "U-Bahnhof Naturkundemuseum"
+  },
+  {
+    "wikidataId": "Q571485",
+    "nameRu": "Oranienburger Tor metro station",
+    "nameEn": "Oranienburger Tor metro station",
+    "lat": 52.524886,
+    "lng": 13.387478,
+    "openedYear": 1923,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U6",
+      "линия U6"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Oranienburger_Tor_station",
+    "nameLocal": "U-Bahnhof Oranienburger Tor"
+  },
+  {
+    "wikidataId": "Q559249",
+    "nameRu": "Reinickendorfer Straße",
+    "nameEn": "Reinickendorfer Straße",
+    "lat": 52.539911,
+    "lng": 13.370378,
+    "openedYear": 1923,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U6",
+      "линия U6"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Reinickendorfer_Stra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Reinickendorfer Straße"
+  },
+  {
+    "wikidataId": "Q554360",
+    "nameRu": "Schwartzkopffstraße",
+    "nameEn": "Schwartzkopffstraße",
+    "lat": 52.535278,
+    "lng": 13.377222,
+    "openedYear": 1923,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U6",
+      "линия U6"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Schwartzkopffstra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Schwartzkopffstraße"
+  },
+  {
+    "wikidataId": "Q554391",
+    "nameRu": "Seestraße",
+    "nameEn": "Seestraße",
+    "lat": 52.55056,
+    "lng": 13.35194,
+    "openedYear": 1923,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U6",
+      "линия U6"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Seestra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Seestraße"
+  },
+  {
+    "wikidataId": "Q4018733",
+    "nameRu": "U-Bahnhof Wedding",
+    "nameEn": "U-Bahnhof Wedding",
+    "lat": 52.5425,
+    "lng": 13.366111,
+    "openedYear": 1923,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U6",
+      "линия U6"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "U-Bahnhof Wedding"
+  },
+  {
+    "wikidataId": "Q668618",
+    "nameRu": "Гнайзенауштрассе",
+    "nameEn": "Gneisenaustraße",
+    "lat": 52.491389,
+    "lng": 13.395556,
+    "openedYear": 1924,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%93%D0%BD%D0%B0%D0%B9%D0%B7%D0%B5%D0%BD%D0%B0%D1%83%D1%88%D1%82%D1%80%D0%B0%D1%81%D1%81%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Gneisenaustra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Gneisenaustraße"
+  },
+  {
+    "wikidataId": "Q657905",
+    "nameRu": "Мерингдамм",
+    "nameEn": "Mehringdamm",
+    "lat": 52.493889,
+    "lng": 13.388333,
+    "openedYear": 1924,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U6",
+      "U7",
+      "линия U6",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%80%D0%B8%D0%BD%D0%B3%D0%B4%D0%B0%D0%BC%D0%BC_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Mehringdamm_station",
+    "nameLocal": "U-Bahnhof Mehringdamm"
+  },
+  {
+    "wikidataId": "Q656081",
+    "nameRu": "Зюдштерн",
+    "nameEn": "Südstern",
+    "lat": 52.489444,
+    "lng": 13.407778,
+    "openedYear": 1924,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%97%D1%8E%D0%B4%D1%88%D1%82%D0%B5%D1%80%D0%BD_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/S%C3%BCdstern_station",
+    "nameLocal": "U-Bahnhof Südstern"
+  },
+  {
+    "wikidataId": "Q658929",
+    "nameRu": "Херманплац",
+    "nameEn": "Hermannplatz",
+    "lat": 52.48629,
+    "lng": 13.42455,
+    "openedYear": 1926,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "U8",
+      "линия U7",
+      "линия U8"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hermannplatz_station",
+    "nameLocal": "U-Bahnhof Hermannplatz"
+  },
+  {
+    "wikidataId": "Q519494",
+    "nameRu": "Карл-Маркс-Штрассе",
+    "nameEn": "Karl-Marx-Straße",
+    "lat": 52.476111,
+    "lng": 13.439167,
+    "openedYear": 1926,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%BB-%D0%9C%D0%B0%D1%80%D0%BA%D1%81-%D0%A8%D1%82%D1%80%D0%B0%D1%81%D1%81%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Karl-Marx-Stra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Karl-Marx-Straße"
+  },
+  {
+    "wikidataId": "Q690203",
+    "nameRu": "Курфюрстенштрассе",
+    "nameEn": "Kurfürstenstraße metro station",
+    "lat": 52.5,
+    "lng": 13.361944,
+    "openedYear": 1926,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U1",
+      "U3",
+      "линия U1",
+      "линия U3"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kurf%C3%BCrstenstra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Kurfürstenstraße"
+  },
+  {
+    "wikidataId": "Q553146",
+    "nameRu": "Плац дер Люфтбрюке",
+    "nameEn": "Platz der Luftbrücke",
+    "lat": 52.485556,
+    "lng": 13.385833,
+    "openedYear": 1926,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U6",
+      "линия U6"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Platz_der_Luftbr%C3%BCcke_station",
+    "nameLocal": "U-Bahnhof Platz der Luftbrücke"
+  },
+  {
+    "wikidataId": "Q628770",
+    "nameRu": "Ратхаус Нойкёльн",
+    "nameEn": "Rathaus Neukölln",
+    "lat": 52.481667,
+    "lng": 13.434167,
+    "openedYear": 1926,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D1%82%D1%85%D0%B0%D1%83%D1%81_%D0%9D%D0%BE%D0%B9%D0%BA%D1%91%D0%BB%D1%8C%D0%BD_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Rathaus_Neuk%C3%B6lln_station",
+    "nameLocal": "U-Bahnhof Rathaus Neukölln"
+  },
+  {
+    "wikidataId": "Q819495",
+    "nameRu": "Боддинштрассе",
+    "nameEn": "Boddinstraße",
+    "lat": 52.48,
+    "lng": 13.425278,
+    "openedYear": 1927,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U8",
+      "линия U8"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%B4%D0%B4%D0%B8%D0%BD%D1%88%D1%82%D1%80%D0%B0%D1%81%D1%81%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Boddinstra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Boddinstraße"
+  },
+  {
+    "wikidataId": "Q557543",
+    "nameRu": "Paradestraße metro station",
+    "nameEn": "Paradestraße metro station",
+    "lat": 52.478056,
+    "lng": 13.386111,
+    "openedYear": 1927,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U6",
+      "линия U6"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Paradestra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Paradestraße"
+  },
+  {
+    "wikidataId": "Q666868",
+    "nameRu": "Шёнлайнштрассе",
+    "nameEn": "Schönleinstraße metro station",
+    "lat": 52.493056,
+    "lng": 13.421944,
+    "openedYear": 1927,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U8",
+      "линия U8"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A8%D1%91%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD%D1%88%D1%82%D1%80%D0%B0%D1%81%D1%81%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Sch%C3%B6nleinstra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Schönleinstraße"
+  },
+  {
+    "wikidataId": "Q663204",
+    "nameRu": "Хайнрих-Хайне-Штрассе",
+    "nameEn": "Heinrich-Heine-Straße station",
+    "lat": 52.510833,
+    "lng": 13.416389,
+    "openedYear": 1928,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U8",
+      "линия U8"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D0%B9%D0%BD%D1%80%D0%B8%D1%85-%D0%A5%D0%B0%D0%B9%D0%BD%D0%B5-%D0%A8%D1%82%D1%80%D0%B0%D1%81%D1%81%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Heinrich-Heine-Stra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Heinrich-Heine-Straße"
+  },
+  {
+    "wikidataId": "Q27955418",
+    "nameRu": "Jannowitzbrücke metro station",
+    "nameEn": "Jannowitzbrücke metro station",
+    "lat": 52.515656,
+    "lng": 13.418185,
+    "openedYear": 1928,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U8",
+      "линия U8"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "U-Bahnhof Jannowitzbrücke"
+  },
+  {
+    "wikidataId": "Q374225",
+    "nameRu": "Морицплац",
+    "nameEn": "Moritzplatz station",
+    "lat": 52.503611,
+    "lng": 13.410833,
+    "openedYear": 1928,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U8",
+      "линия U8"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%80%D0%B8%D1%86%D0%BF%D0%BB%D0%B0%D1%86_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Moritzplatz_station",
+    "nameLocal": "U-Bahnhof Moritzplatz"
+  },
+  {
+    "wikidataId": "Q663945",
+    "nameRu": "Крумме Ланке",
+    "nameEn": "Krumme Lanke metro station",
+    "lat": 52.443333,
+    "lng": 13.241389,
+    "openedYear": 1929,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U3",
+      "линия U3"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D1%83%D0%BC%D0%BC%D0%B5_%D0%9B%D0%B0%D0%BD%D0%BA%D0%B5",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Krumme_Lanke_station",
+    "nameLocal": "U-Bahnhof Krumme Lanke"
+  },
+  {
+    "wikidataId": "Q668563",
+    "nameRu": "Лайнештрассе",
+    "nameEn": "Leinestraße",
+    "lat": 52.472778,
+    "lng": 13.428333,
+    "openedYear": 1929,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U8",
+      "линия U8"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B0%D0%B9%D0%BD%D0%B5%D1%88%D1%82%D1%80%D0%B0%D1%81%D1%81%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Leinestra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Leinestraße"
+  },
+  {
+    "wikidataId": "Q389214",
+    "nameRu": "Онкель Томс Хютте",
+    "nameEn": "Onkel Toms Hütte metro station",
+    "lat": 52.450278,
+    "lng": 13.253333,
+    "openedYear": 1929,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U3",
+      "линия U3"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BD%D0%BA%D0%B5%D0%BB%D1%8C_%D0%A2%D0%BE%D0%BC%D1%81_%D0%A5%D1%8E%D1%82%D1%82%D0%B5",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Onkel_Toms_H%C3%BCtte_station",
+    "nameLocal": "U-Bahnhof Onkel Toms Hütte"
+  },
+  {
+    "wikidataId": "Q681336",
+    "nameRu": "Оскар-Хелене-Хайм",
+    "nameEn": "Oskar-Helene-Heim metro station",
+    "lat": 52.450278,
+    "lng": 13.269722,
+    "openedYear": 1929,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U3",
+      "линия U3"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9E%D1%81%D0%BA%D0%B0%D1%80-%D0%A5%D0%B5%D0%BB%D0%B5%D0%BD%D0%B5-%D0%A5%D0%B0%D0%B9%D0%BC_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Oskar-Helene-Heim_station",
+    "nameLocal": "U-Bahnhof Oskar-Helene-Heim"
+  },
+  {
+    "wikidataId": "Q656401",
+    "nameRu": "Ruhleben station",
+    "nameEn": "Ruhleben station",
+    "lat": 52.525556,
+    "lng": 13.241389,
+    "openedYear": 1929,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U2",
+      "линия U2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ruhleben_station",
+    "nameLocal": "U-Bahnhof Ruhleben"
+  },
+  {
+    "wikidataId": "Q3983109",
+    "nameRu": "Tempelhof (Südring) metro station",
+    "nameEn": "Tempelhof (Südring) metro station",
+    "lat": 52.47075,
+    "lng": 13.385361,
+    "openedYear": 1929,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U6",
+      "линия U6"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "U-Bahnhof Tempelhof (Südring)"
+  },
+  {
+    "wikidataId": "Q117663547",
+    "nameRu": "Alexanderplatz underground station (U5)",
+    "nameEn": "Alexanderplatz underground station (U5)",
+    "lat": 52.521601,
+    "lng": 13.413873,
+    "openedYear": 1930,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U5",
+      "линия U5"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "U-Bahnhof Alexanderplatz (U5)"
+  },
+  {
+    "wikidataId": "Q689293",
+    "nameRu": "Бернауэр Штрассе",
+    "nameEn": "Bernauer Straße station",
+    "lat": 52.5375,
+    "lng": 13.396667,
+    "openedYear": 1930,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U8",
+      "линия U8"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D1%80%D0%BD%D0%B0%D1%83%D1%8D%D1%80_%D0%A8%D1%82%D1%80%D0%B0%D1%81%D1%81%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Bernauer_Stra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Bernauer Straße"
+  },
+  {
+    "wikidataId": "Q3752007",
+    "nameRu": "Frankfurter Allee metro station",
+    "nameEn": "Frankfurter Allee metro station",
+    "lat": 52.513639,
+    "lng": 13.475694,
+    "openedYear": 1930,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U5",
+      "линия U5"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Frankfurter_Allee_station_(Berlin_U-Bahn)",
+    "nameLocal": "U-Bahnhof Frankfurter Allee"
+  },
+  {
+    "wikidataId": "Q568627",
+    "nameRu": "Франкфуртер Тор",
+    "nameEn": "Frankfurter Tor metro station",
+    "lat": 52.515833,
+    "lng": 13.454167,
+    "openedYear": 1930,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U5",
+      "линия U5"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A4%D1%80%D0%B0%D0%BD%D0%BA%D1%84%D1%83%D1%80%D1%82%D0%B5%D1%80_%D0%A2%D0%BE%D1%80_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Frankfurter_Tor_station",
+    "nameLocal": "U-Bahnhof Frankfurter Tor"
+  },
+  {
+    "wikidataId": "Q429781",
+    "nameRu": "Фридрихсфельде",
+    "nameEn": "Friedrichsfelde",
+    "lat": 52.506111,
+    "lng": 13.512778,
+    "openedYear": 1930,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U5",
+      "линия U5"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Friedrichsfelde_station",
+    "nameLocal": "U-Bahnhof Friedrichsfelde"
+  },
+  {
+    "wikidataId": "Q571836",
+    "nameRu": "Гренцаллее",
+    "nameEn": "Grenzallee",
+    "lat": 52.463333,
+    "lng": 13.443889,
+    "openedYear": 1930,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D0%B5%D0%BD%D1%86%D0%B0%D0%BB%D0%BB%D0%B5%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Grenzallee_station",
+    "nameLocal": "U-Bahnhof Grenzallee"
+  },
+  {
+    "wikidataId": "Q3831986",
+    "nameRu": "Lichtenberg metro station",
+    "nameEn": "Lichtenberg metro station",
+    "lat": 52.510556,
+    "lng": 13.496389,
+    "openedYear": 1930,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U5",
+      "линия U5"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "U-Bahnhof Lichtenberg"
+  },
+  {
+    "wikidataId": "Q473901",
+    "nameRu": "Магдалененштрассе",
+    "nameEn": "Magdalenenstraße",
+    "lat": 52.5125,
+    "lng": 13.486389,
+    "openedYear": 1930,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U5",
+      "линия U5"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Magdalenenstra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Magdalenenstraße"
+  },
+  {
+    "wikidataId": "Q21272767",
+    "nameRu": "Нойкёльн",
+    "nameEn": "Neukölln (Südring) metro station",
+    "lat": 52.469444,
+    "lng": 13.442222,
+    "openedYear": 1930,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Neuk%C3%B6lln_(Berlin_U-Bahn)",
+    "nameLocal": "U-Bahnhof Neukölln"
+  },
+  {
+    "wikidataId": "Q663231",
+    "nameRu": "Розенталер Плац",
+    "nameEn": "Rosenthaler Platz station",
+    "lat": 52.53,
+    "lng": 13.401111,
+    "openedYear": 1930,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U8",
+      "линия U8"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B7%D0%B5%D0%BD%D1%82%D0%B0%D0%BB%D0%B5%D1%80_%D0%9F%D0%BB%D0%B0%D1%86_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Rosenthaler_Platz_station",
+    "nameLocal": "U-Bahnhof Rosenthaler Platz"
+  },
+  {
+    "wikidataId": "Q552891",
+    "nameRu": "Замаритерштрассе",
+    "nameEn": "Samariterstraße metro station",
+    "lat": 52.514722,
+    "lng": 13.464444,
+    "openedYear": 1930,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U5",
+      "линия U5"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Samariterstra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Samariterstraße"
+  },
+  {
+    "wikidataId": "Q552899",
+    "nameRu": "Шиллингштрассе",
+    "nameEn": "Schillingstraße station",
+    "lat": 52.520278,
+    "lng": 13.421667,
+    "openedYear": 1930,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U5",
+      "линия U5"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Schillingstra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Schillingstraße"
+  },
+  {
+    "wikidataId": "Q570999",
+    "nameRu": "Штраусбергер Плац",
+    "nameEn": "Strausberger Platz",
+    "lat": 52.518056,
+    "lng": 13.430833,
+    "openedYear": 1930,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U5",
+      "линия U5"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Strausberger_Platz_station",
+    "nameLocal": "U-Bahnhof Strausberger Platz"
+  },
+  {
+    "wikidataId": "Q3761416",
+    "nameRu": "Гезундбруннен",
+    "nameEn": "U-Bahnhof Gesundbrunnen",
+    "lat": 52.548611,
+    "lng": 13.389444,
+    "openedYear": 1930,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U8",
+      "линия U8"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "U-Bahnhof Gesundbrunnen"
+  },
+  {
+    "wikidataId": "Q570906",
+    "nameRu": "Винеташтрассе",
+    "nameEn": "Vinetastraße metro station",
+    "lat": 52.559167,
+    "lng": 13.413333,
+    "openedYear": 1930,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U2",
+      "линия U2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Vinetastra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Vinetastraße"
+  },
+  {
+    "wikidataId": "Q663308",
+    "nameRu": "Вольташтрассе",
+    "nameEn": "Voltastraße",
+    "lat": 52.542093,
+    "lng": 13.393022,
+    "openedYear": 1930,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U8",
+      "линия U8"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D1%8C%D1%82%D0%B0%D1%88%D1%82%D1%80%D0%B0%D1%81%D1%81%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Voltastra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Voltastraße"
+  },
+  {
+    "wikidataId": "Q551768",
+    "nameRu": "Вебервизе",
+    "nameEn": "Weberwiese",
+    "lat": 52.516794,
+    "lng": 13.444992,
+    "openedYear": 1930,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U5",
+      "линия U5"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Weberwiese_station",
+    "nameLocal": "U-Bahnhof Weberwiese"
+  },
+  {
+    "wikidataId": "Q661876",
+    "nameRu": "Вайнмайстерштрассе",
+    "nameEn": "Weinmeisterstraße metro station",
+    "lat": 52.525833,
+    "lng": 13.403889,
+    "openedYear": 1930,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U8",
+      "линия U8"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D0%B9%D0%BD%D0%BC%D0%B0%D0%B9%D1%81%D1%82%D0%B5%D1%80%D1%88%D1%82%D1%80%D0%B0%D1%81%D1%81%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Weinmeisterstra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Weinmeisterstraße"
+  },
+  {
+    "wikidataId": "Q559239",
+    "nameRu": "Afrikanische Straße",
+    "nameEn": "Afrikanische Straße",
+    "lat": 52.560028,
+    "lng": 13.334633,
+    "openedYear": 1956,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U6",
+      "линия U6"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Afrikanische_Stra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Afrikanische Straße"
+  },
+  {
+    "wikidataId": "Q555916",
+    "nameRu": "Kurt-Schumacher-Platz",
+    "nameEn": "Kurt-Schumacher-Platz",
+    "lat": 52.563556,
+    "lng": 13.326572,
+    "openedYear": 1956,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U6",
+      "линия U6"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kurt-Schumacher-Platz_station",
+    "nameLocal": "U-Bahnhof Kurt-Schumacher-Platz"
+  },
+  {
+    "wikidataId": "Q656090",
+    "nameRu": "Альт-Тегель",
+    "nameEn": "Alt-Tegel metro station",
+    "lat": 52.58944,
+    "lng": 13.28389,
+    "openedYear": 1958,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U6",
+      "линия U6"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Alt-Tegel_station",
+    "nameLocal": "U-Bahnhof Alt-Tegel"
+  },
+  {
+    "wikidataId": "Q525185",
+    "nameRu": "Borsigwerke",
+    "nameEn": "Borsigwerke",
+    "lat": 52.5819,
+    "lng": 13.2907,
+    "openedYear": 1958,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U6",
+      "линия U6"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Borsigwerke_station",
+    "nameLocal": "U-Bahnhof Borsigwerke"
+  },
+  {
+    "wikidataId": "Q557566",
+    "nameRu": "Holzhauser Straße",
+    "nameEn": "Holzhauser Straße",
+    "lat": 52.575833,
+    "lng": 13.296111,
+    "openedYear": 1958,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U6",
+      "линия U6"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Holzhauser_Stra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Holzhauser Straße"
+  },
+  {
+    "wikidataId": "Q557582",
+    "nameRu": "Otisstraße",
+    "nameEn": "Otisstraße",
+    "lat": 52.571111,
+    "lng": 13.302778,
+    "openedYear": 1958,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U6",
+      "линия U6"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Otisstra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Otisstraße"
+  },
+  {
+    "wikidataId": "Q253850",
+    "nameRu": "Rehberge",
+    "nameEn": "Rehberge",
+    "lat": 52.5567,
+    "lng": 13.3412,
+    "openedYear": 1958,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U6",
+      "линия U6"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Rehberge_station",
+    "nameLocal": "U-Bahnhof Rehberge"
+  },
+  {
+    "wikidataId": "Q557586",
+    "nameRu": "Scharnweberstraße",
+    "nameEn": "Scharnweberstraße",
+    "lat": 52.566944,
+    "lng": 13.312778,
+    "openedYear": 1958,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U6",
+      "линия U6"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Scharnweberstra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Scharnweberstraße"
+  },
+  {
+    "wikidataId": "Q667046",
+    "nameRu": "Шпихернштрассе",
+    "nameEn": "Spichernstraße metro station",
+    "lat": 52.496389,
+    "lng": 13.330556,
+    "openedYear": 1959,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U3",
+      "U9",
+      "линия U3",
+      "линия U9"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A8%D0%BF%D0%B8%D1%85%D0%B5%D1%80%D0%BD%D1%88%D1%82%D1%80%D0%B0%D1%81%D1%81%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F_U3)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Spichernstra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Spichernstraße"
+  },
+  {
+    "wikidataId": "Q557577",
+    "nameRu": "Amrumer Straße metro station",
+    "nameEn": "Amrumer Straße metro station",
+    "lat": 52.5425,
+    "lng": 13.350278,
+    "openedYear": 1961,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U9",
+      "линия U9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Amrumer_Stra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Amrumer Straße"
+  },
+  {
+    "wikidataId": "Q667035",
+    "nameRu": "Аугсбургер Штрассе",
+    "nameEn": "Augsburger Straße metro station",
+    "lat": 52.500556,
+    "lng": 13.336389,
+    "openedYear": 1961,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U3",
+      "линия U3"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D1%83%D0%B3%D1%81%D0%B1%D1%83%D1%80%D0%B3%D0%B5%D1%80_%D0%A8%D1%82%D1%80%D0%B0%D1%81%D1%81%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Augsburger_Stra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Augsburger Straße"
+  },
+  {
+    "wikidataId": "Q555998",
+    "nameRu": "Birkenstraße metro station",
+    "nameEn": "Birkenstraße metro station",
+    "lat": 52.532222,
+    "lng": 13.341389,
+    "openedYear": 1961,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U9",
+      "линия U9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Birkenstra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Birkenstraße"
+  },
+  {
+    "wikidataId": "Q287552",
+    "nameRu": "Hansaplatz metro station",
+    "nameEn": "Hansaplatz metro station",
+    "lat": 52.517778,
+    "lng": 13.342222,
+    "openedYear": 1961,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U9",
+      "линия U9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hansaplatz_station",
+    "nameLocal": "U-Bahnhof Hansaplatz"
+  },
+  {
+    "wikidataId": "Q663933",
+    "nameRu": "Курфюрстендам",
+    "nameEn": "Kurfürstendamm metro station",
+    "lat": 52.504167,
+    "lng": 13.332778,
+    "openedYear": 1961,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U1",
+      "U9",
+      "линия U1",
+      "линия U9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kurf%C3%BCrstendamm_station",
+    "nameLocal": "U-Bahnhof Kurfürstendamm"
+  },
+  {
+    "wikidataId": "Q571400",
+    "nameRu": "Turmstraße metro station",
+    "nameEn": "Turmstraße metro station",
+    "lat": 52.52585,
+    "lng": 13.341353,
+    "openedYear": 1961,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U9",
+      "линия U9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Turmstra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Turmstraße"
+  },
+  {
+    "wikidataId": "Q4019188",
+    "nameRu": "Вестхафен",
+    "nameEn": "Westhafen metro station",
+    "lat": 52.536795,
+    "lng": 13.342724,
+    "openedYear": 1961,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U9",
+      "линия U9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "U-Bahnhof Westhafen"
+  },
+  {
+    "wikidataId": "Q666911",
+    "nameRu": "Блашкоаллее",
+    "nameEn": "Blaschkoallee",
+    "lat": 52.451944,
+    "lng": 13.449444,
+    "openedYear": 1963,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D0%BB%D0%B0%D1%88%D0%BA%D0%BE%D0%B0%D0%BB%D0%BB%D0%B5%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Blaschkoallee_station",
+    "nameLocal": "U-Bahnhof Blaschkoallee"
+  },
+  {
+    "wikidataId": "Q571845",
+    "nameRu": "Бриц-Зюд",
+    "nameEn": "Britz-Süd",
+    "lat": 52.437778,
+    "lng": 13.448056,
+    "openedYear": 1963,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%B8%D1%86-%D0%97%D1%8E%D0%B4_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Britz-S%C3%BCd_station",
+    "nameLocal": "U-Bahnhof Britz-Süd"
+  },
+  {
+    "wikidataId": "Q571855",
+    "nameRu": "Пархимер Аллее",
+    "nameEn": "Parchimer Allee",
+    "lat": 52.444722,
+    "lng": 13.449444,
+    "openedYear": 1963,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D1%85%D0%B8%D0%BC%D0%B5%D1%80_%D0%90%D0%BB%D0%BB%D0%B5%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Parchimer_Allee_station",
+    "nameLocal": "U-Bahnhof Parchimer Allee"
+  },
+  {
+    "wikidataId": "Q262168",
+    "nameRu": "Альт-Мариендорф",
+    "nameEn": "Alt-Mariendorf metro station",
+    "lat": 52.4391,
+    "lng": 13.3877,
+    "openedYear": 1966,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U6",
+      "линия U6"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Alt-Mariendorf_station",
+    "nameLocal": "U-Bahnhof Alt-Mariendorf"
+  },
+  {
+    "wikidataId": "Q559212",
+    "nameRu": "Alt-Tempelhof metro station",
+    "nameEn": "Alt-Tempelhof metro station",
+    "lat": 52.465953,
+    "lng": 13.385897,
+    "openedYear": 1966,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U6",
+      "линия U6"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Alt-Tempelhof_station",
+    "nameLocal": "U-Bahnhof Alt-Tempelhof"
+  },
+  {
+    "wikidataId": "Q559226",
+    "nameRu": "Kaiserin-Augusta-Straße",
+    "nameEn": "Kaiserin-Augusta-Straße",
+    "lat": 52.460153,
+    "lng": 13.384578,
+    "openedYear": 1966,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U6",
+      "линия U6"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kaiserin-Augusta-Stra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Kaiserin-Augusta-Straße"
+  },
+  {
+    "wikidataId": "Q637870",
+    "nameRu": "Ullsteinstraße",
+    "nameEn": "Ullsteinstraße",
+    "lat": 52.453775,
+    "lng": 13.384303,
+    "openedYear": 1966,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U6",
+      "линия U6"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ullsteinstra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Ullsteinstraße"
+  },
+  {
+    "wikidataId": "Q554481",
+    "nameRu": "Westphalweg",
+    "nameEn": "Westphalweg",
+    "lat": 52.446,
+    "lng": 13.386,
+    "openedYear": 1966,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U6",
+      "линия U6"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Westphalweg_station",
+    "nameLocal": "U-Bahnhof Westphalweg"
+  },
+  {
+    "wikidataId": "Q638553",
+    "nameRu": "Йоханнисталер Шоссе",
+    "nameEn": "Johannisthaler Chaussee",
+    "lat": 52.429167,
+    "lng": 13.453333,
+    "openedYear": 1970,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%99%D0%BE%D1%85%D0%B0%D0%BD%D0%BD%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D0%B5%D1%80_%D0%A8%D0%BE%D1%81%D1%81%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Johannisthaler_Chaussee_station",
+    "nameLocal": "U-Bahnhof Johannisthaler Chaussee"
+  },
+  {
+    "wikidataId": "Q571467",
+    "nameRu": "Липшицаллее",
+    "nameEn": "Lipschitzallee metro station",
+    "lat": 52.424722,
+    "lng": 13.462778,
+    "openedYear": 1970,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B8%D0%BF%D1%88%D0%B8%D1%86%D0%B0%D0%BB%D0%BB%D0%B5%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Lipschitzallee_station",
+    "nameLocal": "U-Bahnhof Lipschitzallee"
+  },
+  {
+    "wikidataId": "Q571841",
+    "nameRu": "Вуцкиаллее",
+    "nameEn": "Wutzkyallee",
+    "lat": 52.423333,
+    "lng": 13.475,
+    "openedYear": 1970,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%92%D1%83%D1%86%D0%BA%D0%B8%D0%B0%D0%BB%D0%BB%D0%B5%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Wutzkyallee_station",
+    "nameLocal": "U-Bahnhof Wutzkyallee"
+  },
+  {
+    "wikidataId": "Q572096",
+    "nameRu": "Цвиккауэр Дамм",
+    "nameEn": "Zwickauer Damm",
+    "lat": 52.423333,
+    "lng": 13.483889,
+    "openedYear": 1970,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A6%D0%B2%D0%B8%D0%BA%D0%BA%D0%B0%D1%83%D1%8D%D1%80_%D0%94%D0%B0%D0%BC%D0%BC_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Zwickauer_Damm_station",
+    "nameLocal": "U-Bahnhof Zwickauer Damm"
+  },
+  {
+    "wikidataId": "Q637739",
+    "nameRu": "Берлинер Штрассе",
+    "nameEn": "Berliner Straße",
+    "lat": 52.487222,
+    "lng": 13.330833,
+    "openedYear": 1971,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "U9",
+      "линия U7",
+      "линия U9"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D1%80%D0%BB%D0%B8%D0%BD%D0%B5%D1%80_%D0%A8%D1%82%D1%80%D0%B0%D1%81%D1%81%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F_U7)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Berliner_Stra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Berliner Straße"
+  },
+  {
+    "wikidataId": "Q571397",
+    "nameRu": "Блиссештрассе",
+    "nameEn": "Blissestraße",
+    "lat": 52.486667,
+    "lng": 13.321944,
+    "openedYear": 1971,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D0%BB%D0%B8%D1%81%D1%81%D0%B5%D1%88%D1%82%D1%80%D0%B0%D1%81%D1%81%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Blissestra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Blissestraße"
+  },
+  {
+    "wikidataId": "Q3647008",
+    "nameRu": "Bundesplatz metro station",
+    "nameEn": "Bundesplatz metro station",
+    "lat": 52.478081,
+    "lng": 13.328519,
+    "openedYear": 1971,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U9",
+      "линия U9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "U-Bahnhof Bundesplatz"
+  },
+  {
+    "wikidataId": "Q571170",
+    "nameRu": "Айзенахер Штрассе",
+    "nameEn": "Eisenacher Straße",
+    "lat": 52.489444,
+    "lng": 13.350278,
+    "openedYear": 1971,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D0%B9%D0%B7%D0%B5%D0%BD%D0%B0%D1%85%D0%B5%D1%80_%D0%A8%D1%82%D1%80%D0%B0%D1%81%D1%81%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Eisenacher_Stra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Eisenacher Straße"
+  },
+  {
+    "wikidataId": "Q4482920",
+    "nameRu": "Фербеллинер Плац (станция метро, линия U7)",
+    "nameEn": "Fehrbelliner Platz (U7)",
+    "lat": 52.490278,
+    "lng": 13.314444,
+    "openedYear": 1971,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B5%D1%80%D0%B1%D0%B5%D0%BB%D0%BB%D0%B8%D0%BD%D0%B5%D1%80_%D0%9F%D0%BB%D0%B0%D1%86_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F_U7)",
+    "wikipediaEn": null,
+    "nameLocal": "U-Bahnhof Fehrbelliner Platz (U7)"
+  },
+  {
+    "wikidataId": "Q559207",
+    "nameRu": "Фридрих-Вильгельм-Плац (станция метро)",
+    "nameEn": "Friedrich-Wilhelm-Platz metro station",
+    "lat": 52.47194,
+    "lng": 13.32861,
+    "openedYear": 1971,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U9",
+      "линия U9"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A4%D1%80%D0%B8%D0%B4%D1%80%D0%B8%D1%85-%D0%92%D0%B8%D0%BB%D1%8C%D0%B3%D0%B5%D0%BB%D1%8C%D0%BC-%D0%9F%D0%BB%D0%B0%D1%86_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Friedrich-Wilhelm-Platz_station",
+    "nameLocal": "U-Bahnhof Friedrich-Wilhelm-Platz"
+  },
+  {
+    "wikidataId": "Q571563",
+    "nameRu": "Гюнцельштрассе",
+    "nameEn": "Güntzelstraße metro station",
+    "lat": 52.49194,
+    "lng": 13.33083,
+    "openedYear": 1971,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U9",
+      "линия U9"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%93%D1%8E%D0%BD%D1%86%D0%B5%D0%BB%D1%8C%D1%88%D1%82%D1%80%D0%B0%D1%81%D1%81%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/G%C3%BCntzelstra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Güntzelstraße"
+  },
+  {
+    "wikidataId": "Q571161",
+    "nameRu": "Клайстпарк",
+    "nameEn": "Kleistpark",
+    "lat": 52.490556,
+    "lng": 13.360278,
+    "openedYear": 1971,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B0%D0%B9%D1%81%D1%82%D0%BF%D0%B0%D1%80%D0%BA_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kleistpark_station",
+    "nameLocal": "U-Bahnhof Kleistpark"
+  },
+  {
+    "wikidataId": "Q638584",
+    "nameRu": "Вальтер-Шрайбер-Плац",
+    "nameEn": "Walther-Schreiber-Platz metro station",
+    "lat": 52.465,
+    "lng": 13.328333,
+    "openedYear": 1971,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U9",
+      "линия U9"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D0%BB%D1%8C%D1%82%D0%B5%D1%80-%D0%A8%D1%80%D0%B0%D0%B9%D0%B1%D0%B5%D1%80-%D0%9F%D0%BB%D0%B0%D1%86_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Walther-Schreiber-Platz_station",
+    "nameLocal": "U-Bahnhof Walther-Schreiber-Platz"
+  },
+  {
+    "wikidataId": "Q12011022",
+    "nameRu": "Йоркштрассе (станция метро)",
+    "nameEn": "Yorckstraße metro station",
+    "lat": 52.493056,
+    "lng": 13.370833,
+    "openedYear": 1971,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%99%D0%BE%D1%80%D0%BA%D1%88%D1%82%D1%80%D0%B0%D1%81%D1%81%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": null,
+    "nameLocal": "U-Bahnhof Yorckstraße"
+  },
+  {
+    "wikidataId": "Q660024",
+    "nameRu": "Рудов",
+    "nameEn": "Rudow metro station",
+    "lat": 52.415833,
+    "lng": 13.496111,
+    "openedYear": 1972,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A0%D1%83%D0%B4%D0%BE%D0%B2_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Rudow_station",
+    "nameLocal": "U-Bahnhof Rudow"
+  },
+  {
+    "wikidataId": "Q570954",
+    "nameRu": "Тирпарк",
+    "nameEn": "U-Tierpark",
+    "lat": 52.4964,
+    "lng": 13.5233,
+    "openedYear": 1973,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U5",
+      "линия U5"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Tierpark_station_(Berlin_U-Bahn)",
+    "nameLocal": "U-Bahnhof Tierpark"
+  },
+  {
+    "wikidataId": "Q28945859",
+    "nameRu": "Rathaus Steglitz metro station",
+    "nameEn": "Rathaus Steglitz metro station",
+    "lat": 52.456794,
+    "lng": 13.320901,
+    "openedYear": 1974,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U9",
+      "линия U9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "U-Bahnhof Rathaus Steglitz"
+  },
+  {
+    "wikidataId": "Q554474",
+    "nameRu": "Шлосштрассе (станция метро)",
+    "nameEn": "Schloßstraße metro station",
+    "lat": 52.46083,
+    "lng": 13.32444,
+    "openedYear": 1974,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U9",
+      "линия U9"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A8%D0%BB%D0%BE%D1%81%D1%88%D1%82%D1%80%D0%B0%D1%81%D1%81%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Schlo%C3%9Fstra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Schloßstraße"
+  },
+  {
+    "wikidataId": "Q555986",
+    "nameRu": "Nauener Platz metro station",
+    "nameEn": "Nauener Platz metro station",
+    "lat": 52.551667,
+    "lng": 13.3675,
+    "openedYear": 1976,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U9",
+      "линия U9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Nauener_Platz_station",
+    "nameLocal": "U-Bahnhof Nauener Platz"
+  },
+  {
+    "wikidataId": "Q662217",
+    "nameRu": "Osloer Straße metro station",
+    "nameEn": "Osloer Straße metro station",
+    "lat": 52.55694,
+    "lng": 13.37361,
+    "openedYear": 1976,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U8",
+      "U9",
+      "линия U8",
+      "линия U9"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Osloer_Stra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Osloer Straße"
+  },
+  {
+    "wikidataId": "Q571380",
+    "nameRu": "Pankstraße",
+    "nameEn": "Pankstraße",
+    "lat": 52.55222,
+    "lng": 13.38167,
+    "openedYear": 1977,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U8",
+      "линия U8"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Pankstra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Pankstraße"
+  },
+  {
+    "wikidataId": "Q570939",
+    "nameRu": "Аденауэрплац",
+    "nameEn": "Adenauerplatz",
+    "lat": 52.499722,
+    "lng": 13.307222,
+    "openedYear": 1978,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D0%B4%D0%B5%D0%BD%D0%B0%D1%83%D1%8D%D1%80%D0%BF%D0%BB%D0%B0%D1%86_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Adenauerplatz_station",
+    "nameLocal": "U-Bahnhof Adenauerplatz"
+  },
+  {
+    "wikidataId": "Q686132",
+    "nameRu": "Бисмаркштрассе",
+    "nameEn": "Bismarckstraße",
+    "lat": 52.511389,
+    "lng": 13.305,
+    "openedYear": 1978,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U2",
+      "U7",
+      "линия U2",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D0%B8%D1%81%D0%BC%D0%B0%D1%80%D0%BA%D1%88%D1%82%D1%80%D0%B0%D1%81%D1%81%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F_U7)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Bismarckstra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Bismarckstraße"
+  },
+  {
+    "wikidataId": "Q571019",
+    "nameRu": "Констанцер Штрассе",
+    "nameEn": "Konstanzer Straße",
+    "lat": 52.494167,
+    "lng": 13.309722,
+    "openedYear": 1978,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B5%D1%80_%D0%A8%D1%82%D1%80%D0%B0%D1%81%D1%81%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Konstanzer_Stra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Konstanzer Straße"
+  },
+  {
+    "wikidataId": "Q570961",
+    "nameRu": "Вильмерсдорфер-штрассе",
+    "nameEn": "Wilmersdorfer Straße",
+    "lat": 52.506667,
+    "lng": 13.306667,
+    "openedYear": 1978,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D0%BB%D1%8C%D0%BC%D0%B5%D1%80%D1%81%D0%B4%D0%BE%D1%80%D1%84%D0%B5%D1%80-%D1%88%D1%82%D1%80%D0%B0%D1%81%D1%81%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Wilmersdorfer_Stra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Wilmersdorfer Straße"
+  },
+  {
+    "wikidataId": "Q571025",
+    "nameRu": "Халемвег",
+    "nameEn": "Halemweg metro station",
+    "lat": 52.536667,
+    "lng": 13.286389,
+    "openedYear": 1980,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D0%BB%D0%B5%D0%BC%D0%B2%D0%B5%D0%B3_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Halemweg_station",
+    "nameLocal": "U-Bahnhof Halemweg"
+  },
+  {
+    "wikidataId": "Q638526",
+    "nameRu": "Якоб-Кайзер-Плац",
+    "nameEn": "Jakob-Kaiser-Platz",
+    "lat": 52.536333,
+    "lng": 13.293361,
+    "openedYear": 1980,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%AF%D0%BA%D0%BE%D0%B1-%D0%9A%D0%B0%D0%B9%D0%B7%D0%B5%D1%80-%D0%9F%D0%BB%D0%B0%D1%86_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Jakob-Kaiser-Platz_station",
+    "nameLocal": "U-Bahnhof Jakob-Kaiser-Platz"
+  },
+  {
+    "wikidataId": "Q19951075",
+    "nameRu": "Юнгфернхайде",
+    "nameEn": "Jungfernheide metro station",
+    "lat": 52.530788,
+    "lng": 13.30063,
+    "openedYear": 1980,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%AE%D0%BD%D0%B3%D1%84%D0%B5%D1%80%D0%BD%D1%85%D0%B0%D0%B9%D0%B4%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": null,
+    "nameLocal": "U-Bahnhof Jungfernheide"
+  },
+  {
+    "wikidataId": "Q571393",
+    "nameRu": "Мирендорфплац",
+    "nameEn": "Mierendorffplatz",
+    "lat": 52.526389,
+    "lng": 13.305,
+    "openedYear": 1980,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D1%80%D0%B5%D0%BD%D0%B4%D0%BE%D1%80%D1%84%D0%BF%D0%BB%D0%B0%D1%86_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Mierendorffplatz_station",
+    "nameLocal": "U-Bahnhof Mierendorffplatz"
+  },
+  {
+    "wikidataId": "Q570911",
+    "nameRu": "Рордамм",
+    "nameEn": "Rohrdamm metro station",
+    "lat": 52.537222,
+    "lng": 13.2625,
+    "openedYear": 1980,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D1%80%D0%B4%D0%B0%D0%BC%D0%BC_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Rohrdamm_station",
+    "nameLocal": "U-Bahnhof Rohrdamm"
+  },
+  {
+    "wikidataId": "Q663264",
+    "nameRu": "Зименсдамм",
+    "nameEn": "Siemensdamm",
+    "lat": 52.536667,
+    "lng": 13.273056,
+    "openedYear": 1980,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%97%D0%B8%D0%BC%D0%B5%D0%BD%D1%81%D0%B4%D0%B0%D0%BC%D0%BC_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Siemensdamm_station",
+    "nameLocal": "U-Bahnhof Siemensdamm"
+  },
+  {
+    "wikidataId": "Q571402",
+    "nameRu": "Альтштадт Шпандау",
+    "nameEn": "Altstadt Spandau",
+    "lat": 52.538889,
+    "lng": 13.206389,
+    "openedYear": 1984,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D0%BB%D1%8C%D1%82%D1%88%D1%82%D0%B0%D0%B4%D1%82_%D0%A8%D0%BF%D0%B0%D0%BD%D0%B4%D0%B0%D1%83_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Altstadt_Spandau_station",
+    "nameLocal": "U-Bahnhof Altstadt Spandau"
+  },
+  {
+    "wikidataId": "Q570916",
+    "nameRu": "Хазельхорст",
+    "nameEn": "Haselhorst metro station",
+    "lat": 52.538889,
+    "lng": 13.232778,
+    "openedYear": 1984,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D0%B7%D0%B5%D0%BB%D1%8C%D1%85%D0%BE%D1%80%D1%81%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Haselhorst_station",
+    "nameLocal": "U-Bahnhof Haselhorst"
+  },
+  {
+    "wikidataId": "Q570943",
+    "nameRu": "Паульштернштрассе",
+    "nameEn": "Paulsternstraße",
+    "lat": 52.538056,
+    "lng": 13.247778,
+    "openedYear": 1984,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%83%D0%BB%D1%8C%D1%88%D1%82%D0%B5%D1%80%D0%BD%D1%88%D1%82%D1%80%D0%B0%D1%81%D1%81%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Paulsternstra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Paulsternstraße"
+  },
+  {
+    "wikidataId": "Q650704",
+    "nameRu": "Ратхаус Шпандау",
+    "nameEn": "Rathaus Spandau metro station",
+    "lat": 52.535,
+    "lng": 13.200278,
+    "openedYear": 1984,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D1%82%D1%85%D0%B0%D1%83%D1%81_%D0%A8%D0%BF%D0%B0%D0%BD%D0%B4%D0%B0%D1%83_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Rathaus_Spandau_station",
+    "nameLocal": "U-Bahnhof Rathaus Spandau"
+  },
+  {
+    "wikidataId": "Q663212",
+    "nameRu": "Цитаделле",
+    "nameEn": "U-Bahn station Zitadelle",
+    "lat": 52.537778,
+    "lng": 13.217778,
+    "openedYear": 1984,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U7",
+      "линия U7"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A6%D0%B8%D1%82%D0%B0%D0%B4%D0%B5%D0%BB%D0%BB%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Zitadelle_station",
+    "nameLocal": "U-Bahnhof Zitadelle"
+  },
+  {
+    "wikidataId": "Q555992",
+    "nameRu": "Franz-Neumann-Platz (Am Schäfersee)",
+    "nameEn": "Franz-Neumann-Platz (Am Schäfersee)",
+    "lat": 52.564722,
+    "lng": 13.363889,
+    "openedYear": 1987,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U8",
+      "линия U8"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Franz-Neumann-Platz_station",
+    "nameLocal": "U-Bahnhof Franz-Neumann-Platz (Am Schäfersee)"
+  },
+  {
+    "wikidataId": "Q557562",
+    "nameRu": "Paracelsus-Bad",
+    "nameEn": "Paracelsus-Bad",
+    "lat": 52.574167,
+    "lng": 13.349167,
+    "openedYear": 1987,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U8",
+      "линия U8"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Paracelsus-Bad_station",
+    "nameLocal": "U-Bahnhof Paracelsus-Bad"
+  },
+  {
+    "wikidataId": "Q557513",
+    "nameRu": "Residenzstraße",
+    "nameEn": "Residenzstraße",
+    "lat": 52.571111,
+    "lng": 13.360556,
+    "openedYear": 1987,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U8",
+      "линия U8"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Residenzstra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Residenzstraße"
+  },
+  {
+    "wikidataId": "Q551805",
+    "nameRu": "Бисдорф-Зюд",
+    "nameEn": "Biesdorf-Süd",
+    "lat": 52.4997,
+    "lng": 13.5465,
+    "openedYear": 1988,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U5",
+      "линия U5"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Biesdorf-S%C3%BCd_station",
+    "nameLocal": "U-Bahnhof Biesdorf-Süd"
+  },
+  {
+    "wikidataId": "Q551802",
+    "nameRu": "Elsterwerdaer Platz",
+    "nameEn": "Elsterwerdaer Platz",
+    "lat": 52.505,
+    "lng": 13.56056,
+    "openedYear": 1988,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U5",
+      "линия U5"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Elsterwerdaer_Platz_station",
+    "nameLocal": "U-Bahnhof Elsterwerdaer Platz"
+  },
+  {
+    "wikidataId": "Q557547",
+    "nameRu": "Cottbusser Platz metro station",
+    "nameEn": "Cottbusser Platz metro station",
+    "lat": 52.5339,
+    "lng": 13.5964,
+    "openedYear": 1989,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U5",
+      "линия U5"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Cottbusser_Platz_station",
+    "nameLocal": "U-Bahnhof Cottbusser Platz"
+  },
+  {
+    "wikidataId": "Q571676",
+    "nameRu": "Hellersdorf metro station",
+    "nameEn": "Hellersdorf metro station",
+    "lat": 52.53667,
+    "lng": 13.60639,
+    "openedYear": 1989,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U5",
+      "линия U5"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hellersdorf_station",
+    "nameLocal": "U-Bahnhof Hellersdorf"
+  },
+  {
+    "wikidataId": "Q550317",
+    "nameRu": "Hönow metro station",
+    "nameEn": "Hönow metro station",
+    "lat": 52.5383,
+    "lng": 13.6339,
+    "openedYear": 1989,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U5",
+      "линия U5"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/H%C3%B6now_station",
+    "nameLocal": "U-Bahnhof Hönow"
+  },
+  {
+    "wikidataId": "Q553140",
+    "nameRu": "Kaulsdorf-Nord",
+    "nameEn": "Kaulsdorf-Nord",
+    "lat": 52.521,
+    "lng": 13.589,
+    "openedYear": 1989,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U5",
+      "линия U5"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kaulsdorf-Nord_station",
+    "nameLocal": "U-Bahnhof Kaulsdorf-Nord"
+  },
+  {
+    "wikidataId": "Q556003",
+    "nameRu": "Kienberg (Gärten der Welt) metro station",
+    "nameEn": "Kienberg (Gärten der Welt) metro station",
+    "lat": 52.52861,
+    "lng": 13.59056,
+    "openedYear": 1989,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U5",
+      "линия U5"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kienberg_(G%C3%A4rten_der_Welt)_station",
+    "nameLocal": "U-Bahnhof Kienberg (Gärten der Welt)"
+  },
+  {
+    "wikidataId": "Q557558",
+    "nameRu": "Louis-Lewin-Straße metro station",
+    "nameEn": "Louis-Lewin-Straße metro station",
+    "lat": 52.53889,
+    "lng": 13.61833,
+    "openedYear": 1989,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U5",
+      "линия U5"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Louis-Lewin-Stra%C3%9Fe_station",
+    "nameLocal": "U-Bahnhof Louis-Lewin-Straße"
+  },
+  {
+    "wikidataId": "Q110977221",
+    "nameRu": "U-Bahnhof Wuhletal",
+    "nameEn": "U-Bahnhof Wuhletal",
+    "lat": 52.512611,
+    "lng": 13.575194,
+    "openedYear": 1989,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U5",
+      "линия U5"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "U-Bahnhof Wuhletal"
+  },
+  {
+    "wikidataId": "Q29964084",
+    "nameRu": "Karl-Bonhoeffer-Nervenklinik metro station",
+    "nameEn": "Karl-Bonhoeffer-Nervenklinik metro station",
+    "lat": 52.578384,
+    "lng": 13.331265,
+    "openedYear": 1994,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U8",
+      "линия U8"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "U-Bahnhof Karl-Bonhoeffer-Nervenklinik"
+  },
+  {
+    "wikidataId": "Q555939",
+    "nameRu": "Lindauer Allee",
+    "nameEn": "Lindauer Allee",
+    "lat": 52.5753,
+    "lng": 13.3392,
+    "openedYear": 1994,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U8",
+      "линия U8"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Lindauer_Allee_station",
+    "nameLocal": "U-Bahnhof Lindauer Allee"
+  },
+  {
+    "wikidataId": "Q554477",
+    "nameRu": "Rathaus Reinickendorf station",
+    "nameEn": "Rathaus Reinickendorf station",
+    "lat": 52.5882,
+    "lng": 13.3257,
+    "openedYear": 1994,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U8",
+      "линия U8"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Rathaus_Reinickendorf_station",
+    "nameLocal": "U-Bahnhof Rathaus Reinickendorf"
+  },
+  {
+    "wikidataId": "Q10276235",
+    "nameRu": "Wittenau metro station",
+    "nameEn": "Wittenau metro station",
+    "lat": 52.595606,
+    "lng": 13.334715,
+    "openedYear": 1994,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U8",
+      "линия U8"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "U-Bahnhof Wittenau"
+  },
+  {
+    "wikidataId": "Q21235258",
+    "nameRu": "Херманштрассе",
+    "nameEn": "Hermannstraße metro station",
+    "lat": 52.467273,
+    "lng": 13.431451,
+    "openedYear": 1996,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U8",
+      "линия U8"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D1%88%D1%82%D1%80%D0%B0%D1%81%D1%81%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": null,
+    "nameLocal": "U-Bahnhof Hermannstraße"
+  },
+  {
+    "wikidataId": "Q658405",
+    "nameRu": "Мендельсон-Бартольди-Парк",
+    "nameEn": "Mendelssohn-Bartholdy-Park",
+    "lat": 52.50389,
+    "lng": 13.375,
+    "openedYear": 1998,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U2",
+      "линия U2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Mendelssohn-Bartholdy-Park_station",
+    "nameLocal": "U-Bahnhof Mendelssohn-Bartholdy-Park"
+  },
+  {
+    "wikidataId": "Q21712049",
+    "nameRu": "Pankow metro station",
+    "nameEn": "Pankow metro station",
+    "lat": 52.566784,
+    "lng": 13.411721,
+    "openedYear": 2000,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U2",
+      "линия U2"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "U-Bahnhof Pankow"
+  },
+  {
+    "wikidataId": "Q3643649",
+    "nameRu": "Бранденбургские ворота (станция метро)",
+    "nameEn": "Brandenburger Tor metro station",
+    "lat": 52.516389,
+    "lng": 13.380833,
+    "openedYear": 2009,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U5",
+      "линия U5"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "U-Bahnhof Brandenburger Tor"
+  },
+  {
+    "wikidataId": "Q694848",
+    "nameRu": "Бундестаг",
+    "nameEn": "Bundestag metro station",
+    "lat": 52.520014,
+    "lng": 13.373006,
+    "openedYear": 2009,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U55",
+      "линия U55"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Bundestag_station",
+    "nameLocal": "U-Bahnhof Bundestag"
+  },
+  {
+    "wikidataId": "Q3783674",
+    "nameRu": "Центральный вокзал Берлина",
+    "nameEn": "Hauptbahnhof metro station",
+    "lat": 52.525278,
+    "lng": 13.369444,
+    "openedYear": 2009,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U55",
+      "линия U55"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hauptbahnhof_(Berlin_U-Bahn)",
+    "nameLocal": "U-Bahnhof Hauptbahnhof"
+  },
+  {
+    "wikidataId": "Q2465837",
+    "nameRu": "Rotes Rathaus metro station",
+    "nameEn": "Rotes Rathaus metro station",
+    "lat": 52.518889,
+    "lng": 13.408056,
+    "openedYear": 2020,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U5",
+      "линия U5"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Rotes_Rathaus_station",
+    "nameLocal": "U-Bahnhof Rotes Rathaus"
+  },
+  {
+    "wikidataId": "Q1737815",
+    "nameRu": "Унтер-ден-Линден",
+    "nameEn": "Unter den Linden metro station",
+    "lat": 52.517,
+    "lng": 13.3889,
+    "openedYear": 2020,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U5",
+      "U6",
+      "линия U5",
+      "линия U6"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Unter_den_Linden_station",
+    "nameLocal": "U-Bahnhof Unter den Linden"
+  },
+  {
+    "wikidataId": "Q1459924",
+    "nameRu": "Museumsinsel metro station",
+    "nameEn": "Museumsinsel metro station",
+    "lat": 52.5174,
+    "lng": 13.3982,
+    "openedYear": 2021,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "U5",
+      "линия U5"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Museumsinsel_station",
+    "nameLocal": "U-Bahnhof Museumsinsel"
+  }
+]

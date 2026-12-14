@@ -1,0 +1,4582 @@
+[
+  {
+    "fromQid": "Q1810428",
+    "toQid": "Q2616277",
+    "fromName": "Косцюшко-стрит",
+    "toName": "Мертл-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 699
+  },
+  {
+    "fromQid": "Q1810428",
+    "toQid": "Q2616494",
+    "fromName": "Косцюшко-стрит",
+    "toName": "Гейтс-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 685
+  },
+  {
+    "fromQid": "Q1949503",
+    "toQid": "Q2612615",
+    "fromName": "Фар-Рокавей – Мотт-авеню",
+    "toName": "Бич 25-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 667
+  },
+  {
+    "fromQid": "Q2159565",
+    "toQid": "Q2612913",
+    "fromName": "Алабама-авеню",
+    "toName": "Бродвей-Джанкшен",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 374
+  },
+  {
+    "fromQid": "Q2159565",
+    "toQid": "Q2617225",
+    "fromName": "Алабама-авеню",
+    "toName": "Ван-Сиклен-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 713
+  },
+  {
+    "fromQid": "Q2502126",
+    "toQid": "Q743101",
+    "fromName": "Кингс-Хайвей",
+    "toName": "Шипсхед-Бей",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2417
+  },
+  {
+    "fromQid": "Q2502126",
+    "toQid": "Q2615473",
+    "fromName": "Кингс-Хайвей",
+    "toName": "Авеню Ю",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1099
+  },
+  {
+    "fromQid": "Q2502126",
+    "toQid": "Q2615244",
+    "fromName": "Кингс-Хайвей",
+    "toName": "Ньюкерк-Плаза",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 3038
+  },
+  {
+    "fromQid": "Q2502126",
+    "toQid": "Q2613925",
+    "fromName": "Кингс-Хайвей",
+    "toName": "Авеню Эм",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1082
+  },
+  {
+    "fromQid": "Q2615244",
+    "toQid": "Q2615543",
+    "fromName": "Ньюкерк-Плаза",
+    "toName": "Черч-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1558
+  },
+  {
+    "fromQid": "Q2338494",
+    "toQid": "Q2615244",
+    "fromName": "Авеню Эйч",
+    "toName": "Ньюкерк-Плаза",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 639
+  },
+  {
+    "fromQid": "Q2210205",
+    "toQid": "Q2615244",
+    "fromName": "Кортелью-роуд",
+    "toName": "Ньюкерк-Плаза",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 665
+  },
+  {
+    "fromQid": "Q2615482",
+    "toQid": "Q743101",
+    "fromName": "Брайтон-Бич",
+    "toName": "Шипсхед-Бей",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1277
+  },
+  {
+    "fromQid": "Q2116957",
+    "toQid": "Q2615543",
+    "fromName": "Беверлей-роуд",
+    "toName": "Черч-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 572
+  },
+  {
+    "fromQid": "Q2615543",
+    "toQid": "Q2615787",
+    "fromName": "Черч-авеню",
+    "toName": "Проспект-парк",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1315
+  },
+  {
+    "fromQid": "Q2615543",
+    "toQid": "Q2615780",
+    "fromName": "Черч-авеню",
+    "toName": "Парксайд-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 643
+  },
+  {
+    "fromQid": "Q17623038",
+    "toQid": "Q2615787",
+    "fromName": "Botanic Garden",
+    "toName": "Проспект-парк",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1055
+  },
+  {
+    "fromQid": "Q2615780",
+    "toQid": "Q2615787",
+    "fromName": "Парксайд-авеню",
+    "toName": "Проспект-парк",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 693
+  },
+  {
+    "fromQid": "Q2615787",
+    "toQid": "Q919301",
+    "fromName": "Проспект-парк",
+    "toName": "Седьмая авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2203
+  },
+  {
+    "fromQid": "Q1866773",
+    "toQid": "Q2616277",
+    "fromName": "Сентрал-авеню",
+    "toName": "Мертл-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 860
+  },
+  {
+    "fromQid": "Q2337501",
+    "toQid": "Q2616277",
+    "fromName": "Флашинг-авеню",
+    "toName": "Мертл-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 705
+  },
+  {
+    "fromQid": "Q2616277",
+    "toQid": "Q969114",
+    "fromName": "Мертл-авеню",
+    "toName": "Марси-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2294
+  },
+  {
+    "fromQid": "Q2616277",
+    "toQid": "Q2616494",
+    "fromName": "Мертл-авеню",
+    "toName": "Гейтс-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1384
+  },
+  {
+    "fromQid": "Q2616494",
+    "toQid": "Q2616500",
+    "fromName": "Гейтс-авеню",
+    "toName": "Халси-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 699
+  },
+  {
+    "fromQid": "Q2616494",
+    "toQid": "Q923666",
+    "fromName": "Гейтс-авеню",
+    "toName": "Чонси-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1270
+  },
+  {
+    "fromQid": "Q2616500",
+    "toQid": "Q923666",
+    "fromName": "Халси-стрит",
+    "toName": "Чонси-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 571
+  },
+  {
+    "fromQid": "Q2616905",
+    "toQid": "Q2617225",
+    "fromName": "Норвуд-авеню",
+    "toName": "Ван-Сиклен-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1128
+  },
+  {
+    "fromQid": "Q2617073",
+    "toQid": "Q2617225",
+    "fromName": "Кливленд-стрит",
+    "toName": "Ван-Сиклен-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 544
+  },
+  {
+    "fromQid": "Q4640848",
+    "toQid": "Q4642146",
+    "fromName": "57th Street",
+    "toName": "65th Street",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 647
+  },
+  {
+    "fromQid": "Q4642146",
+    "toQid": "Q4643231",
+    "fromName": "65th Street",
+    "toName": "72nd Street",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 559
+  },
+  {
+    "fromQid": "Q4552848",
+    "toQid": "Q5126320",
+    "fromName": "174th Street",
+    "toName": "Claremont Parkway",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 523
+  },
+  {
+    "fromQid": "Q16974948",
+    "toQid": "Q5603836",
+    "fromName": "Franklin Avenue",
+    "toName": "Greene Avenue",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 742
+  },
+  {
+    "fromQid": "Q5243931",
+    "toQid": "Q5603836",
+    "fromName": "DeKalb Avenue",
+    "toName": "Greene Avenue",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 332
+  },
+  {
+    "fromQid": "Q594076",
+    "toQid": "Q920773",
+    "fromName": "Хьюс-стрит",
+    "toName": "Лоример-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 518
+  },
+  {
+    "fromQid": "Q594076",
+    "toQid": "Q969114",
+    "fromName": "Хьюс-стрит",
+    "toName": "Марси-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 454
+  },
+  {
+    "fromQid": "Q6967546",
+    "toQid": "Q7331035",
+    "fromName": "Nassau",
+    "toName": "Richmond Valley",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 795
+  },
+  {
+    "fromQid": "Q7137986",
+    "toQid": "Q7416912",
+    "fromName": "Park Row",
+    "toName": "Sands Street",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1921
+  },
+  {
+    "fromQid": "Q4816261",
+    "toQid": "Q7828471",
+    "fromName": "Atlantic station",
+    "toName": "Tottenville",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 644
+  },
+  {
+    "fromQid": "Q2337501",
+    "toQid": "Q920773",
+    "fromName": "Флашинг-авеню",
+    "toName": "Лоример-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 625
+  },
+  {
+    "fromQid": "Q2612913",
+    "toQid": "Q923666",
+    "fromName": "Бродвей-Джанкшен",
+    "toName": "Чонси-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 692
+  },
+  {
+    "fromQid": "Q109806536",
+    "toQid": "Q969114",
+    "fromName": "Essex Street",
+    "toName": "Марси-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2726
+  },
+  {
+    "fromQid": "Q4767761",
+    "toQid": "Q5934692",
+    "fromName": "Annadale",
+    "toName": "Huguenot",
+    "lineQid": "Q1273068",
+    "lineName": "железная дорога Статен-Айленда",
+    "lineColor": "#0000CD",
+    "distanceMeters": 1369
+  },
+  {
+    "fromQid": "Q4767761",
+    "toQid": "Q5367819",
+    "fromName": "Annadale",
+    "toName": "Eltingville",
+    "lineQid": "Q1273068",
+    "lineName": "железная дорога Статен-Айленда",
+    "lineColor": "#0000CD",
+    "distanceMeters": 1209
+  },
+  {
+    "fromQid": "Q5133169",
+    "toQid": "Q5597403",
+    "fromName": "Clifton",
+    "toName": "Grasmere",
+    "lineQid": "Q1273068",
+    "lineName": "железная дорога Статен-Айленда",
+    "lineColor": "#0000CD",
+    "distanceMeters": 2255
+  },
+  {
+    "fromQid": "Q5133169",
+    "toQid": "Q7600482",
+    "fromName": "Clifton",
+    "toName": "Stapleton",
+    "lineQid": "Q1273068",
+    "lineName": "железная дорога Статен-Айленда",
+    "lineColor": "#0000CD",
+    "distanceMeters": 774
+  },
+  {
+    "fromQid": "Q5295817",
+    "toQid": "Q7085258",
+    "fromName": "Dongan Hills",
+    "toName": "Old Town",
+    "lineQid": "Q1273068",
+    "lineName": "железная дорога Статен-Айленда",
+    "lineColor": "#0000CD",
+    "distanceMeters": 1086
+  },
+  {
+    "fromQid": "Q5295817",
+    "toQid": "Q6175368",
+    "fromName": "Dongan Hills",
+    "toName": "Jefferson Avenue",
+    "lineQid": "Q1273068",
+    "lineName": "железная дорога Статен-Айленда",
+    "lineColor": "#0000CD",
+    "distanceMeters": 833
+  },
+  {
+    "fromQid": "Q5367819",
+    "toQid": "Q5599393",
+    "fromName": "Eltingville",
+    "toName": "Great Kills",
+    "lineQid": "Q1273068",
+    "lineName": "железная дорога Статен-Айленда",
+    "lineColor": "#0000CD",
+    "distanceMeters": 1396
+  },
+  {
+    "fromQid": "Q5596144",
+    "toQid": "Q6175368",
+    "fromName": "Grant City",
+    "toName": "Jefferson Avenue",
+    "lineQid": "Q1273068",
+    "lineName": "железная дорога Статен-Айленда",
+    "lineColor": "#0000CD",
+    "distanceMeters": 730
+  },
+  {
+    "fromQid": "Q5596144",
+    "toQid": "Q7007018",
+    "fromName": "Grant City",
+    "toName": "New Dorp",
+    "lineQid": "Q1273068",
+    "lineName": "железная дорога Статен-Айленда",
+    "lineColor": "#0000CD",
+    "distanceMeters": 914
+  },
+  {
+    "fromQid": "Q5597403",
+    "toQid": "Q7085258",
+    "fromName": "Grasmere",
+    "toName": "Old Town",
+    "lineQid": "Q1273068",
+    "lineName": "железная дорога Статен-Айленда",
+    "lineColor": "#0000CD",
+    "distanceMeters": 849
+  },
+  {
+    "fromQid": "Q4874136",
+    "toQid": "Q5599393",
+    "fromName": "Bay Terrace",
+    "toName": "Great Kills",
+    "lineQid": "Q1273068",
+    "lineName": "железная дорога Статен-Айленда",
+    "lineColor": "#0000CD",
+    "distanceMeters": 1375
+  },
+  {
+    "fromQid": "Q5927015",
+    "toQid": "Q7820375",
+    "fromName": "Saint George Terminal",
+    "toName": "Tompkinsville train station",
+    "lineQid": "Q1273068",
+    "lineName": "железная дорога Статен-Айленда",
+    "lineColor": "#0000CD",
+    "distanceMeters": 725
+  },
+  {
+    "fromQid": "Q5934692",
+    "toQid": "Q7243727",
+    "fromName": "Huguenot",
+    "toName": "Prince's Bay",
+    "lineQid": "Q1273068",
+    "lineName": "железная дорога Статен-Айленда",
+    "lineColor": "#0000CD",
+    "distanceMeters": 1156
+  },
+  {
+    "fromQid": "Q7007018",
+    "toQid": "Q7074321",
+    "fromName": "New Dorp",
+    "toName": "Oakwood Heights",
+    "lineQid": "Q1273068",
+    "lineName": "железная дорога Статен-Айленда",
+    "lineColor": "#0000CD",
+    "distanceMeters": 1290
+  },
+  {
+    "fromQid": "Q4874136",
+    "toQid": "Q7074321",
+    "fromName": "Bay Terrace",
+    "toName": "Oakwood Heights",
+    "lineQid": "Q1273068",
+    "lineName": "железная дорога Статен-Айленда",
+    "lineColor": "#0000CD",
+    "distanceMeters": 1218
+  },
+  {
+    "fromQid": "Q7203919",
+    "toQid": "Q7243727",
+    "fromName": "Pleasant Plains",
+    "toName": "Prince's Bay",
+    "lineQid": "Q1273068",
+    "lineName": "железная дорога Статен-Айленда",
+    "lineColor": "#0000CD",
+    "distanceMeters": 1525
+  },
+  {
+    "fromQid": "Q7203919",
+    "toQid": "Q7331035",
+    "fromName": "Pleasant Plains",
+    "toName": "Richmond Valley",
+    "lineQid": "Q1273068",
+    "lineName": "железная дорога Статен-Айленда",
+    "lineColor": "#0000CD",
+    "distanceMeters": 1013
+  },
+  {
+    "fromQid": "Q4799356",
+    "toQid": "Q7331035",
+    "fromName": "Arthur Kill",
+    "toName": "Richmond Valley",
+    "lineQid": "Q1273068",
+    "lineName": "железная дорога Статен-Айленда",
+    "lineColor": "#0000CD",
+    "distanceMeters": 1085
+  },
+  {
+    "fromQid": "Q7600482",
+    "toQid": "Q7820375",
+    "fromName": "Stapleton",
+    "toName": "Tompkinsville train station",
+    "lineQid": "Q1273068",
+    "lineName": "железная дорога Статен-Айленда",
+    "lineColor": "#0000CD",
+    "distanceMeters": 990
+  },
+  {
+    "fromQid": "Q4799356",
+    "toQid": "Q7828471",
+    "fromName": "Arthur Kill",
+    "toName": "Tottenville",
+    "lineQid": "Q1273068",
+    "lineName": "железная дорога Статен-Айленда",
+    "lineColor": "#0000CD",
+    "distanceMeters": 1023
+  },
+  {
+    "fromQid": "Q109806536",
+    "toQid": "Q21002596",
+    "fromName": "Essex Street",
+    "toName": "Broadway – Lafayette Street",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1030
+  },
+  {
+    "fromQid": "Q109806536",
+    "toQid": "Q2616059",
+    "fromName": "Essex Street",
+    "toName": "Бауэри",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 601
+  },
+  {
+    "fromQid": "Q109629886",
+    "toQid": "Q11265",
+    "fromName": "Fifth Avenue",
+    "toName": "Таймс-сквер–42-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 489
+  },
+  {
+    "fromQid": "Q11265",
+    "toQid": "Q2198512",
+    "fromName": "Таймс-сквер–42-я улица",
+    "toName": "50-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 654
+  },
+  {
+    "fromQid": "Q11265",
+    "toQid": "Q605495",
+    "fromName": "Таймс-сквер–42-я улица",
+    "toName": "49-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 559
+  },
+  {
+    "fromQid": "Q11265",
+    "toQid": "Q4635443",
+    "fromName": "Таймс-сквер–42-я улица",
+    "toName": "34-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1264
+  },
+  {
+    "fromQid": "Q11265",
+    "toQid": "Q2614058",
+    "fromName": "Таймс-сквер–42-я улица",
+    "toName": "57-я улица – Седьмая авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1206
+  },
+  {
+    "fromQid": "Q1826870",
+    "toQid": "Q2188221",
+    "fromName": "116-я улица – Колумбийский университет",
+    "toName": "125-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 941
+  },
+  {
+    "fromQid": "Q1826870",
+    "toQid": "Q2278502",
+    "fromName": "116-я улица – Колумбийский университет",
+    "toName": "Катидрал-Паркуэй – 110-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 519
+  },
+  {
+    "fromQid": "Q1857260",
+    "toQid": "Q2513869",
+    "fromName": "231-я улица",
+    "toName": "238-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 764
+  },
+  {
+    "fromQid": "Q1866773",
+    "toQid": "Q629433",
+    "fromName": "Сентрал-авеню",
+    "toName": "Никкербоккер-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 579
+  },
+  {
+    "fromQid": "Q1883056",
+    "toQid": "Q1983255",
+    "fromName": "174-я улица",
+    "toName": "Уэст-Фармс-сквер – Ист-Тремонт-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 682
+  },
+  {
+    "fromQid": "Q1883056",
+    "toQid": "Q2612939",
+    "fromName": "174-я улица",
+    "toName": "Фримен-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 876
+  },
+  {
+    "fromQid": "Q1884273",
+    "toQid": "Q2524318",
+    "fromName": "86-я улица",
+    "toName": "79-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 580
+  },
+  {
+    "fromQid": "Q1884273",
+    "toQid": "Q2076201",
+    "fromName": "86-я улица",
+    "toName": "96-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 814
+  },
+  {
+    "fromQid": "Q1917561",
+    "toQid": "Q2076201",
+    "fromName": "Сентрал-парк-Норт – 110-я улица",
+    "toName": "96-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1663
+  },
+  {
+    "fromQid": "Q1922437",
+    "toQid": "Q729394",
+    "fromName": "135-я улица",
+    "toName": "125-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 803
+  },
+  {
+    "fromQid": "Q1922437",
+    "toQid": "Q2015285",
+    "fromName": "135-я улица",
+    "toName": "145-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 841
+  },
+  {
+    "fromQid": "Q1922437",
+    "toQid": "Q2612192",
+    "fromName": "135-я улица",
+    "toName": "149-я улица – Гранд-Конкорс",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1247
+  },
+  {
+    "fromQid": "Q1981131",
+    "toQid": "Q2049816",
+    "fromName": "168-я улица",
+    "toName": "157-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 879
+  },
+  {
+    "fromQid": "Q1981131",
+    "toQid": "Q2612725",
+    "fromName": "168-я улица",
+    "toName": "163-я улица – Амстердам-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 441
+  },
+  {
+    "fromQid": "Q1981131",
+    "toQid": "Q2102181",
+    "fromName": "168-я улица",
+    "toName": "175-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 633
+  },
+  {
+    "fromQid": "Q1981131",
+    "toQid": "Q2570712",
+    "fromName": "168-я улица",
+    "toName": "181-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1087
+  },
+  {
+    "fromQid": "Q1981131",
+    "toQid": "Q2612647",
+    "fromName": "168-я улица",
+    "toName": "145-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1925
+  },
+  {
+    "fromQid": "Q1983255",
+    "toQid": "Q585064",
+    "fromName": "Уэст-Фармс-сквер – Ист-Тремонт-авеню",
+    "toName": "Ист 180-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 529
+  },
+  {
+    "fromQid": "Q2015285",
+    "toQid": "Q667049",
+    "fromName": "145-я улица",
+    "toName": "Гарлем – 148-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 377
+  },
+  {
+    "fromQid": "Q2033264",
+    "toQid": "Q8255325",
+    "fromName": "23-я улица",
+    "toName": "14th Street–Union Square",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 673
+  },
+  {
+    "fromQid": "Q2033264",
+    "toQid": "Q939753",
+    "fromName": "23-я улица",
+    "toName": "28-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 392
+  },
+  {
+    "fromQid": "Q2049816",
+    "toQid": "Q663865",
+    "fromName": "157-я улица",
+    "toName": "145-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 968
+  },
+  {
+    "fromQid": "Q2051404",
+    "toQid": "Q572625",
+    "fromName": "Дайкман-стрит",
+    "toName": "191-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 776
+  },
+  {
+    "fromQid": "Q2051404",
+    "toQid": "Q2147093",
+    "fromName": "Дайкман-стрит",
+    "toName": "207-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 593
+  },
+  {
+    "fromQid": "Q2116957",
+    "toQid": "Q2210205",
+    "fromName": "Беверлей-роуд",
+    "toName": "Кортелью-роуд",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 334
+  },
+  {
+    "fromQid": "Q2130771",
+    "toQid": "Q2612992",
+    "fromName": "Спринг-стрит",
+    "toName": "Бродвей – Лафайетт-стрит / Бликер-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 451
+  },
+  {
+    "fromQid": "Q2147093",
+    "toQid": "Q973529",
+    "fromName": "207-я улица",
+    "toName": "215-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 650
+  },
+  {
+    "fromQid": "Q2183775",
+    "toQid": "Q2612221",
+    "fromName": "Уолл-стрит",
+    "toName": "Боулинг-Грин",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 424
+  },
+  {
+    "fromQid": "Q2188221",
+    "toQid": "Q2485895",
+    "fromName": "125-я улица",
+    "toName": "137-я улица – Сити-колледж",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 754
+  },
+  {
+    "fromQid": "Q2199564",
+    "toQid": "Q2612992",
+    "fromName": "Астор-Плейс",
+    "toName": "Бродвей – Лафайетт-стрит / Бликер-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 505
+  },
+  {
+    "fromQid": "Q2199564",
+    "toQid": "Q8255325",
+    "fromName": "Астор-Плейс",
+    "toName": "14th Street–Union Square",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 581
+  },
+  {
+    "fromQid": "Q2224706",
+    "toQid": "Q939753",
+    "fromName": "33-я улица",
+    "toName": "28-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 392
+  },
+  {
+    "fromQid": "Q2224825",
+    "toQid": "Q2616905",
+    "fromName": "Кресент-стрит",
+    "toName": "Норвуд-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 619
+  },
+  {
+    "fromQid": "Q2024981",
+    "toQid": "Q2224825",
+    "fromName": "75-я улица – Элдертс-Лейн",
+    "toName": "Кресент-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 990
+  },
+  {
+    "fromQid": "Q2224825",
+    "toQid": "Q2617203",
+    "fromName": "Кресент-стрит",
+    "toName": "Сайпресс-Хилс",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 670
+  },
+  {
+    "fromQid": "Q2244828",
+    "toQid": "Q657681",
+    "fromName": "Канарси – Рокавей-Паркуэй",
+    "toName": "Ист 105-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 723
+  },
+  {
+    "fromQid": "Q2273325",
+    "toQid": "Q2616970",
+    "fromName": "Саттер-авеню",
+    "toName": "Атлантик-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 818
+  },
+  {
+    "fromQid": "Q2273325",
+    "toQid": "Q744055",
+    "fromName": "Саттер-авеню",
+    "toName": "Ливония-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 534
+  },
+  {
+    "fromQid": "Q2330191",
+    "toQid": "Q941333",
+    "fromName": "Пелем-Паркуэй",
+    "toName": "Аллертон-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 927
+  },
+  {
+    "fromQid": "Q2330191",
+    "toQid": "Q971807",
+    "fromName": "Пелем-Паркуэй",
+    "toName": "Бронкс-парк-Ист",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 898
+  },
+  {
+    "fromQid": "Q2338494",
+    "toQid": "Q2488977",
+    "fromName": "Авеню Эйч",
+    "toName": "Авеню Джей",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 525
+  },
+  {
+    "fromQid": "Q2485895",
+    "toQid": "Q663865",
+    "fromName": "137-я улица – Сити-колледж",
+    "toName": "145-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 645
+  },
+  {
+    "fromQid": "Q2488977",
+    "toQid": "Q2613925",
+    "fromName": "Авеню Джей",
+    "toName": "Авеню Эм",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 793
+  },
+  {
+    "fromQid": "Q2499351",
+    "toQid": "Q664340",
+    "fromName": "Джексон-авеню",
+    "toName": "Третья авеню – 149-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 797
+  },
+  {
+    "fromQid": "Q2499351",
+    "toQid": "Q596784",
+    "fromName": "Джексон-авеню",
+    "toName": "Проспект-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 653
+  },
+  {
+    "fromQid": "Q2513869",
+    "toQid": "Q2631124",
+    "fromName": "238-я улица",
+    "toName": "Ван-Кортландт-парк – 242-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 528
+  },
+  {
+    "fromQid": "Q2570712",
+    "toQid": "Q572625",
+    "fromName": "181-я улица",
+    "toName": "191-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 737
+  },
+  {
+    "fromQid": "Q2572253",
+    "toQid": "Q743101",
+    "fromName": "Нек-роуд",
+    "toName": "Шипсхед-Бей",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 895
+  },
+  {
+    "fromQid": "Q2572253",
+    "toQid": "Q2615473",
+    "fromName": "Нек-роуд",
+    "toName": "Авеню Ю",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 425
+  },
+  {
+    "fromQid": "Q1998489",
+    "toQid": "Q2605411",
+    "fromName": "Сенека-авеню",
+    "toName": "Мертл-авеню – Уайкофф-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 468
+  },
+  {
+    "fromQid": "Q2605411",
+    "toQid": "Q629433",
+    "fromName": "Мертл-авеню – Уайкофф-авеню",
+    "toName": "Никкербоккер-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 616
+  },
+  {
+    "fromQid": "Q2612192",
+    "toQid": "Q664340",
+    "fromName": "149-я улица – Гранд-Конкорс",
+    "toName": "Третья авеню – 149-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 864
+  },
+  {
+    "fromQid": "Q1821857",
+    "toQid": "Q2612192",
+    "fromName": "138-я улица – Гранд-Конкорс",
+    "toName": "149-я улица – Гранд-Конкорс",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 637
+  },
+  {
+    "fromQid": "Q2612181",
+    "toQid": "Q2612192",
+    "fromName": "161-я улица – Стадион Янки",
+    "toName": "149-я улица – Гранд-Конкорс",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1070
+  },
+  {
+    "fromQid": "Q2612210",
+    "toQid": "Q594409",
+    "fromName": "Корт-стрит / Боро-холл",
+    "toName": "Кларк-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 556
+  },
+  {
+    "fromQid": "Q2612210",
+    "toQid": "Q2612287",
+    "fromName": "Корт-стрит / Боро-холл",
+    "toName": "Хойт-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 499
+  },
+  {
+    "fromQid": "Q2612210",
+    "toQid": "Q2612221",
+    "fromName": "Корт-стрит / Боро-холл",
+    "toName": "Боулинг-Грин",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2406
+  },
+  {
+    "fromQid": "Q2612593",
+    "toQid": "Q8255325",
+    "fromName": "Бруклинский мост – Сити-холл / Чеймберс-стрит",
+    "toName": "14th Street–Union Square",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2719
+  },
+  {
+    "fromQid": "Q2612718",
+    "toQid": "Q2613024",
+    "fromName": "Симпсон-стрит",
+    "toName": "Интервейл-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 369
+  },
+  {
+    "fromQid": "Q2612718",
+    "toQid": "Q2612939",
+    "fromName": "Симпсон-стрит",
+    "toName": "Фримен-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 689
+  },
+  {
+    "fromQid": "Q2612633",
+    "toQid": "Q2612917",
+    "fromName": "Клинтон-авеню – Вашингтон-авеню",
+    "toName": "Франклин-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 891
+  },
+  {
+    "fromQid": "Q2612917",
+    "toQid": "Q2615537",
+    "fromName": "Франклин-авеню",
+    "toName": "Парк-Плейс",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 768
+  },
+  {
+    "fromQid": "Q2104084",
+    "toQid": "Q2612917",
+    "fromName": "Ностранд-авеню",
+    "toName": "Франклин-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 508
+  },
+  {
+    "fromQid": "Q2613024",
+    "toQid": "Q596784",
+    "fromName": "Интервейл-авеню",
+    "toName": "Проспект-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 491
+  },
+  {
+    "fromQid": "Q17623038",
+    "toQid": "Q2615537",
+    "fromName": "Botanic Garden",
+    "toName": "Парк-Плейс",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 431
+  },
+  {
+    "fromQid": "Q2616905",
+    "toQid": "Q2617073",
+    "fromName": "Норвуд-авеню",
+    "toName": "Кливленд-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 584
+  },
+  {
+    "fromQid": "Q2612913",
+    "toQid": "Q2616970",
+    "fromName": "Бродвей-Джанкшен",
+    "toName": "Атлантик-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 358
+  },
+  {
+    "fromQid": "Q2616979",
+    "toQid": "Q657681",
+    "fromName": "Нью-Лотс-авеню",
+    "toName": "Ист 105-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 857
+  },
+  {
+    "fromQid": "Q2616979",
+    "toQid": "Q744055",
+    "fromName": "Нью-Лотс-авеню",
+    "toName": "Ливония-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 531
+  },
+  {
+    "fromQid": "Q2024981",
+    "toQid": "Q2617203",
+    "fromName": "75-я улица – Элдертс-Лейн",
+    "toName": "Сайпресс-Хилс",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 588
+  },
+  {
+    "fromQid": "Q4552848",
+    "toQid": "Q7838141",
+    "fromName": "174th Street",
+    "toName": "Tremont Avenue – 177th Street",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 513
+  },
+  {
+    "fromQid": "Q4799356",
+    "toQid": "Q4816261",
+    "fromName": "Arthur Kill",
+    "toName": "Atlantic station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 380
+  },
+  {
+    "fromQid": "Q4816261",
+    "toQid": "Q6967546",
+    "fromName": "Atlantic station",
+    "toName": "Nassau",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 672
+  },
+  {
+    "fromQid": "Q2616970",
+    "toQid": "Q5508460",
+    "fromName": "Атлантик-авеню",
+    "toName": "Fulton Street",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 6677
+  },
+  {
+    "fromQid": "Q2612641",
+    "toQid": "Q648421",
+    "fromName": "Акуидакт – Норт-Кондуит-авеню",
+    "toName": "Хауард-Бич – Аэропорт имени Джона Кеннеди",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 932
+  },
+  {
+    "fromQid": "Q2331548",
+    "toQid": "Q648421",
+    "fromName": "Брод-Чаннел",
+    "toName": "Хауард-Бич – Аэропорт имени Джона Кеннеди",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 5883
+  },
+  {
+    "fromQid": "Q585064",
+    "toQid": "Q664340",
+    "fromName": "Ист 180-я улица",
+    "toName": "Третья авеню – 149-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 4604
+  },
+  {
+    "fromQid": "Q1998489",
+    "toQid": "Q2605411",
+    "fromName": "Сенека-авеню",
+    "toName": "Мертл-авеню – Уайкофф-авеню",
+    "lineQid": "Q4262194",
+    "lineName": "Линия Мертл-авеню, Би-эм-ти",
+    "lineColor": null,
+    "distanceMeters": 468
+  },
+  {
+    "fromQid": "Q1998489",
+    "toQid": "Q633313",
+    "fromName": "Сенека-авеню",
+    "toName": "Форест-авеню",
+    "lineQid": "Q4262194",
+    "lineName": "Линия Мертл-авеню, Би-эм-ти",
+    "lineColor": null,
+    "distanceMeters": 521
+  },
+  {
+    "fromQid": "Q109659973",
+    "toQid": "Q2095094",
+    "fromName": "74 Street–Broadway",
+    "toName": "69-я улица",
+    "lineQid": "Q2372361",
+    "lineName": "Линия Флашинг, Ай-ар-ти",
+    "lineColor": "#B933AD",
+    "distanceMeters": 477
+  },
+  {
+    "fromQid": "Q2095094",
+    "toQid": "Q2611963",
+    "fromName": "69-я улица",
+    "toName": "61-я улица – Вудсайд",
+    "lineQid": "Q2372361",
+    "lineName": "Линия Флашинг, Ай-ар-ти",
+    "lineColor": "#B933AD",
+    "distanceMeters": 520
+  },
+  {
+    "fromQid": "Q2331252",
+    "toQid": "Q2332237",
+    "fromName": "Рокавей-бульвар",
+    "toName": "Акуидакт-Рейстрак",
+    "lineQid": "Q5972266",
+    "lineName": "Линия Рокавей, Ай-эн-ди",
+    "lineColor": null,
+    "distanceMeters": 1142
+  },
+  {
+    "fromQid": "Q2151967",
+    "toQid": "Q2331252",
+    "fromName": "88-я улица",
+    "toName": "Рокавей-бульвар",
+    "lineQid": "Q2332157",
+    "lineName": "Линия Фултон-стрит, Ай-эн-ди",
+    "lineColor": null,
+    "distanceMeters": 594
+  },
+  {
+    "fromQid": "Q2014033",
+    "toQid": "Q2331252",
+    "fromName": "104-я улица",
+    "toName": "Рокавей-бульвар",
+    "lineQid": "Q2332157",
+    "lineName": "Линия Фултон-стрит, Ай-эн-ди",
+    "lineColor": null,
+    "distanceMeters": 572
+  },
+  {
+    "fromQid": "Q2616507",
+    "toQid": "Q633313",
+    "fromName": "Фреш-Понд-роуд",
+    "toName": "Форест-авеню",
+    "lineQid": "Q4262194",
+    "lineName": "Линия Мертл-авеню, Би-эм-ти",
+    "lineColor": null,
+    "distanceMeters": 473
+  },
+  {
+    "fromQid": "Q109659973",
+    "toQid": "Q2612216",
+    "fromName": "74 Street–Broadway",
+    "toName": "82-я улица – Джексон-Хайтс",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 631
+  },
+  {
+    "fromQid": "Q109659973",
+    "toQid": "Q2095094",
+    "fromName": "74 Street–Broadway",
+    "toName": "69-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 477
+  },
+  {
+    "fromQid": "Q11680422",
+    "toQid": "Q2528147",
+    "fromName": "14th Street–Union Square",
+    "toName": "23-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 625
+  },
+  {
+    "fromQid": "Q11680422",
+    "toQid": "Q2271693",
+    "fromName": "14th Street–Union Square",
+    "toName": "Восьмая улица – Нью-Йоркский университет",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 605
+  },
+  {
+    "fromQid": "Q11811476",
+    "toQid": "Q2235087",
+    "fromName": "Park Place station (Broadway – Seventh Avenue Line)",
+    "toName": "Чеймберс-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 258
+  },
+  {
+    "fromQid": "Q1821857",
+    "toQid": "Q2566588",
+    "fromName": "138-я улица – Гранд-Конкорс",
+    "toName": "125-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1155
+  },
+  {
+    "fromQid": "Q1872869",
+    "toQid": "Q1989092",
+    "fromName": "103-я улица",
+    "toName": "110-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 572
+  },
+  {
+    "fromQid": "Q1877937",
+    "toQid": "Q2326996",
+    "fromName": "Вудхейвен-бульвар",
+    "toName": "85-я улица – Форест-Паркуэй",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 679
+  },
+  {
+    "fromQid": "Q1877937",
+    "toQid": "Q2099720",
+    "fromName": "Вудхейвен-бульвар",
+    "toName": "104-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 779
+  },
+  {
+    "fromQid": "Q1877937",
+    "toQid": "Q2024981",
+    "fromName": "Вудхейвен-бульвар",
+    "toName": "75-я улица – Элдертс-Лейн",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1230
+  },
+  {
+    "fromQid": "Q1912767",
+    "toQid": "Q2235087",
+    "fromName": "Франклин-стрит",
+    "toName": "Чеймберс-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 422
+  },
+  {
+    "fromQid": "Q1912767",
+    "toQid": "Q1941831",
+    "fromName": "Франклин-стрит",
+    "toName": "Канал-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 408
+  },
+  {
+    "fromQid": "Q1921033",
+    "toQid": "Q2263110",
+    "fromName": "30-я авеню",
+    "toName": "Бродвей",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 641
+  },
+  {
+    "fromQid": "Q1921033",
+    "toQid": "Q2339636",
+    "fromName": "30-я авеню",
+    "toName": "Астория-бульвар",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 438
+  },
+  {
+    "fromQid": "Q1924691",
+    "toQid": "Q2528147",
+    "fromName": "28-я улица",
+    "toName": "23-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 436
+  },
+  {
+    "fromQid": "Q1930001",
+    "toQid": "Q2257710",
+    "fromName": "Фордем-роуд",
+    "toName": "Кингсбридж-роуд",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 652
+  },
+  {
+    "fromQid": "Q1930001",
+    "toQid": "Q2126108",
+    "fromName": "Фордем-роуд",
+    "toName": "183-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 547
+  },
+  {
+    "fromQid": "Q1940025",
+    "toQid": "Q2490779",
+    "fromName": "Ган-Хилл-роуд",
+    "toName": "219-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 744
+  },
+  {
+    "fromQid": "Q1940025",
+    "toQid": "Q2612713",
+    "fromName": "Ган-Хилл-роуд",
+    "toName": "Берк-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 681
+  },
+  {
+    "fromQid": "Q1941831",
+    "toQid": "Q2083213",
+    "fromName": "Канал-стрит",
+    "toName": "Хаустон-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 682
+  },
+  {
+    "fromQid": "Q1942191",
+    "toQid": "Q8255401",
+    "fromName": "55-я улица",
+    "toName": "62nd Street",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 575
+  },
+  {
+    "fromQid": "Q1942191",
+    "toQid": "Q1976413",
+    "fromName": "55-я улица",
+    "toName": "50-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 510
+  },
+  {
+    "fromQid": "Q1943858",
+    "toQid": "Q2328273",
+    "fromName": "40-я улица – Лауэри-стрит",
+    "toName": "46-я улица – Блисс-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 492
+  },
+  {
+    "fromQid": "Q1943858",
+    "toQid": "Q2611936",
+    "fromName": "40-я улица – Лауэри-стрит",
+    "toName": "33-я улица – Росон-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 607
+  },
+  {
+    "fromQid": "Q1967776",
+    "toQid": "Q2486052",
+    "fromName": "Авеню Ю",
+    "toName": "86-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 427
+  },
+  {
+    "fromQid": "Q1967776",
+    "toQid": "Q2615292",
+    "fromName": "Авеню Ю",
+    "toName": "Кингс-Хайвей",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 741
+  },
+  {
+    "fromQid": "Q1976413",
+    "toQid": "Q2615846",
+    "fromName": "50-я улица",
+    "toName": "Форт-Гамильтон-Паркуэй",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 514
+  },
+  {
+    "fromQid": "Q1989092",
+    "toQid": "Q2207557",
+    "fromName": "110-я улица",
+    "toName": "116-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 468
+  },
+  {
+    "fromQid": "Q2007665",
+    "toQid": "Q2614385",
+    "fromName": "53-я улица",
+    "toName": "45-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 825
+  },
+  {
+    "fromQid": "Q2007665",
+    "toQid": "Q526612",
+    "fromName": "53-я улица",
+    "toName": "59-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 312
+  },
+  {
+    "fromQid": "Q2014033",
+    "toQid": "Q2247103",
+    "fromName": "104-я улица",
+    "toName": "111-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 592
+  },
+  {
+    "fromQid": "Q2014033",
+    "toQid": "Q2331252",
+    "fromName": "104-я улица",
+    "toName": "Рокавей-бульвар",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 572
+  },
+  {
+    "fromQid": "Q2020590",
+    "toQid": "Q2563370",
+    "fromName": "Форт-Гамильтон-Паркуэй",
+    "toName": "Восьмая авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 450
+  },
+  {
+    "fromQid": "Q2020590",
+    "toQid": "Q2615298",
+    "fromName": "Форт-Гамильтон-Паркуэй",
+    "toName": "Нью-Ютрект-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1178
+  },
+  {
+    "fromQid": "Q2021516",
+    "toQid": "Q2612169",
+    "fromName": "Мошолу-Паркуэй",
+    "toName": "Бедфорд-парк-бульвар – Леман-колледж",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 812
+  },
+  {
+    "fromQid": "Q2021516",
+    "toQid": "Q2612161",
+    "fromName": "Мошолу-Паркуэй",
+    "toName": "Вудлон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 858
+  },
+  {
+    "fromQid": "Q2024981",
+    "toQid": "Q2326996",
+    "fromName": "75-я улица – Элдертс-Лейн",
+    "toName": "85-я улица – Форест-Паркуэй",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 551
+  },
+  {
+    "fromQid": "Q2027571",
+    "toQid": "Q2271693",
+    "fromName": "Принс-стрит",
+    "toName": "Восьмая улица – Нью-Йоркский университет",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 835
+  },
+  {
+    "fromQid": "Q2042314",
+    "toQid": "Q2115775",
+    "fromName": "Маунт-Иден-авеню",
+    "toName": "170-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 517
+  },
+  {
+    "fromQid": "Q2042314",
+    "toQid": "Q2130857",
+    "fromName": "Маунт-Иден-авеню",
+    "toName": "176-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 541
+  },
+  {
+    "fromQid": "Q2059228",
+    "toQid": "Q2135426",
+    "fromName": "Юнион-стрит",
+    "toName": "Четвёртая авеню / Девятая улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 955
+  },
+  {
+    "fromQid": "Q2061415",
+    "toQid": "Q2328273",
+    "fromName": "52-я улица",
+    "toName": "46-я улица – Блисс-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 477
+  },
+  {
+    "fromQid": "Q2061415",
+    "toQid": "Q2611963",
+    "fromName": "52-я улица",
+    "toName": "61-я улица – Вудсайд",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 852
+  },
+  {
+    "fromQid": "Q2070847",
+    "toQid": "Q2612205",
+    "fromName": "77-я улица",
+    "toName": "86-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 749
+  },
+  {
+    "fromQid": "Q2075731",
+    "toQid": "Q526612",
+    "fromName": "Бей-Ридж-авеню",
+    "toName": "59-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 995
+  },
+  {
+    "fromQid": "Q2083213",
+    "toQid": "Q638007",
+    "fromName": "Хаустон-стрит",
+    "toName": "Кристофер-стрит – Шеридан-сквер",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 568
+  },
+  {
+    "fromQid": "Q2099720",
+    "toQid": "Q2566977",
+    "fromName": "104-я улица",
+    "toName": "111-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 540
+  },
+  {
+    "fromQid": "Q2099720",
+    "toQid": "Q2616784",
+    "fromName": "104-я улица",
+    "toName": "121-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1337
+  },
+  {
+    "fromQid": "Q2115775",
+    "toQid": "Q2189418",
+    "fromName": "170-я улица",
+    "toName": "167-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 585
+  },
+  {
+    "fromQid": "Q2126108",
+    "toQid": "Q2195401",
+    "fromName": "183-я улица",
+    "toName": "Бернсайд-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 586
+  },
+  {
+    "fromQid": "Q2130857",
+    "toQid": "Q2195401",
+    "fromName": "176-я улица",
+    "toName": "Бернсайд-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 677
+  },
+  {
+    "fromQid": "Q2134240",
+    "toQid": "Q583618",
+    "fromName": "18-я авеню",
+    "toName": "79-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 625
+  },
+  {
+    "fromQid": "Q2134240",
+    "toQid": "Q950943",
+    "fromName": "18-я авеню",
+    "toName": "20-я авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 444
+  },
+  {
+    "fromQid": "Q2135426",
+    "toQid": "Q2614271",
+    "fromName": "Четвёртая авеню / Девятая улица",
+    "toName": "Смит-стрит – Девятая улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 784
+  },
+  {
+    "fromQid": "Q2135426",
+    "toQid": "Q2614658",
+    "fromName": "Четвёртая авеню / Девятая улица",
+    "toName": "Проспект-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 623
+  },
+  {
+    "fromQid": "Q2135426",
+    "toQid": "Q2614375",
+    "fromName": "Четвёртая авеню / Девятая улица",
+    "toName": "Седьмая авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 787
+  },
+  {
+    "fromQid": "Q2151967",
+    "toQid": "Q2273507",
+    "fromName": "88-я улица",
+    "toName": "80-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 601
+  },
+  {
+    "fromQid": "Q2151967",
+    "toQid": "Q2331252",
+    "fromName": "88-я улица",
+    "toName": "Рокавей-бульвар",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 594
+  },
+  {
+    "fromQid": "Q2177925",
+    "toQid": "Q870982",
+    "fromName": "Куинсборо-Плаза",
+    "toName": "Лексингтон-авеню – 59-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2669
+  },
+  {
+    "fromQid": "Q2177925",
+    "toQid": "Q2540652",
+    "fromName": "Куинсборо-Плаза",
+    "toName": "39-я авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 667
+  },
+  {
+    "fromQid": "Q2177925",
+    "toQid": "Q2611936",
+    "fromName": "Куинсборо-Плаза",
+    "toName": "33-я улица – Росон-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1015
+  },
+  {
+    "fromQid": "Q10749505",
+    "toQid": "Q2177925",
+    "fromName": "Court Square",
+    "toName": "Куинсборо-Плаза",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 555
+  },
+  {
+    "fromQid": "Q2177925",
+    "toQid": "Q4640848",
+    "fromName": "Куинсборо-Плаза",
+    "toName": "57th Street",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2312
+  },
+  {
+    "fromQid": "Q2177925",
+    "toQid": "Q2611963",
+    "fromName": "Куинсборо-Плаза",
+    "toName": "61-я улица – Вудсайд",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 3198
+  },
+  {
+    "fromQid": "Q2189418",
+    "toQid": "Q2612181",
+    "fromName": "167-я улица",
+    "toName": "161-я улица – Стадион Янки",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 950
+  },
+  {
+    "fromQid": "Q2189418",
+    "toQid": "Q4754240",
+    "fromName": "167-я улица",
+    "toName": "Anderson – Jerome Avenue",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 750
+  },
+  {
+    "fromQid": "Q2190097",
+    "toQid": "Q521682",
+    "fromName": "25-я авеню",
+    "toName": "Бей 50-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 961
+  },
+  {
+    "fromQid": "Q2190097",
+    "toQid": "Q2616272",
+    "fromName": "25-я авеню",
+    "toName": "Бей-Паркуэй",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 753
+  },
+  {
+    "fromQid": "Q2193425",
+    "toQid": "Q2235087",
+    "fromName": "Кортландт-стрит",
+    "toName": "Чеймберс-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 568
+  },
+  {
+    "fromQid": "Q2201450",
+    "toQid": "Q2615309",
+    "fromName": "20-я авеню",
+    "toName": "18-я авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 498
+  },
+  {
+    "fromQid": "Q2202487",
+    "toQid": "Q2339636",
+    "fromName": "Астория – Дитмарс-бульвар",
+    "toName": "Астория-бульвар",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 927
+  },
+  {
+    "fromQid": "Q2207557",
+    "toQid": "Q2566588",
+    "fromName": "116-я улица",
+    "toName": "125-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 738
+  },
+  {
+    "fromQid": "Q2247103",
+    "toQid": "Q2522439",
+    "fromName": "111-я улица",
+    "toName": "Озон-парк – Леффертс-бульвар",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 605
+  },
+  {
+    "fromQid": "Q2257710",
+    "toQid": "Q2612169",
+    "fromName": "Кингсбридж-роуд",
+    "toName": "Бедфорд-парк-бульвар – Леман-колледж",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 891
+  },
+  {
+    "fromQid": "Q2263110",
+    "toQid": "Q2615214",
+    "fromName": "Бродвей",
+    "toName": "36-я авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 706
+  },
+  {
+    "fromQid": "Q2273507",
+    "toQid": "Q2612649",
+    "fromName": "80-я улица",
+    "toName": "Грант-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 728
+  },
+  {
+    "fromQid": "Q2331252",
+    "toQid": "Q2612641",
+    "fromName": "Рокавей-бульвар",
+    "toName": "Акуидакт – Норт-Кондуит-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1584
+  },
+  {
+    "fromQid": "Q2339849",
+    "toQid": "Q2513528",
+    "fromName": "Ниреид-авеню",
+    "toName": "Уэйкфилд – 241-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 633
+  },
+  {
+    "fromQid": "Q2339849",
+    "toQid": "Q2531232",
+    "fromName": "Ниреид-авеню",
+    "toName": "233-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 612
+  },
+  {
+    "fromQid": "Q2368151",
+    "toQid": "Q2611963",
+    "fromName": "Джанкшен-бульвар",
+    "toName": "61-я улица – Вудсайд",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2881
+  },
+  {
+    "fromQid": "Q2368151",
+    "toQid": "Q2555514",
+    "fromName": "Джанкшен-бульвар",
+    "toName": "Метс – Уиллетс-Пойнт",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2077
+  },
+  {
+    "fromQid": "Q2368151",
+    "toQid": "Q2611970",
+    "fromName": "Джанкшен-бульвар",
+    "toName": "90-я улица – Элмхерст-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 621
+  },
+  {
+    "fromQid": "Q2368151",
+    "toQid": "Q2514165",
+    "fromName": "Джанкшен-бульвар",
+    "toName": "103-я улица – Корона-Плаза",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 542
+  },
+  {
+    "fromQid": "Q2486052",
+    "toQid": "Q2614974",
+    "fromName": "86-я улица",
+    "toName": "Кони-Айленд – Стилуэлл-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1729
+  },
+  {
+    "fromQid": "Q2490779",
+    "toQid": "Q2515814",
+    "fromName": "219-я улица",
+    "toName": "225-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 537
+  },
+  {
+    "fromQid": "Q2514165",
+    "toQid": "Q2605243",
+    "fromName": "103-я улица – Корона-Плаза",
+    "toName": "111-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 632
+  },
+  {
+    "fromQid": "Q2515814",
+    "toQid": "Q2531232",
+    "fromName": "225-я улица",
+    "toName": "233-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 669
+  },
+  {
+    "fromQid": "Q2540652",
+    "toQid": "Q2615214",
+    "fromName": "39-я авеню",
+    "toName": "36-я авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 506
+  },
+  {
+    "fromQid": "Q2563370",
+    "toQid": "Q526612",
+    "fromName": "Восьмая авеню",
+    "toName": "59-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 963
+  },
+  {
+    "fromQid": "Q2330634",
+    "toQid": "Q2566588",
+    "fromName": "Третья авеню – 138-я улица",
+    "toName": "125-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1143
+  },
+  {
+    "fromQid": "Q2566588",
+    "toQid": "Q2612205",
+    "fromName": "125-я улица",
+    "toName": "86-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 3151
+  },
+  {
+    "fromQid": "Q2566977",
+    "toQid": "Q2616784",
+    "fromName": "111-я улица",
+    "toName": "121-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 801
+  },
+  {
+    "fromQid": "Q2580615",
+    "toQid": "Q2630288",
+    "fromName": "Ректор-стрит",
+    "toName": "Уайтхолл-стрит – Саут-Ферри",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 568
+  },
+  {
+    "fromQid": "Q2580615",
+    "toQid": "Q548622",
+    "fromName": "Ректор-стрит",
+    "toName": "Кортландт-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 366
+  },
+  {
+    "fromQid": "Q2586040",
+    "toQid": "Q643274",
+    "fromName": "Авеню Эн",
+    "toName": "Бей-Паркуэй",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 661
+  },
+  {
+    "fromQid": "Q2586040",
+    "toQid": "Q2615221",
+    "fromName": "Авеню Эн",
+    "toName": "Авеню Пи",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 708
+  },
+  {
+    "fromQid": "Q2611901",
+    "toQid": "Q2611930",
+    "fromName": "Вернон-бульвар – Джексон-авеню",
+    "toName": "Хантерс-Пойнт-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 392
+  },
+  {
+    "fromQid": "Q2611930",
+    "toQid": "Q9299005",
+    "fromName": "Хантерс-Пойнт-авеню",
+    "toName": "Court Square",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 612
+  },
+  {
+    "fromQid": "Q2611956",
+    "toQid": "Q594409",
+    "fromName": "Уолл-стрит",
+    "toName": "Кларк-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1697
+  },
+  {
+    "fromQid": "Q2095094",
+    "toQid": "Q2611963",
+    "fromName": "69-я улица",
+    "toName": "61-я улица – Вудсайд",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 520
+  },
+  {
+    "fromQid": "Q2611970",
+    "toQid": "Q2612216",
+    "fromName": "90-я улица – Элмхерст-авеню",
+    "toName": "82-я улица – Джексон-Хайтс",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 632
+  },
+  {
+    "fromQid": "Q2612205",
+    "toQid": "Q870982",
+    "fromName": "86-я улица",
+    "toName": "Лексингтон-авеню – 59-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2155
+  },
+  {
+    "fromQid": "Q2612713",
+    "toQid": "Q941333",
+    "fromName": "Берк-авеню",
+    "toName": "Аллертон-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 649
+  },
+  {
+    "fromQid": "Q2159540",
+    "toQid": "Q2614058",
+    "fromName": "Пятая авеню – 59-я улица",
+    "toName": "57-я улица – Седьмая авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 636
+  },
+  {
+    "fromQid": "Q2585850",
+    "toQid": "Q2614058",
+    "fromName": "Лексингтон-авеню – 63-я улица",
+    "toName": "57-я улица – Седьмая авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1158
+  },
+  {
+    "fromQid": "Q2614058",
+    "toQid": "Q605495",
+    "fromName": "57-я улица – Седьмая авеню",
+    "toName": "49-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 647
+  },
+  {
+    "fromQid": "Q2614385",
+    "toQid": "Q673884",
+    "fromName": "45-я улица",
+    "toName": "36-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 693
+  },
+  {
+    "fromQid": "Q2042249",
+    "toQid": "Q2614404",
+    "fromName": "Бей-Ридж – 95-я улица",
+    "toName": "86-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 819
+  },
+  {
+    "fromQid": "Q2614658",
+    "toQid": "Q585278",
+    "fromName": "Проспект-авеню",
+    "toName": "25-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 689
+  },
+  {
+    "fromQid": "Q2614969",
+    "toQid": "Q2614984",
+    "fromName": "18-я авеню",
+    "toName": "Авеню Ай",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 417
+  },
+  {
+    "fromQid": "Q2614969",
+    "toQid": "Q2615206",
+    "fromName": "18-я авеню",
+    "toName": "Дитмас-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 752
+  },
+  {
+    "fromQid": "Q2614984",
+    "toQid": "Q643274",
+    "fromName": "Авеню Ай",
+    "toName": "Бей-Паркуэй",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 562
+  },
+  {
+    "fromQid": "Q2615298",
+    "toQid": "Q2615309",
+    "fromName": "Нью-Ютрект-авеню",
+    "toName": "18-я авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 795
+  },
+  {
+    "fromQid": "Q2616272",
+    "toQid": "Q950943",
+    "fromName": "Бей-Паркуэй",
+    "toName": "20-я авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 506
+  },
+  {
+    "fromQid": "Q2616784",
+    "toQid": "Q649968",
+    "fromName": "121-я улица",
+    "toName": "Сатфин-бульвар – Арчер-авеню – Аэропорт имени Джона Кеннеди",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1787
+  },
+  {
+    "fromQid": "Q109646835",
+    "toQid": "Q2630288",
+    "fromName": "Court Street",
+    "toName": "Уайтхолл-стрит – Саут-Ферри",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2014
+  },
+  {
+    "fromQid": "Q4754240",
+    "toQid": "Q7445267",
+    "fromName": "Anderson – Jerome Avenue",
+    "toName": "Sedgwick Avenue",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 422
+  },
+  {
+    "fromQid": "Q2614974",
+    "toQid": "Q521682",
+    "fromName": "Кони-Айленд – Стилуэлл-авеню",
+    "toName": "Бей 50-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1358
+  },
+  {
+    "fromQid": "Q526612",
+    "toQid": "Q673884",
+    "fromName": "59-я улица",
+    "toName": "36-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1830
+  },
+  {
+    "fromQid": "Q548622",
+    "toQid": "Q660492",
+    "fromName": "Кортландт-стрит",
+    "toName": "Сити-холл",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 444
+  },
+  {
+    "fromQid": "Q585064",
+    "toQid": "Q971807",
+    "fromName": "Ист 180-я улица",
+    "toName": "Бронкс-парк-Ист",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 994
+  },
+  {
+    "fromQid": "Q2565684",
+    "toQid": "Q585064",
+    "fromName": "Моррис-парк",
+    "toName": "Ист 180-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1877
+  },
+  {
+    "fromQid": "Q585278",
+    "toQid": "Q673884",
+    "fromName": "25-я улица",
+    "toName": "36-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 859
+  },
+  {
+    "fromQid": "Q2177925",
+    "toQid": "Q9299005",
+    "fromName": "Куинсборо-Плаза",
+    "toName": "Court Square",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 582
+  },
+  {
+    "fromQid": "Q2612361",
+    "toQid": "Q967555",
+    "fromName": "Гранд-стрит",
+    "toName": "Декалб-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 3218
+  },
+  {
+    "fromQid": "Q11680431",
+    "toQid": "Q967555",
+    "fromName": "Jay Street – MetroTech",
+    "toName": "Декалб-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 387
+  },
+  {
+    "fromQid": "Q2172841",
+    "toQid": "Q922697",
+    "fromName": "Кингс-Хайвей",
+    "toName": "Авеню Ю",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 794
+  },
+  {
+    "fromQid": "Q109717997",
+    "toQid": "Q2181850",
+    "fromName": "Union Square",
+    "toName": "Третья авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 308
+  },
+  {
+    "fromQid": "Q2181850",
+    "toQid": "Q2590604",
+    "fromName": "Третья авеню",
+    "toName": "Первая авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 441
+  },
+  {
+    "fromQid": "Q2217986",
+    "toQid": "Q2350658",
+    "fromName": "Хантс-Пойнт-авеню",
+    "toName": "Лонгвуд-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 615
+  },
+  {
+    "fromQid": "Q2217986",
+    "toQid": "Q526848",
+    "fromName": "Хантс-Пойнт-авеню",
+    "toName": "Паркчестер",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2783
+  },
+  {
+    "fromQid": "Q2217986",
+    "toQid": "Q2330634",
+    "fromName": "Хантс-Пойнт-авеню",
+    "toName": "Третья авеню – 138-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 3180
+  },
+  {
+    "fromQid": "Q1845990",
+    "toQid": "Q2217986",
+    "fromName": "Уитлок-авеню",
+    "toName": "Хантс-Пойнт-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 896
+  },
+  {
+    "fromQid": "Q2219277",
+    "toQid": "Q2612642",
+    "fromName": "Дайкман-стрит",
+    "toName": "Инвуд – 207-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 570
+  },
+  {
+    "fromQid": "Q1959768",
+    "toQid": "Q2219277",
+    "fromName": "190-я улица",
+    "toName": "Дайкман-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 920
+  },
+  {
+    "fromQid": "Q2225717",
+    "toQid": "Q2617642",
+    "fromName": "Пелем-Бей-парк",
+    "toName": "Бьюр-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 788
+  },
+  {
+    "fromQid": "Q1873173",
+    "toQid": "Q2227502",
+    "fromName": "Монтроз-авеню",
+    "toName": "Морган-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 681
+  },
+  {
+    "fromQid": "Q2227502",
+    "toQid": "Q606657",
+    "fromName": "Морган-авеню",
+    "toName": "Джефферсон-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 712
+  },
+  {
+    "fromQid": "Q1968287",
+    "toQid": "Q2236599",
+    "fromName": "Гринпойнт-авеню",
+    "toName": "21-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1669
+  },
+  {
+    "fromQid": "Q10749505",
+    "toQid": "Q2236599",
+    "fromName": "Court Square",
+    "toName": "21-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 449
+  },
+  {
+    "fromQid": "Q2275154",
+    "toQid": "Q2618253",
+    "fromName": "Беверли-роуд",
+    "toName": "Черч-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 638
+  },
+  {
+    "fromQid": "Q2275154",
+    "toQid": "Q2618259",
+    "fromName": "Беверли-роуд",
+    "toName": "Ньюкерк-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 580
+  },
+  {
+    "fromQid": "Q2283660",
+    "toQid": "Q2350435",
+    "fromName": "Бедфорд-авеню",
+    "toName": "Лоример-стрит / Метрополитан-авеню (Нью-Йоркское метро)",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 749
+  },
+  {
+    "fromQid": "Q2283660",
+    "toQid": "Q2590604",
+    "fromName": "Бедфорд-авеню",
+    "toName": "Первая авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2593
+  },
+  {
+    "fromQid": "Q2286335",
+    "toQid": "Q2612647",
+    "fromName": "155-я улица",
+    "toName": "145-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 813
+  },
+  {
+    "fromQid": "Q16141655",
+    "toQid": "Q2286335",
+    "fromName": "161st Street River Avenue Yankee Stadium",
+    "toName": "155-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1133
+  },
+  {
+    "fromQid": "Q2291991",
+    "toQid": "Q2615224",
+    "fromName": "Краун-Хайтс – Ютика-авеню",
+    "toName": "Франклин-авеню / Ботанический сад",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2312
+  },
+  {
+    "fromQid": "Q2291991",
+    "toQid": "Q2515975",
+    "fromName": "Краун-Хайтс – Ютика-авеню",
+    "toName": "Кингстон-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 930
+  },
+  {
+    "fromQid": "Q2008502",
+    "toQid": "Q2328744",
+    "fromName": "Ист 149-я улица (линия Пелем, Ай-ар-ти)",
+    "toName": "Ист 143-я улица – Сент-Мэрис-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 543
+  },
+  {
+    "fromQid": "Q2328744",
+    "toQid": "Q2351021",
+    "fromName": "Ист 143-я улица – Сент-Мэрис-стрит",
+    "toName": "Сайпресс-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 626
+  },
+  {
+    "fromQid": "Q2330634",
+    "toQid": "Q2351655",
+    "fromName": "Третья авеню – 138-я улица",
+    "toName": "Брук-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 770
+  },
+  {
+    "fromQid": "Q2343574",
+    "toQid": "Q2612959",
+    "fromName": "Уэст Четвёртая улица – Вашингтон-сквер",
+    "toName": "14-я улица / Восьмая авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 911
+  },
+  {
+    "fromQid": "Q21002596",
+    "toQid": "Q2343574",
+    "fromName": "Broadway – Lafayette Street",
+    "toName": "Уэст Четвёртая улица – Вашингтон-сквер",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 843
+  },
+  {
+    "fromQid": "Q2343574",
+    "toQid": "Q2612622",
+    "fromName": "Уэст Четвёртая улица – Вашингтон-сквер",
+    "toName": "Канал-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1154
+  },
+  {
+    "fromQid": "Q2350333",
+    "toQid": "Q2617658",
+    "fromName": "Сент-Лоренс-авеню",
+    "toName": "Моррисон-авеню – Саундвью",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 649
+  },
+  {
+    "fromQid": "Q2350333",
+    "toQid": "Q526848",
+    "fromName": "Сент-Лоренс-авеню",
+    "toName": "Паркчестер",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 405
+  },
+  {
+    "fromQid": "Q2350435",
+    "toQid": "Q2616988",
+    "fromName": "Лоример-стрит / Метрополитан-авеню (Нью-Йоркское метро)",
+    "toName": "Грейам-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 628
+  },
+  {
+    "fromQid": "Q2008502",
+    "toQid": "Q2350658",
+    "fromName": "Ист 149-я улица (линия Пелем, Ай-ар-ти)",
+    "toName": "Лонгвуд-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 819
+  },
+  {
+    "fromQid": "Q2351021",
+    "toQid": "Q2351655",
+    "fromName": "Сайпресс-авеню",
+    "toName": "Брук-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 461
+  },
+  {
+    "fromQid": "Q2481813",
+    "toQid": "Q2616774",
+    "fromName": "Бушуик-авеню – Абердин-стрит",
+    "toName": "Уилсон-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 627
+  },
+  {
+    "fromQid": "Q2481813",
+    "toQid": "Q2612913",
+    "fromName": "Бушуик-авеню – Абердин-стрит",
+    "toName": "Бродвей-Джанкшен",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 457
+  },
+  {
+    "fromQid": "Q1937702",
+    "toQid": "Q2509975",
+    "fromName": "Уэстчестер-сквер – Ист-Тремонт-авеню",
+    "toName": "Зерига-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 579
+  },
+  {
+    "fromQid": "Q2509975",
+    "toQid": "Q2617743",
+    "fromName": "Зерига-авеню",
+    "toName": "Касл-Хилл-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 510
+  },
+  {
+    "fromQid": "Q2515975",
+    "toQid": "Q2617478",
+    "fromName": "Кингстон-авеню",
+    "toName": "Ностранд-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 701
+  },
+  {
+    "fromQid": "Q2551983",
+    "toQid": "Q2612647",
+    "fromName": "125-я улица",
+    "toName": "145-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1611
+  },
+  {
+    "fromQid": "Q2551983",
+    "toQid": "Q2612964",
+    "fromName": "125-я улица",
+    "toName": "135-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 804
+  },
+  {
+    "fromQid": "Q2551983",
+    "toQid": "Q2612707",
+    "fromName": "125-я улица",
+    "toName": "116-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 747
+  },
+  {
+    "fromQid": "Q1910673",
+    "toQid": "Q2555514",
+    "fromName": "Флашинг – Мейн-стрит",
+    "toName": "Метс – Уиллетс-Пойнт",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1390
+  },
+  {
+    "fromQid": "Q2555514",
+    "toQid": "Q2605243",
+    "fromName": "Метс – Уиллетс-Пойнт",
+    "toName": "111-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 913
+  },
+  {
+    "fromQid": "Q2612610",
+    "toQid": "Q2612959",
+    "fromName": "23-я улица",
+    "toName": "14-я улица / Восьмая авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 698
+  },
+  {
+    "fromQid": "Q2612610",
+    "toQid": "Q2613232",
+    "fromName": "23-я улица",
+    "toName": "34-я улица – Пенсильванский вокзал",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 875
+  },
+  {
+    "fromQid": "Q17993669",
+    "toQid": "Q2612622",
+    "fromName": "Chambers Street–World Trade Center",
+    "toName": "Канал-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1085
+  },
+  {
+    "fromQid": "Q109647178",
+    "toQid": "Q2612622",
+    "fromName": "World Trade Center station (IND Eighth Avenue Line)",
+    "toName": "Канал-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1145
+  },
+  {
+    "fromQid": "Q2612647",
+    "toQid": "Q2612658",
+    "fromName": "145-я улица",
+    "toName": "155-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 819
+  },
+  {
+    "fromQid": "Q2612647",
+    "toQid": "Q2612964",
+    "fromName": "145-я улица",
+    "toName": "135-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 813
+  },
+  {
+    "fromQid": "Q2612658",
+    "toQid": "Q2612725",
+    "fromName": "155-я улица",
+    "toName": "163-я улица – Амстердам-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 676
+  },
+  {
+    "fromQid": "Q2066424",
+    "toQid": "Q2612707",
+    "fromName": "Катидрал-Паркуэй – 110-я улица",
+    "toName": "116-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 494
+  },
+  {
+    "fromQid": "Q2612605",
+    "toQid": "Q2612907",
+    "fromName": "Седьмая авеню",
+    "toName": "50-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 362
+  },
+  {
+    "fromQid": "Q2612627",
+    "toQid": "Q2612913",
+    "fromName": "Либерти-авеню",
+    "toName": "Бродвей-Джанкшен",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 774
+  },
+  {
+    "fromQid": "Q2103654",
+    "toQid": "Q2612913",
+    "fromName": "Рокавей-авеню",
+    "toName": "Бродвей-Джанкшен",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 620
+  },
+  {
+    "fromQid": "Q2612742",
+    "toQid": "Q2612913",
+    "fromName": "Ютика-авеню",
+    "toName": "Бродвей-Джанкшен",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2159
+  },
+  {
+    "fromQid": "Q2612959",
+    "toQid": "Q2613232",
+    "fromName": "14-я улица / Восьмая авеню",
+    "toName": "34-я улица – Пенсильванский вокзал",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1574
+  },
+  {
+    "fromQid": "Q1948534",
+    "toQid": "Q2613094",
+    "fromName": "86-я улица",
+    "toName": "96-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 800
+  },
+  {
+    "fromQid": "Q1841026",
+    "toQid": "Q2613094",
+    "fromName": "103-я улица",
+    "toName": "96-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 563
+  },
+  {
+    "fromQid": "Q11680081",
+    "toQid": "Q2613321",
+    "fromName": "Лексингтон-авеню — 53-я улица",
+    "toName": "Пятая авеню – 53-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 477
+  },
+  {
+    "fromQid": "Q2555226",
+    "toQid": "Q2613321",
+    "fromName": "47-я – 50-я улицы – Рокфеллер-центр",
+    "toName": "Пятая авеню – 53-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 526
+  },
+  {
+    "fromQid": "Q2612605",
+    "toQid": "Q2613321",
+    "fromName": "Седьмая авеню",
+    "toName": "Пятая авеню – 53-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 614
+  },
+  {
+    "fromQid": "Q1815835",
+    "toQid": "Q2614653",
+    "fromName": "Форт-Гамильтон-Паркуэй",
+    "toName": "15-я улица – Проспект-парк",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1044
+  },
+  {
+    "fromQid": "Q2614375",
+    "toQid": "Q2614653",
+    "fromName": "Седьмая авеню",
+    "toName": "15-я улица – Проспект-парк",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 724
+  },
+  {
+    "fromQid": "Q2614974",
+    "toQid": "Q2615127",
+    "fromName": "Кони-Айленд – Стилуэлл-авеню",
+    "toName": "Уэст Восьмая улица – Нью-Йоркский аквариум",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 464
+  },
+  {
+    "fromQid": "Q2615127",
+    "toQid": "Q2615189",
+    "fromName": "Уэст Восьмая улица – Нью-Йоркский аквариум",
+    "toName": "Нептьюн-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 478
+  },
+  {
+    "fromQid": "Q2615189",
+    "toQid": "Q779178",
+    "fromName": "Нептьюн-авеню",
+    "toName": "Авеню Экс",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1079
+  },
+  {
+    "fromQid": "Q1809285",
+    "toQid": "Q2615206",
+    "fromName": "Черч-авеню",
+    "toName": "Дитмас-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 728
+  },
+  {
+    "fromQid": "Q2172841",
+    "toQid": "Q2615221",
+    "fromName": "Кингс-Хайвей",
+    "toName": "Авеню Пи",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 614
+  },
+  {
+    "fromQid": "Q2615224",
+    "toQid": "Q946410",
+    "fromName": "Франклин-авеню / Ботанический сад",
+    "toName": "Истерн-Паркуэй – Бруклинский музей",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 376
+  },
+  {
+    "fromQid": "Q2615224",
+    "toQid": "Q2617505",
+    "fromName": "Франклин-авеню / Ботанический сад",
+    "toName": "Президент-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 723
+  },
+  {
+    "fromQid": "Q2615224",
+    "toQid": "Q2617478",
+    "fromName": "Франклин-авеню / Ботанический сад",
+    "toName": "Ностранд-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 682
+  },
+  {
+    "fromQid": "Q2615487",
+    "toQid": "Q946410",
+    "fromName": "Гранд-Арми-Плаза",
+    "toName": "Истерн-Паркуэй – Бруклинский музей",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 730
+  },
+  {
+    "fromQid": "Q2089166",
+    "toQid": "Q2615487",
+    "fromName": "Берген-стрит",
+    "toName": "Гранд-Арми-Плаза",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 791
+  },
+  {
+    "fromQid": "Q2616065",
+    "toQid": "Q2616330",
+    "fromName": "Кингсбридж-роуд",
+    "toName": "Бедфорд-парк-бульвар",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 892
+  },
+  {
+    "fromQid": "Q2239204",
+    "toQid": "Q2616330",
+    "fromName": "Норвуд – 205-я улица",
+    "toName": "Бедфорд-парк-бульвар",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 800
+  },
+  {
+    "fromQid": "Q2068727",
+    "toQid": "Q2616774",
+    "fromName": "Халси-стрит",
+    "toName": "Уилсон-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 858
+  },
+  {
+    "fromQid": "Q2616988",
+    "toQid": "Q2617303",
+    "fromName": "Грейам-авеню",
+    "toName": "Гранд-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 425
+  },
+  {
+    "fromQid": "Q2033763",
+    "toQid": "Q2617298",
+    "fromName": "Рокавей-авеню",
+    "toName": "Саратога-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 576
+  },
+  {
+    "fromQid": "Q1873173",
+    "toQid": "Q2617303",
+    "fromName": "Монтроз-авеню",
+    "toName": "Гранд-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 483
+  },
+  {
+    "fromQid": "Q2617483",
+    "toQid": "Q2618253",
+    "fromName": "Уинтроп-стрит",
+    "toName": "Черч-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 690
+  },
+  {
+    "fromQid": "Q2617483",
+    "toQid": "Q2617499",
+    "fromName": "Уинтроп-стрит",
+    "toName": "Стерлинг-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 680
+  },
+  {
+    "fromQid": "Q1910136",
+    "toQid": "Q2617491",
+    "fromName": "Пенсилвейния-авеню",
+    "toName": "Джуниус-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 636
+  },
+  {
+    "fromQid": "Q2033763",
+    "toQid": "Q2617491",
+    "fromName": "Рокавей-авеню",
+    "toName": "Джуниус-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 636
+  },
+  {
+    "fromQid": "Q2617499",
+    "toQid": "Q2617505",
+    "fromName": "Стерлинг-стрит",
+    "toName": "Президент-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 545
+  },
+  {
+    "fromQid": "Q2617642",
+    "toQid": "Q2618004",
+    "fromName": "Бьюр-авеню",
+    "toName": "Мидлтаун-роуд",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 551
+  },
+  {
+    "fromQid": "Q2617650",
+    "toQid": "Q2618259",
+    "fromName": "Флатбуш-авеню – Бруклинский колледж",
+    "toName": "Ньюкерк-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 843
+  },
+  {
+    "fromQid": "Q2617658",
+    "toQid": "Q2618248",
+    "fromName": "Моррисон-авеню – Саундвью",
+    "toName": "Элдер-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 408
+  },
+  {
+    "fromQid": "Q2617743",
+    "toQid": "Q526848",
+    "fromName": "Касл-Хилл-авеню",
+    "toName": "Паркчестер",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 943
+  },
+  {
+    "fromQid": "Q1993140",
+    "toQid": "Q2617820",
+    "fromName": "Нью-Лотс-авеню",
+    "toName": "Ван-Сиклен-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 516
+  },
+  {
+    "fromQid": "Q1910136",
+    "toQid": "Q2617820",
+    "fromName": "Пенсилвейния-авеню",
+    "toName": "Ван-Сиклен-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 472
+  },
+  {
+    "fromQid": "Q1937702",
+    "toQid": "Q2618004",
+    "fromName": "Уэстчестер-сквер – Ист-Тремонт-авеню",
+    "toName": "Мидлтаун-роуд",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 544
+  },
+  {
+    "fromQid": "Q1845990",
+    "toQid": "Q2618248",
+    "fromName": "Уитлок-авеню",
+    "toName": "Элдер-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 593
+  },
+  {
+    "fromQid": "Q1976258",
+    "toQid": "Q606657",
+    "fromName": "Декалб-авеню",
+    "toName": "Джефферсон-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 471
+  },
+  {
+    "fromQid": "Q2614271",
+    "toQid": "Q629885",
+    "fromName": "Смит-стрит – Девятая улица",
+    "toName": "Карролл-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 672
+  },
+  {
+    "fromQid": "Q4799356",
+    "toQid": "Q6967546",
+    "fromName": "Arthur Kill",
+    "toName": "Nassau",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 292
+  },
+  {
+    "fromQid": "Q779178",
+    "toQid": "Q922697",
+    "fromName": "Авеню Экс",
+    "toName": "Авеню Ю",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 671
+  },
+  {
+    "fromQid": "Q16141655",
+    "toQid": "Q1888415",
+    "fromName": "161st Street River Avenue Yankee Stadium",
+    "toName": "167-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1003
+  },
+  {
+    "fromQid": "Q109646835",
+    "toQid": "Q11680431",
+    "fromName": "Court Street",
+    "toName": "Jay Street – MetroTech",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 536
+  },
+  {
+    "fromQid": "Q11680084",
+    "toQid": "Q2068727",
+    "fromName": "Myrtle–Wyckoff Avenues",
+    "toName": "Халси-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 643
+  },
+  {
+    "fromQid": "Q11680084",
+    "toQid": "Q1976258",
+    "fromName": "Myrtle–Wyckoff Avenues",
+    "toName": "Декалб-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 868
+  },
+  {
+    "fromQid": "Q1809285",
+    "toQid": "Q2614375",
+    "fromName": "Черч-авеню",
+    "toName": "Седьмая авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2677
+  },
+  {
+    "fromQid": "Q1809285",
+    "toQid": "Q1815835",
+    "fromName": "Черч-авеню",
+    "toName": "Форт-Гамильтон-Паркуэй",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1015
+  },
+  {
+    "fromQid": "Q1810563",
+    "toQid": "Q2115909",
+    "fromName": "81-я улица – Музей естественной истории",
+    "toName": "72-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 736
+  },
+  {
+    "fromQid": "Q1810563",
+    "toQid": "Q1948534",
+    "fromName": "81-я улица – Музей естественной истории",
+    "toName": "86-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 423
+  },
+  {
+    "fromQid": "Q1841026",
+    "toQid": "Q2066424",
+    "fromName": "103-я улица",
+    "toName": "Катидрал-Паркуэй – 110-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 568
+  },
+  {
+    "fromQid": "Q1873598",
+    "toQid": "Q2616265",
+    "fromName": "174-я – 175-я улицы",
+    "toName": "Тремонт-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 534
+  },
+  {
+    "fromQid": "Q1873598",
+    "toQid": "Q1984831",
+    "fromName": "174-я – 175-я улицы",
+    "toName": "170-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 843
+  },
+  {
+    "fromQid": "Q1888415",
+    "toQid": "Q1984831",
+    "fromName": "167-я улица",
+    "toName": "170-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 585
+  },
+  {
+    "fromQid": "Q2069431",
+    "toQid": "Q681005",
+    "fromName": "182-я – 183-я улицы",
+    "toName": "Фордем-роуд",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 678
+  },
+  {
+    "fromQid": "Q1930001",
+    "toQid": "Q2069431",
+    "fromName": "Фордем-роуд",
+    "toName": "182-я – 183-я улицы",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 659
+  },
+  {
+    "fromQid": "Q2069431",
+    "toQid": "Q2616265",
+    "fromName": "182-я – 183-я улицы",
+    "toName": "Тремонт-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 943
+  },
+  {
+    "fromQid": "Q2066987",
+    "toQid": "Q2096739",
+    "fromName": "Стайнуэй-стрит",
+    "toName": "46-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 447
+  },
+  {
+    "fromQid": "Q2096739",
+    "toQid": "Q2113616",
+    "fromName": "46-я улица",
+    "toName": "Нортерн-бульвар",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 735
+  },
+  {
+    "fromQid": "Q2159540",
+    "toQid": "Q870982",
+    "fromName": "Пятая авеню – 59-я улица",
+    "toName": "Лексингтон-авеню – 59-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 471
+  },
+  {
+    "fromQid": "Q15292812",
+    "toQid": "Q2330847",
+    "fromName": "Court Street",
+    "toName": "Хойт-стрит – Скермерхорн-стрит",
+    "lineQid": "Q2332157",
+    "lineName": "Линия Фултон-стрит, Ай-эн-ди",
+    "lineColor": null,
+    "distanceMeters": 364
+  },
+  {
+    "fromQid": "Q109805448",
+    "toQid": "Q2379602",
+    "fromName": "Delancey Street",
+    "toName": "Ист-Бродвей",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 503
+  },
+  {
+    "fromQid": "Q109805448",
+    "toQid": "Q2131874",
+    "fromName": "Delancey Street",
+    "toName": "Вторая авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 625
+  },
+  {
+    "fromQid": "Q1865158",
+    "toQid": "Q2585850",
+    "fromName": "Остров Рузвельта",
+    "toName": "Лексингтон-авеню – 63-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1247
+  },
+  {
+    "fromQid": "Q1896000",
+    "toQid": "Q2212011",
+    "fromName": "Ган-Хилл-роуд",
+    "toName": "Пелем-Паркуэй",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1600
+  },
+  {
+    "fromQid": "Q1896000",
+    "toQid": "Q2095015",
+    "fromName": "Ган-Хилл-роуд",
+    "toName": "Бейчестер-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1113
+  },
+  {
+    "fromQid": "Q1928678",
+    "toQid": "Q2124833",
+    "fromName": "Джамейка – 179-я улица",
+    "toName": "169-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 755
+  },
+  {
+    "fromQid": "Q1928678",
+    "toQid": "Q2613750",
+    "fromName": "Джамейка – 179-я улица",
+    "toName": "Парсонс-бульвар",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1632
+  },
+  {
+    "fromQid": "Q1936475",
+    "toQid": "Q2612742",
+    "fromName": "Ральф-авеню",
+    "toName": "Ютика-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 626
+  },
+  {
+    "fromQid": "Q1936475",
+    "toQid": "Q2103654",
+    "fromName": "Ральф-авеню",
+    "toName": "Рокавей-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 922
+  },
+  {
+    "fromQid": "Q1969782",
+    "toQid": "Q2612633",
+    "fromName": "Лафайетт-авеню",
+    "toName": "Клинтон-авеню – Вашингтон-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 803
+  },
+  {
+    "fromQid": "Q1969782",
+    "toQid": "Q2330847",
+    "fromName": "Лафайетт-авеню",
+    "toName": "Хойт-стрит – Скермерхорн-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1023
+  },
+  {
+    "fromQid": "Q2012339",
+    "toQid": "Q2095015",
+    "fromName": "Истчестер – Дайр-авеню",
+    "toName": "Бейчестер-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1347
+  },
+  {
+    "fromQid": "Q21002596",
+    "toQid": "Q2131874",
+    "fromName": "Broadway – Lafayette Street",
+    "toName": "Вторая авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 428
+  },
+  {
+    "fromQid": "Q21002596",
+    "toQid": "Q2612361",
+    "fromName": "Broadway – Lafayette Street",
+    "toName": "Гранд-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 806
+  },
+  {
+    "fromQid": "Q2104084",
+    "toQid": "Q2612742",
+    "fromName": "Ностранд-авеню",
+    "toName": "Ютика-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1745
+  },
+  {
+    "fromQid": "Q2104084",
+    "toQid": "Q2330847",
+    "fromName": "Ностранд-авеню",
+    "toName": "Хойт-стрит – Скермерхорн-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 3208
+  },
+  {
+    "fromQid": "Q2104084",
+    "toQid": "Q2613078",
+    "fromName": "Ностранд-авеню",
+    "toName": "Кингстон-авеню – Труп-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 773
+  },
+  {
+    "fromQid": "Q2124833",
+    "toQid": "Q2613750",
+    "fromName": "169-я улица",
+    "toName": "Парсонс-бульвар",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 879
+  },
+  {
+    "fromQid": "Q2133202",
+    "toQid": "Q586518",
+    "fromName": "Клинтон-авеню – Вашингтон-авеню",
+    "toName": "Клоссон-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 587
+  },
+  {
+    "fromQid": "Q2133202",
+    "toQid": "Q2616792",
+    "fromName": "Клинтон-авеню – Вашингтон-авеню",
+    "toName": "Фултон-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 802
+  },
+  {
+    "fromQid": "Q2146052",
+    "toQid": "Q2613217",
+    "fromName": "Брайарвуд – Ван-Уайк-бульвар",
+    "toName": "Кью-Гарденс – Юнион-Тернпайк",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1063
+  },
+  {
+    "fromQid": "Q2146052",
+    "toQid": "Q2613745",
+    "fromName": "Брайарвуд – Ван-Уайк-бульвар",
+    "toName": "Сатфин-бульвар",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 946
+  },
+  {
+    "fromQid": "Q2146052",
+    "toQid": "Q2512430",
+    "fromName": "Брайарвуд – Ван-Уайк-бульвар",
+    "toName": "Джамейка – Ван-Уайк (линия Арчер-авеню, Ай-эн-ди)",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 903
+  },
+  {
+    "fromQid": "Q2200193",
+    "toQid": "Q2359935",
+    "fromName": "Элмхерст-авеню",
+    "toName": "Гранд-авеню – Ньютаун",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 620
+  },
+  {
+    "fromQid": "Q2212011",
+    "toQid": "Q2565684",
+    "fromName": "Пелем-Паркуэй",
+    "toName": "Моррис-парк",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 548
+  },
+  {
+    "fromQid": "Q2236256",
+    "toQid": "Q2379602",
+    "fromName": "Йорк-стрит",
+    "toName": "Ист-Бродвей",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1443
+  },
+  {
+    "fromQid": "Q2236256",
+    "toQid": "Q2612734",
+    "fromName": "Йорк-стрит",
+    "toName": "Джей-стрит – Метротек",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1014
+  },
+  {
+    "fromQid": "Q2328205",
+    "toQid": "Q2612947",
+    "fromName": "Ван-Сиклен-авеню",
+    "toName": "Шеперд-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 816
+  },
+  {
+    "fromQid": "Q2328205",
+    "toQid": "Q2612627",
+    "fromName": "Ван-Сиклен-авеню",
+    "toName": "Либерти-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 556
+  },
+  {
+    "fromQid": "Q2330847",
+    "toQid": "Q2616792",
+    "fromName": "Хойт-стрит – Скермерхорн-стрит",
+    "toName": "Фултон-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 856
+  },
+  {
+    "fromQid": "Q2330847",
+    "toQid": "Q2612734",
+    "fromName": "Хойт-стрит – Скермерхорн-стрит",
+    "toName": "Джей-стрит – Метротек",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 390
+  },
+  {
+    "fromQid": "Q2331252",
+    "toQid": "Q2332237",
+    "fromName": "Рокавей-бульвар",
+    "toName": "Акуидакт-Рейстрак",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1142
+  },
+  {
+    "fromQid": "Q2332237",
+    "toQid": "Q2612641",
+    "fromName": "Акуидакт-Рейстрак",
+    "toName": "Акуидакт – Норт-Кондуит-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 452
+  },
+  {
+    "fromQid": "Q2347941",
+    "toQid": "Q870982",
+    "fromName": "Куинс-Плаза",
+    "toName": "Лексингтон-авеню – 59-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2981
+  },
+  {
+    "fromQid": "Q2359935",
+    "toQid": "Q2613326",
+    "fromName": "Гранд-авеню – Ньютаун",
+    "toName": "Вудхейвен-бульвар",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 708
+  },
+  {
+    "fromQid": "Q2490165",
+    "toQid": "Q2613028",
+    "fromName": "Рокавей-парк – Бич 116-я улица",
+    "toName": "Бич 105-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 778
+  },
+  {
+    "fromQid": "Q2512430",
+    "toQid": "Q649968",
+    "fromName": "Джамейка – Ван-Уайк (линия Арчер-авеню, Ай-эн-ди)",
+    "toName": "Сатфин-бульвар – Арчер-авеню – Аэропорт имени Джона Кеннеди",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 766
+  },
+  {
+    "fromQid": "Q254416",
+    "toQid": "Q2617310",
+    "fromName": "Бродвей",
+    "toName": "Флашинг-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 634
+  },
+  {
+    "fromQid": "Q2555226",
+    "toQid": "Q2612605",
+    "fromName": "47-я – 50-я улицы – Рокфеллер-центр",
+    "toName": "Седьмая авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 491
+  },
+  {
+    "fromQid": "Q2555226",
+    "toQid": "Q2612366",
+    "fromName": "47-я – 50-я улицы – Рокфеллер-центр",
+    "toName": "57-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 726
+  },
+  {
+    "fromQid": "Q2585850",
+    "toQid": "Q2612366",
+    "fromName": "Лексингтон-авеню – 63-я улица",
+    "toName": "57-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 910
+  },
+  {
+    "fromQid": "Q2585850",
+    "toQid": "Q4643230",
+    "fromName": "Лексингтон-авеню – 63-я улица",
+    "toName": "72-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 820
+  },
+  {
+    "fromQid": "Q2612701",
+    "toQid": "Q649968",
+    "fromName": "Джамейка-Сентер – Парсонс – Арчер",
+    "toName": "Сатфин-бульвар – Арчер-авеню – Аэропорт имени Джона Кеннеди",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 683
+  },
+  {
+    "fromQid": "Q2612734",
+    "toQid": "Q2612899",
+    "fromName": "Джей-стрит – Метротек",
+    "toName": "Хай-стрит",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 778
+  },
+  {
+    "fromQid": "Q2612734",
+    "toQid": "Q2614375",
+    "fromName": "Джей-стрит – Метротек",
+    "toName": "Седьмая авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2886
+  },
+  {
+    "fromQid": "Q2612742",
+    "toQid": "Q2613078",
+    "fromName": "Ютика-авеню",
+    "toName": "Кингстон-авеню – Труп-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 973
+  },
+  {
+    "fromQid": "Q2612968",
+    "toQid": "Q2613028",
+    "fromName": "Бич 98-я улица",
+    "toName": "Бич 105-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 671
+  },
+  {
+    "fromQid": "Q2613217",
+    "toQid": "Q693299",
+    "fromName": "Кью-Гарденс – Юнион-Тернпайк",
+    "toName": "75-я авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 767
+  },
+  {
+    "fromQid": "Q109659973",
+    "toQid": "Q2613332",
+    "fromName": "74 Street–Broadway",
+    "toName": "Форест-Хилс – 71-я авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 4886
+  },
+  {
+    "fromQid": "Q2613332",
+    "toQid": "Q693299",
+    "fromName": "Форест-Хилс – 71-я авеню",
+    "toName": "75-я авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 615
+  },
+  {
+    "fromQid": "Q2613745",
+    "toQid": "Q2613750",
+    "fromName": "Сатфин-бульвар",
+    "toName": "Парсонс-бульвар",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 623
+  },
+  {
+    "fromQid": "Q2616065",
+    "toQid": "Q681005",
+    "fromName": "Кингсбридж-роуд",
+    "toName": "Фордем-роуд",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 474
+  },
+  {
+    "fromQid": "Q2617310",
+    "toQid": "Q302474",
+    "fromName": "Флашинг-авеню",
+    "toName": "Мертл-авеню – Уиллоби-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 575
+  },
+  {
+    "fromQid": "Q302474",
+    "toQid": "Q951520",
+    "fromName": "Мертл-авеню – Уиллоби-авеню",
+    "toName": "Бедфорд-авеню – Ностранд-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 673
+  },
+  {
+    "fromQid": "Q4639968",
+    "toQid": "Q4640848",
+    "fromName": "50th Street",
+    "toName": "57th Street",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 559
+  },
+  {
+    "fromQid": "Q4637818",
+    "toQid": "Q4639968",
+    "fromName": "42nd Street",
+    "toName": "50th Street",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 647
+  },
+  {
+    "fromQid": "Q4643230",
+    "toQid": "Q4644945",
+    "fromName": "72-я улица",
+    "toName": "86-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1154
+  },
+  {
+    "fromQid": "Q4643231",
+    "toQid": "Q4644463",
+    "fromName": "72nd Street",
+    "toName": "80th Street",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 698
+  },
+  {
+    "fromQid": "Q4644463",
+    "toQid": "Q4644946",
+    "fromName": "80th Street",
+    "toName": "86th Street",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 460
+  },
+  {
+    "fromQid": "Q4644945",
+    "toQid": "Q4646118",
+    "fromName": "86-я улица",
+    "toName": "96-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 791
+  },
+  {
+    "fromQid": "Q4644946",
+    "toQid": "Q4645847",
+    "fromName": "86th Street",
+    "toName": "92nd Street",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 480
+  },
+  {
+    "fromQid": "Q4645847",
+    "toQid": "Q4646346",
+    "fromName": "92nd Street",
+    "toName": "99th Street",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 567
+  },
+  {
+    "fromQid": "Q578462",
+    "toQid": "Q682696",
+    "fromName": "Бич 60-я улица",
+    "toName": "Бич 44-я улица",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1057
+  },
+  {
+    "fromQid": "Q586518",
+    "toQid": "Q951520",
+    "fromName": "Клоссон-авеню",
+    "toName": "Бедфорд-авеню – Ностранд-авеню",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 547
+  }
+]

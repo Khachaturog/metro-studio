@@ -1,0 +1,112 @@
+[
+  {
+    "fromQid": "Q2202244",
+    "toQid": "Q23815619",
+    "fromName": "Суконная слобода",
+    "toName": "Аметьево",
+    "lineQid": "Q2047989",
+    "lineName": "Центральная линия",
+    "lineColor": "#A31E1C",
+    "distanceMeters": 1947
+  },
+  {
+    "fromQid": "Q2202244",
+    "toQid": "Q23815637",
+    "fromName": "Суконная слобода",
+    "toName": "Площадь Тукая",
+    "lineQid": "Q2047989",
+    "lineName": "Центральная линия",
+    "lineColor": "#A31E1C",
+    "distanceMeters": 1746
+  },
+  {
+    "fromQid": "Q23815085",
+    "toQid": "Q23815291",
+    "fromName": "Дубравная",
+    "toName": "Проспект Победы",
+    "lineQid": "Q2047989",
+    "lineName": "Центральная линия",
+    "lineColor": "#A31E1C",
+    "distanceMeters": 1494
+  },
+  {
+    "fromQid": "Q23815291",
+    "toQid": "Q2541908",
+    "fromName": "Проспект Победы",
+    "toName": "Горки",
+    "lineQid": "Q2047989",
+    "lineName": "Центральная линия",
+    "lineColor": "#A31E1C",
+    "distanceMeters": 1571
+  },
+  {
+    "fromQid": "Q23815619",
+    "toQid": "Q2541908",
+    "fromName": "Аметьево",
+    "toName": "Горки",
+    "lineQid": "Q205355",
+    "lineName": "Центральная линия",
+    "lineColor": "#DC241F",
+    "distanceMeters": 1614
+  },
+  {
+    "fromQid": "Q23815637",
+    "toQid": "Q23815663",
+    "fromName": "Площадь Тукая",
+    "toName": "Кремлёвская",
+    "lineQid": "Q2047989",
+    "lineName": "Центральная линия",
+    "lineColor": "#A31E1C",
+    "distanceMeters": 1318
+  },
+  {
+    "fromQid": "Q23815663",
+    "toQid": "Q2719256",
+    "fromName": "Кремлёвская",
+    "toName": "Козья слобода",
+    "lineQid": "Q2047989",
+    "lineName": "Центральная линия",
+    "lineColor": "#A31E1C",
+    "distanceMeters": 2284
+  },
+  {
+    "fromQid": "Q23815619",
+    "toQid": "Q2541908",
+    "fromName": "Аметьево",
+    "toName": "Горки",
+    "lineQid": "Q2047989",
+    "lineName": "Центральная линия",
+    "lineColor": "#A31E1C",
+    "distanceMeters": 1614
+  },
+  {
+    "fromQid": "Q2719256",
+    "toQid": "Q4539959",
+    "fromName": "Козья слобода",
+    "toName": "Яшьлек",
+    "lineQid": "Q2047989",
+    "lineName": "Центральная линия",
+    "lineColor": "#A31E1C",
+    "distanceMeters": 1867
+  },
+  {
+    "fromQid": "Q4055814",
+    "toQid": "Q4412325",
+    "fromName": "Авиастроительная",
+    "toName": "Северный вокзал",
+    "lineQid": "Q2047989",
+    "lineName": "Центральная линия",
+    "lineColor": "#A31E1C",
+    "distanceMeters": 1444
+  },
+  {
+    "fromQid": "Q4412325",
+    "toQid": "Q4539959",
+    "fromName": "Северный вокзал",
+    "toName": "Яшьлек",
+    "lineQid": "Q2047989",
+    "lineName": "Центральная линия",
+    "lineColor": "#A31E1C",
+    "distanceMeters": 1404
+  }
+]

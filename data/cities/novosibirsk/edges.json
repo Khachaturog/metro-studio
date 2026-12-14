@@ -1,0 +1,132 @@
+[
+  {
+    "fromQid": "Q2209314",
+    "toQid": "Q4365790",
+    "fromName": "Площадь Маркса",
+    "toName": "Площадь Станиславского",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1374
+  },
+  {
+    "fromQid": "Q1121692",
+    "toQid": "Q2626644",
+    "fromName": "Октябрьская",
+    "toName": "Площадь Ленина",
+    "lineQid": "Q594532",
+    "lineName": "Ленинская линия",
+    "lineColor": "#CC0000",
+    "distanceMeters": 1713
+  },
+  {
+    "fromQid": "Q1121692",
+    "toQid": "Q1854829",
+    "fromName": "Октябрьская",
+    "toName": "Речной вокзал",
+    "lineQid": "Q594532",
+    "lineName": "Ленинская линия",
+    "lineColor": "#CC0000",
+    "distanceMeters": 1065
+  },
+  {
+    "fromQid": "Q1854829",
+    "toQid": "Q4438108",
+    "fromName": "Речной вокзал",
+    "toName": "Спортивная",
+    "lineQid": "Q594532",
+    "lineName": "Ленинская линия",
+    "lineColor": "#CC0000",
+    "distanceMeters": 1864
+  },
+  {
+    "fromQid": "Q1913884",
+    "toQid": "Q2360679",
+    "fromName": "Площадь Гарина-Михайловского",
+    "toName": "Сибирская",
+    "lineQid": "Q2711371",
+    "lineName": "Дзержинская линия",
+    "lineColor": "#008000",
+    "distanceMeters": 1509
+  },
+  {
+    "fromQid": "Q2164511",
+    "toQid": "Q2278516",
+    "fromName": "Заельцовская",
+    "toName": "Гагаринская",
+    "lineQid": "Q594532",
+    "lineName": "Ленинская линия",
+    "lineColor": "#CC0000",
+    "distanceMeters": 983
+  },
+  {
+    "fromQid": "Q2178961",
+    "toQid": "Q2278516",
+    "fromName": "Красный проспект",
+    "toName": "Гагаринская",
+    "lineQid": "Q594532",
+    "lineName": "Ленинская линия",
+    "lineColor": "#CC0000",
+    "distanceMeters": 1065
+  },
+  {
+    "fromQid": "Q2178961",
+    "toQid": "Q2626644",
+    "fromName": "Красный проспект",
+    "toName": "Площадь Ленина",
+    "lineQid": "Q594532",
+    "lineName": "Ленинская линия",
+    "lineColor": "#CC0000",
+    "distanceMeters": 1251
+  },
+  {
+    "fromQid": "Q2184567",
+    "toQid": "Q4438108",
+    "fromName": "Студенческая",
+    "toName": "Спортивная",
+    "lineQid": "Q594532",
+    "lineName": "Ленинская линия",
+    "lineColor": "#CC0000",
+    "distanceMeters": 1277
+  },
+  {
+    "fromQid": "Q2184567",
+    "toQid": "Q2209314",
+    "fromName": "Студенческая",
+    "toName": "Площадь Маркса",
+    "lineQid": "Q594532",
+    "lineName": "Ленинская линия",
+    "lineColor": "#CC0000",
+    "distanceMeters": 1049
+  },
+  {
+    "fromQid": "Q2360679",
+    "toQid": "Q2418957",
+    "fromName": "Сибирская",
+    "toName": "Маршала Покрышкина",
+    "lineQid": "Q2711371",
+    "lineName": "Дзержинская линия",
+    "lineColor": "#008000",
+    "distanceMeters": 905
+  },
+  {
+    "fromQid": "Q2418957",
+    "toQid": "Q2626869",
+    "fromName": "Маршала Покрышкина",
+    "toName": "Берёзовая роща",
+    "lineQid": "Q2711371",
+    "lineName": "Дзержинская линия",
+    "lineColor": "#008000",
+    "distanceMeters": 1156
+  },
+  {
+    "fromQid": "Q2626859",
+    "toQid": "Q2626869",
+    "fromName": "Золотая Нива",
+    "toName": "Берёзовая роща",
+    "lineQid": "Q2711371",
+    "lineName": "Дзержинская линия",
+    "lineColor": "#008000",
+    "distanceMeters": 1631
+  }
+]

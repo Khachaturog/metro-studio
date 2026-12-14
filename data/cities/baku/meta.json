@@ -1,0 +1,41 @@
+{
+  "slug": "baku",
+  "nameRu": "Баку",
+  "nameEn": "Baku",
+  "country": "Azerbaijan",
+  "region": "cis",
+  "networkQid": "Q211564",
+  "systemNameRu": "Бакинский метрополитен",
+  "systemNameEn": "Baku Metro",
+  "openedYear": 1967,
+  "officialMapUrl": "https://metro.gov.az/",
+  "wikiUrl": "https://ru.wikipedia.org/wiki/Список_станций_Бакинского_метрополитена",
+  "commonsQuery": "filetype:svg Baku Metro map",
+  "style": {
+    "grid": "octolinear",
+    "font": "Sans-serif",
+    "stationMarker": "circle",
+    "transferMarker": "connected-circles"
+  },
+  "stats": {
+    "stationsCollected": 26,
+    "withCoordinates": 26,
+    "withOpenedYear": 26,
+    "withRidership": 0,
+    "edgesCollected": 33,
+    "linesCollected": 3
+  },
+  "referenceMap": {
+    "file": "data/references/baku.png",
+    "commonsTitle": "File:Baku Metro location map.svg",
+    "originalSvgUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/Baku_Metro_location_map.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sizeKb": 271
+  },
+  "error": null,
+  "cityQid": "Q9248",
+  "systemRidership": {
+    "annualMillions": 220,
+    "dailyThousands": 600,
+    "source": "Bakı Metropoliteni"
+  }
+}

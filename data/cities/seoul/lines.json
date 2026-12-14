@@ -1,0 +1,230 @@
+[
+  {
+    "wikidataId": "Q17501",
+    "nameRu": "Вторая линия (Сеульский метрополитен)",
+    "nameEn": "Seoul Subway Line 2",
+    "color": "#33A23D"
+  },
+  {
+    "wikidataId": "Q20388",
+    "nameRu": "Син Пундан",
+    "nameEn": "Shinbundang Line",
+    "color": "#C82127"
+  },
+  {
+    "wikidataId": "Q20393",
+    "nameRu": "Третья линия",
+    "nameEn": "Seoul Metropolitan Subway Line 3",
+    "color": "#FE5B10"
+  },
+  {
+    "wikidataId": "Q20280",
+    "nameRu": "Линия 1",
+    "nameEn": "Seoul Metropolitan Subway Line 1",
+    "color": "#0D3692"
+  },
+  {
+    "wikidataId": "Q16948",
+    "nameRu": "Suin Line",
+    "nameEn": "Suin Line",
+    "color": "#FFB300"
+  },
+  {
+    "wikidataId": "Q17200",
+    "nameRu": "Кёнбусон",
+    "nameEn": "Gyeongbu line",
+    "color": "#0D3692"
+  },
+  {
+    "wikidataId": "Q17503",
+    "nameRu": "линия 9",
+    "nameEn": "Seoul Subway Line 9",
+    "color": "#AA9872"
+  },
+  {
+    "wikidataId": "Q17488",
+    "nameRu": "Кёнъинсон",
+    "nameEn": "Gyeongui Line",
+    "color": null
+  },
+  {
+    "wikidataId": "Q489253",
+    "nameRu": "Четвёртая линия",
+    "nameEn": "Seoul Metropolitan Subway Line 4",
+    "color": "#32A1C8"
+  },
+  {
+    "wikidataId": "Q110471087",
+    "nameRu": "Gyeongbu Express",
+    "nameEn": "Gyeongbu Express",
+    "color": "#0D3692"
+  },
+  {
+    "wikidataId": "Q1033905",
+    "nameRu": "Yongsan Line",
+    "nameEn": "Yongsan Line",
+    "color": "#73C6A6"
+  },
+  {
+    "wikidataId": "Q10857350",
+    "nameRu": "Mangu line",
+    "nameEn": "Mangu line",
+    "color": null
+  },
+  {
+    "wikidataId": "Q3832795",
+    "nameRu": "Ui LRT",
+    "nameEn": "Ui LRT",
+    "color": "#B7C452"
+  },
+  {
+    "wikidataId": "Q487643",
+    "nameRu": "Аэропортовская железная дорога",
+    "nameEn": "AREX",
+    "color": "#3681B7"
+  },
+  {
+    "wikidataId": "Q167708",
+    "nameRu": "Janghang Line",
+    "nameEn": "Janghang Line",
+    "color": null
+  },
+  {
+    "wikidataId": "Q483052",
+    "nameRu": "Gyeongwon Line",
+    "nameEn": "Gyeongwon Line",
+    "color": null
+  },
+  {
+    "wikidataId": "Q487733",
+    "nameRu": "Incheon Subway Line 1",
+    "nameEn": "Incheon Subway Line 1",
+    "color": "#7CA8D5"
+  },
+  {
+    "wikidataId": "Q484739",
+    "nameRu": "Incheon Metro Line 2",
+    "nameEn": "Incheon Metro Line 2",
+    "color": "#F06A00"
+  },
+  {
+    "wikidataId": "Q92530",
+    "nameRu": "Seoul Subway Line 5",
+    "nameEn": "Seoul Subway Line 5",
+    "color": "#8B50A4"
+  },
+  {
+    "wikidataId": "Q92549",
+    "nameRu": "Шестая линия",
+    "nameEn": "Seoul Subway Line 6",
+    "color": "#C55C1D"
+  },
+  {
+    "wikidataId": "Q54312",
+    "nameRu": "Byeongjeom Depot Line",
+    "nameEn": "Byeongjeom Depot Line",
+    "color": null
+  },
+  {
+    "wikidataId": "Q22910",
+    "nameRu": "Седьмая линия",
+    "nameEn": "Seoul Subway Line 7",
+    "color": "#54640D"
+  },
+  {
+    "wikidataId": "Q45086",
+    "nameRu": "Seoul Subway Line 8",
+    "nameEn": "Seoul Subway Line 8",
+    "color": "#F51361"
+  },
+  {
+    "wikidataId": "Q16266",
+    "nameRu": "Bundang Line",
+    "nameEn": "Bundang Line",
+    "color": "#FFB300"
+  },
+  {
+    "wikidataId": "Q12589088",
+    "nameRu": "Gimpo Goldline",
+    "nameEn": "Gimpo Goldline",
+    "color": "#A17800"
+  },
+  {
+    "wikidataId": "Q110471077",
+    "nameRu": "Gyeongwon Express",
+    "nameEn": "Gyeongwon Express",
+    "color": "#0D3692"
+  },
+  {
+    "wikidataId": "Q18233162",
+    "nameRu": "Metro Gyeongui–Jungang Line",
+    "nameEn": "Metro Gyeongui–Jungang Line",
+    "color": "#77C4A3"
+  },
+  {
+    "wikidataId": "Q3832768",
+    "nameRu": "Sillim Line",
+    "nameEn": "Sillim Line",
+    "color": "#6789CA"
+  },
+  {
+    "wikidataId": "Q626574",
+    "nameRu": "Ilsan Line",
+    "nameEn": "Ilsan Line",
+    "color": "#EF7C1C"
+  },
+  {
+    "wikidataId": "Q125391891",
+    "nameRu": "Gyeongbu High-speed Railway Line",
+    "nameEn": "Gyeongbu High-speed Railway Line",
+    "color": null
+  },
+  {
+    "wikidataId": "Q20192",
+    "nameRu": "Gyeongchun Line",
+    "nameEn": "Gyeongchun Line",
+    "color": "#0C8E72"
+  },
+  {
+    "wikidataId": "Q483330",
+    "nameRu": "Линия Пхёнбусон",
+    "nameEn": "P'yŏngbu Line",
+    "color": null
+  },
+  {
+    "wikidataId": "Q6014429",
+    "nameRu": "Incheon Airport Maglev",
+    "nameEn": "Incheon Airport Maglev",
+    "color": "#FFCD12"
+  },
+  {
+    "wikidataId": "Q489609",
+    "nameRu": "Everline",
+    "nameEn": "Everline",
+    "color": "#4EA346"
+  },
+  {
+    "wikidataId": "Q491655",
+    "nameRu": "Легкорельсовый транспорт Ыйджонбу",
+    "nameEn": "U Line",
+    "color": "#FE9700"
+  },
+  {
+    "wikidataId": "Q24044969",
+    "nameRu": "Metro Gyeonggang Line",
+    "nameEn": "Metro Gyeonggang Line",
+    "color": "#0066BC"
+  },
+  {
+    "wikidataId": "Q21060694",
+    "nameRu": "Hanam Line",
+    "nameEn": "Hanam Line",
+    "color": "#996CAC"
+  },
+  {
+    "wikidataId": "Q22974067",
+    "nameRu": "GTX-A",
+    "nameEn": "GTX-A",
+    "color": null
+  }
+]

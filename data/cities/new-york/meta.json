@@ -1,0 +1,45 @@
+{
+  "slug": "new-york",
+  "nameRu": "Нью-Йорк",
+  "nameEn": "New York City",
+  "country": "USA",
+  "region": "world",
+  "networkQid": "Q7733",
+  "systemNameRu": "Нью-Йоркский метрополитен",
+  "systemNameEn": "New York City Subway",
+  "openedYear": 1904,
+  "officialMapUrl": "https://new.mta.info/maps",
+  "wikiUrl": "https://en.wikipedia.org/wiki/List_of_New_York_City_Subway_stations",
+  "commonsQuery": "filetype:svg NYC subway map",
+  "style": {
+    "grid": "geographic-schematic",
+    "font": "Helvetica Neue",
+    "stationMarker": "local-black-express-white-dot",
+    "transferMarker": "black-bar-connector"
+  },
+  "stats": {
+    "stationsCollected": 600,
+    "withCoordinates": 600,
+    "withOpenedYear": 566,
+    "withRidership": 487,
+    "edgesCollected": 458,
+    "linesCollected": 5
+  },
+  "referenceMap": {
+    "file": "data/references/new-york.png",
+    "commonsTitle": "File:NYC Subway map stations-es.svg",
+    "originalSvgUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/NYC_Subway_map_stations-es.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sizeKb": 2168
+  },
+  "error": null,
+  "systemRidership": {
+    "annualMillions": 1150,
+    "dailyThousands": 3150,
+    "source": "MTA New York City Transit"
+  },
+  "ridershipDataset": {
+    "source": "MTA Official Annual Subway Ridership",
+    "year": 2025,
+    "matchedStations": 487
+  }
+}

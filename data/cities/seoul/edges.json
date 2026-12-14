@@ -1,0 +1,8132 @@
+[
+  {
+    "fromQid": "Q498168",
+    "toQid": "Q54267",
+    "fromName": "Hapjeong Station",
+    "toName": "Hongik University Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 1214
+  },
+  {
+    "fromQid": "Q495627",
+    "toQid": "Q54267",
+    "fromName": "Sinchon Station",
+    "toName": "Hongik University Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 1185
+  },
+  {
+    "fromQid": "Q490667",
+    "toQid": "Q59997",
+    "fromName": "Yeongdeungpo-gu Office Station",
+    "toName": "Dangsan Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 1083
+  },
+  {
+    "fromQid": "Q17469",
+    "toQid": "Q53000",
+    "fromName": "Gangnam Station",
+    "toName": "Синнонхён",
+    "lineQid": "Q20388",
+    "lineName": "Син Пундан",
+    "lineColor": "#C82127",
+    "distanceMeters": 776
+  },
+  {
+    "fromQid": "Q100848",
+    "toQid": "Q49099",
+    "fromName": "Nambu Bus Terminal Station",
+    "toName": "Seoul National University of Education Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 986
+  },
+  {
+    "fromQid": "Q20941",
+    "toQid": "Q49099",
+    "fromName": "Автовокзал",
+    "toName": "Seoul National University of Education Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 1590
+  },
+  {
+    "fromQid": "Q111421947",
+    "toQid": "Q137143",
+    "fromName": "Йонсан (станция метро, Сеул)",
+    "toName": "Намён",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1284
+  },
+  {
+    "fromQid": "Q124424267",
+    "toQid": "Q43298",
+    "fromName": "Yeongdeungpo Metro Station",
+    "toName": "Синдорим",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1633
+  },
+  {
+    "fromQid": "Q124424267",
+    "toQid": "Q137168",
+    "fromName": "Yeongdeungpo Metro Station",
+    "toName": "Синил",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 871
+  },
+  {
+    "fromQid": "Q137143",
+    "toQid": "Q137326",
+    "fromName": "Намён",
+    "toName": "Сеул",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1696
+  },
+  {
+    "fromQid": "Q137162",
+    "toQid": "Q137168",
+    "fromName": "Тэпан",
+    "toName": "Синил",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 881
+  },
+  {
+    "fromQid": "Q137181",
+    "toQid": "Q137184",
+    "fromName": "Соксу",
+    "toName": "Кванак",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1827
+  },
+  {
+    "fromQid": "Q137181",
+    "toQid": "Q54299",
+    "fromName": "Соксу",
+    "toName": "Кымчхонгу-Офис",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 2460
+  },
+  {
+    "fromQid": "Q137184",
+    "toQid": "Q54301",
+    "fromName": "Кванак",
+    "toName": "Анян",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 2196
+  },
+  {
+    "fromQid": "Q137202",
+    "toQid": "Q54301",
+    "fromName": "Мёнхак",
+    "toName": "Анян",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 2236
+  },
+  {
+    "fromQid": "Q137202",
+    "toQid": "Q54303",
+    "fromName": "Мёнхак",
+    "toName": "Кымджон",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1551
+  },
+  {
+    "fromQid": "Q137221",
+    "toQid": "Q54303",
+    "fromName": "Кунпхо",
+    "toName": "Кымджон",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 2152
+  },
+  {
+    "fromQid": "Q137221",
+    "toQid": "Q137229",
+    "fromName": "Кунпхо",
+    "toName": "Танджон",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1020
+  },
+  {
+    "fromQid": "Q137232",
+    "toQid": "Q167493",
+    "fromName": "Osan Station",
+    "toName": "Jinwi Station",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 4040
+  },
+  {
+    "fromQid": "Q137232",
+    "toQid": "Q137238",
+    "fromName": "Osan Station",
+    "toName": "Osan College Station",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 2682
+  },
+  {
+    "fromQid": "Q137235",
+    "toQid": "Q54302",
+    "fromName": "Университет Сункюнван",
+    "toName": "Ыйван",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 3135
+  },
+  {
+    "fromQid": "Q137235",
+    "toQid": "Q54305",
+    "fromName": "Университет Сункюнван",
+    "toName": "Хвасо",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 2249
+  },
+  {
+    "fromQid": "Q137313",
+    "toQid": "Q167502",
+    "fromName": "Pyeongtaek Station",
+    "toName": "PyeongtaekJije Station",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 3357
+  },
+  {
+    "fromQid": "Q137313",
+    "toQid": "Q167550",
+    "fromName": "Pyeongtaek Station",
+    "toName": "Seonghwan Station",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 9218
+  },
+  {
+    "fromQid": "Q137326",
+    "toQid": "Q20417",
+    "fromName": "Сеул",
+    "toName": "Чхоннянни",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 7262
+  },
+  {
+    "fromQid": "Q124424267",
+    "toQid": "Q137326",
+    "fromName": "Yeongdeungpo Metro Station",
+    "toName": "Сеул",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 7217
+  },
+  {
+    "fromQid": "Q137326",
+    "toQid": "Q246660",
+    "fromName": "Сеул",
+    "toName": "Сити-Холл",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1084
+  },
+  {
+    "fromQid": "Q167497",
+    "toQid": "Q167500",
+    "fromName": "Songtan Station",
+    "toName": "Seojeong-ri Station",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 2101
+  },
+  {
+    "fromQid": "Q167493",
+    "toQid": "Q167497",
+    "fromName": "Jinwi Station",
+    "toName": "Songtan Station",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 3866
+  },
+  {
+    "fromQid": "Q167500",
+    "toQid": "Q167502",
+    "fromName": "Seojeong-ri Station",
+    "toName": "PyeongtaekJije Station",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 4416
+  },
+  {
+    "fromQid": "Q167550",
+    "toQid": "Q167552",
+    "fromName": "Seonghwan Station",
+    "toName": "Jiksan Station",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 5175
+  },
+  {
+    "fromQid": "Q167552",
+    "toQid": "Q167556",
+    "fromName": "Jiksan Station",
+    "toName": "Dujeong Station",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 4244
+  },
+  {
+    "fromQid": "Q167556",
+    "toQid": "Q54298",
+    "fromName": "Dujeong Station",
+    "toName": "Cheonan Station",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 2669
+  },
+  {
+    "fromQid": "Q109894731",
+    "toQid": "Q167606",
+    "fromName": "Punggi metro station",
+    "toName": "Baebang Station",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": null
+  },
+  {
+    "fromQid": "Q167606",
+    "toQid": "Q167611",
+    "fromName": "Baebang Station",
+    "toName": "Onyangoncheon Station",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 4430
+  },
+  {
+    "fromQid": "Q167603",
+    "toQid": "Q167606",
+    "fromName": "Asan Station",
+    "toName": "Baebang Station",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 4874
+  },
+  {
+    "fromQid": "Q167606",
+    "toQid": "Q59133507",
+    "fromName": "Baebang Station",
+    "toName": "Tangjeong station",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 3037
+  },
+  {
+    "fromQid": "Q167611",
+    "toQid": "Q167613",
+    "fromName": "Onyangoncheon Station",
+    "toName": "Станция Синчанг",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 4833
+  },
+  {
+    "fromQid": "Q109894731",
+    "toQid": "Q167611",
+    "fromName": "Punggi metro station",
+    "toName": "Onyangoncheon Station",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": null
+  },
+  {
+    "fromQid": "Q100852",
+    "toQid": "Q17469",
+    "fromName": "Yangjae Station",
+    "toName": "Gangnam Station",
+    "lineQid": "Q20388",
+    "lineName": "Син Пундан",
+    "lineColor": "#C82127",
+    "distanceMeters": 1599
+  },
+  {
+    "fromQid": "Q20417",
+    "toQid": "Q58951",
+    "fromName": "Чхоннянни",
+    "toName": "Хвеки",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1240
+  },
+  {
+    "fromQid": "Q20417",
+    "toQid": "Q490277",
+    "fromName": "Чхоннянни",
+    "toName": "Чеки-дон",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1222
+  },
+  {
+    "fromQid": "Q246638",
+    "toQid": "Q490563",
+    "fromName": "Пучхон",
+    "toName": "Чун-дон",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1624
+  },
+  {
+    "fromQid": "Q246638",
+    "toQid": "Q490350",
+    "fromName": "Пучхон",
+    "toName": "Соса",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1137
+  },
+  {
+    "fromQid": "Q246645",
+    "toQid": "Q246660",
+    "fromName": "Чонгак",
+    "toName": "Сити-Холл",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 820
+  },
+  {
+    "fromQid": "Q43298",
+    "toQid": "Q497916",
+    "fromName": "Синдорим",
+    "toName": "Куро",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1038
+  },
+  {
+    "fromQid": "Q483335",
+    "toQid": "Q483359",
+    "fromName": "Янджу",
+    "toName": "Нокян",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1747
+  },
+  {
+    "fromQid": "Q483335",
+    "toQid": "Q483443",
+    "fromName": "Янджу",
+    "toName": "Токке",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 5047
+  },
+  {
+    "fromQid": "Q483650",
+    "toQid": "Q483775",
+    "fromName": "Cheongsan station",
+    "toName": "Jeongok Station",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 3285
+  },
+  {
+    "fromQid": "Q483650",
+    "toQid": "Q55633",
+    "fromName": "Cheongsan station",
+    "toName": "Соёсан",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 5316
+  },
+  {
+    "fromQid": "Q483775",
+    "toQid": "Q483790",
+    "fromName": "Jeongok Station",
+    "toName": "Йончхон",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 8577
+  },
+  {
+    "fromQid": "Q490070",
+    "toQid": "Q58951",
+    "fromName": "Университет иностранных языков Хангук",
+    "toName": "Хвеки",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 813
+  },
+  {
+    "fromQid": "Q490070",
+    "toQid": "Q490265",
+    "fromName": "Университет иностранных языков Хангук",
+    "toName": "Синимун",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 932
+  },
+  {
+    "fromQid": "Q490265",
+    "toQid": "Q498132",
+    "fromName": "Синимун",
+    "toName": "Сокке",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1373
+  },
+  {
+    "fromQid": "Q490341",
+    "toQid": "Q490350",
+    "fromName": "Ёккок",
+    "toName": "Соса",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1448
+  },
+  {
+    "fromQid": "Q490341",
+    "toQid": "Q69040",
+    "fromName": "Ёккок",
+    "toName": "Онсу",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1270
+  },
+  {
+    "fromQid": "Q490468",
+    "toQid": "Q490501",
+    "fromName": "Тонам",
+    "toName": "Кансок",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1128
+  },
+  {
+    "fromQid": "Q490466",
+    "toQid": "Q490468",
+    "fromName": "Пэкун",
+    "toName": "Тонам",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1376
+  },
+  {
+    "fromQid": "Q490474",
+    "toQid": "Q490712",
+    "fromName": "Пупхён",
+    "toName": "Пукэ",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1463
+  },
+  {
+    "fromQid": "Q490466",
+    "toQid": "Q490474",
+    "fromName": "Пэкун",
+    "toName": "Пупхён",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1596
+  },
+  {
+    "fromQid": "Q490479",
+    "toQid": "Q490585",
+    "fromName": "Чемульпо",
+    "toName": "Тохва",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1014
+  },
+  {
+    "fromQid": "Q490479",
+    "toQid": "Q490515",
+    "fromName": "Чемульпо",
+    "toName": "Товон",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1296
+  },
+  {
+    "fromQid": "Q490524",
+    "toQid": "Q490712",
+    "fromName": "Соннэ",
+    "toName": "Пукэ",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1081
+  },
+  {
+    "fromQid": "Q490524",
+    "toQid": "Q490563",
+    "fromName": "Соннэ",
+    "toName": "Чун-дон",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1043
+  },
+  {
+    "fromQid": "Q490718",
+    "toQid": "Q498013",
+    "fromName": "Кэпон",
+    "toName": "Кыйл",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1008
+  },
+  {
+    "fromQid": "Q490718",
+    "toQid": "Q490728",
+    "fromName": "Кэпон",
+    "toName": "Орюдон",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1160
+  },
+  {
+    "fromQid": "Q490728",
+    "toQid": "Q69040",
+    "fromName": "Орюдон",
+    "toName": "Онсу",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1986
+  },
+  {
+    "fromQid": "Q497916",
+    "toQid": "Q498013",
+    "fromName": "Куро",
+    "toName": "Кыйл",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1346
+  },
+  {
+    "fromQid": "Q497916",
+    "toQid": "Q54328",
+    "fromName": "Куро",
+    "toName": "Касан-Диджитал-Комплекс",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 2378
+  },
+  {
+    "fromQid": "Q490501",
+    "toQid": "Q497944",
+    "fromName": "Кансок",
+    "toName": "Чуан",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1223
+  },
+  {
+    "fromQid": "Q490585",
+    "toQid": "Q497944",
+    "fromName": "Тохва",
+    "toName": "Чуан",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1064
+  },
+  {
+    "fromQid": "Q490515",
+    "toQid": "Q498018",
+    "fromName": "Товон",
+    "toName": "Тонинчхон",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1102
+  },
+  {
+    "fromQid": "Q497898",
+    "toQid": "Q498018",
+    "fromName": "Инчхон",
+    "toName": "Тонинчхон",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1407
+  },
+  {
+    "fromQid": "Q137175",
+    "toQid": "Q54299",
+    "fromName": "Токсан",
+    "toName": "Кымчхонгу-Офис",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1179
+  },
+  {
+    "fromQid": "Q137229",
+    "toQid": "Q54302",
+    "fromName": "Танджон",
+    "toName": "Ыйван",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 2595
+  },
+  {
+    "fromQid": "Q54308",
+    "toQid": "Q54309",
+    "fromName": "Seryu Station",
+    "toName": "Byeongjeom Station",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 4493
+  },
+  {
+    "fromQid": "Q483432",
+    "toQid": "Q55633",
+    "fromName": "Тондучхон",
+    "toName": "Соёсан",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 2378
+  },
+  {
+    "fromQid": "Q129579",
+    "toQid": "Q498114",
+    "fromName": "Исторический и культурный парк Тондэмун",
+    "toName": "Синдан",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 1030
+  },
+  {
+    "fromQid": "Q129579",
+    "toQid": "Q490758",
+    "fromName": "Исторический и культурный парк Тондэмун",
+    "toName": "Ыльчиро-4",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 877
+  },
+  {
+    "fromQid": "Q1595486",
+    "toQid": "Q1595605",
+    "fromName": "Sari Station",
+    "toName": "Yamok Station",
+    "lineQid": "Q16948",
+    "lineName": "Suin Line",
+    "lineColor": "#FFB300",
+    "distanceMeters": 4060
+  },
+  {
+    "fromQid": "Q1595605",
+    "toQid": "Q1595636",
+    "fromName": "Yamok Station",
+    "toName": "Eocheon Station",
+    "lineQid": "Q16948",
+    "lineName": "Suin Line",
+    "lineColor": "#FFB300",
+    "distanceMeters": 2568
+  },
+  {
+    "fromQid": "Q167603",
+    "toQid": "Q167606",
+    "fromName": "Asan Station",
+    "toName": "Baebang Station",
+    "lineQid": "Q17200",
+    "lineName": "Кёнбусон",
+    "lineColor": "#0D3692",
+    "distanceMeters": 4874
+  },
+  {
+    "fromQid": "Q167606",
+    "toQid": "Q167611",
+    "fromName": "Baebang Station",
+    "toName": "Onyangoncheon Station",
+    "lineQid": "Q17200",
+    "lineName": "Кёнбусон",
+    "lineColor": "#0D3692",
+    "distanceMeters": 4430
+  },
+  {
+    "fromQid": "Q167611",
+    "toQid": "Q167613",
+    "fromName": "Onyangoncheon Station",
+    "toName": "Станция Синчанг",
+    "lineQid": "Q17200",
+    "lineName": "Кёнбусон",
+    "lineColor": "#0D3692",
+    "distanceMeters": 4833
+  },
+  {
+    "fromQid": "Q17184",
+    "toQid": "Q488255",
+    "fromName": "Wangsimni Station",
+    "toName": "Sangwangsimni Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 870
+  },
+  {
+    "fromQid": "Q17184",
+    "toQid": "Q488249",
+    "fromName": "Wangsimni Station",
+    "toName": "Hanyang University Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 802
+  },
+  {
+    "fromQid": "Q17469",
+    "toQid": "Q488791",
+    "fromName": "Gangnam Station",
+    "toName": "Yeoksam Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 880
+  },
+  {
+    "fromQid": "Q17469",
+    "toQid": "Q49099",
+    "fromName": "Gangnam Station",
+    "toName": "Seoul National University of Education Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 1323
+  },
+  {
+    "fromQid": "Q246660",
+    "toQid": "Q498145",
+    "fromName": "Сити-Холл",
+    "toName": "Тунчонно",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 1287
+  },
+  {
+    "fromQid": "Q246660",
+    "toQid": "Q487872",
+    "fromName": "Сити-Холл",
+    "toName": "Ыльчиро 1-га",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 513
+  },
+  {
+    "fromQid": "Q43298",
+    "toQid": "Q487853",
+    "fromName": "Синдорим",
+    "toName": "Муллэ",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 1134
+  },
+  {
+    "fromQid": "Q43298",
+    "toQid": "Q69008",
+    "fromName": "Синдорим",
+    "toName": "Тэрим",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 1794
+  },
+  {
+    "fromQid": "Q43298",
+    "toQid": "Q488782",
+    "fromName": "Синдорим",
+    "toName": "Торимчон",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 940
+  },
+  {
+    "fromQid": "Q487598",
+    "toQid": "Q488265",
+    "fromName": "Seoul National University Station",
+    "toName": "Bongcheon Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 966
+  },
+  {
+    "fromQid": "Q487598",
+    "toQid": "Q50010",
+    "fromName": "Seoul National University Station",
+    "toName": "Nakseongdae Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 1084
+  },
+  {
+    "fromQid": "Q487835",
+    "toQid": "Q487848",
+    "fromName": "Sindaebang Station",
+    "toName": "Sillim Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 1509
+  },
+  {
+    "fromQid": "Q487835",
+    "toQid": "Q488236",
+    "fromName": "Sindaebang Station",
+    "toName": "Guro Digital Complex Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 1052
+  },
+  {
+    "fromQid": "Q487848",
+    "toQid": "Q488265",
+    "fromName": "Sillim Station",
+    "toName": "Bongcheon Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 1097
+  },
+  {
+    "fromQid": "Q487853",
+    "toQid": "Q490667",
+    "fromName": "Муллэ",
+    "toName": "Yeongdeungpo-gu Office Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 779
+  },
+  {
+    "fromQid": "Q487872",
+    "toQid": "Q79981",
+    "fromName": "Ыльчиро 1-га",
+    "toName": "Ыльчиро 3-га",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 906
+  },
+  {
+    "fromQid": "Q488083",
+    "toQid": "Q488239",
+    "fromName": "Seocho Station",
+    "toName": "Bangbae Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 1483
+  },
+  {
+    "fromQid": "Q488083",
+    "toQid": "Q49099",
+    "fromName": "Seocho Station",
+    "toName": "Seoul National University of Education Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 524
+  },
+  {
+    "fromQid": "Q488101",
+    "toQid": "Q490666",
+    "fromName": "Gangbyeon Station",
+    "toName": "Jamsillaru Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 1826
+  },
+  {
+    "fromQid": "Q488101",
+    "toQid": "Q488778",
+    "fromName": "Gangbyeon Station",
+    "toName": "Guui Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 854
+  },
+  {
+    "fromQid": "Q488108",
+    "toQid": "Q488271",
+    "fromName": "Yongdap Station",
+    "toName": "Seongsu Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 1993
+  },
+  {
+    "fromQid": "Q488108",
+    "toQid": "Q488809",
+    "fromName": "Yongdap Station",
+    "toName": "Sindap Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 983
+  },
+  {
+    "fromQid": "Q488126",
+    "toQid": "Q491563",
+    "fromName": "Jamsilsaenae Station",
+    "toName": "Sports Complex Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 1103
+  },
+  {
+    "fromQid": "Q488126",
+    "toQid": "Q75330",
+    "fromName": "Jamsilsaenae Station",
+    "toName": "Jamsil Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 1268
+  },
+  {
+    "fromQid": "Q488236",
+    "toQid": "Q69008",
+    "fromName": "Guro Digital Complex Station",
+    "toName": "Тэрим",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 1058
+  },
+  {
+    "fromQid": "Q488239",
+    "toQid": "Q49098",
+    "fromName": "Bangbae Station",
+    "toName": "Садан",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 1527
+  },
+  {
+    "fromQid": "Q488243",
+    "toQid": "Q490677",
+    "fromName": "Ewha Womans University Station",
+    "toName": "Ahyeon Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 914
+  },
+  {
+    "fromQid": "Q488243",
+    "toQid": "Q495627",
+    "fromName": "Ewha Womans University Station",
+    "toName": "Sinchon Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 799
+  },
+  {
+    "fromQid": "Q488249",
+    "toQid": "Q488263",
+    "fromName": "Hanyang University Station",
+    "toName": "Ttukseom Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 959
+  },
+  {
+    "fromQid": "Q488255",
+    "toQid": "Q498114",
+    "fromName": "Sangwangsimni Station",
+    "toName": "Синдан",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 895
+  },
+  {
+    "fromQid": "Q488263",
+    "toQid": "Q488271",
+    "fromName": "Ttukseom Station",
+    "toName": "Seongsu Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 820
+  },
+  {
+    "fromQid": "Q488271",
+    "toQid": "Q68859",
+    "fromName": "Seongsu Station",
+    "toName": "Konkuk University Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 1298
+  },
+  {
+    "fromQid": "Q488348",
+    "toQid": "Q491563",
+    "fromName": "Samseong Station",
+    "toName": "Sports Complex Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 953
+  },
+  {
+    "fromQid": "Q20204",
+    "toQid": "Q488348",
+    "fromName": "Seolleung Station",
+    "toName": "Samseong Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 1346
+  },
+  {
+    "fromQid": "Q488778",
+    "toQid": "Q68859",
+    "fromName": "Guui Station",
+    "toName": "Konkuk University Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 1437
+  },
+  {
+    "fromQid": "Q20204",
+    "toQid": "Q488791",
+    "fromName": "Seolleung Station",
+    "toName": "Yeoksam Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 1142
+  },
+  {
+    "fromQid": "Q488801",
+    "toQid": "Q488809",
+    "fromName": "Yongdu Station",
+    "toName": "Sindap Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 867
+  },
+  {
+    "fromQid": "Q488801",
+    "toQid": "Q490460",
+    "fromName": "Yongdu Station",
+    "toName": "Синсол-дон",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 1299
+  },
+  {
+    "fromQid": "Q490666",
+    "toQid": "Q75330",
+    "fromName": "Jamsillaru Station",
+    "toName": "Jamsil Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 835
+  },
+  {
+    "fromQid": "Q490677",
+    "toQid": "Q498145",
+    "fromName": "Ahyeon Station",
+    "toName": "Тунчонно",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 717
+  },
+  {
+    "fromQid": "Q490758",
+    "toQid": "Q79981",
+    "fromName": "Ыльчиро-4",
+    "toName": "Ыльчиро 3-га",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 467
+  },
+  {
+    "fromQid": "Q49098",
+    "toQid": "Q50010",
+    "fromName": "Садан",
+    "toName": "Nakseongdae Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 1565
+  },
+  {
+    "fromQid": "Q491563",
+    "toQid": "Q7409597",
+    "fromName": "Sports Complex Station",
+    "toName": "Samjeon Station",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 1405
+  },
+  {
+    "fromQid": "Q17278985",
+    "toQid": "Q491563",
+    "fromName": "Bongeunsa Station",
+    "toName": "Sports Complex Station",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 1226
+  },
+  {
+    "fromQid": "Q498168",
+    "toQid": "Q59997",
+    "fromName": "Hapjeong Station",
+    "toName": "Dangsan Station",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 1921
+  },
+  {
+    "fromQid": "Q54265",
+    "toQid": "Q54267",
+    "fromName": "Digital Media City Station",
+    "toName": "Hongik University Station",
+    "lineQid": "Q17488",
+    "lineName": "Кёнъинсон",
+    "lineColor": null,
+    "distanceMeters": 2957
+  },
+  {
+    "fromQid": "Q59995",
+    "toQid": "Q59997",
+    "fromName": "Seonyudo Station",
+    "toName": "Dangsan Station",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 823
+  },
+  {
+    "fromQid": "Q59997",
+    "toQid": "Q59998",
+    "fromName": "Dangsan Station",
+    "toName": "National Assembly Station",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 1495
+  },
+  {
+    "fromQid": "Q111421947",
+    "toQid": "Q58957",
+    "fromName": "Йонсан (станция метро, Сеул)",
+    "toName": "Ичхон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1105
+  },
+  {
+    "fromQid": "Q111421947",
+    "toQid": "Q487828",
+    "fromName": "Йонсан (станция метро, Сеул)",
+    "toName": "Hyochang Park Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1128
+  },
+  {
+    "fromQid": "Q111421947",
+    "toQid": "Q137143",
+    "fromName": "Йонсан (станция метро, Сеул)",
+    "toName": "Намён",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1284
+  },
+  {
+    "fromQid": "Q111421947",
+    "toQid": "Q54272",
+    "fromName": "Йонсан (станция метро, Сеул)",
+    "toName": "Gongdeok Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1893
+  },
+  {
+    "fromQid": "Q124424267",
+    "toQid": "Q43298",
+    "fromName": "Yeongdeungpo Metro Station",
+    "toName": "Синдорим",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1633
+  },
+  {
+    "fromQid": "Q129579",
+    "toQid": "Q490545",
+    "fromName": "Исторический и культурный парк Тондэмун",
+    "toName": "Тондэмун",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 620
+  },
+  {
+    "fromQid": "Q100804",
+    "toQid": "Q129579",
+    "fromName": "Чхунъмуро",
+    "toName": "Исторический и культурный парк Тондэмун",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1240
+  },
+  {
+    "fromQid": "Q137143",
+    "toQid": "Q137326",
+    "fromName": "Намён",
+    "toName": "Сеул",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1696
+  },
+  {
+    "fromQid": "Q137162",
+    "toQid": "Q137168",
+    "fromName": "Тэпан",
+    "toName": "Синил",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 881
+  },
+  {
+    "fromQid": "Q137162",
+    "toQid": "Q60000",
+    "fromName": "Тэпан",
+    "toName": "Saetgang Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 486
+  },
+  {
+    "fromQid": "Q137162",
+    "toQid": "Q85980669",
+    "fromName": "Тэпан",
+    "toName": "Seoul Regional Military Manpower Administration Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 997
+  },
+  {
+    "fromQid": "Q137232",
+    "toQid": "Q54309",
+    "fromName": "Osan Station",
+    "toName": "Byeongjeom Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 7439
+  },
+  {
+    "fromQid": "Q137232",
+    "toQid": "Q167500",
+    "fromName": "Osan Station",
+    "toName": "Seojeong-ri Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 9985
+  },
+  {
+    "fromQid": "Q137235",
+    "toQid": "Q54302",
+    "fromName": "Университет Сункюнван",
+    "toName": "Ыйван",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 3135
+  },
+  {
+    "fromQid": "Q137313",
+    "toQid": "Q167550",
+    "fromName": "Pyeongtaek Station",
+    "toName": "Seonghwan Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 9218
+  },
+  {
+    "fromQid": "Q137313",
+    "toQid": "Q167500",
+    "fromName": "Pyeongtaek Station",
+    "toName": "Seojeong-ri Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 7769
+  },
+  {
+    "fromQid": "Q137326",
+    "toQid": "Q497888",
+    "fromName": "Сеул",
+    "toName": "Женский университет Соокмюнъ",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1250
+  },
+  {
+    "fromQid": "Q137326",
+    "toQid": "Q246660",
+    "fromName": "Сеул",
+    "toName": "Сити-Холл",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1084
+  },
+  {
+    "fromQid": "Q137326",
+    "toQid": "Q54255",
+    "fromName": "Сеул",
+    "toName": "Incheon International Airport Terminal 1 Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 47375
+  },
+  {
+    "fromQid": "Q137326",
+    "toQid": "Q59840",
+    "fromName": "Сеул",
+    "toName": "Sinchon Station (Gyeongui Line)",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2593
+  },
+  {
+    "fromQid": "Q137326",
+    "toQid": "Q79956",
+    "fromName": "Сеул",
+    "toName": "Yeonsinnae Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 8309
+  },
+  {
+    "fromQid": "Q137326",
+    "toQid": "Q497963",
+    "fromName": "Сеул",
+    "toName": "Хвехён",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 618
+  },
+  {
+    "fromQid": "Q1593043",
+    "toQid": "Q16095154",
+    "fromName": "Inha University Station",
+    "toName": "Sungui Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1698
+  },
+  {
+    "fromQid": "Q1593043",
+    "toQid": "Q17036424",
+    "fromName": "Inha University Station",
+    "toName": "Hagik station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1178
+  },
+  {
+    "fromQid": "Q1595323",
+    "toQid": "Q72938937",
+    "fromName": "Gosaek Station",
+    "toName": "Omokcheon station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1631
+  },
+  {
+    "fromQid": "Q1595486",
+    "toQid": "Q1595605",
+    "fromName": "Sari Station",
+    "toName": "Yamok Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 4060
+  },
+  {
+    "fromQid": "Q1595486",
+    "toQid": "Q490356",
+    "fromName": "Sari Station",
+    "toName": "Университет Ханян в Ансане",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2126
+  },
+  {
+    "fromQid": "Q1595605",
+    "toQid": "Q1595636",
+    "fromName": "Yamok Station",
+    "toName": "Eocheon Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2568
+  },
+  {
+    "fromQid": "Q1595636",
+    "toQid": "Q72938937",
+    "fromName": "Eocheon Station",
+    "toName": "Omokcheon station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 4883
+  },
+  {
+    "fromQid": "Q167550",
+    "toQid": "Q54298",
+    "fromName": "Seonghwan Station",
+    "toName": "Cheonan Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 11922
+  },
+  {
+    "fromQid": "Q167556",
+    "toQid": "Q54298",
+    "fromName": "Dujeong Station",
+    "toName": "Cheonan Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2669
+  },
+  {
+    "fromQid": "Q167550",
+    "toQid": "Q167556",
+    "fromName": "Seonghwan Station",
+    "toName": "Dujeong Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 9384
+  },
+  {
+    "fromQid": "Q17184",
+    "toQid": "Q58953",
+    "fromName": "Wangsimni Station",
+    "toName": "Eungbong Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1204
+  },
+  {
+    "fromQid": "Q17184",
+    "toQid": "Q20417",
+    "fromName": "Wangsimni Station",
+    "toName": "Чхоннянни",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2305
+  },
+  {
+    "fromQid": "Q17184",
+    "toQid": "Q34696",
+    "fromName": "Wangsimni Station",
+    "toName": "Oksu Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2886
+  },
+  {
+    "fromQid": "Q17184",
+    "toQid": "Q24058",
+    "fromName": "Wangsimni Station",
+    "toName": "Seoul Forest Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2035
+  },
+  {
+    "fromQid": "Q20417",
+    "toQid": "Q490277",
+    "fromName": "Чхоннянни",
+    "toName": "Чеки-дон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1222
+  },
+  {
+    "fromQid": "Q20417",
+    "toQid": "Q58951",
+    "fromName": "Чхоннянни",
+    "toName": "Хвеки",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1240
+  },
+  {
+    "fromQid": "Q246638",
+    "toQid": "Q490341",
+    "fromName": "Пучхон",
+    "toName": "Ёккок",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2555
+  },
+  {
+    "fromQid": "Q246638",
+    "toQid": "Q490563",
+    "fromName": "Пучхон",
+    "toName": "Чун-дон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1624
+  },
+  {
+    "fromQid": "Q246638",
+    "toQid": "Q490350",
+    "fromName": "Пучхон",
+    "toName": "Соса",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1137
+  },
+  {
+    "fromQid": "Q246638",
+    "toQid": "Q490524",
+    "fromName": "Пучхон",
+    "toName": "Соннэ",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2666
+  },
+  {
+    "fromQid": "Q246645",
+    "toQid": "Q246660",
+    "fromName": "Чонгак",
+    "toName": "Сити-Холл",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 820
+  },
+  {
+    "fromQid": "Q246645",
+    "toQid": "Q79977",
+    "fromName": "Чонгак",
+    "toName": "Чонно Сам-га",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 760
+  },
+  {
+    "fromQid": "Q43298",
+    "toQid": "Q497916",
+    "fromName": "Синдорим",
+    "toName": "Куро",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1038
+  },
+  {
+    "fromQid": "Q483335",
+    "toQid": "Q483397",
+    "fromName": "Янджу",
+    "toName": "Токчон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 7920
+  },
+  {
+    "fromQid": "Q483335",
+    "toQid": "Q490234",
+    "fromName": "Янджу",
+    "toName": "Ыйджонбу",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 4048
+  },
+  {
+    "fromQid": "Q487828",
+    "toQid": "Q54272",
+    "fromName": "Hyochang Park Station",
+    "toName": "Gongdeok Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 848
+  },
+  {
+    "fromQid": "Q487848",
+    "toQid": "Q97339831",
+    "fromName": "Sillim Station",
+    "toName": "Seowon Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 758
+  },
+  {
+    "fromQid": "Q487848",
+    "toQid": "Q97339771",
+    "fromName": "Sillim Station",
+    "toName": "Danggok Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 591
+  },
+  {
+    "fromQid": "Q490064",
+    "toQid": "Q498132",
+    "fromName": "Университет Кванвоон",
+    "toName": "Сокке",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 988
+  },
+  {
+    "fromQid": "Q490064",
+    "toQid": "Q490241",
+    "fromName": "Университет Кванвоон",
+    "toName": "Вольке",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1001
+  },
+  {
+    "fromQid": "Q490064",
+    "toQid": "Q49995",
+    "fromName": "Университет Кванвоон",
+    "toName": "Sangbong Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 3735
+  },
+  {
+    "fromQid": "Q490064",
+    "toQid": "Q490519",
+    "fromName": "Университет Кванвоон",
+    "toName": "Чандон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 3512
+  },
+  {
+    "fromQid": "Q490070",
+    "toQid": "Q58951",
+    "fromName": "Университет иностранных языков Хангук",
+    "toName": "Хвеки",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 813
+  },
+  {
+    "fromQid": "Q490070",
+    "toQid": "Q490265",
+    "fromName": "Университет иностранных языков Хангук",
+    "toName": "Синимун",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 932
+  },
+  {
+    "fromQid": "Q490265",
+    "toQid": "Q498132",
+    "fromName": "Синимун",
+    "toName": "Сокке",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1373
+  },
+  {
+    "fromQid": "Q490271",
+    "toQid": "Q497905",
+    "fromName": "Коджан",
+    "toName": "Чунан",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1382
+  },
+  {
+    "fromQid": "Q490271",
+    "toQid": "Q490597",
+    "fromName": "Коджан",
+    "toName": "Чходжи",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1547
+  },
+  {
+    "fromQid": "Q490277",
+    "toQid": "Q490460",
+    "fromName": "Чеки-дон",
+    "toName": "Синсол-дон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1038
+  },
+  {
+    "fromQid": "Q490341",
+    "toQid": "Q490350",
+    "fromName": "Ёккок",
+    "toName": "Соса",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1448
+  },
+  {
+    "fromQid": "Q490341",
+    "toQid": "Q490718",
+    "fromName": "Ёккок",
+    "toName": "Кэпон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 4267
+  },
+  {
+    "fromQid": "Q490341",
+    "toQid": "Q69040",
+    "fromName": "Ёккок",
+    "toName": "Онсу",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1270
+  },
+  {
+    "fromQid": "Q490356",
+    "toQid": "Q497905",
+    "fromName": "Университет Ханян в Ансане",
+    "toName": "Чунан",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1490
+  },
+  {
+    "fromQid": "Q487794",
+    "toQid": "Q490460",
+    "fromName": "Тонмё",
+    "toName": "Синсол-дон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 908
+  },
+  {
+    "fromQid": "Q490466",
+    "toQid": "Q490474",
+    "fromName": "Пэкун",
+    "toName": "Пупхён",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1596
+  },
+  {
+    "fromQid": "Q490466",
+    "toQid": "Q490468",
+    "fromName": "Пэкун",
+    "toName": "Тонам",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1376
+  },
+  {
+    "fromQid": "Q490468",
+    "toQid": "Q490474",
+    "fromName": "Тонам",
+    "toName": "Пупхён",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2702
+  },
+  {
+    "fromQid": "Q490468",
+    "toQid": "Q497944",
+    "fromName": "Тонам",
+    "toName": "Чуан",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2177
+  },
+  {
+    "fromQid": "Q490474",
+    "toQid": "Q490524",
+    "fromName": "Пупхён",
+    "toName": "Соннэ",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2544
+  },
+  {
+    "fromQid": "Q490474",
+    "toQid": "Q490712",
+    "fromName": "Пупхён",
+    "toName": "Пукэ",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1463
+  },
+  {
+    "fromQid": "Q490519",
+    "toQid": "Q68681",
+    "fromName": "Чандон",
+    "toName": "Новон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1515
+  },
+  {
+    "fromQid": "Q490519",
+    "toQid": "Q68633",
+    "fromName": "Чандон",
+    "toName": "Тобонсан",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 4109
+  },
+  {
+    "fromQid": "Q490519",
+    "toQid": "Q490629",
+    "fromName": "Чандон",
+    "toName": "Нокчхон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 930
+  },
+  {
+    "fromQid": "Q490519",
+    "toQid": "Q490530",
+    "fromName": "Чандон",
+    "toName": "Танъгмун",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1161
+  },
+  {
+    "fromQid": "Q490519",
+    "toQid": "Q490625",
+    "fromName": "Чандон",
+    "toName": "Панхак",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1655
+  },
+  {
+    "fromQid": "Q490524",
+    "toQid": "Q490712",
+    "fromName": "Соннэ",
+    "toName": "Пукэ",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1081
+  },
+  {
+    "fromQid": "Q490524",
+    "toQid": "Q490563",
+    "fromName": "Соннэ",
+    "toName": "Чун-дон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1043
+  },
+  {
+    "fromQid": "Q490545",
+    "toQid": "Q79979",
+    "fromName": "Тондэмун",
+    "toName": "Чонно О-га",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 564
+  },
+  {
+    "fromQid": "Q487794",
+    "toQid": "Q490545",
+    "fromName": "Тонмё",
+    "toName": "Тондэмун",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 537
+  },
+  {
+    "fromQid": "Q490545",
+    "toQid": "Q497926",
+    "fromName": "Тондэмун",
+    "toName": "Хехва",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1423
+  },
+  {
+    "fromQid": "Q490718",
+    "toQid": "Q497916",
+    "fromName": "Кэпон",
+    "toName": "Куро",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2301
+  },
+  {
+    "fromQid": "Q490718",
+    "toQid": "Q498013",
+    "fromName": "Кэпон",
+    "toName": "Кыйл",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1008
+  },
+  {
+    "fromQid": "Q490718",
+    "toQid": "Q490728",
+    "fromName": "Кэпон",
+    "toName": "Орюдон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1160
+  },
+  {
+    "fromQid": "Q490728",
+    "toQid": "Q69040",
+    "fromName": "Орюдон",
+    "toName": "Онсу",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1986
+  },
+  {
+    "fromQid": "Q46351",
+    "toQid": "Q49098",
+    "fromName": "Ису",
+    "toName": "Садан",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1254
+  },
+  {
+    "fromQid": "Q490554",
+    "toQid": "Q49098",
+    "fromName": "Намтэрён",
+    "toName": "Садан",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1561
+  },
+  {
+    "fromQid": "Q491563",
+    "toQid": "Q75339",
+    "fromName": "Sports Complex Station",
+    "toName": "Seokchon Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 3011
+  },
+  {
+    "fromQid": "Q17278985",
+    "toQid": "Q491563",
+    "fromName": "Bongeunsa Station",
+    "toName": "Sports Complex Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1226
+  },
+  {
+    "fromQid": "Q497898",
+    "toQid": "Q498018",
+    "fromName": "Инчхон",
+    "toName": "Тонинчхон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1407
+  },
+  {
+    "fromQid": "Q18815348",
+    "toQid": "Q497898",
+    "fromName": "Sinpo Station",
+    "toName": "Инчхон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1000
+  },
+  {
+    "fromQid": "Q497916",
+    "toQid": "Q54328",
+    "fromName": "Куро",
+    "toName": "Касан-Диджитал-Комплекс",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2378
+  },
+  {
+    "fromQid": "Q497916",
+    "toQid": "Q498013",
+    "fromName": "Куро",
+    "toName": "Кыйл",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1346
+  },
+  {
+    "fromQid": "Q497944",
+    "toQid": "Q498018",
+    "fromName": "Чуан",
+    "toName": "Тонинчхон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 4332
+  },
+  {
+    "fromQid": "Q490501",
+    "toQid": "Q497944",
+    "fromName": "Кансок",
+    "toName": "Чуан",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1223
+  },
+  {
+    "fromQid": "Q54267",
+    "toQid": "Q59850",
+    "fromName": "Hongik University Station",
+    "toName": "Haengsin Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 10039
+  },
+  {
+    "fromQid": "Q54267",
+    "toQid": "Q699509",
+    "fromName": "Hongik University Station",
+    "toName": "Sogang University station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1154
+  },
+  {
+    "fromQid": "Q54267",
+    "toQid": "Q54272",
+    "fromName": "Hongik University Station",
+    "toName": "Gongdeok Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2858
+  },
+  {
+    "fromQid": "Q54267",
+    "toQid": "Q54346",
+    "fromName": "Hongik University Station",
+    "toName": "Gajwa Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1523
+  },
+  {
+    "fromQid": "Q167590",
+    "toQid": "Q54298",
+    "fromName": "Bongmyeong Station",
+    "toName": "Cheonan Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1196
+  },
+  {
+    "fromQid": "Q54299",
+    "toQid": "Q54328",
+    "fromName": "Кымчхонгу-Офис",
+    "toName": "Касан-Диджитал-Комплекс",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 3081
+  },
+  {
+    "fromQid": "Q20950",
+    "toQid": "Q54299",
+    "fromName": "Кванмён",
+    "toName": "Кымчхонгу-Офис",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 4430
+  },
+  {
+    "fromQid": "Q54299",
+    "toQid": "Q54301",
+    "fromName": "Кымчхонгу-Офис",
+    "toName": "Анян",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 6437
+  },
+  {
+    "fromQid": "Q137175",
+    "toQid": "Q54299",
+    "fromName": "Токсан",
+    "toName": "Кымчхонгу-Офис",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1179
+  },
+  {
+    "fromQid": "Q54301",
+    "toQid": "Q54303",
+    "fromName": "Анян",
+    "toName": "Кымджон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 3783
+  },
+  {
+    "fromQid": "Q54302",
+    "toQid": "Q54303",
+    "fromName": "Ыйван",
+    "toName": "Кымджон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 5731
+  },
+  {
+    "fromQid": "Q137240",
+    "toQid": "Q54309",
+    "fromName": "Sema Station",
+    "toName": "Byeongjeom Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2318
+  },
+  {
+    "fromQid": "Q54309",
+    "toQid": "Q54310",
+    "fromName": "Byeongjeom Station",
+    "toName": "Seodongtan Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2079
+  },
+  {
+    "fromQid": "Q54308",
+    "toQid": "Q54309",
+    "fromName": "Seryu Station",
+    "toName": "Byeongjeom Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 4493
+  },
+  {
+    "fromQid": "Q137175",
+    "toQid": "Q54328",
+    "fromName": "Токсан",
+    "toName": "Касан-Диджитал-Комплекс",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1901
+  },
+  {
+    "fromQid": "Q54265",
+    "toQid": "Q54346",
+    "fromName": "Digital Media City Station",
+    "toName": "Gajwa Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1509
+  },
+  {
+    "fromQid": "Q54346",
+    "toQid": "Q59840",
+    "fromName": "Gajwa Station",
+    "toName": "Sinchon Station (Gyeongui Line)",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2641
+  },
+  {
+    "fromQid": "Q10856060",
+    "toQid": "Q547163",
+    "fromName": "Namdong Induspark Station",
+    "toName": "Hogupo Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1370
+  },
+  {
+    "fromQid": "Q492195",
+    "toQid": "Q547163",
+    "fromName": "Incheon Nonhyeon Station",
+    "toName": "Hogupo Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1225
+  },
+  {
+    "fromQid": "Q49995",
+    "toQid": "Q58951",
+    "fromName": "Sangbong Station",
+    "toName": "Хвеки",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2613
+  },
+  {
+    "fromQid": "Q34696",
+    "toQid": "Q58953",
+    "fromName": "Oksu Station",
+    "toName": "Eungbong Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1832
+  },
+  {
+    "fromQid": "Q497868",
+    "toQid": "Q58957",
+    "fromName": "Синёнъсан",
+    "toName": "Ичхон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 867
+  },
+  {
+    "fromQid": "Q58957",
+    "toQid": "Q60053",
+    "fromName": "Ичхон",
+    "toName": "Тонджак",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2285
+  },
+  {
+    "fromQid": "Q34696",
+    "toQid": "Q58957",
+    "fromName": "Oksu Station",
+    "toName": "Ичхон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 4505
+  },
+  {
+    "fromQid": "Q54345",
+    "toQid": "Q59880",
+    "fromName": "Imjingang Station",
+    "toName": "Munsan Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 5196
+  },
+  {
+    "fromQid": "Q498126",
+    "toQid": "Q59997",
+    "fromName": "Yeouido Station",
+    "toName": "Dangsan Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2401
+  },
+  {
+    "fromQid": "Q59993",
+    "toQid": "Q59997",
+    "fromName": "Yeomchang Station",
+    "toName": "Dangsan Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2795
+  },
+  {
+    "fromQid": "Q79974",
+    "toQid": "Q79977",
+    "fromName": "Анъук",
+    "toName": "Чонно Сам-га",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 903
+  },
+  {
+    "fromQid": "Q79977",
+    "toQid": "Q79979",
+    "fromName": "Чонно Сам-га",
+    "toName": "Чонно О-га",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 910
+  },
+  {
+    "fromQid": "Q79977",
+    "toQid": "Q79981",
+    "fromName": "Чонно Сам-га",
+    "toName": "Ыльчиро 3-га",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 424
+  },
+  {
+    "fromQid": "Q100804",
+    "toQid": "Q79981",
+    "fromName": "Чхунъмуро",
+    "toName": "Ыльчиро 3-га",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 575
+  },
+  {
+    "fromQid": "Q137326",
+    "toQid": "Q497888",
+    "fromName": "Сеул",
+    "toName": "Женский университет Соокмюнъ",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 1250
+  },
+  {
+    "fromQid": "Q137326",
+    "toQid": "Q497963",
+    "fromName": "Сеул",
+    "toName": "Хвехён",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 618
+  },
+  {
+    "fromQid": "Q167550",
+    "toQid": "Q167556",
+    "fromName": "Seonghwan Station",
+    "toName": "Dujeong Station",
+    "lineQid": "Q110471087",
+    "lineName": "Gyeongbu Express",
+    "lineColor": "#0D3692",
+    "distanceMeters": 9384
+  },
+  {
+    "fromQid": "Q487828",
+    "toQid": "Q54272",
+    "fromName": "Hyochang Park Station",
+    "toName": "Gongdeok Station",
+    "lineQid": "Q1033905",
+    "lineName": "Yongsan Line",
+    "lineColor": "#73C6A6",
+    "distanceMeters": 848
+  },
+  {
+    "fromQid": "Q490356",
+    "toQid": "Q490580",
+    "fromName": "Университет Ханян в Ансане",
+    "toName": "Саннокку",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 1380
+  },
+  {
+    "fromQid": "Q490460",
+    "toQid": "Q490891",
+    "fromName": "Синсол-дон",
+    "toName": "Bomun Station",
+    "lineQid": "Q3832795",
+    "lineName": "Ui LRT",
+    "lineColor": "#B7C452",
+    "distanceMeters": 1168
+  },
+  {
+    "fromQid": "Q490519",
+    "toQid": "Q68681",
+    "fromName": "Чандон",
+    "toName": "Новон",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 1515
+  },
+  {
+    "fromQid": "Q490519",
+    "toQid": "Q490530",
+    "fromName": "Чандон",
+    "toName": "Танъгмун",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 1161
+  },
+  {
+    "fromQid": "Q54267",
+    "toQid": "Q699509",
+    "fromName": "Hongik University Station",
+    "toName": "Sogang University station",
+    "lineQid": "Q1033905",
+    "lineName": "Yongsan Line",
+    "lineColor": "#73C6A6",
+    "distanceMeters": 1154
+  },
+  {
+    "fromQid": "Q54272",
+    "toQid": "Q699509",
+    "fromName": "Gongdeok Station",
+    "toName": "Sogang University station",
+    "lineQid": "Q1033905",
+    "lineName": "Yongsan Line",
+    "lineColor": "#73C6A6",
+    "distanceMeters": 1715
+  },
+  {
+    "fromQid": "Q137326",
+    "toQid": "Q54272",
+    "fromName": "Сеул",
+    "toName": "Gongdeok Station",
+    "lineQid": "Q487643",
+    "lineName": "Аэропортовская железная дорога",
+    "lineColor": "#3681B7",
+    "distanceMeters": 2324
+  },
+  {
+    "fromQid": "Q483787",
+    "toQid": "Q55632",
+    "fromName": "Daegwang-ri Station",
+    "toName": "Sintan-ri Station",
+    "lineQid": "Q483052",
+    "lineName": "Gyeongwon Line",
+    "lineColor": null,
+    "distanceMeters": 4304
+  },
+  {
+    "fromQid": "Q54267",
+    "toQid": "Q54272",
+    "fromName": "Hongik University Station",
+    "toName": "Gongdeok Station",
+    "lineQid": "Q487643",
+    "lineName": "Аэропортовская железная дорога",
+    "lineColor": "#3681B7",
+    "distanceMeters": 2858
+  },
+  {
+    "fromQid": "Q54265",
+    "toQid": "Q54267",
+    "fromName": "Digital Media City Station",
+    "toName": "Hongik University Station",
+    "lineQid": "Q487643",
+    "lineName": "Аэропортовская железная дорога",
+    "lineColor": "#3681B7",
+    "distanceMeters": 2957
+  },
+  {
+    "fromQid": "Q129579",
+    "toQid": "Q487797",
+    "fromName": "Исторический и культурный парк Тондэмун",
+    "toName": "Чхонгу",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 752
+  },
+  {
+    "fromQid": "Q129579",
+    "toQid": "Q490758",
+    "fromName": "Исторический и культурный парк Тондэмун",
+    "toName": "Ыльчиро-4",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 877
+  },
+  {
+    "fromQid": "Q17184",
+    "toQid": "Q490826",
+    "fromName": "Wangsimni Station",
+    "toName": "Majang Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 661
+  },
+  {
+    "fromQid": "Q17184",
+    "toQid": "Q490836",
+    "fromName": "Wangsimni Station",
+    "toName": "Haengdang Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 892
+  },
+  {
+    "fromQid": "Q487828",
+    "toQid": "Q54272",
+    "fromName": "Hyochang Park Station",
+    "toName": "Gongdeok Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 848
+  },
+  {
+    "fromQid": "Q487828",
+    "toQid": "Q490292",
+    "fromName": "Hyochang Park Station",
+    "toName": "Самгакджи",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 1343
+  },
+  {
+    "fromQid": "Q490667",
+    "toQid": "Q56142",
+    "fromName": "Yeongdeungpo-gu Office Station",
+    "toName": "Yangpyeong Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 926
+  },
+  {
+    "fromQid": "Q490667",
+    "toQid": "Q498159",
+    "fromName": "Yeongdeungpo-gu Office Station",
+    "toName": "Yeongdeungpo Market Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 821
+  },
+  {
+    "fromQid": "Q490758",
+    "toQid": "Q79977",
+    "fromName": "Ыльчиро-4",
+    "toName": "Чонно Сам-га",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 674
+  },
+  {
+    "fromQid": "Q487797",
+    "toQid": "Q498114",
+    "fromName": "Чхонгу",
+    "toName": "Синдан",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 764
+  },
+  {
+    "fromQid": "Q487794",
+    "toQid": "Q498114",
+    "fromName": "Тонмё",
+    "toName": "Синдан",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 849
+  },
+  {
+    "fromQid": "Q487862",
+    "toQid": "Q498145",
+    "fromName": "Seodaemun Station",
+    "toName": "Тунчонно",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 693
+  },
+  {
+    "fromQid": "Q128804",
+    "toQid": "Q498145",
+    "fromName": "Aeogae Station",
+    "toName": "Тунчонно",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 952
+  },
+  {
+    "fromQid": "Q490885",
+    "toQid": "Q498168",
+    "fromName": "Sangsu Station",
+    "toName": "Hapjeong Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 799
+  },
+  {
+    "fromQid": "Q490301",
+    "toQid": "Q498168",
+    "fromName": "Mangwon Station",
+    "toName": "Hapjeong Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 835
+  },
+  {
+    "fromQid": "Q54328",
+    "toQid": "Q69018",
+    "fromName": "Касан-Диджитал-Комплекс",
+    "toName": "Cheolsan Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 1416
+  },
+  {
+    "fromQid": "Q54328",
+    "toQid": "Q69012",
+    "fromName": "Касан-Диджитал-Комплекс",
+    "toName": "Namguro Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 646
+  },
+  {
+    "fromQid": "Q68853",
+    "toQid": "Q68859",
+    "fromName": "Children's Grand Park Station",
+    "toName": "Konkuk University Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 960
+  },
+  {
+    "fromQid": "Q68859",
+    "toQid": "Q68866",
+    "fromName": "Konkuk University Station",
+    "toName": "Jayang Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 965
+  },
+  {
+    "fromQid": "Q69008",
+    "toQid": "Q69012",
+    "fromName": "Тэрим",
+    "toName": "Namguro Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 1056
+  },
+  {
+    "fromQid": "Q69002",
+    "toQid": "Q69008",
+    "fromName": "Sinpung Station",
+    "toName": "Тэрим",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 1517
+  },
+  {
+    "fromQid": "Q75328",
+    "toQid": "Q75330",
+    "fromName": "Mongchontoseong Station",
+    "toName": "Jamsil Station",
+    "lineQid": "Q45086",
+    "lineName": "Seoul Subway Line 8",
+    "lineColor": "#F51361",
+    "distanceMeters": 1196
+  },
+  {
+    "fromQid": "Q75330",
+    "toQid": "Q75339",
+    "fromName": "Jamsil Station",
+    "toName": "Seokchon Station",
+    "lineQid": "Q45086",
+    "lineName": "Seoul Subway Line 8",
+    "lineColor": "#F51361",
+    "distanceMeters": 1071
+  },
+  {
+    "fromQid": "Q498108",
+    "toQid": "Q79977",
+    "fromName": "Кванхвамун",
+    "toName": "Чонно Сам-га",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 1341
+  },
+  {
+    "fromQid": "Q20941",
+    "toQid": "Q60056",
+    "fromName": "Автовокзал",
+    "toName": "Sinbanpo Station",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 815
+  },
+  {
+    "fromQid": "Q20941",
+    "toQid": "Q60071",
+    "fromName": "Автовокзал",
+    "toName": "Сапхён",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 969
+  },
+  {
+    "fromQid": "Q488259",
+    "toQid": "Q488276",
+    "fromName": "Синджон-негори",
+    "toName": "Янчхонгу-чхон",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 1421
+  },
+  {
+    "fromQid": "Q488276",
+    "toQid": "Q488782",
+    "fromName": "Янчхонгу-чхон",
+    "toName": "Торимчон",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 1539
+  },
+  {
+    "fromQid": "Q490234",
+    "toQid": "Q490254",
+    "fromName": "Ыйджонбу",
+    "toName": "Хверён",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1554
+  },
+  {
+    "fromQid": "Q490234",
+    "toQid": "Q490297",
+    "fromName": "Ыйджонбу",
+    "toName": "Канын",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1155
+  },
+  {
+    "fromQid": "Q490237",
+    "toQid": "Q68633",
+    "fromName": "Манвольса",
+    "toName": "Тобонсан",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 2321
+  },
+  {
+    "fromQid": "Q490237",
+    "toQid": "Q490254",
+    "fromName": "Манвольса",
+    "toName": "Хверён",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1538
+  },
+  {
+    "fromQid": "Q490064",
+    "toQid": "Q490241",
+    "fromName": "Университет Кванвоон",
+    "toName": "Вольке",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1001
+  },
+  {
+    "fromQid": "Q490241",
+    "toQid": "Q490629",
+    "fromName": "Вольке",
+    "toName": "Нокчхон",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1585
+  },
+  {
+    "fromQid": "Q46203",
+    "toQid": "Q490258",
+    "fromName": "Bojeong Station",
+    "toName": "Ori Station",
+    "lineQid": "Q16266",
+    "lineName": "Bundang Line",
+    "lineColor": "#FFB300",
+    "distanceMeters": 3022
+  },
+  {
+    "fromQid": "Q483359",
+    "toQid": "Q490297",
+    "fromName": "Нокян",
+    "toName": "Канын",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1190
+  },
+  {
+    "fromQid": "Q490310",
+    "toQid": "Q68633",
+    "fromName": "Тобон",
+    "toName": "Тобонсан",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1144
+  },
+  {
+    "fromQid": "Q490310",
+    "toQid": "Q490625",
+    "fromName": "Тобон",
+    "toName": "Панхак",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1332
+  },
+  {
+    "fromQid": "Q490519",
+    "toQid": "Q490625",
+    "fromName": "Чандон",
+    "toName": "Панхак",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1655
+  },
+  {
+    "fromQid": "Q490519",
+    "toQid": "Q490629",
+    "fromName": "Чандон",
+    "toName": "Нокчхон",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 930
+  },
+  {
+    "fromQid": "Q490064",
+    "toQid": "Q498132",
+    "fromName": "Университет Кванвоон",
+    "toName": "Сокке",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 988
+  },
+  {
+    "fromQid": "Q54263",
+    "toQid": "Q54275",
+    "fromName": "Gimpo International Airport Station",
+    "toName": "Кэхва",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 1805
+  },
+  {
+    "fromQid": "Q54263",
+    "toQid": "Q59980",
+    "fromName": "Gimpo International Airport Station",
+    "toName": "Airport Market Station",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 842
+  },
+  {
+    "fromQid": "Q52307",
+    "toQid": "Q60053",
+    "fromName": "Heukseok Station",
+    "toName": "Тонджак",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 1620
+  },
+  {
+    "fromQid": "Q60053",
+    "toQid": "Q60054",
+    "fromName": "Тонджак",
+    "toName": "Gubanpo Station",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 632
+  },
+  {
+    "fromQid": "Q28943581",
+    "toQid": "Q497982",
+    "fromName": "Jeongneung Station",
+    "toName": "Женский университет Сунъшин",
+    "lineQid": "Q3832795",
+    "lineName": "Ui LRT",
+    "lineColor": "#B7C452",
+    "distanceMeters": 1175
+  },
+  {
+    "fromQid": "Q490891",
+    "toQid": "Q497982",
+    "fromName": "Bomun Station",
+    "toName": "Женский университет Сунъшин",
+    "lineQid": "Q3832795",
+    "lineName": "Ui LRT",
+    "lineColor": "#B7C452",
+    "distanceMeters": 837
+  },
+  {
+    "fromQid": "Q24864104",
+    "toQid": "Q54263",
+    "fromName": "Gochon Station",
+    "toName": "Gimpo International Airport Station",
+    "lineQid": "Q12589088",
+    "lineName": "Gimpo Goldline",
+    "lineColor": "#A17800",
+    "distanceMeters": 5077
+  },
+  {
+    "fromQid": "Q490254",
+    "toQid": "Q68633",
+    "fromName": "Хверён",
+    "toName": "Тобонсан",
+    "lineQid": "Q110471077",
+    "lineName": "Gyeongwon Express",
+    "lineColor": "#0D3692",
+    "distanceMeters": 3857
+  },
+  {
+    "fromQid": "Q100804",
+    "toQid": "Q100817",
+    "fromName": "Чхунъмуро",
+    "toName": "Dongguk University Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 1008
+  },
+  {
+    "fromQid": "Q100817",
+    "toQid": "Q100822",
+    "fromName": "Dongguk University Station",
+    "toName": "Yaksu Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 685
+  },
+  {
+    "fromQid": "Q100822",
+    "toQid": "Q100830",
+    "fromName": "Yaksu Station",
+    "toName": "Geumho Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 849
+  },
+  {
+    "fromQid": "Q100830",
+    "toQid": "Q34696",
+    "fromName": "Geumho Station",
+    "toName": "Oksu Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 859
+  },
+  {
+    "fromQid": "Q100834",
+    "toQid": "Q100839",
+    "fromName": "Apgujeong Station",
+    "toName": "Sinsa Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 1458
+  },
+  {
+    "fromQid": "Q100834",
+    "toQid": "Q34696",
+    "fromName": "Apgujeong Station",
+    "toName": "Oksu Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 1687
+  },
+  {
+    "fromQid": "Q100839",
+    "toQid": "Q100842",
+    "fromName": "Sinsa Station",
+    "toName": "Jamwon Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 843
+  },
+  {
+    "fromQid": "Q100839",
+    "toQid": "Q68920",
+    "fromName": "Sinsa Station",
+    "toName": "Nonhyeon Station",
+    "lineQid": "Q20388",
+    "lineName": "Син Пундан",
+    "lineColor": "#C82127",
+    "distanceMeters": 585
+  },
+  {
+    "fromQid": "Q100842",
+    "toQid": "Q20941",
+    "fromName": "Jamwon Station",
+    "toName": "Автовокзал",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 972
+  },
+  {
+    "fromQid": "Q100848",
+    "toQid": "Q100852",
+    "fromName": "Nambu Bus Terminal Station",
+    "toName": "Yangjae Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 1561
+  },
+  {
+    "fromQid": "Q100852",
+    "toQid": "Q492402",
+    "fromName": "Yangjae Station",
+    "toName": "Yangjae Citizen's Forest Station",
+    "lineQid": "Q20388",
+    "lineName": "Син Пундан",
+    "lineColor": "#C82127",
+    "distanceMeters": 1657
+  },
+  {
+    "fromQid": "Q100852",
+    "toQid": "Q100856",
+    "fromName": "Yangjae Station",
+    "toName": "Maebong Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 1164
+  },
+  {
+    "fromQid": "Q100856",
+    "toQid": "Q46133",
+    "fromName": "Maebong Station",
+    "toName": "Dogok Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 881
+  },
+  {
+    "fromQid": "Q100860",
+    "toQid": "Q46133",
+    "fromName": "Daechi Station",
+    "toName": "Dogok Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 815
+  },
+  {
+    "fromQid": "Q100860",
+    "toQid": "Q100864",
+    "fromName": "Daechi Station",
+    "toName": "Hangnyeoul Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 616
+  },
+  {
+    "fromQid": "Q100864",
+    "toQid": "Q100867",
+    "fromName": "Hangnyeoul Station",
+    "toName": "Daecheong Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 914
+  },
+  {
+    "fromQid": "Q100867",
+    "toQid": "Q100870",
+    "fromName": "Daecheong Station",
+    "toName": "Irwon Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 1154
+  },
+  {
+    "fromQid": "Q100870",
+    "toQid": "Q46157",
+    "fromName": "Irwon Station",
+    "toName": "Suseo Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 1618
+  },
+  {
+    "fromQid": "Q20941",
+    "toQid": "Q68937",
+    "fromName": "Автовокзал",
+    "toName": "Naebang Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 2235
+  },
+  {
+    "fromQid": "Q20941",
+    "toQid": "Q68927",
+    "fromName": "Автовокзал",
+    "toName": "Banpo Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 677
+  },
+  {
+    "fromQid": "Q46157",
+    "toQid": "Q49096",
+    "fromName": "Suseo Station",
+    "toName": "Garak Market Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 1576
+  },
+  {
+    "fromQid": "Q46170",
+    "toQid": "Q55176531",
+    "fromName": "Bokjeong Station",
+    "toName": "Namwirye station",
+    "lineQid": "Q45086",
+    "lineName": "Seoul Subway Line 8",
+    "lineColor": "#F51361",
+    "distanceMeters": 1399
+  },
+  {
+    "fromQid": "Q46170",
+    "toQid": "Q75348",
+    "fromName": "Bokjeong Station",
+    "toName": "Jangji Station",
+    "lineQid": "Q45086",
+    "lineName": "Seoul Subway Line 8",
+    "lineColor": "#F51361",
+    "distanceMeters": 817
+  },
+  {
+    "fromQid": "Q46184",
+    "toQid": "Q75360",
+    "fromName": "Moran Station",
+    "toName": "Sujin Station",
+    "lineQid": "Q45086",
+    "lineName": "Seoul Subway Line 8",
+    "lineColor": "#F51361",
+    "distanceMeters": 1193
+  },
+  {
+    "fromQid": "Q46351",
+    "toQid": "Q68937",
+    "fromName": "Ису",
+    "toName": "Naebang Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 1021
+  },
+  {
+    "fromQid": "Q46351",
+    "toQid": "Q68944",
+    "fromName": "Ису",
+    "toName": "Namseong Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 1033
+  },
+  {
+    "fromQid": "Q49094",
+    "toQid": "Q75325",
+    "fromName": "Cheonho Station",
+    "toName": "Gangdong-gu Office Station",
+    "lineQid": "Q45086",
+    "lineName": "Seoul Subway Line 8",
+    "lineColor": "#F51361",
+    "distanceMeters": 900
+  },
+  {
+    "fromQid": "Q49093",
+    "toQid": "Q49094",
+    "fromName": "Amsa Station",
+    "toName": "Cheonho Station",
+    "lineQid": "Q45086",
+    "lineName": "Seoul Subway Line 8",
+    "lineColor": "#F51361",
+    "distanceMeters": 1319
+  },
+  {
+    "fromQid": "Q49096",
+    "toQid": "Q75346",
+    "fromName": "Garak Market Station",
+    "toName": "Munjeong Station",
+    "lineQid": "Q45086",
+    "lineName": "Seoul Subway Line 8",
+    "lineColor": "#F51361",
+    "distanceMeters": 878
+  },
+  {
+    "fromQid": "Q49096",
+    "toQid": "Q54938",
+    "fromName": "Garak Market Station",
+    "toName": "National Police Hospital Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 629
+  },
+  {
+    "fromQid": "Q49096",
+    "toQid": "Q75341",
+    "fromName": "Garak Market Station",
+    "toName": "Songpa Station",
+    "lineQid": "Q45086",
+    "lineName": "Seoul Subway Line 8",
+    "lineColor": "#F51361",
+    "distanceMeters": 905
+  },
+  {
+    "fromQid": "Q59856",
+    "toQid": "Q79836",
+    "fromName": "Daegok Station",
+    "toName": "Hwajeong Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 1993
+  },
+  {
+    "fromQid": "Q59856",
+    "toQid": "Q79832",
+    "fromName": "Daegok Station",
+    "toName": "Baekseok Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 2409
+  },
+  {
+    "fromQid": "Q68611",
+    "toQid": "Q68633",
+    "fromName": "Jangam Station",
+    "toName": "Тобонсан",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 1335
+  },
+  {
+    "fromQid": "Q68633",
+    "toQid": "Q68660",
+    "fromName": "Тобонсан",
+    "toName": "Suraksan Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 1541
+  },
+  {
+    "fromQid": "Q68681",
+    "toQid": "Q68696",
+    "fromName": "Новон",
+    "toName": "Junggye Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 1297
+  },
+  {
+    "fromQid": "Q68672",
+    "toQid": "Q68681",
+    "fromName": "Madeul Station",
+    "toName": "Новон",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 1055
+  },
+  {
+    "fromQid": "Q68841",
+    "toQid": "Q68853",
+    "fromName": "Gunja Station",
+    "toName": "Children's Grand Park Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 1139
+  },
+  {
+    "fromQid": "Q68817",
+    "toQid": "Q68841",
+    "fromName": "Junggok Station",
+    "toName": "Gunja Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 1044
+  },
+  {
+    "fromQid": "Q69034",
+    "toQid": "Q69040",
+    "fromName": "Cheonwang Station",
+    "toName": "Онсу",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 1498
+  },
+  {
+    "fromQid": "Q69040",
+    "toQid": "Q69046",
+    "fromName": "Онсу",
+    "toName": "Kkachiul Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 1906
+  },
+  {
+    "fromQid": "Q75355",
+    "toQid": "Q75586",
+    "fromName": "Dandaeogeori Station",
+    "toName": "Sinheung Station",
+    "lineQid": "Q45086",
+    "lineName": "Seoul Subway Line 8",
+    "lineColor": "#F51361",
+    "distanceMeters": 933
+  },
+  {
+    "fromQid": "Q75354",
+    "toQid": "Q75355",
+    "fromName": "Namhansanseong Station",
+    "toName": "Dandaeogeori Station",
+    "lineQid": "Q45086",
+    "lineName": "Seoul Subway Line 8",
+    "lineColor": "#F51361",
+    "distanceMeters": 789
+  },
+  {
+    "fromQid": "Q79830",
+    "toQid": "Q79832",
+    "fromName": "Madu Station",
+    "toName": "Baekseok Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 1366
+  },
+  {
+    "fromQid": "Q79841",
+    "toQid": "Q79949",
+    "fromName": "Jichuk Station",
+    "toName": "Gupabal Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 1327
+  },
+  {
+    "fromQid": "Q79839",
+    "toQid": "Q79841",
+    "fromName": "Samsong station",
+    "toName": "Jichuk Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 1720
+  },
+  {
+    "fromQid": "Q79949",
+    "toQid": "Q79956",
+    "fromName": "Gupabal Station",
+    "toName": "Yeonsinnae Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 2002
+  },
+  {
+    "fromQid": "Q79956",
+    "toQid": "Q79960",
+    "fromName": "Yeonsinnae Station",
+    "toName": "Bulgwang Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 1144
+  },
+  {
+    "fromQid": "Q79960",
+    "toQid": "Q79964",
+    "fromName": "Bulgwang Station",
+    "toName": "Nokbeon Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 1234
+  },
+  {
+    "fromQid": "Q79964",
+    "toQid": "Q79966",
+    "fromName": "Nokbeon Station",
+    "toName": "Hongje Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 1501
+  },
+  {
+    "fromQid": "Q79966",
+    "toQid": "Q79968",
+    "fromName": "Hongje Station",
+    "toName": "Muakjae Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 947
+  },
+  {
+    "fromQid": "Q79968",
+    "toQid": "Q79970",
+    "fromName": "Muakjae Station",
+    "toName": "Dongnimmun Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 1089
+  },
+  {
+    "fromQid": "Q79970",
+    "toQid": "Q79971",
+    "fromName": "Dongnimmun Station",
+    "toName": "Gyeongbokgung Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 1388
+  },
+  {
+    "fromQid": "Q79971",
+    "toQid": "Q79974",
+    "fromName": "Gyeongbokgung Station",
+    "toName": "Анъук",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 1046
+  },
+  {
+    "fromQid": "Q79974",
+    "toQid": "Q79977",
+    "fromName": "Анъук",
+    "toName": "Чонно Сам-га",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 903
+  },
+  {
+    "fromQid": "Q497879",
+    "toQid": "Q497955",
+    "fromName": "Сурисан",
+    "toName": "Санбон",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 1104
+  },
+  {
+    "fromQid": "Q497955",
+    "toQid": "Q54303",
+    "fromName": "Санбон",
+    "toName": "Кымджон",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 1844
+  },
+  {
+    "fromQid": "Q497963",
+    "toQid": "Q626260",
+    "fromName": "Хвехён",
+    "toName": "Мён-дон",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 799
+  },
+  {
+    "fromQid": "Q490723",
+    "toQid": "Q497978",
+    "fromName": "Пёнчхон",
+    "toName": "Индоквон",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 1422
+  },
+  {
+    "fromQid": "Q497978",
+    "toQid": "Q497998",
+    "fromName": "Индоквон",
+    "toName": "Административный комплекс Квачхона",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 2961
+  },
+  {
+    "fromQid": "Q497998",
+    "toQid": "Q498095",
+    "fromName": "Административный комплекс Квачхона",
+    "toName": "Квачхон",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 953
+  },
+  {
+    "fromQid": "Q490691",
+    "toQid": "Q498095",
+    "fromName": "Сеул-Гранд-парк",
+    "toName": "Квачхон",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 896
+  },
+  {
+    "fromQid": "Q100822",
+    "toQid": "Q490018",
+    "fromName": "Yaksu Station",
+    "toName": "Beotigogae Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 774
+  },
+  {
+    "fromQid": "Q100822",
+    "toQid": "Q487797",
+    "fromName": "Yaksu Station",
+    "toName": "Чхонгу",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 765
+  },
+  {
+    "fromQid": "Q107408",
+    "toQid": "Q68841",
+    "fromName": "Achasan station",
+    "toName": "Gunja Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 1070
+  },
+  {
+    "fromQid": "Q107408",
+    "toQid": "Q490871",
+    "fromName": "Achasan station",
+    "toName": "Gwangnaru Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 1441
+  },
+  {
+    "fromQid": "Q128804",
+    "toQid": "Q54272",
+    "fromName": "Aeogae Station",
+    "toName": "Gongdeok Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 1255
+  },
+  {
+    "fromQid": "Q487797",
+    "toQid": "Q498121",
+    "fromName": "Чхонгу",
+    "toName": "Singeumho Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 909
+  },
+  {
+    "fromQid": "Q490005",
+    "toQid": "Q490292",
+    "fromName": "Noksapyeong Station",
+    "toName": "Самгакджи",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 1126
+  },
+  {
+    "fromQid": "Q490455",
+    "toQid": "Q490490",
+    "fromName": "Миасагори",
+    "toName": "Кирым",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 1182
+  },
+  {
+    "fromQid": "Q490455",
+    "toQid": "Q490536",
+    "fromName": "Миасагори",
+    "toName": "Миа",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 1530
+  },
+  {
+    "fromQid": "Q490483",
+    "toQid": "Q490536",
+    "fromName": "Сую",
+    "toName": "Миа",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 1275
+  },
+  {
+    "fromQid": "Q490483",
+    "toQid": "Q490530",
+    "fromName": "Сую",
+    "toName": "Танъгмун",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 1412
+  },
+  {
+    "fromQid": "Q490490",
+    "toQid": "Q497982",
+    "fromName": "Кирым",
+    "toName": "Женский университет Сунъшин",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 1417
+  },
+  {
+    "fromQid": "Q490507",
+    "toQid": "Q49942",
+    "fromName": "Санъге",
+    "toName": "Танъгогэ",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 1106
+  },
+  {
+    "fromQid": "Q490507",
+    "toQid": "Q68681",
+    "fromName": "Санъге",
+    "toName": "Новон",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 1016
+  },
+  {
+    "fromQid": "Q490578",
+    "toQid": "Q497879",
+    "fromName": "Дэями",
+    "toName": "Сурисан",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 2544
+  },
+  {
+    "fromQid": "Q490578",
+    "toQid": "Q490591",
+    "fromName": "Дэями",
+    "toName": "Банвол",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 2166
+  },
+  {
+    "fromQid": "Q490580",
+    "toQid": "Q490591",
+    "fromName": "Саннокку",
+    "toName": "Банвол",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 3446
+  },
+  {
+    "fromQid": "Q490651",
+    "toQid": "Q490932",
+    "fromName": "Gubeundari Station",
+    "toName": "Gil-dong Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 899
+  },
+  {
+    "fromQid": "Q490651",
+    "toQid": "Q490876",
+    "fromName": "Gubeundari Station",
+    "toName": "Myeongil Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 656
+  },
+  {
+    "fromQid": "Q490661",
+    "toQid": "Q490705",
+    "fromName": "Banghwa Station",
+    "toName": "Gaehwasan Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 830
+  },
+  {
+    "fromQid": "Q490673",
+    "toQid": "Q54303",
+    "fromName": "Помке",
+    "toName": "Кымджон",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 2013
+  },
+  {
+    "fromQid": "Q490673",
+    "toQid": "Q490723",
+    "fromName": "Помке",
+    "toName": "Пёнчхон",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 1278
+  },
+  {
+    "fromQid": "Q490681",
+    "toQid": "Q490691",
+    "fromName": "Сеул-реискос-парк",
+    "toName": "Сеул-Гранд-парк",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 940
+  },
+  {
+    "fromQid": "Q490681",
+    "toQid": "Q50007",
+    "fromName": "Сеул-реискос-парк",
+    "toName": "Сонбави",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 1006
+  },
+  {
+    "fromQid": "Q490705",
+    "toQid": "Q54263",
+    "fromName": "Gaehwasan Station",
+    "toName": "Gimpo International Airport Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 1177
+  },
+  {
+    "fromQid": "Q490826",
+    "toQid": "Q490841",
+    "fromName": "Majang Station",
+    "toName": "Dapsimni Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 838
+  },
+  {
+    "fromQid": "Q490685",
+    "toQid": "Q490833",
+    "fromName": "Ujangsan Station",
+    "toName": "Balsan Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 1084
+  },
+  {
+    "fromQid": "Q490833",
+    "toQid": "Q490915",
+    "fromName": "Balsan Station",
+    "toName": "Magok Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 1055
+  },
+  {
+    "fromQid": "Q490841",
+    "toQid": "Q498140",
+    "fromName": "Dapsimni Station",
+    "toName": "Janghanpyeong Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 1142
+  },
+  {
+    "fromQid": "Q490845",
+    "toQid": "Q490897",
+    "fromName": "Bangi Station",
+    "toName": "Olympic Park Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 948
+  },
+  {
+    "fromQid": "Q490845",
+    "toQid": "Q49095",
+    "fromName": "Bangi Station",
+    "toName": "Ogeum Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 767
+  },
+  {
+    "fromQid": "Q490849",
+    "toQid": "Q490973",
+    "fromName": "Godeok Station",
+    "toName": "Sangil-dong Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 1045
+  },
+  {
+    "fromQid": "Q490849",
+    "toQid": "Q490876",
+    "fromName": "Godeok Station",
+    "toName": "Myeongil Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 991
+  },
+  {
+    "fromQid": "Q490871",
+    "toQid": "Q49094",
+    "fromName": "Gwangnaru Station",
+    "toName": "Cheonho Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 1930
+  },
+  {
+    "fromQid": "Q490880",
+    "toQid": "Q498101",
+    "fromName": "Geoyeo Station",
+    "toName": "Gaerong Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 924
+  },
+  {
+    "fromQid": "Q490880",
+    "toQid": "Q490921",
+    "fromName": "Geoyeo Station",
+    "toName": "Macheon Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 830
+  },
+  {
+    "fromQid": "Q490932",
+    "toQid": "Q490969",
+    "fromName": "Gil-dong Station",
+    "toName": "Gangdong Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 719
+  },
+  {
+    "fromQid": "Q49094",
+    "toQid": "Q490969",
+    "fromName": "Cheonho Station",
+    "toName": "Gangdong Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 803
+  },
+  {
+    "fromQid": "Q490969",
+    "toQid": "Q498151",
+    "fromName": "Gangdong Station",
+    "toName": "Dunchon-dong Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 959
+  },
+  {
+    "fromQid": "Q490292",
+    "toQid": "Q497868",
+    "fromName": "Самгакджи",
+    "toName": "Синёнъсан",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 887
+  },
+  {
+    "fromQid": "Q497868",
+    "toQid": "Q58957",
+    "fromName": "Синёнъсан",
+    "toName": "Ичхон",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 867
+  },
+  {
+    "fromQid": "Q490292",
+    "toQid": "Q497888",
+    "fromName": "Самгакджи",
+    "toName": "Женский университет Соокмюнъ",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 1019
+  },
+  {
+    "fromQid": "Q490545",
+    "toQid": "Q497926",
+    "fromName": "Тондэмун",
+    "toName": "Хехва",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 1423
+  },
+  {
+    "fromQid": "Q497926",
+    "toQid": "Q497936",
+    "fromName": "Хехва",
+    "toName": "Университет Хансун",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 781
+  },
+  {
+    "fromQid": "Q497936",
+    "toQid": "Q497982",
+    "fromName": "Университет Хансун",
+    "toName": "Женский университет Сунъшин",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 1011
+  },
+  {
+    "fromQid": "Q49095",
+    "toQid": "Q498101",
+    "fromName": "Ogeum Station",
+    "toName": "Gaerong Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 750
+  },
+  {
+    "fromQid": "Q490270",
+    "toQid": "Q498132",
+    "fromName": "Dolgoji Station",
+    "toName": "Сокке",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 910
+  },
+  {
+    "fromQid": "Q498132",
+    "toQid": "Q68716",
+    "fromName": "Сокке",
+    "toName": "Taereung Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 973
+  },
+  {
+    "fromQid": "Q498140",
+    "toQid": "Q68841",
+    "fromName": "Janghanpyeong Station",
+    "toName": "Gunja Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 1481
+  },
+  {
+    "fromQid": "Q490897",
+    "toQid": "Q498151",
+    "fromName": "Olympic Park Station",
+    "toName": "Dunchon-dong Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 1374
+  },
+  {
+    "fromQid": "Q490554",
+    "toQid": "Q50007",
+    "fromName": "Намтэрён",
+    "toName": "Сонбави",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 1755
+  },
+  {
+    "fromQid": "Q490245",
+    "toQid": "Q54263",
+    "fromName": "Songjeong Station",
+    "toName": "Gimpo International Airport Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 991
+  },
+  {
+    "fromQid": "Q54263",
+    "toQid": "Q59984",
+    "fromName": "Gimpo International Airport Station",
+    "toName": "Magongnaru Station",
+    "lineQid": "Q487643",
+    "lineName": "Аэропортовская железная дорога",
+    "lineColor": "#3681B7",
+    "distanceMeters": 2537
+  },
+  {
+    "fromQid": "Q54261",
+    "toQid": "Q54263",
+    "fromName": "Gyeyang Station",
+    "toName": "Gimpo International Airport Station",
+    "lineQid": "Q487643",
+    "lineName": "Аэропортовская железная дорога",
+    "lineColor": "#3681B7",
+    "distanceMeters": 5765
+  },
+  {
+    "fromQid": "Q100804",
+    "toQid": "Q626260",
+    "fromName": "Чхунъмуро",
+    "toName": "Мён-дон",
+    "lineQid": "Q489253",
+    "lineName": "Четвёртая линия",
+    "lineColor": "#32A1C8",
+    "distanceMeters": 692
+  },
+  {
+    "fromQid": "Q490281",
+    "toQid": "Q79956",
+    "fromName": "Dokbawi Station",
+    "toName": "Yeonsinnae Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 1008
+  },
+  {
+    "fromQid": "Q490250",
+    "toQid": "Q79956",
+    "fromName": "Gusan Station",
+    "toName": "Yeonsinnae Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 902
+  },
+  {
+    "fromQid": "Q490281",
+    "toQid": "Q79960",
+    "fromName": "Dokbawi Station",
+    "toName": "Bulgwang Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 912
+  },
+  {
+    "fromQid": "Q488095",
+    "toQid": "Q79960",
+    "fromName": "Yeokchon Station",
+    "toName": "Bulgwang Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 792
+  },
+  {
+    "fromQid": "Q100804",
+    "toQid": "Q626260",
+    "fromName": "Чхунъмуро",
+    "toName": "Мён-дон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 692
+  },
+  {
+    "fromQid": "Q100804",
+    "toQid": "Q100817",
+    "fromName": "Чхунъмуро",
+    "toName": "Dongguk University Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1008
+  },
+  {
+    "fromQid": "Q100822",
+    "toQid": "Q100830",
+    "fromName": "Yaksu Station",
+    "toName": "Geumho Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 849
+  },
+  {
+    "fromQid": "Q100817",
+    "toQid": "Q100822",
+    "fromName": "Dongguk University Station",
+    "toName": "Yaksu Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 685
+  },
+  {
+    "fromQid": "Q100852",
+    "toQid": "Q100856",
+    "fromName": "Yangjae Station",
+    "toName": "Maebong Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1164
+  },
+  {
+    "fromQid": "Q100848",
+    "toQid": "Q100852",
+    "fromName": "Nambu Bus Terminal Station",
+    "toName": "Yangjae Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1561
+  },
+  {
+    "fromQid": "Q20941",
+    "toQid": "Q60053",
+    "fromName": "Автовокзал",
+    "toName": "Тонджак",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2163
+  },
+  {
+    "fromQid": "Q20941",
+    "toQid": "Q53000",
+    "fromName": "Автовокзал",
+    "toName": "Синнонхён",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1770
+  },
+  {
+    "fromQid": "Q31038",
+    "toQid": "Q486846",
+    "fromName": "Jeongja Station",
+    "toName": "Pangyo Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 3178
+  },
+  {
+    "fromQid": "Q31038",
+    "toQid": "Q46193",
+    "fromName": "Jeongja Station",
+    "toName": "Migeum Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1814
+  },
+  {
+    "fromQid": "Q31038",
+    "toQid": "Q46201",
+    "fromName": "Jeongja Station",
+    "toName": "Sunae Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1469
+  },
+  {
+    "fromQid": "Q100830",
+    "toQid": "Q34696",
+    "fromName": "Geumho Station",
+    "toName": "Oksu Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 859
+  },
+  {
+    "fromQid": "Q100834",
+    "toQid": "Q34696",
+    "fromName": "Apgujeong Station",
+    "toName": "Oksu Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1687
+  },
+  {
+    "fromQid": "Q46122",
+    "toQid": "Q46133",
+    "fromName": "Hanti Station",
+    "toName": "Dogok Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 630
+  },
+  {
+    "fromQid": "Q46133",
+    "toQid": "Q491571",
+    "fromName": "Dogok Station",
+    "toName": "Guryong Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 571
+  },
+  {
+    "fromQid": "Q100860",
+    "toQid": "Q46133",
+    "fromName": "Daechi Station",
+    "toName": "Dogok Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 815
+  },
+  {
+    "fromQid": "Q100856",
+    "toQid": "Q46133",
+    "fromName": "Maebong Station",
+    "toName": "Dogok Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 881
+  },
+  {
+    "fromQid": "Q46157",
+    "toQid": "Q46196",
+    "fromName": "Suseo Station",
+    "toName": "Daemosan Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2615
+  },
+  {
+    "fromQid": "Q46157",
+    "toQid": "Q46170",
+    "fromName": "Suseo Station",
+    "toName": "Bokjeong Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2842
+  },
+  {
+    "fromQid": "Q46170",
+    "toQid": "Q46176",
+    "fromName": "Bokjeong Station",
+    "toName": "Gachon University Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2564
+  },
+  {
+    "fromQid": "Q46176",
+    "toQid": "Q46180",
+    "fromName": "Gachon University Station",
+    "toName": "Taepyeong Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 932
+  },
+  {
+    "fromQid": "Q46180",
+    "toQid": "Q46184",
+    "fromName": "Taepyeong Station",
+    "toName": "Moran Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 908
+  },
+  {
+    "fromQid": "Q46184",
+    "toQid": "Q46186",
+    "fromName": "Moran Station",
+    "toName": "Yatap Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2231
+  },
+  {
+    "fromQid": "Q46186",
+    "toQid": "Q46188",
+    "fromName": "Yatap Station",
+    "toName": "Imae Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1736
+  },
+  {
+    "fromQid": "Q46190",
+    "toQid": "Q46201",
+    "fromName": "Seohyeon Station",
+    "toName": "Sunae Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1081
+  },
+  {
+    "fromQid": "Q46188",
+    "toQid": "Q46190",
+    "fromName": "Imae Station",
+    "toName": "Seohyeon Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1262
+  },
+  {
+    "fromQid": "Q21025128",
+    "toQid": "Q46193",
+    "fromName": "Dongcheon Station",
+    "toName": "Migeum Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1449
+  },
+  {
+    "fromQid": "Q46193",
+    "toQid": "Q490258",
+    "fromName": "Migeum Station",
+    "toName": "Ori Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1135
+  },
+  {
+    "fromQid": "Q46351",
+    "toQid": "Q60053",
+    "fromName": "Ису",
+    "toName": "Тонджак",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1676
+  },
+  {
+    "fromQid": "Q490234",
+    "toQid": "Q490254",
+    "fromName": "Ыйджонбу",
+    "toName": "Хверён",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1554
+  },
+  {
+    "fromQid": "Q490254",
+    "toQid": "Q68633",
+    "fromName": "Хверён",
+    "toName": "Тобонсан",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 3857
+  },
+  {
+    "fromQid": "Q17226",
+    "toQid": "Q490258",
+    "fromName": "Jukjeon Station",
+    "toName": "Ori Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1696
+  },
+  {
+    "fromQid": "Q490292",
+    "toQid": "Q497868",
+    "fromName": "Самгакджи",
+    "toName": "Синёнъсан",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 887
+  },
+  {
+    "fromQid": "Q490292",
+    "toQid": "Q497888",
+    "fromName": "Самгакджи",
+    "toName": "Женский университет Соокмюнъ",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1019
+  },
+  {
+    "fromQid": "Q490455",
+    "toQid": "Q490536",
+    "fromName": "Миасагори",
+    "toName": "Миа",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1530
+  },
+  {
+    "fromQid": "Q490455",
+    "toQid": "Q490490",
+    "fromName": "Миасагори",
+    "toName": "Кирым",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1182
+  },
+  {
+    "fromQid": "Q490483",
+    "toQid": "Q490536",
+    "fromName": "Сую",
+    "toName": "Миа",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1275
+  },
+  {
+    "fromQid": "Q490483",
+    "toQid": "Q490530",
+    "fromName": "Сую",
+    "toName": "Танъгмун",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1412
+  },
+  {
+    "fromQid": "Q490490",
+    "toQid": "Q497982",
+    "fromName": "Кирым",
+    "toName": "Женский университет Сунъшин",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1417
+  },
+  {
+    "fromQid": "Q490507",
+    "toQid": "Q49942",
+    "fromName": "Санъге",
+    "toName": "Танъгогэ",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1106
+  },
+  {
+    "fromQid": "Q490507",
+    "toQid": "Q68681",
+    "fromName": "Санъге",
+    "toName": "Новон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1016
+  },
+  {
+    "fromQid": "Q490554",
+    "toQid": "Q50007",
+    "fromName": "Намтэрён",
+    "toName": "Сонбави",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1755
+  },
+  {
+    "fromQid": "Q490580",
+    "toQid": "Q497955",
+    "fromName": "Саннокку",
+    "toName": "Санбон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 8520
+  },
+  {
+    "fromQid": "Q490580",
+    "toQid": "Q497905",
+    "fromName": "Саннокку",
+    "toName": "Чунан",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2864
+  },
+  {
+    "fromQid": "Q490597",
+    "toQid": "Q497905",
+    "fromName": "Чходжи",
+    "toName": "Чунан",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2915
+  },
+  {
+    "fromQid": "Q490597",
+    "toQid": "Q53566435",
+    "fromName": "Чходжи",
+    "toName": "Seonbu Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1567
+  },
+  {
+    "fromQid": "Q490597",
+    "toQid": "Q51275679",
+    "fromName": "Чходжи",
+    "toName": "Siu Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1246
+  },
+  {
+    "fromQid": "Q490597",
+    "toQid": "Q497991",
+    "fromName": "Чходжи",
+    "toName": "Ансан",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1728
+  },
+  {
+    "fromQid": "Q490673",
+    "toQid": "Q54303",
+    "fromName": "Помке",
+    "toName": "Кымджон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2013
+  },
+  {
+    "fromQid": "Q490673",
+    "toQid": "Q490723",
+    "fromName": "Помке",
+    "toName": "Пёнчхон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1278
+  },
+  {
+    "fromQid": "Q490681",
+    "toQid": "Q50007",
+    "fromName": "Сеул-реискос-парк",
+    "toName": "Сонбави",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1006
+  },
+  {
+    "fromQid": "Q490681",
+    "toQid": "Q490691",
+    "fromName": "Сеул-реискос-парк",
+    "toName": "Сеул-Гранд-парк",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 940
+  },
+  {
+    "fromQid": "Q490691",
+    "toQid": "Q498095",
+    "fromName": "Сеул-Гранд-парк",
+    "toName": "Квачхон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 896
+  },
+  {
+    "fromQid": "Q490723",
+    "toQid": "Q497978",
+    "fromName": "Пёнчхон",
+    "toName": "Индоквон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1422
+  },
+  {
+    "fromQid": "Q490973",
+    "toQid": "Q79771814",
+    "fromName": "Sangil-dong Station",
+    "toName": "Gangil Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 892
+  },
+  {
+    "fromQid": "Q490849",
+    "toQid": "Q490973",
+    "fromName": "Godeok Station",
+    "toName": "Sangil-dong Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1045
+  },
+  {
+    "fromQid": "Q497926",
+    "toQid": "Q497936",
+    "fromName": "Хехва",
+    "toName": "Университет Хансун",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 781
+  },
+  {
+    "fromQid": "Q497936",
+    "toQid": "Q497982",
+    "fromName": "Университет Хансун",
+    "toName": "Женский университет Сунъшин",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1011
+  },
+  {
+    "fromQid": "Q497955",
+    "toQid": "Q54303",
+    "fromName": "Санбон",
+    "toName": "Кымджон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1844
+  },
+  {
+    "fromQid": "Q497963",
+    "toQid": "Q626260",
+    "fromName": "Хвехён",
+    "toName": "Мён-дон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 799
+  },
+  {
+    "fromQid": "Q497978",
+    "toQid": "Q497998",
+    "fromName": "Индоквон",
+    "toName": "Административный комплекс Квачхона",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2961
+  },
+  {
+    "fromQid": "Q490469",
+    "toQid": "Q497991",
+    "fromName": "Чонван",
+    "toName": "Ансан",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 4874
+  },
+  {
+    "fromQid": "Q490346",
+    "toQid": "Q497991",
+    "fromName": "Синилончхон",
+    "toName": "Ансан",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2201
+  },
+  {
+    "fromQid": "Q497998",
+    "toQid": "Q498095",
+    "fromName": "Административный комплекс Квачхона",
+    "toName": "Квачхон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 953
+  },
+  {
+    "fromQid": "Q107060673",
+    "toQid": "Q49942",
+    "fromName": "Byeollae Byeolgaram Station",
+    "toName": "Танъгогэ",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 3283
+  },
+  {
+    "fromQid": "Q54263",
+    "toQid": "Q97338594",
+    "fromName": "Gimpo International Airport Station",
+    "toName": "Wonjong station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 4288
+  },
+  {
+    "fromQid": "Q54263",
+    "toQid": "Q59984",
+    "fromName": "Gimpo International Airport Station",
+    "toName": "Magongnaru Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2537
+  },
+  {
+    "fromQid": "Q59850",
+    "toQid": "Q59856",
+    "fromName": "Haengsin Station",
+    "toName": "Daegok Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2916
+  },
+  {
+    "fromQid": "Q59856",
+    "toQid": "Q79956",
+    "fromName": "Daegok Station",
+    "toName": "Yeonsinnae Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 9850
+  },
+  {
+    "fromQid": "Q490310",
+    "toQid": "Q68633",
+    "fromName": "Тобон",
+    "toName": "Тобонсан",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1144
+  },
+  {
+    "fromQid": "Q490237",
+    "toQid": "Q68633",
+    "fromName": "Манвольса",
+    "toName": "Тобонсан",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2321
+  },
+  {
+    "fromQid": "Q79799",
+    "toQid": "Q79805",
+    "fromName": "Daehwa Station",
+    "toName": "Juyeop Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1379
+  },
+  {
+    "fromQid": "Q79956",
+    "toQid": "Q79960",
+    "fromName": "Yeonsinnae Station",
+    "toName": "Bulgwang Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1144
+  },
+  {
+    "fromQid": "Q79949",
+    "toQid": "Q79956",
+    "fromName": "Gupabal Station",
+    "toName": "Yeonsinnae Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2002
+  },
+  {
+    "fromQid": "Q123158798",
+    "toQid": "Q46157",
+    "fromName": "Seongnam Station (Gyeonggi)",
+    "toName": "Suseo Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 10369
+  },
+  {
+    "fromQid": "Q109460545",
+    "toQid": "Q497998",
+    "fromName": "Gwacheon Information Town Station",
+    "toName": "Административный комплекс Квачхона",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1811
+  },
+  {
+    "fromQid": "Q490350",
+    "toQid": "Q490563",
+    "fromName": "Соса",
+    "toName": "Чун-дон",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2759
+  },
+  {
+    "fromQid": "Q490563",
+    "toQid": "Q69067",
+    "fromName": "Чун-дон",
+    "toName": "Bucheon City Hall Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2010
+  },
+  {
+    "fromQid": "Q488259",
+    "toQid": "Q490909",
+    "fromName": "Синджон-негори",
+    "toName": "Ккачхисан",
+    "lineQid": "Q17501",
+    "lineName": "Вторая линия (Сеульский метрополитен)",
+    "lineColor": "#33A23D",
+    "distanceMeters": 1405
+  },
+  {
+    "fromQid": "Q490897",
+    "toQid": "Q7521876",
+    "fromName": "Olympic Park Station",
+    "toName": "Hanseong Baekje station",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 1294
+  },
+  {
+    "fromQid": "Q490897",
+    "toQid": "Q7105321",
+    "fromName": "Olympic Park Station",
+    "toName": "Dunchon–Oryun Station",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 782
+  },
+  {
+    "fromQid": "Q498126",
+    "toQid": "Q59998",
+    "fromName": "Yeouido Station",
+    "toName": "National Assembly Station",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 971
+  },
+  {
+    "fromQid": "Q498126",
+    "toQid": "Q60000",
+    "fromName": "Yeouido Station",
+    "toName": "Saetgang Station",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 576
+  },
+  {
+    "fromQid": "Q50011",
+    "toQid": "Q54345",
+    "fromName": "Dorasan Station",
+    "toName": "Imjingang Station",
+    "lineQid": "Q17488",
+    "lineName": "Кёнъинсон",
+    "lineColor": null,
+    "distanceMeters": 3451
+  },
+  {
+    "fromQid": "Q4855180",
+    "toQid": "Q75339",
+    "fromName": "Songpanaru station",
+    "toName": "Seokchon Station",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 841
+  },
+  {
+    "fromQid": "Q4841268",
+    "toQid": "Q75339",
+    "fromName": "Seokchon Ancient Tomb station",
+    "toName": "Seokchon Station",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 965
+  },
+  {
+    "fromQid": "Q137175",
+    "toQid": "Q54328",
+    "fromName": "Токсан",
+    "toName": "Касан-Диджитал-Комплекс",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1901
+  },
+  {
+    "fromQid": "Q137238",
+    "toQid": "Q137240",
+    "fromName": "Osan College Station",
+    "toName": "Sema Station",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 2662
+  },
+  {
+    "fromQid": "Q137240",
+    "toQid": "Q54309",
+    "fromName": "Sema Station",
+    "toName": "Byeongjeom Station",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 2318
+  },
+  {
+    "fromQid": "Q20950",
+    "toQid": "Q54299",
+    "fromName": "Кванмён",
+    "toName": "Кымчхонгу-Офис",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 4430
+  },
+  {
+    "fromQid": "Q487794",
+    "toQid": "Q490545",
+    "fromName": "Тонмё",
+    "toName": "Тондэмун",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 537
+  },
+  {
+    "fromQid": "Q49095",
+    "toQid": "Q54938",
+    "fromName": "Ogeum Station",
+    "toName": "National Police Hospital Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 764
+  },
+  {
+    "fromQid": "Q53000",
+    "toQid": "Q68920",
+    "fromName": "Синнонхён",
+    "toName": "Nonhyeon Station",
+    "lineQid": "Q20388",
+    "lineName": "Син Пундан",
+    "lineColor": "#C82127",
+    "distanceMeters": 789
+  },
+  {
+    "fromQid": "Q79805",
+    "toQid": "Q79827",
+    "fromName": "Juyeop Station",
+    "toName": "Jeongbalsan Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 1576
+  },
+  {
+    "fromQid": "Q79799",
+    "toQid": "Q79805",
+    "fromName": "Daehwa Station",
+    "toName": "Juyeop Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 1379
+  },
+  {
+    "fromQid": "Q79827",
+    "toQid": "Q79830",
+    "fromName": "Jeongbalsan Station",
+    "toName": "Madu Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 919
+  },
+  {
+    "fromQid": "Q79836",
+    "toQid": "Q79837",
+    "fromName": "Hwajeong Station",
+    "toName": "Wondang Station",
+    "lineQid": "Q20393",
+    "lineName": "Третья линия",
+    "lineColor": "#FE5B10",
+    "distanceMeters": 2271
+  },
+  {
+    "fromQid": "Q137168",
+    "toQid": "Q498126",
+    "fromName": "Синил",
+    "toName": "Yeouido Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 788
+  },
+  {
+    "fromQid": "Q137168",
+    "toQid": "Q498159",
+    "fromName": "Синил",
+    "toName": "Yeongdeungpo Market Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 1269
+  },
+  {
+    "fromQid": "Q278103",
+    "toQid": "Q490018",
+    "fromName": "Hangangjin Station",
+    "toName": "Beotigogae Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 1016
+  },
+  {
+    "fromQid": "Q278103",
+    "toQid": "Q490082",
+    "fromName": "Hangangjin Station",
+    "toName": "Itaewon Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 883
+  },
+  {
+    "fromQid": "Q487794",
+    "toQid": "Q490612",
+    "fromName": "Тонмё",
+    "toName": "Changsin Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 840
+  },
+  {
+    "fromQid": "Q487862",
+    "toQid": "Q498108",
+    "fromName": "Seodaemun Station",
+    "toName": "Кванхвамун",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 1090
+  },
+  {
+    "fromQid": "Q487866",
+    "toQid": "Q490305",
+    "fromName": "Saejeol Station",
+    "toName": "Eungam Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 821
+  },
+  {
+    "fromQid": "Q487866",
+    "toQid": "Q490276",
+    "fromName": "Saejeol Station",
+    "toName": "Jeungsan Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 873
+  },
+  {
+    "fromQid": "Q488028",
+    "toQid": "Q490891",
+    "fromName": "Anam Station",
+    "toName": "Bomun Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 837
+  },
+  {
+    "fromQid": "Q488028",
+    "toQid": "Q488478",
+    "fromName": "Anam Station",
+    "toName": "Korea University Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 787
+  },
+  {
+    "fromQid": "Q488095",
+    "toQid": "Q490305",
+    "fromName": "Yeokchon Station",
+    "toName": "Eungam Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 1074
+  },
+  {
+    "fromQid": "Q488478",
+    "toQid": "Q490057",
+    "fromName": "Korea University Station",
+    "toName": "Wolgok Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 1349
+  },
+  {
+    "fromQid": "Q489998",
+    "toQid": "Q68716",
+    "fromName": "Hwarangdae Station",
+    "toName": "Taereung Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 838
+  },
+  {
+    "fromQid": "Q489998",
+    "toQid": "Q490031",
+    "fromName": "Hwarangdae Station",
+    "toName": "Bonghwasan Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 650
+  },
+  {
+    "fromQid": "Q490005",
+    "toQid": "Q490082",
+    "fromName": "Noksapyeong Station",
+    "toName": "Itaewon Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 638
+  },
+  {
+    "fromQid": "Q490011",
+    "toQid": "Q490026",
+    "fromName": "Daeheung Station",
+    "toName": "Gwangheungchang Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 907
+  },
+  {
+    "fromQid": "Q490011",
+    "toQid": "Q54272",
+    "fromName": "Daeheung Station",
+    "toName": "Gongdeok Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 943
+  },
+  {
+    "fromQid": "Q490026",
+    "toQid": "Q490885",
+    "fromName": "Gwangheungchang Station",
+    "toName": "Sangsu Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 833
+  },
+  {
+    "fromQid": "Q490031",
+    "toQid": "Q700159",
+    "fromName": "Bonghwasan Station",
+    "toName": "Sinnae Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 1159
+  },
+  {
+    "fromQid": "Q490057",
+    "toQid": "Q490291",
+    "fromName": "Wolgok Station",
+    "toName": "Sangwolgok Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 768
+  },
+  {
+    "fromQid": "Q490074",
+    "toQid": "Q490286",
+    "fromName": "World Cup Stadium Station (Seoul)",
+    "toName": "Mapo-gu Office Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 734
+  },
+  {
+    "fromQid": "Q490074",
+    "toQid": "Q54265",
+    "fromName": "World Cup Stadium Station (Seoul)",
+    "toName": "Digital Media City Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 781
+  },
+  {
+    "fromQid": "Q490245",
+    "toQid": "Q490915",
+    "fromName": "Songjeong Station",
+    "toName": "Magok Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 1192
+  },
+  {
+    "fromQid": "Q490250",
+    "toQid": "Q490305",
+    "fromName": "Gusan Station",
+    "toName": "Eungam Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 1459
+  },
+  {
+    "fromQid": "Q490270",
+    "toQid": "Q490291",
+    "fromName": "Dolgoji Station",
+    "toName": "Sangwolgok Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 848
+  },
+  {
+    "fromQid": "Q490276",
+    "toQid": "Q54265",
+    "fromName": "Jeungsan Station",
+    "toName": "Digital Media City Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 1103
+  },
+  {
+    "fromQid": "Q490286",
+    "toQid": "Q490301",
+    "fromName": "Mapo-gu Office Station",
+    "toName": "Mangwon Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 1060
+  },
+  {
+    "fromQid": "Q490461",
+    "toQid": "Q490909",
+    "fromName": "Sinjeong Station",
+    "toName": "Ккачхисан",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 1126
+  },
+  {
+    "fromQid": "Q490461",
+    "toQid": "Q490860",
+    "fromName": "Sinjeong Station",
+    "toName": "Mok-dong Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 764
+  },
+  {
+    "fromQid": "Q490612",
+    "toQid": "Q490891",
+    "fromName": "Changsin Station",
+    "toName": "Bomun Station",
+    "lineQid": "Q92549",
+    "lineName": "Шестая линия",
+    "lineColor": "#C55C1D",
+    "distanceMeters": 784
+  },
+  {
+    "fromQid": "Q490655",
+    "toQid": "Q498126",
+    "fromName": "Yeouinaru Station",
+    "toName": "Yeouido Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 969
+  },
+  {
+    "fromQid": "Q490655",
+    "toQid": "Q490926",
+    "fromName": "Yeouinaru Station",
+    "toName": "Mapo Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 1833
+  },
+  {
+    "fromQid": "Q490685",
+    "toQid": "Q490866",
+    "fromName": "Ujangsan Station",
+    "toName": "Hwagok Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 873
+  },
+  {
+    "fromQid": "Q490836",
+    "toQid": "Q498121",
+    "fromName": "Haengdang Station",
+    "toName": "Singeumho Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 832
+  },
+  {
+    "fromQid": "Q490855",
+    "toQid": "Q490860",
+    "fromName": "Omokgyo Station",
+    "toName": "Mok-dong Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 926
+  },
+  {
+    "fromQid": "Q490855",
+    "toQid": "Q56142",
+    "fromName": "Omokgyo Station",
+    "toName": "Yangpyeong Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 975
+  },
+  {
+    "fromQid": "Q490866",
+    "toQid": "Q490909",
+    "fromName": "Hwagok Station",
+    "toName": "Ккачхисан",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 1247
+  },
+  {
+    "fromQid": "Q490926",
+    "toQid": "Q54272",
+    "fromName": "Mapo Station",
+    "toName": "Gongdeok Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 576
+  },
+  {
+    "fromQid": "Q68970",
+    "toQid": "Q68981",
+    "fromName": "Jangseungbaegi Station",
+    "toName": "Sindaebangsamgeori Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 1106
+  },
+  {
+    "fromQid": "Q54265",
+    "toQid": "Q59984",
+    "fromName": "Digital Media City Station",
+    "toName": "Magongnaru Station",
+    "lineQid": "Q487643",
+    "lineName": "Аэропортовская железная дорога",
+    "lineColor": "#3681B7",
+    "distanceMeters": 6458
+  },
+  {
+    "fromQid": "Q487828",
+    "toQid": "Q54272",
+    "fromName": "Hyochang Park Station",
+    "toName": "Gongdeok Station",
+    "lineQid": "Q18233162",
+    "lineName": "Metro Gyeongui–Jungang Line",
+    "lineColor": "#77C4A3",
+    "distanceMeters": 848
+  },
+  {
+    "fromQid": "Q68988",
+    "toQid": "Q85979732",
+    "fromName": "Boramae Station",
+    "toName": "Boramae Park Station",
+    "lineQid": "Q3832768",
+    "lineName": "Sillim Line",
+    "lineColor": "#6789CA",
+    "distanceMeters": 649
+  },
+  {
+    "fromQid": "Q68988",
+    "toQid": "Q85980669",
+    "fromName": "Boramae Station",
+    "toName": "Seoul Regional Military Manpower Administration Station",
+    "lineQid": "Q3832768",
+    "lineName": "Sillim Line",
+    "lineColor": "#6789CA",
+    "distanceMeters": 590
+  },
+  {
+    "fromQid": "Q79836",
+    "toQid": "Q79837",
+    "fromName": "Hwajeong Station",
+    "toName": "Wondang Station",
+    "lineQid": "Q626574",
+    "lineName": "Ilsan Line",
+    "lineColor": "#EF7C1C",
+    "distanceMeters": 2271
+  },
+  {
+    "fromQid": "Q59856",
+    "toQid": "Q79836",
+    "fromName": "Daegok Station",
+    "toName": "Hwajeong Station",
+    "lineQid": "Q626574",
+    "lineName": "Ilsan Line",
+    "lineColor": "#EF7C1C",
+    "distanceMeters": 1993
+  },
+  {
+    "fromQid": "Q20301",
+    "toQid": "Q69082",
+    "fromName": "Bupyeong-gu Office Station",
+    "toName": "Gulpocheon Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 979
+  },
+  {
+    "fromQid": "Q20301",
+    "toQid": "Q23994867",
+    "fromName": "Bupyeong-gu Office Station",
+    "toName": "Sangok Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 1502
+  },
+  {
+    "fromQid": "Q46072",
+    "toQid": "Q68897",
+    "fromName": "Gangnam-gu Office Station",
+    "toName": "Cheongdam Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 956
+  },
+  {
+    "fromQid": "Q46072",
+    "toQid": "Q68914",
+    "fromName": "Gangnam-gu Office Station",
+    "toName": "Hak-dong Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 922
+  },
+  {
+    "fromQid": "Q108604741",
+    "toQid": "Q49093",
+    "fromName": "Amsa History Park Station",
+    "toName": "Amsa Station",
+    "lineQid": "Q45086",
+    "lineName": "Seoul Subway Line 8",
+    "lineColor": "#F51361",
+    "distanceMeters": 1050
+  },
+  {
+    "fromQid": "Q49995",
+    "toQid": "Q68790",
+    "fromName": "Sangbong Station",
+    "toName": "Junghwa Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 965
+  },
+  {
+    "fromQid": "Q49995",
+    "toQid": "Q68797",
+    "fromName": "Sangbong Station",
+    "toName": "Myeonmok Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 789
+  },
+  {
+    "fromQid": "Q68660",
+    "toQid": "Q68672",
+    "fromName": "Suraksan Station",
+    "toName": "Madeul Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 1468
+  },
+  {
+    "fromQid": "Q68696",
+    "toQid": "Q68702",
+    "fromName": "Junggye Station",
+    "toName": "Hagye Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 988
+  },
+  {
+    "fromQid": "Q68702",
+    "toQid": "Q68708",
+    "fromName": "Hagye Station",
+    "toName": "Gongneung Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 1283
+  },
+  {
+    "fromQid": "Q68708",
+    "toQid": "Q68716",
+    "fromName": "Gongneung Station",
+    "toName": "Taereung Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 903
+  },
+  {
+    "fromQid": "Q68716",
+    "toQid": "Q68781",
+    "fromName": "Taereung Station",
+    "toName": "Meokgol Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 815
+  },
+  {
+    "fromQid": "Q68781",
+    "toQid": "Q68790",
+    "fromName": "Meokgol Station",
+    "toName": "Junghwa Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 904
+  },
+  {
+    "fromQid": "Q68797",
+    "toQid": "Q68804",
+    "fromName": "Myeonmok Station",
+    "toName": "Sagajeong Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 868
+  },
+  {
+    "fromQid": "Q68804",
+    "toQid": "Q68811",
+    "fromName": "Sagajeong Station",
+    "toName": "Yongmasan Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 816
+  },
+  {
+    "fromQid": "Q68811",
+    "toQid": "Q68817",
+    "fromName": "Yongmasan Station",
+    "toName": "Junggok Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 892
+  },
+  {
+    "fromQid": "Q68866",
+    "toQid": "Q68897",
+    "fromName": "Jayang Station",
+    "toName": "Cheongdam Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 1902
+  },
+  {
+    "fromQid": "Q68914",
+    "toQid": "Q68920",
+    "fromName": "Hak-dong Station",
+    "toName": "Nonhyeon Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 968
+  },
+  {
+    "fromQid": "Q68920",
+    "toQid": "Q68927",
+    "fromName": "Nonhyeon Station",
+    "toName": "Banpo Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 922
+  },
+  {
+    "fromQid": "Q68944",
+    "toQid": "Q68957",
+    "fromName": "Namseong Station",
+    "toName": "Soongsil University Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 1998
+  },
+  {
+    "fromQid": "Q68957",
+    "toQid": "Q68961",
+    "fromName": "Soongsil University Station",
+    "toName": "Sangdo Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 917
+  },
+  {
+    "fromQid": "Q68961",
+    "toQid": "Q68970",
+    "fromName": "Sangdo Station",
+    "toName": "Jangseungbaegi Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 790
+  },
+  {
+    "fromQid": "Q68981",
+    "toQid": "Q68988",
+    "fromName": "Sindaebangsamgeori Station",
+    "toName": "Boramae Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 736
+  },
+  {
+    "fromQid": "Q68988",
+    "toQid": "Q69002",
+    "fromName": "Boramae Station",
+    "toName": "Sinpung Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 882
+  },
+  {
+    "fromQid": "Q69018",
+    "toQid": "Q69027",
+    "fromName": "Cheolsan Station",
+    "toName": "Gwangmyeongsageori Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 1225
+  },
+  {
+    "fromQid": "Q69027",
+    "toQid": "Q69034",
+    "fromName": "Gwangmyeongsageori Station",
+    "toName": "Cheonwang Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 1648
+  },
+  {
+    "fromQid": "Q75325",
+    "toQid": "Q75328",
+    "fromName": "Gangdong-gu Office Station",
+    "toName": "Mongchontoseong Station",
+    "lineQid": "Q45086",
+    "lineName": "Seoul Subway Line 8",
+    "lineColor": "#F51361",
+    "distanceMeters": 1634
+  },
+  {
+    "fromQid": "Q75339",
+    "toQid": "Q75341",
+    "fromName": "Seokchon Station",
+    "toName": "Songpa Station",
+    "lineQid": "Q45086",
+    "lineName": "Seoul Subway Line 8",
+    "lineColor": "#F51361",
+    "distanceMeters": 770
+  },
+  {
+    "fromQid": "Q75346",
+    "toQid": "Q75348",
+    "fromName": "Munjeong Station",
+    "toName": "Jangji Station",
+    "lineQid": "Q45086",
+    "lineName": "Seoul Subway Line 8",
+    "lineColor": "#F51361",
+    "distanceMeters": 932
+  },
+  {
+    "fromQid": "Q46170",
+    "toQid": "Q75351",
+    "fromName": "Bokjeong Station",
+    "toName": "Sanseong Station",
+    "lineQid": "Q45086",
+    "lineName": "Seoul Subway Line 8",
+    "lineColor": "#F51361",
+    "distanceMeters": 2555
+  },
+  {
+    "fromQid": "Q75351",
+    "toQid": "Q75354",
+    "fromName": "Sanseong Station",
+    "toName": "Namhansanseong Station",
+    "lineQid": "Q45086",
+    "lineName": "Seoul Subway Line 8",
+    "lineColor": "#F51361",
+    "distanceMeters": 1040
+  },
+  {
+    "fromQid": "Q55176531",
+    "toQid": "Q75351",
+    "fromName": "Namwirye station",
+    "toName": "Sanseong Station",
+    "lineQid": "Q45086",
+    "lineName": "Seoul Subway Line 8",
+    "lineColor": "#F51361",
+    "distanceMeters": 1158
+  },
+  {
+    "fromQid": "Q75360",
+    "toQid": "Q75586",
+    "fromName": "Sujin Station",
+    "toName": "Sinheung Station",
+    "lineQid": "Q45086",
+    "lineName": "Seoul Subway Line 8",
+    "lineColor": "#F51361",
+    "distanceMeters": 696
+  },
+  {
+    "fromQid": "Q123158798",
+    "toQid": "Q46188",
+    "fromName": "Seongnam Station (Gyeonggi)",
+    "toName": "Imae Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 798
+  },
+  {
+    "fromQid": "Q124424267",
+    "toQid": "Q137168",
+    "fromName": "Yeongdeungpo Metro Station",
+    "toName": "Синил",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 871
+  },
+  {
+    "fromQid": "Q20204",
+    "toQid": "Q46122",
+    "fromName": "Seolleung Station",
+    "toName": "Hanti Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 986
+  },
+  {
+    "fromQid": "Q20204",
+    "toQid": "Q46111",
+    "fromName": "Seolleung Station",
+    "toName": "Seonjeongneung Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 793
+  },
+  {
+    "fromQid": "Q10856060",
+    "toQid": "Q20399",
+    "fromName": "Namdong Induspark Station",
+    "toName": "Woninjae Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 828
+  },
+  {
+    "fromQid": "Q20399",
+    "toQid": "Q547177",
+    "fromName": "Woninjae Station",
+    "toName": "Yeonsu Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 989
+  },
+  {
+    "fromQid": "Q46072",
+    "toQid": "Q46111",
+    "fromName": "Gangnam-gu Office Station",
+    "toName": "Seonjeongneung Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 800
+  },
+  {
+    "fromQid": "Q46072",
+    "toQid": "Q46073",
+    "fromName": "Gangnam-gu Office Station",
+    "toName": "Apgujeong Rodeo Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1159
+  },
+  {
+    "fromQid": "Q46188",
+    "toQid": "Q486846",
+    "fromName": "Imae Station",
+    "toName": "Pangyo Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1526
+  },
+  {
+    "fromQid": "Q23936220",
+    "toQid": "Q46188",
+    "fromName": "Samdong Station",
+    "toName": "Imae Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 6797
+  },
+  {
+    "fromQid": "Q46196",
+    "toQid": "Q46331",
+    "fromName": "Daemosan Station",
+    "toName": "Gaepo-dong Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 638
+  },
+  {
+    "fromQid": "Q17226",
+    "toQid": "Q46203",
+    "fromName": "Jukjeon Station",
+    "toName": "Bojeong Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1333
+  },
+  {
+    "fromQid": "Q46203",
+    "toQid": "Q46207",
+    "fromName": "Bojeong Station",
+    "toName": "Guseong Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1529
+  },
+  {
+    "fromQid": "Q46331",
+    "toQid": "Q491571",
+    "fromName": "Gaepo-dong Station",
+    "toName": "Guryong Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 661
+  },
+  {
+    "fromQid": "Q490346",
+    "toQid": "Q490469",
+    "fromName": "Синилончхон",
+    "toName": "Чонван",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2677
+  },
+  {
+    "fromQid": "Q490350",
+    "toQid": "Q51275449",
+    "fromName": "Соса",
+    "toName": "Sosaeul Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1622
+  },
+  {
+    "fromQid": "Q490350",
+    "toQid": "Q69052",
+    "fromName": "Соса",
+    "toName": "Bucheon Stadium Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2524
+  },
+  {
+    "fromQid": "Q490469",
+    "toQid": "Q490570",
+    "fromName": "Чонван",
+    "toName": "Оидо",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1216
+  },
+  {
+    "fromQid": "Q490570",
+    "toQid": "Q702328",
+    "fromName": "Оидо",
+    "toName": "Darwol Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2061
+  },
+  {
+    "fromQid": "Q16256810",
+    "toQid": "Q490897",
+    "fromName": "VHS Medical Center Station",
+    "toName": "Olympic Park Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2097
+  },
+  {
+    "fromQid": "Q490897",
+    "toQid": "Q75339",
+    "fromName": "Olympic Park Station",
+    "toName": "Seokchon Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2432
+  },
+  {
+    "fromQid": "Q490655",
+    "toQid": "Q498126",
+    "fromName": "Yeouinaru Station",
+    "toName": "Yeouido Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 969
+  },
+  {
+    "fromQid": "Q54265",
+    "toQid": "Q59850",
+    "fromName": "Digital Media City Station",
+    "toName": "Haengsin Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 7150
+  },
+  {
+    "fromQid": "Q54265",
+    "toQid": "Q54267",
+    "fromName": "Digital Media City Station",
+    "toName": "Hongik University Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2957
+  },
+  {
+    "fromQid": "Q54272",
+    "toQid": "Q699509",
+    "fromName": "Gongdeok Station",
+    "toName": "Sogang University station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1715
+  },
+  {
+    "fromQid": "Q50011",
+    "toQid": "Q54345",
+    "fromName": "Dorasan Station",
+    "toName": "Imjingang Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 3451
+  },
+  {
+    "fromQid": "Q79836",
+    "toQid": "Q79837",
+    "fromName": "Hwajeong Station",
+    "toName": "Wondang Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2271
+  },
+  {
+    "fromQid": "Q11376713",
+    "toQid": "Q79837",
+    "fromName": "Wonheung Station",
+    "toName": "Wondang Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 6
+  },
+  {
+    "fromQid": "Q79839",
+    "toQid": "Q79841",
+    "fromName": "Samsong station",
+    "toName": "Jichuk Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1720
+  },
+  {
+    "fromQid": "Q11376713",
+    "toQid": "Q79839",
+    "fromName": "Wonheung Station",
+    "toName": "Samsong station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 4619
+  },
+  {
+    "fromQid": "Q69046",
+    "toQid": "Q69052",
+    "fromName": "Kkachiul Station",
+    "toName": "Bucheon Stadium Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 1203
+  },
+  {
+    "fromQid": "Q69052",
+    "toQid": "Q69056",
+    "fromName": "Bucheon Stadium Station",
+    "toName": "Chunui Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 927
+  },
+  {
+    "fromQid": "Q69056",
+    "toQid": "Q69061",
+    "fromName": "Chunui Station",
+    "toName": "Sinjungdong Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 964
+  },
+  {
+    "fromQid": "Q69061",
+    "toQid": "Q69067",
+    "fromName": "Sinjungdong Station",
+    "toName": "Bucheon City Hall Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 1124
+  },
+  {
+    "fromQid": "Q69067",
+    "toQid": "Q69073",
+    "fromName": "Bucheon City Hall Station",
+    "toName": "Sang-dong Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 933
+  },
+  {
+    "fromQid": "Q69073",
+    "toQid": "Q69077",
+    "fromName": "Sang-dong Station",
+    "toName": "Samsan Gymnasium Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 973
+  },
+  {
+    "fromQid": "Q69077",
+    "toQid": "Q69082",
+    "fromName": "Samsan Gymnasium Station",
+    "toName": "Gulpocheon Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 937
+  },
+  {
+    "fromQid": "Q111254141",
+    "toQid": "Q702027",
+    "fromName": "Byeollae Jungang Station",
+    "toName": "Byeollae Station",
+    "lineQid": "Q45086",
+    "lineName": "Seoul Subway Line 8",
+    "lineColor": "#F51361",
+    "distanceMeters": null
+  },
+  {
+    "fromQid": "Q108597480",
+    "toQid": "Q702027",
+    "fromName": "Dasan Station",
+    "toName": "Byeollae Station",
+    "lineQid": "Q45086",
+    "lineName": "Seoul Subway Line 8",
+    "lineColor": "#F51361",
+    "distanceMeters": 2824
+  },
+  {
+    "fromQid": "Q167590",
+    "toQid": "Q54298",
+    "fromName": "Bongmyeong Station",
+    "toName": "Cheonan Station",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1196
+  },
+  {
+    "fromQid": "Q167598",
+    "toQid": "Q167603",
+    "fromName": "Ssangyong Station",
+    "toName": "Asan Station",
+    "lineQid": "Q17200",
+    "lineName": "Кёнбусон",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1490
+  },
+  {
+    "fromQid": "Q167598",
+    "toQid": "Q167603",
+    "fromName": "Ssangyong Station",
+    "toName": "Asan Station",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1490
+  },
+  {
+    "fromQid": "Q167590",
+    "toQid": "Q167598",
+    "fromName": "Bongmyeong Station",
+    "toName": "Ssangyong Station",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1514
+  },
+  {
+    "fromQid": "Q167590",
+    "toQid": "Q167598",
+    "fromName": "Bongmyeong Station",
+    "toName": "Ssangyong Station",
+    "lineQid": "Q17200",
+    "lineName": "Кёнбусон",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1514
+  },
+  {
+    "fromQid": "Q167603",
+    "toQid": "Q59133507",
+    "fromName": "Asan Station",
+    "toName": "Tangjeong station",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1851
+  },
+  {
+    "fromQid": "Q17278983",
+    "toQid": "Q53000",
+    "fromName": "Eonju Station",
+    "toName": "Синнонхён",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 889
+  },
+  {
+    "fromQid": "Q17278983",
+    "toQid": "Q46111",
+    "fromName": "Eonju Station",
+    "toName": "Seonjeongneung Station",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 943
+  },
+  {
+    "fromQid": "Q17278984",
+    "toQid": "Q17278985",
+    "fromName": "Samseongjungang Station",
+    "toName": "Bongeunsa Station",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 704
+  },
+  {
+    "fromQid": "Q17278984",
+    "toQid": "Q46111",
+    "fromName": "Samseongjungang Station",
+    "toName": "Seonjeongneung Station",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 811
+  },
+  {
+    "fromQid": "Q21025128",
+    "toQid": "Q46193",
+    "fromName": "Dongcheon Station",
+    "toName": "Migeum Station",
+    "lineQid": "Q20388",
+    "lineName": "Син Пундан",
+    "lineColor": "#C82127",
+    "distanceMeters": 1449
+  },
+  {
+    "fromQid": "Q21025128",
+    "toQid": "Q21025129",
+    "fromName": "Dongcheon Station",
+    "toName": "Suji-gu Office Station",
+    "lineQid": "Q20388",
+    "lineName": "Син Пундан",
+    "lineColor": "#C82127",
+    "distanceMeters": 1803
+  },
+  {
+    "fromQid": "Q21025129",
+    "toQid": "Q21025130",
+    "fromName": "Suji-gu Office Station",
+    "toName": "Seongbok Station",
+    "lineQid": "Q20388",
+    "lineName": "Син Пундан",
+    "lineColor": "#C82127",
+    "distanceMeters": 1710
+  },
+  {
+    "fromQid": "Q21025130",
+    "toQid": "Q21025131",
+    "fromName": "Seongbok Station",
+    "toName": "Sanghyeon Station",
+    "lineQid": "Q20388",
+    "lineName": "Син Пундан",
+    "lineColor": "#C82127",
+    "distanceMeters": 2046
+  },
+  {
+    "fromQid": "Q21025131",
+    "toQid": "Q21025132",
+    "fromName": "Sanghyeon Station",
+    "toName": "Gwanggyo Jungang Station",
+    "lineQid": "Q20388",
+    "lineName": "Син Пундан",
+    "lineColor": "#C82127",
+    "distanceMeters": 1817
+  },
+  {
+    "fromQid": "Q21025132",
+    "toQid": "Q21025133",
+    "fromName": "Gwanggyo Jungang Station",
+    "toName": "Gwanggyo Station",
+    "lineQid": "Q20388",
+    "lineName": "Син Пундан",
+    "lineColor": "#C82127",
+    "distanceMeters": 1600
+  },
+  {
+    "fromQid": "Q483287",
+    "toQid": "Q483440",
+    "fromName": "Посан",
+    "toName": "Тондучхончунан",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1269
+  },
+  {
+    "fromQid": "Q483287",
+    "toQid": "Q483432",
+    "fromName": "Посан",
+    "toName": "Тондучхон",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1590
+  },
+  {
+    "fromQid": "Q483397",
+    "toQid": "Q483443",
+    "fromName": "Токчон",
+    "toName": "Токке",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 2875
+  },
+  {
+    "fromQid": "Q483397",
+    "toQid": "Q483399",
+    "fromName": "Токчон",
+    "toName": "Чихэн",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 5337
+  },
+  {
+    "fromQid": "Q483399",
+    "toQid": "Q483440",
+    "fromName": "Чихэн",
+    "toName": "Тондучхончунан",
+    "lineQid": "Q20280",
+    "lineName": "Линия 1",
+    "lineColor": "#0D3692",
+    "distanceMeters": 1114
+  },
+  {
+    "fromQid": "Q31038",
+    "toQid": "Q486846",
+    "fromName": "Jeongja Station",
+    "toName": "Pangyo Station",
+    "lineQid": "Q20388",
+    "lineName": "Син Пундан",
+    "lineColor": "#C82127",
+    "distanceMeters": 3178
+  },
+  {
+    "fromQid": "Q486846",
+    "toQid": "Q492606",
+    "fromName": "Pangyo Station",
+    "toName": "Cheonggyesan Station",
+    "lineQid": "Q20388",
+    "lineName": "Син Пундан",
+    "lineColor": "#C82127",
+    "distanceMeters": 7509
+  },
+  {
+    "fromQid": "Q492402",
+    "toQid": "Q492606",
+    "fromName": "Yangjae Citizen's Forest Station",
+    "toName": "Cheonggyesan Station",
+    "lineQid": "Q20388",
+    "lineName": "Син Пундан",
+    "lineColor": "#C82127",
+    "distanceMeters": 3072
+  },
+  {
+    "fromQid": "Q52307",
+    "toQid": "Q60049",
+    "fromName": "Heukseok Station",
+    "toName": "Nodeul Station",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 1040
+  },
+  {
+    "fromQid": "Q53000",
+    "toQid": "Q60071",
+    "fromName": "Синнонхён",
+    "toName": "Сапхён",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 814
+  },
+  {
+    "fromQid": "Q59980",
+    "toQid": "Q59982",
+    "fromName": "Airport Market Station",
+    "toName": "Sinbanghwa Station",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 710
+  },
+  {
+    "fromQid": "Q59982",
+    "toQid": "Q59984",
+    "fromName": "Sinbanghwa Station",
+    "toName": "Magongnaru Station",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 1088
+  },
+  {
+    "fromQid": "Q59984",
+    "toQid": "Q59985",
+    "fromName": "Magongnaru Station",
+    "toName": "Янчхон-хянгё",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 1099
+  },
+  {
+    "fromQid": "Q59985",
+    "toQid": "Q59987",
+    "fromName": "Янчхон-хянгё",
+    "toName": "Gayang Station",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 1464
+  },
+  {
+    "fromQid": "Q59987",
+    "toQid": "Q59989",
+    "fromName": "Gayang Station",
+    "toName": "Jeungmi Station",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 692
+  },
+  {
+    "fromQid": "Q59989",
+    "toQid": "Q59992",
+    "fromName": "Jeungmi Station",
+    "toName": "Deungchon Station",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 760
+  },
+  {
+    "fromQid": "Q59992",
+    "toQid": "Q59993",
+    "fromName": "Deungchon Station",
+    "toName": "Yeomchang Station",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 996
+  },
+  {
+    "fromQid": "Q59993",
+    "toQid": "Q59994",
+    "fromName": "Yeomchang Station",
+    "toName": "Sinmokdong Station",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 797
+  },
+  {
+    "fromQid": "Q59994",
+    "toQid": "Q59995",
+    "fromName": "Sinmokdong Station",
+    "toName": "Seonyudo Station",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 1190
+  },
+  {
+    "fromQid": "Q60054",
+    "toQid": "Q60056",
+    "fromName": "Gubanpo Station",
+    "toName": "Sinbanpo Station",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 790
+  },
+  {
+    "fromQid": "Q16273",
+    "toQid": "Q46209",
+    "fromName": "Giheung Station",
+    "toName": "Singal Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 4596
+  },
+  {
+    "fromQid": "Q16273",
+    "toQid": "Q218337",
+    "fromName": "Giheung Station",
+    "toName": "Sanggal Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1632
+  },
+  {
+    "fromQid": "Q167590",
+    "toQid": "Q167598",
+    "fromName": "Bongmyeong Station",
+    "toName": "Ssangyong Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1514
+  },
+  {
+    "fromQid": "Q17278985",
+    "toQid": "Q46111",
+    "fromName": "Bongeunsa Station",
+    "toName": "Seonjeongneung Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1513
+  },
+  {
+    "fromQid": "Q20400",
+    "toQid": "Q547177",
+    "fromName": "Songdo Station",
+    "toName": "Yeonsu Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2538
+  },
+  {
+    "fromQid": "Q17036424",
+    "toQid": "Q20400",
+    "fromName": "Hagik station",
+    "toName": "Songdo Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1071
+  },
+  {
+    "fromQid": "Q218337",
+    "toQid": "Q218343",
+    "fromName": "Sanggal Station",
+    "toName": "Cheongmyeong Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2647
+  },
+  {
+    "fromQid": "Q218343",
+    "toQid": "Q218354",
+    "fromName": "Cheongmyeong Station",
+    "toName": "Yeongtong Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1133
+  },
+  {
+    "fromQid": "Q218354",
+    "toQid": "Q218358",
+    "fromName": "Yeongtong Station",
+    "toName": "Mangpo Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1363
+  },
+  {
+    "fromQid": "Q218358",
+    "toQid": "Q702271",
+    "fromName": "Mangpo Station",
+    "toName": "Maetan–Gwonseon Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1733
+  },
+  {
+    "fromQid": "Q23936220",
+    "toQid": "Q23936221",
+    "fromName": "Samdong Station",
+    "toName": "Gyeonggi Gwangju Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 4468
+  },
+  {
+    "fromQid": "Q23936221",
+    "toQid": "Q23936222",
+    "fromName": "Gyeonggi Gwangju Station",
+    "toName": "Chowol Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 5072
+  },
+  {
+    "fromQid": "Q23936222",
+    "toQid": "Q23936223",
+    "fromName": "Chowol Station",
+    "toName": "Gonjiam Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 4815
+  },
+  {
+    "fromQid": "Q24058",
+    "toQid": "Q46073",
+    "fromName": "Seoul Forest Station",
+    "toName": "Apgujeong Rodeo Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1817
+  },
+  {
+    "fromQid": "Q46111",
+    "toQid": "Q53000",
+    "fromName": "Seonjeongneung Station",
+    "toName": "Синнонхён",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1831
+  },
+  {
+    "fromQid": "Q46207",
+    "toQid": "Q46209",
+    "fromName": "Guseong Station",
+    "toName": "Singal Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1910
+  },
+  {
+    "fromQid": "Q483397",
+    "toQid": "Q483399",
+    "fromName": "Токчон",
+    "toName": "Чихэн",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 5337
+  },
+  {
+    "fromQid": "Q483399",
+    "toQid": "Q483440",
+    "fromName": "Чихэн",
+    "toName": "Тондучхончунан",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1114
+  },
+  {
+    "fromQid": "Q483432",
+    "toQid": "Q483440",
+    "fromName": "Тондучхон",
+    "toName": "Тондучхончунан",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2845
+  },
+  {
+    "fromQid": "Q123158798",
+    "toQid": "Q486846",
+    "fromName": "Seongnam Station (Gyeonggi)",
+    "toName": "Pangyo Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 732
+  },
+  {
+    "fromQid": "Q492195",
+    "toQid": "Q547126",
+    "fromName": "Incheon Nonhyeon Station",
+    "toName": "Soraepogu Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 976
+  },
+  {
+    "fromQid": "Q31178924",
+    "toQid": "Q54255",
+    "fromName": "Incheon International Airport Terminal 2 Station",
+    "toName": "Incheon International Airport Terminal 1 Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2783
+  },
+  {
+    "fromQid": "Q547111",
+    "toQid": "Q702328",
+    "fromName": "Wolgot Station",
+    "toName": "Darwol Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1355
+  },
+  {
+    "fromQid": "Q547111",
+    "toQid": "Q547126",
+    "fromName": "Wolgot Station",
+    "toName": "Soraepogu Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1318
+  },
+  {
+    "fromQid": "Q59984",
+    "toQid": "Q59987",
+    "fromName": "Magongnaru Station",
+    "toName": "Gayang Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2413
+  },
+  {
+    "fromQid": "Q59987",
+    "toQid": "Q59993",
+    "fromName": "Gayang Station",
+    "toName": "Yeomchang Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2328
+  },
+  {
+    "fromQid": "Q69052",
+    "toQid": "Q97338594",
+    "fromName": "Bucheon Stadium Station",
+    "toName": "Wonjong station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2180
+  },
+  {
+    "fromQid": "Q702256",
+    "toQid": "Q702299",
+    "fromName": "Maegyo Station",
+    "toName": "Suwon City Hall Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1412
+  },
+  {
+    "fromQid": "Q702271",
+    "toQid": "Q702299",
+    "fromName": "Maetan–Gwonseon Station",
+    "toName": "Suwon City Hall Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1270
+  },
+  {
+    "fromQid": "Q14412748",
+    "toQid": "Q54257",
+    "fromName": "Cheongna International City Station",
+    "toName": "Geomam Station",
+    "lineQid": "Q487643",
+    "lineName": "Аэропортовская железная дорога",
+    "lineColor": "#3681B7",
+    "distanceMeters": 4558
+  },
+  {
+    "fromQid": "Q14412748",
+    "toQid": "Q58999",
+    "fromName": "Cheongna International City Station",
+    "toName": "Unseo Station",
+    "lineQid": "Q487643",
+    "lineName": "Аэропортовская железная дорога",
+    "lineColor": "#3681B7",
+    "distanceMeters": 13507
+  },
+  {
+    "fromQid": "Q54255",
+    "toQid": "Q54256",
+    "fromName": "Incheon International Airport Terminal 1 Station",
+    "toName": "Incheon International Airport Cargo Terminal Station",
+    "lineQid": "Q487643",
+    "lineName": "Аэропортовская железная дорога",
+    "lineColor": "#3681B7",
+    "distanceMeters": 2561
+  },
+  {
+    "fromQid": "Q31178924",
+    "toQid": "Q54255",
+    "fromName": "Incheon International Airport Terminal 2 Station",
+    "toName": "Incheon International Airport Terminal 1 Station",
+    "lineQid": "Q487643",
+    "lineName": "Аэропортовская железная дорога",
+    "lineColor": "#3681B7",
+    "distanceMeters": 2783
+  },
+  {
+    "fromQid": "Q54256",
+    "toQid": "Q58999",
+    "fromName": "Incheon International Airport Cargo Terminal Station",
+    "toName": "Unseo Station",
+    "lineQid": "Q487643",
+    "lineName": "Аэропортовская железная дорога",
+    "lineColor": "#3681B7",
+    "distanceMeters": 4019
+  },
+  {
+    "fromQid": "Q54257",
+    "toQid": "Q54261",
+    "fromName": "Geomam Station",
+    "toName": "Gyeyang Station",
+    "lineQid": "Q487643",
+    "lineName": "Аэропортовская железная дорога",
+    "lineColor": "#3681B7",
+    "distanceMeters": 5538
+  },
+  {
+    "fromQid": "Q14491532",
+    "toQid": "Q14491533",
+    "fromName": "Long Term Parking Station",
+    "toName": "Administration Complex Station",
+    "lineQid": "Q6014429",
+    "lineName": "Incheon Airport Maglev",
+    "lineColor": "#FFCD12",
+    "distanceMeters": 454
+  },
+  {
+    "fromQid": "Q14491532",
+    "toQid": "Q54255",
+    "fromName": "Long Term Parking Station",
+    "toName": "Incheon International Airport Terminal 1 Station",
+    "lineQid": "Q6014429",
+    "lineName": "Incheon Airport Maglev",
+    "lineColor": "#FFCD12",
+    "distanceMeters": 475
+  },
+  {
+    "fromQid": "Q14491533",
+    "toQid": "Q14491541",
+    "fromName": "Administration Complex Station",
+    "toName": "Paradise City Station",
+    "lineQid": "Q6014429",
+    "lineName": "Incheon Airport Maglev",
+    "lineColor": "#FFCD12",
+    "distanceMeters": 382
+  },
+  {
+    "fromQid": "Q14491541",
+    "toQid": "Q14491545",
+    "fromName": "Paradise City Station",
+    "toName": "Water Park Station",
+    "lineQid": "Q6014429",
+    "lineName": "Incheon Airport Maglev",
+    "lineColor": "#FFCD12",
+    "distanceMeters": 2435
+  },
+  {
+    "fromQid": "Q16273",
+    "toQid": "Q702519",
+    "fromName": "Giheung Station",
+    "toName": "Kangnam University Station",
+    "lineQid": "Q489609",
+    "lineName": "Everline",
+    "lineColor": "#4EA346",
+    "distanceMeters": 1047
+  },
+  {
+    "fromQid": "Q702519",
+    "toQid": "Q702699",
+    "fromName": "Kangnam University Station",
+    "toName": "Jiseok Station",
+    "lineQid": "Q489609",
+    "lineName": "Everline",
+    "lineColor": "#4EA346",
+    "distanceMeters": 975
+  },
+  {
+    "fromQid": "Q702531",
+    "toQid": "Q702664",
+    "fromName": "Gojin Station",
+    "toName": "Yongin Jungang Market Station",
+    "lineQid": "Q489609",
+    "lineName": "Everline",
+    "lineColor": "#4EA346",
+    "distanceMeters": 867
+  },
+  {
+    "fromQid": "Q702531",
+    "toQid": "Q702611",
+    "fromName": "Gojin Station",
+    "toName": "Bopyeong Station",
+    "lineQid": "Q489609",
+    "lineName": "Everline",
+    "lineColor": "#4EA346",
+    "distanceMeters": 1651
+  },
+  {
+    "fromQid": "Q702567",
+    "toQid": "Q702595",
+    "fromName": "Gimnyangjang Station",
+    "toName": "Myongji University Station",
+    "lineQid": "Q489609",
+    "lineName": "Everline",
+    "lineColor": "#4EA346",
+    "distanceMeters": 750
+  },
+  {
+    "fromQid": "Q702567",
+    "toQid": "Q702664",
+    "fromName": "Gimnyangjang Station",
+    "toName": "Yongin Jungang Market Station",
+    "lineQid": "Q489609",
+    "lineName": "Everline",
+    "lineColor": "#4EA346",
+    "distanceMeters": 888
+  },
+  {
+    "fromQid": "Q702578",
+    "toQid": "Q702653",
+    "fromName": "Dongbaek Station",
+    "toName": "Eojeong Station",
+    "lineQid": "Q489609",
+    "lineName": "Everline",
+    "lineColor": "#4EA346",
+    "distanceMeters": 1032
+  },
+  {
+    "fromQid": "Q702578",
+    "toQid": "Q702712",
+    "fromName": "Dongbaek Station",
+    "toName": "Chodang Station",
+    "lineQid": "Q489609",
+    "lineName": "Everline",
+    "lineColor": "#4EA346",
+    "distanceMeters": 1102
+  },
+  {
+    "fromQid": "Q702584",
+    "toQid": "Q702611",
+    "fromName": "Dunjeon Station",
+    "toName": "Bopyeong Station",
+    "lineQid": "Q489609",
+    "lineName": "Everline",
+    "lineColor": "#4EA346",
+    "distanceMeters": 1013
+  },
+  {
+    "fromQid": "Q702584",
+    "toQid": "Q702679",
+    "fromName": "Dunjeon Station",
+    "toName": "Jeondae–Everland Station",
+    "lineQid": "Q489609",
+    "lineName": "Everline",
+    "lineColor": "#4EA346",
+    "distanceMeters": 2038
+  },
+  {
+    "fromQid": "Q702595",
+    "toQid": "Q702636",
+    "fromName": "Myongji University Station",
+    "toName": "City Hall–Yongin University Station",
+    "lineQid": "Q489609",
+    "lineName": "Everline",
+    "lineColor": "#4EA346",
+    "distanceMeters": 1036
+  },
+  {
+    "fromQid": "Q702622",
+    "toQid": "Q702636",
+    "fromName": "Samga Station",
+    "toName": "City Hall–Yongin University Station",
+    "lineQid": "Q489609",
+    "lineName": "Everline",
+    "lineColor": "#4EA346",
+    "distanceMeters": 1019
+  },
+  {
+    "fromQid": "Q702622",
+    "toQid": "Q702712",
+    "fromName": "Samga Station",
+    "toName": "Chodang Station",
+    "lineQid": "Q489609",
+    "lineName": "Everline",
+    "lineColor": "#4EA346",
+    "distanceMeters": 2197
+  },
+  {
+    "fromQid": "Q702653",
+    "toQid": "Q702699",
+    "fromName": "Eojeong Station",
+    "toName": "Jiseok Station",
+    "lineQid": "Q489609",
+    "lineName": "Everline",
+    "lineColor": "#4EA346",
+    "distanceMeters": 847
+  },
+  {
+    "fromQid": "Q702738",
+    "toQid": "Q702820",
+    "fromName": "Provincial Government North Office Station",
+    "toName": "Sae-mal Station",
+    "lineQid": "Q491655",
+    "lineName": "Легкорельсовый транспорт Ыйджонбу",
+    "lineColor": "#FE9700",
+    "distanceMeters": 703
+  },
+  {
+    "fromQid": "Q702738",
+    "toQid": "Q702912",
+    "fromName": "Provincial Government North Office Station",
+    "toName": "Hyoja Station",
+    "lineQid": "Q491655",
+    "lineName": "Легкорельсовый транспорт Ыйджонбу",
+    "lineColor": "#FE9700",
+    "distanceMeters": 591
+  },
+  {
+    "fromQid": "Q702753",
+    "toQid": "Q702809",
+    "fromName": "Uijeongbu Station",
+    "toName": "Beomgol Station",
+    "lineQid": "Q491655",
+    "lineName": "Легкорельсовый транспорт Ыйджонбу",
+    "lineColor": "#FE9700",
+    "distanceMeters": 958
+  },
+  {
+    "fromQid": "Q702753",
+    "toQid": "Q702860",
+    "fromName": "Uijeongbu Station",
+    "toName": "Uijeongbu City Hall Station",
+    "lineQid": "Q491655",
+    "lineName": "Легкорельсовый транспорт Ыйджонбу",
+    "lineColor": "#FE9700",
+    "distanceMeters": 757
+  },
+  {
+    "fromQid": "Q702767",
+    "toQid": "Q702912",
+    "fromName": "Gonjae Station",
+    "toName": "Hyoja Station",
+    "lineQid": "Q491655",
+    "lineName": "Легкорельсовый транспорт Ыйджонбу",
+    "lineColor": "#FE9700",
+    "distanceMeters": 722
+  },
+  {
+    "fromQid": "Q702767",
+    "toQid": "Q702850",
+    "fromName": "Gonjae Station",
+    "toName": "Eoryong station",
+    "lineQid": "Q491655",
+    "lineName": "Легкорельсовый транспорт Ыйджонбу",
+    "lineColor": "#FE9700",
+    "distanceMeters": 872
+  },
+  {
+    "fromQid": "Q702784",
+    "toQid": "Q702877",
+    "fromName": "Dong-o Station",
+    "toName": "Uijeongbu Jung-ang Station",
+    "lineQid": "Q491655",
+    "lineName": "Легкорельсовый транспорт Ыйджонбу",
+    "lineColor": "#FE9700",
+    "distanceMeters": 641
+  },
+  {
+    "fromQid": "Q702784",
+    "toQid": "Q702820",
+    "fromName": "Dong-o Station",
+    "toName": "Sae-mal Station",
+    "lineQid": "Q491655",
+    "lineName": "Легкорельсовый транспорт Ыйджонбу",
+    "lineColor": "#FE9700",
+    "distanceMeters": 734
+  },
+  {
+    "fromQid": "Q702834",
+    "toQid": "Q702850",
+    "fromName": "Songsan Station",
+    "toName": "Eoryong station",
+    "lineQid": "Q491655",
+    "lineName": "Легкорельсовый транспорт Ыйджонбу",
+    "lineColor": "#FE9700",
+    "distanceMeters": 636
+  },
+  {
+    "fromQid": "Q702834",
+    "toQid": "Q702893",
+    "fromName": "Songsan Station",
+    "toName": "Tapseok Station",
+    "lineQid": "Q491655",
+    "lineName": "Легкорельсовый транспорт Ыйджонбу",
+    "lineColor": "#FE9700",
+    "distanceMeters": 447
+  },
+  {
+    "fromQid": "Q702860",
+    "toQid": "Q702923",
+    "fromName": "Uijeongbu City Hall Station",
+    "toName": "Heungseon Station",
+    "lineQid": "Q491655",
+    "lineName": "Легкорельсовый транспорт Ыйджонбу",
+    "lineColor": "#FE9700",
+    "distanceMeters": 489
+  },
+  {
+    "fromQid": "Q702877",
+    "toQid": "Q702923",
+    "fromName": "Uijeongbu Jung-ang Station",
+    "toName": "Heungseon Station",
+    "lineQid": "Q491655",
+    "lineName": "Легкорельсовый транспорт Ыйджонбу",
+    "lineColor": "#FE9700",
+    "distanceMeters": 1144
+  },
+  {
+    "fromQid": "Q16256810",
+    "toQid": "Q7105321",
+    "fromName": "VHS Medical Center Station",
+    "toName": "Dunchon–Oryun Station",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 1335
+  },
+  {
+    "fromQid": "Q20823467",
+    "toQid": "Q23994867",
+    "fromName": "Seongnam Station (Incheon)",
+    "toName": "Sangok Station",
+    "lineQid": "Q22910",
+    "lineName": "Седьмая линия",
+    "lineColor": "#54640D",
+    "distanceMeters": 2422
+  },
+  {
+    "fromQid": "Q4841268",
+    "toQid": "Q7409597",
+    "fromName": "Seokchon Ancient Tomb station",
+    "toName": "Samjeon Station",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 861
+  },
+  {
+    "fromQid": "Q4855180",
+    "toQid": "Q7521876",
+    "fromName": "Songpanaru station",
+    "toName": "Hanseong Baekje station",
+    "lineQid": "Q17503",
+    "lineName": "линия 9",
+    "lineColor": "#AA9872",
+    "distanceMeters": 674
+  },
+  {
+    "fromQid": "Q108597471",
+    "toQid": "Q108604741",
+    "fromName": "Jangja Lake Park station",
+    "toName": "Amsa History Park Station",
+    "lineQid": "Q45086",
+    "lineName": "Seoul Subway Line 8",
+    "lineColor": "#F51361",
+    "distanceMeters": 3383
+  },
+  {
+    "fromQid": "Q108597480",
+    "toQid": "Q108597488",
+    "fromName": "Dasan Station",
+    "toName": "Donggureung Station",
+    "lineQid": "Q45086",
+    "lineName": "Seoul Subway Line 8",
+    "lineColor": "#F51361",
+    "distanceMeters": 1829
+  },
+  {
+    "fromQid": "Q65309604",
+    "toQid": "Q65309617",
+    "fromName": "Hanam Geomdansan Station",
+    "toName": "Hanam City Hall Station",
+    "lineQid": "Q92530",
+    "lineName": "Seoul Subway Line 5",
+    "lineColor": "#8B50A4",
+    "distanceMeters": 1476
+  },
+  {
+    "fromQid": "Q107060673",
+    "toQid": "Q107060675",
+    "fromName": "Byeollae Byeolgaram Station",
+    "toName": "Onam station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 7967
+  },
+  {
+    "fromQid": "Q107060674",
+    "toQid": "Q107060675",
+    "fromName": "Jinjeop station",
+    "toName": "Onam station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1887
+  },
+  {
+    "fromQid": "Q111254141",
+    "toQid": "Q702027",
+    "fromName": "Byeollae Jungang Station",
+    "toName": "Byeollae Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": null
+  },
+  {
+    "fromQid": "Q107060673",
+    "toQid": "Q111254141",
+    "fromName": "Byeollae Byeolgaram Station",
+    "toName": "Byeollae Jungang Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": null
+  },
+  {
+    "fromQid": "Q16095154",
+    "toQid": "Q18815348",
+    "fromName": "Sungui Station",
+    "toName": "Sinpo Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1545
+  },
+  {
+    "fromQid": "Q51250388",
+    "toQid": "Q51275450",
+    "fromName": "Sincheon station",
+    "toName": "Siheung Daeya Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1345
+  },
+  {
+    "fromQid": "Q51250388",
+    "toQid": "Q51275457",
+    "fromName": "Sincheon station",
+    "toName": "Sinhyeon Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 3285
+  },
+  {
+    "fromQid": "Q51275449",
+    "toQid": "Q51275450",
+    "fromName": "Sosaeul Station",
+    "toName": "Siheung Daeya Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2039
+  },
+  {
+    "fromQid": "Q51275457",
+    "toQid": "Q51275459",
+    "fromName": "Sinhyeon Station",
+    "toName": "Siheung City Hall Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 3638
+  },
+  {
+    "fromQid": "Q51275459",
+    "toQid": "Q51275461",
+    "fromName": "Siheung City Hall Station",
+    "toName": "Siheung Neunggok Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1171
+  },
+  {
+    "fromQid": "Q51275461",
+    "toQid": "Q51275465",
+    "fromName": "Siheung Neunggok Station",
+    "toName": "Dalmi Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2388
+  },
+  {
+    "fromQid": "Q51275465",
+    "toQid": "Q53566435",
+    "fromName": "Dalmi Station",
+    "toName": "Seonbu Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1591
+  },
+  {
+    "fromQid": "Q51275679",
+    "toQid": "Q53566337",
+    "fromName": "Siu Station",
+    "toName": "Wonsi Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1404
+  },
+  {
+    "fromQid": "Q65248959",
+    "toQid": "Q79771814",
+    "fromName": "Misa Station",
+    "toName": "Gangil Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1625
+  },
+  {
+    "fromQid": "Q65248959",
+    "toQid": "Q65309634",
+    "fromName": "Misa Station",
+    "toName": "Hanam Pungsan Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1526
+  },
+  {
+    "fromQid": "Q65309617",
+    "toQid": "Q65309634",
+    "fromName": "Hanam City Hall Station",
+    "toName": "Hanam Pungsan Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1283
+  },
+  {
+    "fromQid": "Q65309604",
+    "toQid": "Q65309617",
+    "fromName": "Hanam Geomdansan Station",
+    "toName": "Hanam City Hall Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1476
+  },
+  {
+    "fromQid": "Q135108398",
+    "toQid": "Q53566337",
+    "fromName": "International Theme Park Station",
+    "toName": "Wonsi Station",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2363
+  },
+  {
+    "fromQid": "Q123158798",
+    "toQid": "Q486846",
+    "fromName": "Seongnam Station (Gyeonggi)",
+    "toName": "Pangyo Station",
+    "lineQid": "Q24044969",
+    "lineName": "Metro Gyeonggang Line",
+    "lineColor": "#0066BC",
+    "distanceMeters": 732
+  },
+  {
+    "fromQid": "Q14491545",
+    "toQid": "Q18999999",
+    "fromName": "Water Park Station",
+    "toName": "Yongyu Station",
+    "lineQid": "Q6014429",
+    "lineName": "Incheon Airport Maglev",
+    "lineColor": "#FFCD12",
+    "distanceMeters": 1049
+  },
+  {
+    "fromQid": "Q24864027",
+    "toQid": "Q24864050",
+    "fromName": "Yangchon Station",
+    "toName": "Gurae Station",
+    "lineQid": "Q12589088",
+    "lineName": "Gimpo Goldline",
+    "lineColor": "#A17800",
+    "distanceMeters": 1311
+  },
+  {
+    "fromQid": "Q24864050",
+    "toQid": "Q24864056",
+    "fromName": "Gurae Station",
+    "toName": "Masan Station",
+    "lineQid": "Q12589088",
+    "lineName": "Gimpo Goldline",
+    "lineColor": "#A17800",
+    "distanceMeters": 1474
+  },
+  {
+    "fromQid": "Q24864056",
+    "toQid": "Q24864069",
+    "fromName": "Masan Station",
+    "toName": "Janggi Station",
+    "lineQid": "Q12589088",
+    "lineName": "Gimpo Goldline",
+    "lineColor": "#A17800",
+    "distanceMeters": 2192
+  },
+  {
+    "fromQid": "Q24864069",
+    "toQid": "Q24864091",
+    "fromName": "Janggi Station",
+    "toName": "Unyang Station",
+    "lineQid": "Q12589088",
+    "lineName": "Gimpo Goldline",
+    "lineColor": "#A17800",
+    "distanceMeters": 1703
+  },
+  {
+    "fromQid": "Q24864091",
+    "toQid": "Q24864120",
+    "fromName": "Unyang Station",
+    "toName": "Geolpobukbyeon Station",
+    "lineQid": "Q12589088",
+    "lineName": "Gimpo Goldline",
+    "lineColor": "#A17800",
+    "distanceMeters": 3135
+  },
+  {
+    "fromQid": "Q24864104",
+    "toQid": "Q24864137",
+    "fromName": "Gochon Station",
+    "toName": "Pungmu Station",
+    "lineQid": "Q12589088",
+    "lineName": "Gimpo Goldline",
+    "lineColor": "#A17800",
+    "distanceMeters": 3549
+  },
+  {
+    "fromQid": "Q24864120",
+    "toQid": "Q24864125",
+    "fromName": "Geolpobukbyeon Station",
+    "toName": "Sau Station",
+    "lineQid": "Q12589088",
+    "lineName": "Gimpo Goldline",
+    "lineColor": "#A17800",
+    "distanceMeters": 1757
+  },
+  {
+    "fromQid": "Q24864125",
+    "toQid": "Q24864137",
+    "fromName": "Sau Station",
+    "toName": "Pungmu Station",
+    "lineQid": "Q12589088",
+    "lineName": "Gimpo Goldline",
+    "lineColor": "#A17800",
+    "distanceMeters": 1442
+  },
+  {
+    "fromQid": "Q28943573",
+    "toQid": "Q29160503",
+    "fromName": "Solbat Park Station",
+    "toName": "Bukhansan Ui Station",
+    "lineQid": "Q3832795",
+    "lineName": "Ui LRT",
+    "lineColor": "#B7C452",
+    "distanceMeters": 821
+  },
+  {
+    "fromQid": "Q28943573",
+    "toQid": "Q28943574",
+    "fromName": "Solbat Park Station",
+    "toName": "April 19th National Cemetery Station",
+    "lineQid": "Q3832795",
+    "lineName": "Ui LRT",
+    "lineColor": "#B7C452",
+    "distanceMeters": 727
+  },
+  {
+    "fromQid": "Q28943574",
+    "toQid": "Q28943575",
+    "fromName": "April 19th National Cemetery Station",
+    "toName": "Gaori station",
+    "lineQid": "Q3832795",
+    "lineName": "Ui LRT",
+    "lineColor": "#B7C452",
+    "distanceMeters": 977
+  },
+  {
+    "fromQid": "Q28943575",
+    "toQid": "Q28943576",
+    "fromName": "Gaori station",
+    "toName": "Hwagye Station",
+    "lineQid": "Q3832795",
+    "lineName": "Ui LRT",
+    "lineColor": "#B7C452",
+    "distanceMeters": 777
+  },
+  {
+    "fromQid": "Q28943576",
+    "toQid": "Q28943577",
+    "fromName": "Hwagye Station",
+    "toName": "Samyang Station",
+    "lineQid": "Q3832795",
+    "lineName": "Ui LRT",
+    "lineColor": "#B7C452",
+    "distanceMeters": 833
+  },
+  {
+    "fromQid": "Q28943577",
+    "toQid": "Q28943578",
+    "fromName": "Samyang Station",
+    "toName": "Samyangsageori Station",
+    "lineQid": "Q3832795",
+    "lineName": "Ui LRT",
+    "lineColor": "#B7C452",
+    "distanceMeters": 644
+  },
+  {
+    "fromQid": "Q28943578",
+    "toQid": "Q28943579",
+    "fromName": "Samyangsageori Station",
+    "toName": "Solsaem Station",
+    "lineQid": "Q3832795",
+    "lineName": "Ui LRT",
+    "lineColor": "#B7C452",
+    "distanceMeters": 653
+  },
+  {
+    "fromQid": "Q28943579",
+    "toQid": "Q28943580",
+    "fromName": "Solsaem Station",
+    "toName": "Bukhansan Bogungmun Station",
+    "lineQid": "Q3832795",
+    "lineName": "Ui LRT",
+    "lineColor": "#B7C452",
+    "distanceMeters": 979
+  },
+  {
+    "fromQid": "Q28943580",
+    "toQid": "Q28943581",
+    "fromName": "Bukhansan Bogungmun Station",
+    "toName": "Jeongneung Station",
+    "lineQid": "Q3832795",
+    "lineName": "Ui LRT",
+    "lineColor": "#B7C452",
+    "distanceMeters": 1173
+  },
+  {
+    "fromQid": "Q65309604",
+    "toQid": "Q65309617",
+    "fromName": "Hanam Geomdansan Station",
+    "toName": "Hanam City Hall Station",
+    "lineQid": "Q21060694",
+    "lineName": "Hanam Line",
+    "lineColor": "#996CAC",
+    "distanceMeters": 1476
+  },
+  {
+    "fromQid": "Q65309617",
+    "toQid": "Q65309634",
+    "fromName": "Hanam City Hall Station",
+    "toName": "Hanam Pungsan Station",
+    "lineQid": "Q21060694",
+    "lineName": "Hanam Line",
+    "lineColor": "#996CAC",
+    "distanceMeters": 1283
+  },
+  {
+    "fromQid": "Q85979732",
+    "toQid": "Q97237570",
+    "fromName": "Boramae Park Station",
+    "toName": "Boramae Medical Center Station",
+    "lineQid": "Q3832768",
+    "lineName": "Sillim Line",
+    "lineColor": "#6789CA",
+    "distanceMeters": 517
+  },
+  {
+    "fromQid": "Q85980636",
+    "toQid": "Q97339827",
+    "fromName": "Gwanaksan Station",
+    "toName": "Seoul National University Venture Town Station",
+    "lineQid": "Q3832768",
+    "lineName": "Sillim Line",
+    "lineColor": "#6789CA",
+    "distanceMeters": 1119
+  },
+  {
+    "fromQid": "Q137162",
+    "toQid": "Q85980669",
+    "fromName": "Тэпан",
+    "toName": "Seoul Regional Military Manpower Administration Station",
+    "lineQid": "Q3832768",
+    "lineName": "Sillim Line",
+    "lineColor": "#6789CA",
+    "distanceMeters": 997
+  },
+  {
+    "fromQid": "Q97237570",
+    "toQid": "Q97339771",
+    "fromName": "Boramae Medical Center Station",
+    "toName": "Danggok Station",
+    "lineQid": "Q3832768",
+    "lineName": "Sillim Line",
+    "lineColor": "#6789CA",
+    "distanceMeters": 516
+  },
+  {
+    "fromQid": "Q487848",
+    "toQid": "Q97339771",
+    "fromName": "Sillim Station",
+    "toName": "Danggok Station",
+    "lineQid": "Q3832768",
+    "lineName": "Sillim Line",
+    "lineColor": "#6789CA",
+    "distanceMeters": 591
+  },
+  {
+    "fromQid": "Q97339827",
+    "toQid": "Q97339831",
+    "fromName": "Seoul National University Venture Town Station",
+    "toName": "Seowon Station",
+    "lineQid": "Q3832768",
+    "lineName": "Sillim Line",
+    "lineColor": "#6789CA",
+    "distanceMeters": 647
+  },
+  {
+    "fromQid": "Q487848",
+    "toQid": "Q97339831",
+    "fromName": "Sillim Station",
+    "toName": "Seowon Station",
+    "lineQid": "Q3832768",
+    "lineName": "Sillim Line",
+    "lineColor": "#6789CA",
+    "distanceMeters": 758
+  },
+  {
+    "fromQid": "Q123158798",
+    "toQid": "Q46188",
+    "fromName": "Seongnam Station (Gyeonggi)",
+    "toName": "Imae Station",
+    "lineQid": "Q24044969",
+    "lineName": "Metro Gyeonggang Line",
+    "lineColor": "#0066BC",
+    "distanceMeters": 798
+  },
+  {
+    "fromQid": "Q123158798",
+    "toQid": "Q46157",
+    "fromName": "Seongnam Station (Gyeonggi)",
+    "toName": "Suseo Station",
+    "lineQid": "Q22974067",
+    "lineName": "GTX-A",
+    "lineColor": null,
+    "distanceMeters": 10369
+  },
+  {
+    "fromQid": "Q123158798",
+    "toQid": "Q46207",
+    "fromName": "Seongnam Station (Gyeonggi)",
+    "toName": "Guseong Station",
+    "lineQid": "Q22974067",
+    "lineName": "GTX-A",
+    "lineColor": null,
+    "distanceMeters": 10712
+  }
+]

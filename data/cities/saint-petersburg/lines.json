@@ -1,0 +1,38 @@
+[
+  {
+    "wikidataId": "Q1579583",
+    "nameRu": "Фрунзенско-Приморская линия",
+    "nameEn": "Line 5",
+    "color": "#6E0A78"
+  },
+  {
+    "wikidataId": "Q1784097",
+    "nameRu": "Лахтинско-Правобережная линия",
+    "nameEn": "Line 4",
+    "color": "#EA7125"
+  },
+  {
+    "wikidataId": "Q4239044",
+    "nameRu": "Красносельско-Калининская линия",
+    "nameEn": "Line 6",
+    "color": "#85554A"
+  },
+  {
+    "wikidataId": "Q1509576",
+    "nameRu": "Невско-Василеостровская линия",
+    "nameEn": "Line 3",
+    "color": "#159A4B"
+  },
+  {
+    "wikidataId": "Q519861",
+    "nameRu": "Кировско-Выборгская линия",
+    "nameEn": "Line 1",
+    "color": "#D6083B"
+  },
+  {
+    "wikidataId": "Q1459627",
+    "nameRu": "Московско-Петроградская линия",
+    "nameEn": "Line 2",
+    "color": "#0078C9"
+  }
+]

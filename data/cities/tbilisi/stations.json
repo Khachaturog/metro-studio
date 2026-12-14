@@ -1,0 +1,411 @@
+[
+  {
+    "wikidataId": "Q1210655",
+    "nameRu": "Дидубе",
+    "nameEn": "Didube",
+    "lat": 41.74987,
+    "lng": 44.780047,
+    "openedYear": 1966,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Akhmeteli–Varketili Line",
+      "Ахметели-Варкетилская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%94%D0%B8%D0%B4%D1%83%D0%B1%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Didube_(Tbilisi_Metro)",
+    "nameLocal": "დიდუბე"
+  },
+  {
+    "wikidataId": "Q653494",
+    "nameRu": "Гоциридзе",
+    "nameEn": "Gotsiridze",
+    "lat": 41.742519,
+    "lng": 44.784554,
+    "openedYear": 1966,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Akhmeteli–Varketili Line",
+      "Ахметели-Варкетилская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D1%86%D0%B8%D1%80%D0%B8%D0%B4%D0%B7%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Gotsiridze_(Tbilisi_Metro)",
+    "nameLocal": "გოცირიძე"
+  },
+  {
+    "wikidataId": "Q1891659",
+    "nameRu": "Марджанишвили",
+    "nameEn": "Marjanishvili",
+    "lat": 41.709625,
+    "lng": 44.797981,
+    "openedYear": 1966,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Akhmeteli–Varketili Line",
+      "Ахметели-Варкетилская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D0%B4%D0%B6%D0%B0%D0%BD%D0%B8%D1%88%D0%B2%D0%B8%D0%BB%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Marjanishvili_(Tbilisi_Metro)",
+    "nameLocal": "მარჯანიშვილი"
+  },
+  {
+    "wikidataId": "Q1750859",
+    "nameRu": "Надзаладеви",
+    "nameEn": "Nadzaladevi",
+    "lat": 41.73244,
+    "lng": 44.79696,
+    "openedYear": 1966,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Akhmeteli–Varketili Line",
+      "Ахметели-Варкетилская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D0%B4%D0%B7%D0%B0%D0%BB%D0%B0%D0%B4%D0%B5%D0%B2%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Nadzaladevi_(Tbilisi_Metro)",
+    "nameLocal": "ნაძალადევი"
+  },
+  {
+    "wikidataId": "Q1631672",
+    "nameRu": "Руставели",
+    "nameEn": "Rustaveli",
+    "lat": 41.703611,
+    "lng": 44.79,
+    "openedYear": 1966,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Akhmeteli–Varketili Line",
+      "Ахметели-Варкетилская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A0%D1%83%D1%81%D1%82%D0%B0%D0%B2%D0%B5%D0%BB%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Rustaveli_(Tbilisi_Metro)",
+    "nameLocal": "რუსთაველი"
+  },
+  {
+    "wikidataId": "Q26235060",
+    "nameRu": "Вокзальная площадь",
+    "nameEn": "Station Square",
+    "lat": 41.723,
+    "lng": 44.795778,
+    "openedYear": 1966,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Akhmeteli–Varketili Line",
+      "Saburtalo Line",
+      "Ахметели-Варкетилская линия",
+      "Сабурталинская линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Station_Square_(Tbilisi_Metro)"
+  },
+  {
+    "wikidataId": "Q1632208",
+    "nameRu": "Вокзальная площадь-1",
+    "nameEn": "Station Square I",
+    "lat": 41.72202,
+    "lng": 44.79789,
+    "openedYear": 1966,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Akhmeteli–Varketili Line",
+      "Ахметели-Варкетилская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%B4%D0%B3%D1%83%D1%80%D0%B8%D1%81_%D0%BC%D0%BE%D0%B5%D0%B4%D0%B0%D0%BD%D0%B8-1",
+    "wikipediaEn": null,
+    "nameLocal": "სადგურის მოედანი I"
+  },
+  {
+    "wikidataId": "Q2066652",
+    "nameRu": "300 Арагвели",
+    "nameEn": "300 Aragveli",
+    "lat": 41.68784,
+    "lng": 44.82717,
+    "openedYear": 1967,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Akhmeteli–Varketili Line",
+      "Ахметели-Варкетилская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/300_%D0%90%D1%80%D0%B0%D0%B3%D0%B2%D0%B5%D0%BB%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Samasi_Aragveli_(Tbilisi_Metro)",
+    "nameLocal": "300 არაგველი"
+  },
+  {
+    "wikidataId": "Q2470476",
+    "nameRu": "Авлабари",
+    "nameEn": "Avlabari",
+    "lat": 41.692335,
+    "lng": 44.815094,
+    "openedYear": 1967,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Akhmeteli–Varketili Line",
+      "Ахметели-Варкетилская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D0%B2%D0%BB%D0%B0%D0%B1%D0%B0%D1%80%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Avlabari_(Tbilisi_Metro)",
+    "nameLocal": "ავლაბარი"
+  },
+  {
+    "wikidataId": "Q2028202",
+    "nameRu": "Тависуплебис моедани",
+    "nameEn": "Liberty Square",
+    "lat": 41.694722,
+    "lng": 44.799722,
+    "openedYear": 1967,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Akhmeteli–Varketili Line",
+      "Ахметели-Варкетилская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D0%B2%D0%B8%D1%81%D1%83%D0%BF%D0%BB%D0%B5%D0%B1%D0%B8%D1%81_%D0%BC%D0%BE%D0%B5%D0%B4%D0%B0%D0%BD%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Liberty_Square_(Tbilisi_Metro)",
+    "nameLocal": "თავისუფლების მოედანი"
+  },
+  {
+    "wikidataId": "Q3545116",
+    "nameRu": "Исани",
+    "nameEn": "Isani",
+    "lat": 41.68655,
+    "lng": 44.840929,
+    "openedYear": 1971,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Akhmeteli–Varketili Line",
+      "Ахметели-Варкетилская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D0%B0%D0%BD%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Isani_(Tbilisi_Metro)",
+    "nameLocal": "ისანი"
+  },
+  {
+    "wikidataId": "Q3545105",
+    "nameRu": "Самгори",
+    "nameEn": "Samgori",
+    "lat": 41.685621,
+    "lng": 44.854474,
+    "openedYear": 1971,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Akhmeteli–Varketili Line",
+      "Ахметели-Варкетилская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D0%B3%D0%BE%D1%80%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Samgori_(Tbilisi_Metro)",
+    "nameLocal": "სამგორი"
+  },
+  {
+    "wikidataId": "Q1184311",
+    "nameRu": "Делиси",
+    "nameEn": "Delisi",
+    "lat": 41.72544,
+    "lng": 44.74624,
+    "openedYear": 1979,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Saburtalo Line",
+      "Сабурталинская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%BB%D0%B8%D1%81%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Delisi_(Tbilisi_Metro)",
+    "nameLocal": "დელისი"
+  },
+  {
+    "wikidataId": "Q1375904",
+    "nameRu": "Медицинский университет",
+    "nameEn": "Medical University",
+    "lat": 41.72732,
+    "lng": 44.76384,
+    "openedYear": 1979,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Saburtalo Line",
+      "Сабурталинская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%A2%D0%B1%D0%B8%D0%BB%D0%B8%D1%81%D0%B8)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Medical_University_(Tbilisi_Metro)",
+    "nameLocal": "სამედიცინო უნივერსიტეტი"
+  },
+  {
+    "wikidataId": "Q2211128",
+    "nameRu": "Вокзальная площадь",
+    "nameEn": "Station Square II",
+    "lat": 41.72245,
+    "lng": 44.7959,
+    "openedYear": 1979,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Saburtalo Line",
+      "Сабурталинская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%B4%D0%B3%D1%83%D1%80%D0%B8%D1%81_%D0%BC%D0%BE%D0%B5%D0%B4%D0%B0%D0%BD%D0%B8-2",
+    "wikipediaEn": null,
+    "nameLocal": "სადგურის მოედანი 2"
+  },
+  {
+    "wikidataId": "Q1638726",
+    "nameRu": "Текникури университети",
+    "nameEn": "Technical University",
+    "lat": 41.72033,
+    "lng": 44.77661,
+    "openedYear": 1979,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Saburtalo Line",
+      "Сабурталинская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BA%D0%BD%D0%B8%D0%BA%D1%83%D1%80%D0%B8_%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82%D0%B8",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Technical_University_(Tbilisi_Metro)",
+    "nameLocal": "ტექნიკური უნივერსიტეტი"
+  },
+  {
+    "wikidataId": "Q191599",
+    "nameRu": "Церетели",
+    "nameEn": "Tsereteli",
+    "lat": 41.72705,
+    "lng": 44.78784,
+    "openedYear": 1979,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Saburtalo Line",
+      "Сабурталинская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A6%D0%B5%D1%80%D0%B5%D1%82%D0%B5%D0%BB%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Tsereteli_(Tbilisi_Metro)",
+    "nameLocal": "წერეთელი"
+  },
+  {
+    "wikidataId": "Q2029321",
+    "nameRu": "Грмагеле",
+    "nameEn": "Ghrmaghele",
+    "lat": 41.765543,
+    "lng": 44.789869,
+    "openedYear": 1985,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Akhmeteli–Varketili Line",
+      "Ахметели-Варкетилская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D0%BC%D0%B0%D0%B3%D0%B5%D0%BB%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ghrmaghele_(Tbilisi_Metro)",
+    "nameLocal": "ღრმაღელე"
+  },
+  {
+    "wikidataId": "Q2029309",
+    "nameRu": "Гурамишвили",
+    "nameEn": "Guramishvili",
+    "lat": 41.77555,
+    "lng": 44.79552,
+    "openedYear": 1985,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Akhmeteli–Varketili Line",
+      "Ахметели-Варкетилская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%93%D1%83%D1%80%D0%B0%D0%BC%D0%B8%D1%88%D0%B2%D0%B8%D0%BB%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Guramishvili_(Tbilisi_Metro)",
+    "nameLocal": "გურამიშვილი"
+  },
+  {
+    "wikidataId": "Q3648856",
+    "nameRu": "Варкетили",
+    "nameEn": "Varketili",
+    "lat": 41.691606,
+    "lng": 44.869685,
+    "openedYear": 1985,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Akhmeteli–Varketili Line",
+      "Ахметели-Варкетилская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D0%BA%D0%B5%D1%82%D0%B8%D0%BB%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Varketili_(Tbilisi_Metro)",
+    "nameLocal": "ვარკეთილი"
+  },
+  {
+    "wikidataId": "Q2469715",
+    "nameRu": "Театр Ахметели",
+    "nameEn": "Akhmeteli Theatre",
+    "lat": 41.791762,
+    "lng": 44.815913,
+    "openedYear": 1989,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Akhmeteli–Varketili Line",
+      "Ахметели-Варкетилская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D1%85%D0%BC%D0%B5%D1%82%D0%B5%D0%BB%D0%B8%D1%81_%D1%82%D0%B5%D0%B0%D1%82%D1%80%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Akhmetelis_Teatri_(Tbilisi_Metro)",
+    "nameLocal": "ახმეტელის თეატრი"
+  },
+  {
+    "wikidataId": "Q2029301",
+    "nameRu": "Сараджишвили",
+    "nameEn": "Sarajishvili",
+    "lat": 41.78315,
+    "lng": 44.799053,
+    "openedYear": 1989,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Akhmeteli–Varketili Line",
+      "Ахметели-Варкетилская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D1%80%D0%B0%D0%B4%D0%B6%D0%B8%D1%88%D0%B2%D0%B8%D0%BB%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Sarajishvili_(Tbilisi_Metro)",
+    "nameLocal": "სარაჯიშვილი"
+  },
+  {
+    "wikidataId": "Q1346764",
+    "nameRu": "Важа-Пшавела",
+    "nameEn": "Vazha-Pshavela",
+    "lat": 41.724241,
+    "lng": 44.730732,
+    "openedYear": 2000,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Saburtalo Line",
+      "Сабурталинская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D0%B6%D0%B0-%D0%9F%D1%88%D0%B0%D0%B2%D0%B5%D0%BB%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Vazha-Pshavela_(Tbilisi_Metro)",
+    "nameLocal": "ვაჟა-ფშაველა"
+  },
+  {
+    "wikidataId": "Q4146738",
+    "nameRu": "Государственный университет",
+    "nameEn": "State University",
+    "lat": 41.722722,
+    "lng": 44.717389,
+    "openedYear": 2017,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Saburtalo Line",
+      "Сабурталинская линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/State_University_(Tbilisi_Metro)",
+    "nameLocal": "სახელმწიფო უნივერსიტეტი"
+  }
+]

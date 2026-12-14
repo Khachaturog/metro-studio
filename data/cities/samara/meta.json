@@ -1,0 +1,41 @@
+{
+  "slug": "samara",
+  "nameRu": "Самара",
+  "nameEn": "Samara",
+  "country": "Russia",
+  "region": "russia",
+  "networkQid": "Q501937",
+  "systemNameRu": "Самарский метрополитен",
+  "systemNameEn": "Samara Metro",
+  "openedYear": 1987,
+  "officialMapUrl": "https://metrosamara.ru/",
+  "wikiUrl": "https://ru.wikipedia.org/wiki/Список_станций_Самарского_метрополитена",
+  "commonsQuery": "filetype:svg Samara Metro map",
+  "style": {
+    "grid": "octolinear",
+    "font": "Sans-serif",
+    "stationMarker": "circle",
+    "transferMarker": "none"
+  },
+  "stats": {
+    "stationsCollected": 10,
+    "withCoordinates": 10,
+    "withOpenedYear": 5,
+    "withRidership": 0,
+    "edgesCollected": 3,
+    "linesCollected": 1
+  },
+  "referenceMap": {
+    "file": "data/references/samara.png",
+    "commonsTitle": "File:Samara-metro-map.svg",
+    "originalSvgUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Samara-metro-map.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sizeKb": 540
+  },
+  "error": null,
+  "cityQid": "Q894",
+  "systemRidership": {
+    "annualMillions": 12.5,
+    "dailyThousands": 34,
+    "source": "МП Самарский метрополитен"
+  }
+}

@@ -1,0 +1,3052 @@
+[
+  {
+    "fromQid": "Q1327563",
+    "toQid": "Q2547464",
+    "fromName": "Электрозаводская",
+    "toName": "Семёновская",
+    "lineQid": "Q626941",
+    "lineName": "Арбатско-Покровская линия",
+    "lineColor": "#2C75C4",
+    "distanceMeters": 1023
+  },
+  {
+    "fromQid": "Q1327563",
+    "toQid": "Q980794",
+    "fromName": "Электрозаводская",
+    "toName": "Бауманская",
+    "lineQid": "Q626941",
+    "lineName": "Арбатско-Покровская линия",
+    "lineColor": "#2C75C4",
+    "distanceMeters": 1912
+  },
+  {
+    "fromQid": "Q1384273",
+    "toQid": "Q1943679",
+    "fromName": "Кунцевская",
+    "toName": "Молодёжная",
+    "lineQid": "Q626941",
+    "lineName": "Арбатско-Покровская линия",
+    "lineColor": "#2C75C4",
+    "distanceMeters": 2138
+  },
+  {
+    "fromQid": "Q1384273",
+    "toQid": "Q2721528",
+    "fromName": "Кунцевская",
+    "toName": "Славянский бульвар",
+    "lineQid": "Q626941",
+    "lineName": "Арбатско-Покровская линия",
+    "lineColor": "#2C75C4",
+    "distanceMeters": 1605
+  },
+  {
+    "fromQid": "Q1627784",
+    "toQid": "Q2721585",
+    "fromName": "ВДНХ",
+    "toName": "Алексеевская",
+    "lineQid": "Q175271",
+    "lineName": "Калужско-Рижская линия",
+    "lineColor": "#F07025",
+    "distanceMeters": 1623
+  },
+  {
+    "fromQid": "Q1627784",
+    "toQid": "Q2603041",
+    "fromName": "ВДНХ",
+    "toName": "Ботанический сад",
+    "lineQid": "Q175271",
+    "lineName": "Калужско-Рижская линия",
+    "lineColor": "#F07025",
+    "distanceMeters": 2532
+  },
+  {
+    "fromQid": "Q1661865",
+    "toQid": "Q2602986",
+    "fromName": "Проспект Мира",
+    "toName": "Рижская",
+    "lineQid": "Q175271",
+    "lineName": "Калужско-Рижская линия",
+    "lineColor": "#F07025",
+    "distanceMeters": 1318
+  },
+  {
+    "fromQid": "Q1661865",
+    "toQid": "Q2549381",
+    "fromName": "Проспект Мира",
+    "toName": "Сухаревская",
+    "lineQid": "Q175271",
+    "lineName": "Калужско-Рижская линия",
+    "lineColor": "#F07025",
+    "distanceMeters": 865
+  },
+  {
+    "fromQid": "Q1943679",
+    "toQid": "Q2721146",
+    "fromName": "Молодёжная",
+    "toName": "Крылатское",
+    "lineQid": "Q626941",
+    "lineName": "Арбатско-Покровская линия",
+    "lineColor": "#2C75C4",
+    "distanceMeters": 1841
+  },
+  {
+    "fromQid": "Q19899505",
+    "toQid": "Q2602974",
+    "fromName": "Третьяковская",
+    "toName": "Октябрьская",
+    "lineQid": "Q175271",
+    "lineName": "Калужско-Рижская линия",
+    "lineColor": "#F07025",
+    "distanceMeters": 1534
+  },
+  {
+    "fromQid": "Q19899505",
+    "toQid": "Q2463121",
+    "fromName": "Третьяковская",
+    "toName": "Китай-город",
+    "lineQid": "Q175271",
+    "lineName": "Калужско-Рижская линия",
+    "lineColor": "#F07025",
+    "distanceMeters": 1659
+  },
+  {
+    "fromQid": "Q2054979",
+    "toQid": "Q2603992",
+    "fromName": "Партизанская",
+    "toName": "Измайловская",
+    "lineQid": "Q626941",
+    "lineName": "Арбатско-Покровская линия",
+    "lineColor": "#2C75C4",
+    "distanceMeters": 1931
+  },
+  {
+    "fromQid": "Q2054979",
+    "toQid": "Q2547464",
+    "fromName": "Партизанская",
+    "toName": "Семёновская",
+    "lineQid": "Q626941",
+    "lineName": "Арбатско-Покровская линия",
+    "lineColor": "#2C75C4",
+    "distanceMeters": 1971
+  },
+  {
+    "fromQid": "Q2329927",
+    "toQid": "Q2604373",
+    "fromName": "Каширская",
+    "toName": "Варшавская",
+    "lineQid": "Q617574",
+    "lineName": "Большая кольцевая линия",
+    "lineColor": "#79CDCD",
+    "distanceMeters": 1839
+  },
+  {
+    "fromQid": "Q2329927",
+    "toQid": "Q4311510",
+    "fromName": "Каширская",
+    "toName": "Кленовый бульвар",
+    "lineQid": "Q617574",
+    "lineName": "Большая кольцевая линия",
+    "lineColor": "#79CDCD",
+    "distanceMeters": 3057
+  },
+  {
+    "fromQid": "Q2463121",
+    "toQid": "Q2548968",
+    "fromName": "Китай-город",
+    "toName": "Тургеневская",
+    "lineQid": "Q175271",
+    "lineName": "Калужско-Рижская линия",
+    "lineColor": "#F07025",
+    "distanceMeters": 1190
+  },
+  {
+    "fromQid": "Q2547827",
+    "toQid": "Q2721114",
+    "fromName": "Первомайская",
+    "toName": "Щёлковская",
+    "lineQid": "Q626941",
+    "lineName": "Арбатско-Покровская линия",
+    "lineColor": "#2C75C4",
+    "distanceMeters": 1669
+  },
+  {
+    "fromQid": "Q2547827",
+    "toQid": "Q2603992",
+    "fromName": "Первомайская",
+    "toName": "Измайловская",
+    "lineQid": "Q626941",
+    "lineName": "Арбатско-Покровская линия",
+    "lineColor": "#2C75C4",
+    "distanceMeters": 1336
+  },
+  {
+    "fromQid": "Q2548968",
+    "toQid": "Q2549381",
+    "fromName": "Тургеневская",
+    "toName": "Сухаревская",
+    "lineQid": "Q175271",
+    "lineName": "Калужско-Рижская линия",
+    "lineColor": "#F07025",
+    "distanceMeters": 862
+  },
+  {
+    "fromQid": "Q2549004",
+    "toQid": "Q2603029",
+    "fromName": "Академическая",
+    "toName": "Ленинский проспект",
+    "lineQid": "Q175271",
+    "lineName": "Калужско-Рижская линия",
+    "lineColor": "#F07025",
+    "distanceMeters": 2341
+  },
+  {
+    "fromQid": "Q2549004",
+    "toQid": "Q2549432",
+    "fromName": "Академическая",
+    "toName": "Профсоюзная",
+    "lineQid": "Q175271",
+    "lineName": "Калужско-Рижская линия",
+    "lineColor": "#F07025",
+    "distanceMeters": 1267
+  },
+  {
+    "fromQid": "Q2549432",
+    "toQid": "Q2549441",
+    "fromName": "Профсоюзная",
+    "toName": "Новые Черёмушки",
+    "lineQid": "Q175271",
+    "lineName": "Калужско-Рижская линия",
+    "lineColor": "#F07025",
+    "distanceMeters": 1010
+  },
+  {
+    "fromQid": "Q2549441",
+    "toQid": "Q2721697",
+    "fromName": "Новые Черёмушки",
+    "toName": "Калужская",
+    "lineQid": "Q175271",
+    "lineName": "Калужско-Рижская линия",
+    "lineColor": "#F07025",
+    "distanceMeters": 1702
+  },
+  {
+    "fromQid": "Q1662261",
+    "toQid": "Q2549446",
+    "fromName": "Коньково",
+    "toName": "Беляево",
+    "lineQid": "Q175271",
+    "lineName": "Калужско-Рижская линия",
+    "lineColor": "#F07025",
+    "distanceMeters": 1137
+  },
+  {
+    "fromQid": "Q2549446",
+    "toQid": "Q2721697",
+    "fromName": "Беляево",
+    "toName": "Калужская",
+    "lineQid": "Q175271",
+    "lineName": "Калужско-Рижская линия",
+    "lineColor": "#F07025",
+    "distanceMeters": 1836
+  },
+  {
+    "fromQid": "Q2602974",
+    "toQid": "Q641953",
+    "fromName": "Октябрьская",
+    "toName": "Шаболовская",
+    "lineQid": "Q175271",
+    "lineName": "Калужско-Рижская линия",
+    "lineColor": "#F07025",
+    "distanceMeters": 1341
+  },
+  {
+    "fromQid": "Q2602986",
+    "toQid": "Q2721585",
+    "fromName": "Рижская",
+    "toName": "Алексеевская",
+    "lineQid": "Q175271",
+    "lineName": "Калужско-Рижская линия",
+    "lineColor": "#F07025",
+    "distanceMeters": 1705
+  },
+  {
+    "fromQid": "Q2603029",
+    "toQid": "Q641953",
+    "fromName": "Ленинский проспект",
+    "toName": "Шаболовская",
+    "lineQid": "Q175271",
+    "lineName": "Калужско-Рижская линия",
+    "lineColor": "#F07025",
+    "distanceMeters": 1823
+  },
+  {
+    "fromQid": "Q2603041",
+    "toQid": "Q577065",
+    "fromName": "Ботанический сад",
+    "toName": "Свиблово",
+    "lineQid": "Q175271",
+    "lineName": "Калужско-Рижская линия",
+    "lineColor": "#F07025",
+    "distanceMeters": 1445
+  },
+  {
+    "fromQid": "Q2604365",
+    "toQid": "Q935808",
+    "fromName": "Арбатская",
+    "toName": "Смоленская",
+    "lineQid": "Q626941",
+    "lineName": "Арбатско-Покровская линия",
+    "lineColor": "#2C75C4",
+    "distanceMeters": 1543
+  },
+  {
+    "fromQid": "Q2604365",
+    "toQid": "Q2721257",
+    "fromName": "Арбатская",
+    "toName": "Площадь Революции",
+    "lineQid": "Q626941",
+    "lineName": "Арбатско-Покровская линия",
+    "lineColor": "#2C75C4",
+    "distanceMeters": 1062
+  },
+  {
+    "fromQid": "Q2604373",
+    "toQid": "Q2720409",
+    "fromName": "Варшавская",
+    "toName": "Каховская",
+    "lineQid": "Q617574",
+    "lineName": "Большая кольцевая линия",
+    "lineColor": "#79CDCD",
+    "distanceMeters": 1325
+  },
+  {
+    "fromQid": "Q16654645",
+    "toQid": "Q2720409",
+    "fromName": "Зюзино",
+    "toName": "Каховская",
+    "lineQid": "Q617574",
+    "lineName": "Большая кольцевая линия",
+    "lineColor": "#79CDCD",
+    "distanceMeters": 1709
+  },
+  {
+    "fromQid": "Q2721114",
+    "toQid": "Q4142844",
+    "fromName": "Щёлковская",
+    "toName": "Гольяново",
+    "lineQid": "Q626941",
+    "lineName": "Арбатско-Покровская линия",
+    "lineColor": "#2C75C4",
+    "distanceMeters": 2177
+  },
+  {
+    "fromQid": "Q2721257",
+    "toQid": "Q2723878",
+    "fromName": "Площадь Революции",
+    "toName": "Курская",
+    "lineQid": "Q626941",
+    "lineName": "Арбатско-Покровская линия",
+    "lineColor": "#2C75C4",
+    "distanceMeters": 2360
+  },
+  {
+    "fromQid": "Q2721373",
+    "toQid": "Q2721566",
+    "fromName": "Медведково",
+    "toName": "Бабушкинская",
+    "lineQid": "Q175271",
+    "lineName": "Калужско-Рижская линия",
+    "lineColor": "#F07025",
+    "distanceMeters": 1986
+  },
+  {
+    "fromQid": "Q2721566",
+    "toQid": "Q577065",
+    "fromName": "Бабушкинская",
+    "toName": "Свиблово",
+    "lineQid": "Q175271",
+    "lineName": "Калужско-Рижская линия",
+    "lineColor": "#F07025",
+    "distanceMeters": 1735
+  },
+  {
+    "fromQid": "Q2723878",
+    "toQid": "Q980794",
+    "fromName": "Курская",
+    "toName": "Бауманская",
+    "lineQid": "Q626941",
+    "lineName": "Арбатско-Покровская линия",
+    "lineColor": "#2C75C4",
+    "distanceMeters": 1979
+  },
+  {
+    "fromQid": "Q3196497",
+    "toQid": "Q935808",
+    "fromName": "Киевская",
+    "toName": "Смоленская",
+    "lineQid": "Q626941",
+    "lineName": "Арбатско-Покровская линия",
+    "lineColor": "#2C75C4",
+    "distanceMeters": 1192
+  },
+  {
+    "fromQid": "Q1810822",
+    "toQid": "Q3196497",
+    "fromName": "Парк Победы",
+    "toName": "Киевская",
+    "lineQid": "Q626941",
+    "lineName": "Арбатско-Покровская линия",
+    "lineColor": "#2C75C4",
+    "distanceMeters": 3147
+  },
+  {
+    "fromQid": "Q1627587",
+    "toQid": "Q2549598",
+    "fromName": "Пушкинская",
+    "toName": "Кузнецкий мост",
+    "lineQid": "Q924028",
+    "lineName": "Таганско-Краснопресненская линия",
+    "lineColor": "#89339E",
+    "distanceMeters": 1313
+  },
+  {
+    "fromQid": "Q1627587",
+    "toQid": "Q2721994",
+    "fromName": "Пушкинская",
+    "toName": "Баррикадная",
+    "lineQid": "Q924028",
+    "lineName": "Таганско-Краснопресненская линия",
+    "lineColor": "#89339E",
+    "distanceMeters": 1690
+  },
+  {
+    "fromQid": "Q2463121",
+    "toQid": "Q3028818",
+    "fromName": "Китай-город",
+    "toName": "Таганская",
+    "lineQid": "Q924028",
+    "lineName": "Таганско-Краснопресненская линия",
+    "lineColor": "#89339E",
+    "distanceMeters": 2071
+  },
+  {
+    "fromQid": "Q2463121",
+    "toQid": "Q2549598",
+    "fromName": "Китай-город",
+    "toName": "Кузнецкий мост",
+    "lineQid": "Q924028",
+    "lineName": "Таганско-Краснопресненская линия",
+    "lineColor": "#89339E",
+    "distanceMeters": 698
+  },
+  {
+    "fromQid": "Q1406124",
+    "toQid": "Q2548953",
+    "fromName": "Спартак",
+    "toName": "Щукинская",
+    "lineQid": "Q924028",
+    "lineName": "Таганско-Краснопресненская линия",
+    "lineColor": "#89339E",
+    "distanceMeters": 2101
+  },
+  {
+    "fromQid": "Q2548953",
+    "toQid": "Q2549456",
+    "fromName": "Щукинская",
+    "toName": "Октябрьское поле",
+    "lineQid": "Q924028",
+    "lineName": "Таганско-Краснопресненская линия",
+    "lineColor": "#89339E",
+    "distanceMeters": 2492
+  },
+  {
+    "fromQid": "Q2549030",
+    "toQid": "Q2549465",
+    "fromName": "Полежаевская",
+    "toName": "Беговая",
+    "lineQid": "Q924028",
+    "lineName": "Таганско-Краснопресненская линия",
+    "lineColor": "#89339E",
+    "distanceMeters": 1796
+  },
+  {
+    "fromQid": "Q2549030",
+    "toQid": "Q2549456",
+    "fromName": "Полежаевская",
+    "toName": "Октябрьское поле",
+    "lineQid": "Q924028",
+    "lineName": "Таганско-Краснопресненская линия",
+    "lineColor": "#89339E",
+    "distanceMeters": 2387
+  },
+  {
+    "fromQid": "Q2549402",
+    "toQid": "Q2549426",
+    "fromName": "Планерная",
+    "toName": "Сходненская",
+    "lineQid": "Q924028",
+    "lineName": "Таганско-Краснопресненская линия",
+    "lineColor": "#89339E",
+    "distanceMeters": 1153
+  },
+  {
+    "fromQid": "Q2549426",
+    "toQid": "Q784024",
+    "fromName": "Сходненская",
+    "toName": "Тушинская",
+    "lineQid": "Q924028",
+    "lineName": "Таганско-Краснопресненская линия",
+    "lineColor": "#89339E",
+    "distanceMeters": 2547
+  },
+  {
+    "fromQid": "Q2549465",
+    "toQid": "Q2721708",
+    "fromName": "Беговая",
+    "toName": "Улица 1905 года",
+    "lineQid": "Q924028",
+    "lineName": "Таганско-Краснопресненская линия",
+    "lineColor": "#89339E",
+    "distanceMeters": 1274
+  },
+  {
+    "fromQid": "Q2549588",
+    "toQid": "Q2550982",
+    "fromName": "Текстильщики",
+    "toName": "Кузьминки",
+    "lineQid": "Q924028",
+    "lineName": "Таганско-Краснопресненская линия",
+    "lineColor": "#89339E",
+    "distanceMeters": 2263
+  },
+  {
+    "fromQid": "Q2549588",
+    "toQid": "Q2551336",
+    "fromName": "Текстильщики",
+    "toName": "Волгоградский проспект",
+    "lineQid": "Q924028",
+    "lineName": "Таганско-Краснопресненская линия",
+    "lineColor": "#89339E",
+    "distanceMeters": 3284
+  },
+  {
+    "fromQid": "Q2550982",
+    "toQid": "Q740829",
+    "fromName": "Кузьминки",
+    "toName": "Рязанский проспект",
+    "lineQid": "Q924028",
+    "lineName": "Таганско-Краснопресненская линия",
+    "lineColor": "#89339E",
+    "distanceMeters": 2112
+  },
+  {
+    "fromQid": "Q2550994",
+    "toQid": "Q2551495",
+    "fromName": "Перово",
+    "toName": "Шоссе Энтузиастов",
+    "lineQid": "Q55653111",
+    "lineName": "Калининская линия",
+    "lineColor": "#FBC81E",
+    "distanceMeters": 2437
+  },
+  {
+    "fromQid": "Q2550994",
+    "toQid": "Q662318",
+    "fromName": "Перово",
+    "toName": "Новогиреево",
+    "lineQid": "Q55653111",
+    "lineName": "Калининская линия",
+    "lineColor": "#FBC81E",
+    "distanceMeters": 1913
+  },
+  {
+    "fromQid": "Q2551059",
+    "toQid": "Q2551485",
+    "fromName": "Площадь Ильича",
+    "toName": "Авиамоторная",
+    "lineQid": "Q55653111",
+    "lineName": "Калининская линия",
+    "lineColor": "#FBC81E",
+    "distanceMeters": 2344
+  },
+  {
+    "fromQid": "Q2551059",
+    "toQid": "Q2603956",
+    "fromName": "Площадь Ильича",
+    "toName": "Марксистская",
+    "lineQid": "Q55653111",
+    "lineName": "Калининская линия",
+    "lineColor": "#FBC81E",
+    "distanceMeters": 1950
+  },
+  {
+    "fromQid": "Q2551336",
+    "toQid": "Q614711",
+    "fromName": "Волгоградский проспект",
+    "toName": "Пролетарская",
+    "lineQid": "Q924028",
+    "lineName": "Таганско-Краснопресненская линия",
+    "lineColor": "#89339E",
+    "distanceMeters": 1485
+  },
+  {
+    "fromQid": "Q2551396",
+    "toQid": "Q740829",
+    "fromName": "Выхино",
+    "toName": "Рязанский проспект",
+    "lineQid": "Q924028",
+    "lineName": "Таганско-Краснопресненская линия",
+    "lineColor": "#89339E",
+    "distanceMeters": 1528
+  },
+  {
+    "fromQid": "Q2551396",
+    "toQid": "Q4259275",
+    "fromName": "Выхино",
+    "toName": "Лермонтовский проспект",
+    "lineQid": "Q924028",
+    "lineName": "Таганско-Краснопресненская линия",
+    "lineColor": "#89339E",
+    "distanceMeters": 2642
+  },
+  {
+    "fromQid": "Q2551485",
+    "toQid": "Q2551495",
+    "fromName": "Авиамоторная",
+    "toName": "Шоссе Энтузиастов",
+    "lineQid": "Q55653111",
+    "lineName": "Калининская линия",
+    "lineColor": "#FBC81E",
+    "distanceMeters": 2013
+  },
+  {
+    "fromQid": "Q2721708",
+    "toQid": "Q2721994",
+    "fromName": "Улица 1905 года",
+    "toName": "Баррикадная",
+    "lineQid": "Q924028",
+    "lineName": "Таганско-Краснопресненская линия",
+    "lineColor": "#89339E",
+    "distanceMeters": 1366
+  },
+  {
+    "fromQid": "Q3028818",
+    "toQid": "Q614711",
+    "fromName": "Таганская",
+    "toName": "Пролетарская",
+    "lineQid": "Q924028",
+    "lineName": "Таганско-Краснопресненская линия",
+    "lineColor": "#89339E",
+    "distanceMeters": 1288
+  },
+  {
+    "fromQid": "Q2381248",
+    "toQid": "Q662318",
+    "fromName": "Новокосино",
+    "toName": "Новогиреево",
+    "lineQid": "Q55653111",
+    "lineName": "Калининская линия",
+    "lineColor": "#FBC81E",
+    "distanceMeters": 3015
+  },
+  {
+    "fromQid": "Q1406124",
+    "toQid": "Q784024",
+    "fromName": "Спартак",
+    "toName": "Тушинская",
+    "lineQid": "Q924028",
+    "lineName": "Таганско-Краснопресненская линия",
+    "lineColor": "#89339E",
+    "distanceMeters": 1171
+  },
+  {
+    "fromQid": "Q2721257",
+    "toQid": "Q4498463",
+    "fromName": "Площадь Революции",
+    "toName": "Хмельницкая",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 730
+  },
+  {
+    "fromQid": "Q1187837",
+    "toQid": "Q1365632",
+    "fromName": "Павелецкая",
+    "toName": "Новокузнецкая",
+    "lineQid": "Q834482",
+    "lineName": "Замоскворецкая линия",
+    "lineColor": "#4DBE52",
+    "distanceMeters": 1291
+  },
+  {
+    "fromQid": "Q1187837",
+    "toQid": "Q2604358",
+    "fromName": "Павелецкая",
+    "toName": "Автозаводская",
+    "lineQid": "Q834482",
+    "lineName": "Замоскворецкая линия",
+    "lineColor": "#4DBE52",
+    "distanceMeters": 2937
+  },
+  {
+    "fromQid": "Q1190913",
+    "toQid": "Q1200275",
+    "fromName": "Проспект Мира",
+    "toName": "Комсомольская",
+    "lineQid": "Q831673",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#85412E",
+    "distanceMeters": 1452
+  },
+  {
+    "fromQid": "Q1190913",
+    "toQid": "Q1200389",
+    "fromName": "Проспект Мира",
+    "toName": "Новослободская",
+    "lineQid": "Q831673",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#85412E",
+    "distanceMeters": 2030
+  },
+  {
+    "fromQid": "Q1190921",
+    "toQid": "Q1348899",
+    "fromName": "Маяковская",
+    "toName": "Белорусская",
+    "lineQid": "Q834482",
+    "lineName": "Замоскворецкая линия",
+    "lineColor": "#4DBE52",
+    "distanceMeters": 1305
+  },
+  {
+    "fromQid": "Q1190921",
+    "toQid": "Q1341694",
+    "fromName": "Маяковская",
+    "toName": "Тверская",
+    "lineQid": "Q834482",
+    "lineName": "Замоскворецкая линия",
+    "lineColor": "#4DBE52",
+    "distanceMeters": 697
+  },
+  {
+    "fromQid": "Q1200275",
+    "toQid": "Q432042",
+    "fromName": "Комсомольская",
+    "toName": "Курская",
+    "lineQid": "Q831673",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#85412E",
+    "distanceMeters": 2019
+  },
+  {
+    "fromQid": "Q1200389",
+    "toQid": "Q816141",
+    "fromName": "Новослободская",
+    "toName": "Белорусская",
+    "lineQid": "Q831673",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#85412E",
+    "distanceMeters": 1140
+  },
+  {
+    "fromQid": "Q1200403",
+    "toQid": "Q1341694",
+    "fromName": "Театральная",
+    "toName": "Тверская",
+    "lineQid": "Q834482",
+    "lineName": "Замоскворецкая линия",
+    "lineColor": "#4DBE52",
+    "distanceMeters": 1030
+  },
+  {
+    "fromQid": "Q1200403",
+    "toQid": "Q1365632",
+    "fromName": "Театральная",
+    "toName": "Новокузнецкая",
+    "lineQid": "Q834482",
+    "lineName": "Замоскворецкая линия",
+    "lineColor": "#4DBE52",
+    "distanceMeters": 2096
+  },
+  {
+    "fromQid": "Q1233589",
+    "toQid": "Q1364499",
+    "fromName": "Добрынинская",
+    "toName": "Павелецкая",
+    "lineQid": "Q831673",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#85412E",
+    "distanceMeters": 995
+  },
+  {
+    "fromQid": "Q1233589",
+    "toQid": "Q598575",
+    "fromName": "Добрынинская",
+    "toName": "Октябрьская",
+    "lineQid": "Q831673",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#85412E",
+    "distanceMeters": 710
+  },
+  {
+    "fromQid": "Q1316964",
+    "toQid": "Q1364499",
+    "fromName": "Таганская",
+    "toName": "Павелецкая",
+    "lineQid": "Q831673",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#85412E",
+    "distanceMeters": 1572
+  },
+  {
+    "fromQid": "Q1316964",
+    "toQid": "Q432042",
+    "fromName": "Таганская",
+    "toName": "Курская",
+    "lineQid": "Q831673",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#85412E",
+    "distanceMeters": 1893
+  },
+  {
+    "fromQid": "Q1317045",
+    "toQid": "Q2547885",
+    "fromName": "Динамо",
+    "toName": "Аэропорт",
+    "lineQid": "Q834482",
+    "lineName": "Замоскворецкая линия",
+    "lineColor": "#4DBE52",
+    "distanceMeters": 1978
+  },
+  {
+    "fromQid": "Q1317045",
+    "toQid": "Q1348899",
+    "fromName": "Динамо",
+    "toName": "Белорусская",
+    "lineQid": "Q834482",
+    "lineName": "Замоскворецкая линия",
+    "lineColor": "#4DBE52",
+    "distanceMeters": 2049
+  },
+  {
+    "fromQid": "Q1340440",
+    "toQid": "Q598575",
+    "fromName": "Парк культуры",
+    "toName": "Октябрьская",
+    "lineQid": "Q831673",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#85412E",
+    "distanceMeters": 1381
+  },
+  {
+    "fromQid": "Q1340440",
+    "toQid": "Q205385",
+    "fromName": "Парк культуры",
+    "toName": "Киевская",
+    "lineQid": "Q831673",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#85412E",
+    "distanceMeters": 1835
+  },
+  {
+    "fromQid": "Q1366330",
+    "toQid": "Q2721157",
+    "fromName": "Речной вокзал",
+    "toName": "Водный стадион",
+    "lineQid": "Q834482",
+    "lineName": "Замоскворецкая линия",
+    "lineColor": "#4DBE52",
+    "distanceMeters": 1787
+  },
+  {
+    "fromQid": "Q1366330",
+    "toQid": "Q4082593",
+    "fromName": "Речной вокзал",
+    "toName": "Беломорская",
+    "lineQid": "Q834482",
+    "lineName": "Замоскворецкая линия",
+    "lineColor": "#4DBE52",
+    "distanceMeters": 1236
+  },
+  {
+    "fromQid": "Q1384273",
+    "toQid": "Q2721123",
+    "fromName": "Кунцевская",
+    "toName": "Пионерская",
+    "lineQid": "Q834540",
+    "lineName": "Филёвская линия",
+    "lineColor": "#00BFFF",
+    "distanceMeters": 1425
+  },
+  {
+    "fromQid": "Q1728328",
+    "toQid": "Q2295432",
+    "fromName": "Александровский сад",
+    "toName": "Арбатская",
+    "lineQid": "Q834540",
+    "lineName": "Филёвская линия",
+    "lineColor": "#00BFFF",
+    "distanceMeters": 680
+  },
+  {
+    "fromQid": "Q205385",
+    "toQid": "Q645097",
+    "fromName": "Киевская",
+    "toName": "Краснопресненская",
+    "lineQid": "Q831673",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#85412E",
+    "distanceMeters": 1967
+  },
+  {
+    "fromQid": "Q2295432",
+    "toQid": "Q2547903",
+    "fromName": "Арбатская",
+    "toName": "Смоленская",
+    "lineQid": "Q834540",
+    "lineName": "Филёвская линия",
+    "lineColor": "#00BFFF",
+    "distanceMeters": 1169
+  },
+  {
+    "fromQid": "Q2299694",
+    "toQid": "Q2541674",
+    "fromName": "Киевская",
+    "toName": "Деловой центр",
+    "lineQid": "Q834540",
+    "lineName": "Филёвская линия",
+    "lineColor": "#00BFFF",
+    "distanceMeters": 1759
+  },
+  {
+    "fromQid": "Q2299694",
+    "toQid": "Q2721245",
+    "fromName": "Киевская",
+    "toName": "Студенческая",
+    "lineQid": "Q834540",
+    "lineName": "Филёвская линия",
+    "lineColor": "#00BFFF",
+    "distanceMeters": 1186
+  },
+  {
+    "fromQid": "Q2299694",
+    "toQid": "Q2547903",
+    "fromName": "Киевская",
+    "toName": "Смоленская",
+    "lineQid": "Q834540",
+    "lineName": "Филёвская линия",
+    "lineColor": "#00BFFF",
+    "distanceMeters": 1246
+  },
+  {
+    "fromQid": "Q2329927",
+    "toQid": "Q2371246",
+    "fromName": "Каширская",
+    "toName": "Кантемировская",
+    "lineQid": "Q834482",
+    "lineName": "Замоскворецкая линия",
+    "lineColor": "#4DBE52",
+    "distanceMeters": 2183
+  },
+  {
+    "fromQid": "Q2329927",
+    "toQid": "Q666527",
+    "fromName": "Каширская",
+    "toName": "Коломенская",
+    "lineQid": "Q834482",
+    "lineName": "Замоскворецкая линия",
+    "lineColor": "#4DBE52",
+    "distanceMeters": 2737
+  },
+  {
+    "fromQid": "Q2547479",
+    "toQid": "Q2547892",
+    "fromName": "Кутузовская",
+    "toName": "Фили",
+    "lineQid": "Q834540",
+    "lineName": "Филёвская линия",
+    "lineColor": "#00BFFF",
+    "distanceMeters": 1455
+  },
+  {
+    "fromQid": "Q2547479",
+    "toQid": "Q2721245",
+    "fromName": "Кутузовская",
+    "toName": "Студенческая",
+    "lineQid": "Q834540",
+    "lineName": "Филёвская линия",
+    "lineColor": "#00BFFF",
+    "distanceMeters": 844
+  },
+  {
+    "fromQid": "Q2547496",
+    "toQid": "Q2721123",
+    "fromName": "Филёвский парк",
+    "toName": "Пионерская",
+    "lineQid": "Q834540",
+    "lineName": "Филёвская линия",
+    "lineColor": "#00BFFF",
+    "distanceMeters": 1111
+  },
+  {
+    "fromQid": "Q2547496",
+    "toQid": "Q2547853",
+    "fromName": "Филёвский парк",
+    "toName": "Багратионовская",
+    "lineQid": "Q834540",
+    "lineName": "Филёвская линия",
+    "lineColor": "#00BFFF",
+    "distanceMeters": 1015
+  },
+  {
+    "fromQid": "Q2547853",
+    "toQid": "Q2547892",
+    "fromName": "Багратионовская",
+    "toName": "Фили",
+    "lineQid": "Q834540",
+    "lineName": "Филёвская линия",
+    "lineColor": "#00BFFF",
+    "distanceMeters": 1089
+  },
+  {
+    "fromQid": "Q2547861",
+    "toQid": "Q376831",
+    "fromName": "Войковская",
+    "toName": "Сокол",
+    "lineQid": "Q834482",
+    "lineName": "Замоскворецкая линия",
+    "lineColor": "#4DBE52",
+    "distanceMeters": 1866
+  },
+  {
+    "fromQid": "Q2547861",
+    "toQid": "Q2721157",
+    "fromName": "Войковская",
+    "toName": "Водный стадион",
+    "lineQid": "Q834482",
+    "lineName": "Замоскворецкая линия",
+    "lineColor": "#4DBE52",
+    "distanceMeters": 2389
+  },
+  {
+    "fromQid": "Q2547885",
+    "toQid": "Q376831",
+    "fromName": "Аэропорт",
+    "toName": "Сокол",
+    "lineQid": "Q834482",
+    "lineName": "Замоскворецкая линия",
+    "lineColor": "#4DBE52",
+    "distanceMeters": 1238
+  },
+  {
+    "fromQid": "Q2384688",
+    "toQid": "Q2604358",
+    "fromName": "Технопарк",
+    "toName": "Автозаводская",
+    "lineQid": "Q834482",
+    "lineName": "Замоскворецкая линия",
+    "lineColor": "#4DBE52",
+    "distanceMeters": 1537
+  },
+  {
+    "fromQid": "Q645097",
+    "toQid": "Q816141",
+    "fromName": "Краснопресненская",
+    "toName": "Белорусская",
+    "lineQid": "Q831673",
+    "lineName": "Кольцевая линия",
+    "lineColor": "#85412E",
+    "distanceMeters": 1861
+  },
+  {
+    "fromQid": "Q2384688",
+    "toQid": "Q666527",
+    "fromName": "Технопарк",
+    "toName": "Коломенская",
+    "lineQid": "Q834482",
+    "lineName": "Замоскворецкая линия",
+    "lineColor": "#4DBE52",
+    "distanceMeters": 1695
+  },
+  {
+    "fromQid": "Q1147948",
+    "toQid": "Q1191222",
+    "fromName": "Комсомольская",
+    "toName": "Красносельская",
+    "lineQid": "Q729631",
+    "lineName": "Сокольническая линия",
+    "lineColor": "#D92B2C",
+    "distanceMeters": 806
+  },
+  {
+    "fromQid": "Q1147948",
+    "toQid": "Q1341256",
+    "fromName": "Комсомольская",
+    "toName": "Красные ворота",
+    "lineQid": "Q729631",
+    "lineName": "Сокольническая линия",
+    "lineColor": "#D92B2C",
+    "distanceMeters": 839
+  },
+  {
+    "fromQid": "Q1187571",
+    "toQid": "Q963928",
+    "fromName": "Нагорная",
+    "toName": "Нагатинская",
+    "lineQid": "Q739170",
+    "lineName": "Серпуховско-Тимирязевская линия",
+    "lineColor": "#9F9F9F",
+    "distanceMeters": 1392
+  },
+  {
+    "fromQid": "Q1187571",
+    "toQid": "Q1187755",
+    "fromName": "Нагорная",
+    "toName": "Нахимовский проспект",
+    "lineQid": "Q739170",
+    "lineName": "Серпуховско-Тимирязевская линия",
+    "lineColor": "#9F9F9F",
+    "distanceMeters": 1155
+  },
+  {
+    "fromQid": "Q1187560",
+    "toQid": "Q1187755",
+    "fromName": "Севастопольская",
+    "toName": "Нахимовский проспект",
+    "lineQid": "Q739170",
+    "lineName": "Серпуховско-Тимирязевская линия",
+    "lineColor": "#9F9F9F",
+    "distanceMeters": 1339
+  },
+  {
+    "fromQid": "Q1187761",
+    "toQid": "Q1187776",
+    "fromName": "Чертановская",
+    "toName": "Южная",
+    "lineQid": "Q739170",
+    "lineName": "Серпуховско-Тимирязевская линия",
+    "lineColor": "#9F9F9F",
+    "distanceMeters": 2077
+  },
+  {
+    "fromQid": "Q1187560",
+    "toQid": "Q1187761",
+    "fromName": "Севастопольская",
+    "toName": "Чертановская",
+    "lineQid": "Q739170",
+    "lineName": "Серпуховско-Тимирязевская линия",
+    "lineColor": "#9F9F9F",
+    "distanceMeters": 1267
+  },
+  {
+    "fromQid": "Q1190787",
+    "toQid": "Q1191222",
+    "fromName": "Сокольники",
+    "toName": "Красносельская",
+    "lineQid": "Q729631",
+    "lineName": "Сокольническая линия",
+    "lineColor": "#D92B2C",
+    "distanceMeters": 1322
+  },
+  {
+    "fromQid": "Q1190787",
+    "toQid": "Q1190916",
+    "fromName": "Сокольники",
+    "toName": "Преображенская площадь",
+    "lineQid": "Q729631",
+    "lineName": "Сокольническая линия",
+    "lineColor": "#D92B2C",
+    "distanceMeters": 2336
+  },
+  {
+    "fromQid": "Q1190806",
+    "toQid": "Q1200768",
+    "fromName": "Университет",
+    "toName": "Воробьёвы горы",
+    "lineQid": "Q729631",
+    "lineName": "Сокольническая линия",
+    "lineColor": "#D92B2C",
+    "distanceMeters": 2507
+  },
+  {
+    "fromQid": "Q1190806",
+    "toQid": "Q1363877",
+    "fromName": "Университет",
+    "toName": "Проспект Вернадского",
+    "lineQid": "Q729631",
+    "lineName": "Сокольническая линия",
+    "lineColor": "#D92B2C",
+    "distanceMeters": 2481
+  },
+  {
+    "fromQid": "Q1190902",
+    "toQid": "Q586295",
+    "fromName": "Охотный Ряд",
+    "toName": "Библиотека имени Ленина",
+    "lineQid": "Q729631",
+    "lineName": "Сокольническая линия",
+    "lineColor": "#D92B2C",
+    "distanceMeters": 729
+  },
+  {
+    "fromQid": "Q1190902",
+    "toQid": "Q677658",
+    "fromName": "Охотный Ряд",
+    "toName": "Лубянка",
+    "lineQid": "Q729631",
+    "lineName": "Сокольническая линия",
+    "lineColor": "#D92B2C",
+    "distanceMeters": 735
+  },
+  {
+    "fromQid": "Q1190916",
+    "toQid": "Q1191216",
+    "fromName": "Преображенская площадь",
+    "toName": "Черкизовская",
+    "lineQid": "Q729631",
+    "lineName": "Сокольническая линия",
+    "lineColor": "#D92B2C",
+    "distanceMeters": 2035
+  },
+  {
+    "fromQid": "Q1200768",
+    "toQid": "Q1341317",
+    "fromName": "Воробьёвы горы",
+    "toName": "Спортивная",
+    "lineQid": "Q729631",
+    "lineName": "Сокольническая линия",
+    "lineColor": "#D92B2C",
+    "distanceMeters": 1445
+  },
+  {
+    "fromQid": "Q1341256",
+    "toQid": "Q1341748",
+    "fromName": "Красные ворота",
+    "toName": "Чистые пруды",
+    "lineQid": "Q729631",
+    "lineName": "Сокольническая линия",
+    "lineColor": "#D92B2C",
+    "distanceMeters": 816
+  },
+  {
+    "fromQid": "Q1341272",
+    "toQid": "Q2027823",
+    "fromName": "Юго-Западная",
+    "toName": "Тропарёво",
+    "lineQid": "Q729631",
+    "lineName": "Сокольническая линия",
+    "lineColor": "#D92B2C",
+    "distanceMeters": 2092
+  },
+  {
+    "fromQid": "Q1341272",
+    "toQid": "Q1363877",
+    "fromName": "Юго-Западная",
+    "toName": "Проспект Вернадского",
+    "lineQid": "Q729631",
+    "lineName": "Сокольническая линия",
+    "lineColor": "#D92B2C",
+    "distanceMeters": 2061
+  },
+  {
+    "fromQid": "Q1341317",
+    "toQid": "Q1341734",
+    "fromName": "Спортивная",
+    "toName": "Фрунзенская",
+    "lineQid": "Q729631",
+    "lineName": "Сокольническая линия",
+    "lineColor": "#D92B2C",
+    "distanceMeters": 1022
+  },
+  {
+    "fromQid": "Q1341402",
+    "toQid": "Q1341676",
+    "fromName": "Парк культуры",
+    "toName": "Кропоткинская",
+    "lineQid": "Q729631",
+    "lineName": "Сокольническая линия",
+    "lineColor": "#D92B2C",
+    "distanceMeters": 1229
+  },
+  {
+    "fromQid": "Q1341402",
+    "toQid": "Q1341734",
+    "fromName": "Парк культуры",
+    "toName": "Фрунзенская",
+    "lineQid": "Q729631",
+    "lineName": "Сокольническая линия",
+    "lineColor": "#D92B2C",
+    "distanceMeters": 1395
+  },
+  {
+    "fromQid": "Q1341676",
+    "toQid": "Q586295",
+    "fromName": "Кропоткинская",
+    "toName": "Библиотека имени Ленина",
+    "lineQid": "Q729631",
+    "lineName": "Сокольническая линия",
+    "lineColor": "#D92B2C",
+    "distanceMeters": 830
+  },
+  {
+    "fromQid": "Q1341748",
+    "toQid": "Q677658",
+    "fromName": "Чистые пруды",
+    "toName": "Лубянка",
+    "lineQid": "Q729631",
+    "lineName": "Сокольническая линия",
+    "lineColor": "#D92B2C",
+    "distanceMeters": 979
+  },
+  {
+    "fromQid": "Q1187586",
+    "toQid": "Q963928",
+    "fromName": "Тульская",
+    "toName": "Нагатинская",
+    "lineQid": "Q739170",
+    "lineName": "Серпуховско-Тимирязевская линия",
+    "lineColor": "#9F9F9F",
+    "distanceMeters": 2811
+  },
+  {
+    "fromQid": "Q1187479",
+    "toQid": "Q4491638",
+    "fromName": "Петровско-Разумовская",
+    "toName": "Фонвизинская",
+    "lineQid": "Q582194",
+    "lineName": "Люблинско-Дмитровская линия",
+    "lineColor": "#A8D92D",
+    "distanceMeters": 1790
+  },
+  {
+    "fromQid": "Q1187479",
+    "toQid": "Q4332750",
+    "fromName": "Петровско-Разумовская",
+    "toName": "Окружная",
+    "lineQid": "Q582194",
+    "lineName": "Люблинско-Дмитровская линия",
+    "lineColor": "#A8D92D",
+    "distanceMeters": 1052
+  },
+  {
+    "fromQid": "Q1251110",
+    "toQid": "Q2551026",
+    "fromName": "Достоевская",
+    "toName": "Трубная",
+    "lineQid": "Q582194",
+    "lineName": "Люблинско-Дмитровская линия",
+    "lineColor": "#A8D92D",
+    "distanceMeters": 1440
+  },
+  {
+    "fromQid": "Q1251110",
+    "toQid": "Q2427833",
+    "fromName": "Достоевская",
+    "toName": "Марьина Роща",
+    "lineQid": "Q582194",
+    "lineName": "Люблинско-Дмитровская линия",
+    "lineColor": "#A8D92D",
+    "distanceMeters": 1326
+  },
+  {
+    "fromQid": "Q1662261",
+    "toQid": "Q2548991",
+    "fromName": "Коньково",
+    "toName": "Тёплый Стан",
+    "lineQid": "Q175271",
+    "lineName": "Калужско-Рижская линия",
+    "lineColor": "#F07025",
+    "distanceMeters": 1758
+  },
+  {
+    "fromQid": "Q19899504",
+    "toQid": "Q4124191",
+    "fromName": "Третьяковская",
+    "toName": "Волхонка",
+    "lineQid": "Q585986",
+    "lineName": "Калининско-Солнцевская линия",
+    "lineColor": "#FBC81E",
+    "distanceMeters": 1549
+  },
+  {
+    "fromQid": "Q2303787",
+    "toQid": "Q2551405",
+    "fromName": "Волжская",
+    "toName": "Люблино",
+    "lineQid": "Q582194",
+    "lineName": "Люблинско-Дмитровская линия",
+    "lineColor": "#A8D92D",
+    "distanceMeters": 1711
+  },
+  {
+    "fromQid": "Q2303787",
+    "toQid": "Q2551435",
+    "fromName": "Волжская",
+    "toName": "Печатники",
+    "lineQid": "Q582194",
+    "lineName": "Люблинско-Дмитровская линия",
+    "lineColor": "#A8D92D",
+    "distanceMeters": 1822
+  },
+  {
+    "fromQid": "Q2372137",
+    "toQid": "Q2384322",
+    "fromName": "Зябликово",
+    "toName": "Шипиловская",
+    "lineQid": "Q582194",
+    "lineName": "Люблинско-Дмитровская линия",
+    "lineColor": "#A8D92D",
+    "distanceMeters": 1086
+  },
+  {
+    "fromQid": "Q2384322",
+    "toQid": "Q2631803",
+    "fromName": "Шипиловская",
+    "toName": "Борисово",
+    "lineQid": "Q582194",
+    "lineName": "Люблинско-Дмитровская линия",
+    "lineColor": "#A8D92D",
+    "distanceMeters": 1267
+  },
+  {
+    "fromQid": "Q2427833",
+    "toQid": "Q4100403",
+    "fromName": "Марьина Роща",
+    "toName": "Бутырская",
+    "lineQid": "Q582194",
+    "lineName": "Люблинско-Дмитровская линия",
+    "lineColor": "#A8D92D",
+    "distanceMeters": 2358
+  },
+  {
+    "fromQid": "Q2517156",
+    "toQid": "Q2548980",
+    "fromName": "Ясенево",
+    "toName": "Новоясеневская",
+    "lineQid": "Q175271",
+    "lineName": "Калужско-Рижская линия",
+    "lineColor": "#F07025",
+    "distanceMeters": 1438
+  },
+  {
+    "fromQid": "Q2517156",
+    "toQid": "Q2548991",
+    "fromName": "Ясенево",
+    "toName": "Тёплый Стан",
+    "lineQid": "Q175271",
+    "lineName": "Калужско-Рижская линия",
+    "lineColor": "#F07025",
+    "distanceMeters": 2130
+  },
+  {
+    "fromQid": "Q2551026",
+    "toQid": "Q2721394",
+    "fromName": "Трубная",
+    "toName": "Сретенский бульвар",
+    "lineQid": "Q582194",
+    "lineName": "Люблинско-Дмитровская линия",
+    "lineColor": "#A8D92D",
+    "distanceMeters": 1134
+  },
+  {
+    "fromQid": "Q2551037",
+    "toQid": "Q2551345",
+    "fromName": "Крестьянская застава",
+    "toName": "Римская",
+    "lineQid": "Q582194",
+    "lineName": "Люблинско-Дмитровская линия",
+    "lineColor": "#A8D92D",
+    "distanceMeters": 1869
+  },
+  {
+    "fromQid": "Q2551037",
+    "toQid": "Q2551380",
+    "fromName": "Крестьянская застава",
+    "toName": "Дубровка",
+    "lineQid": "Q582194",
+    "lineName": "Люблинско-Дмитровская линия",
+    "lineColor": "#A8D92D",
+    "distanceMeters": 1715
+  },
+  {
+    "fromQid": "Q2551345",
+    "toQid": "Q939190",
+    "fromName": "Римская",
+    "toName": "Чкаловская",
+    "lineQid": "Q582194",
+    "lineName": "Люблинско-Дмитровская линия",
+    "lineColor": "#A8D92D",
+    "distanceMeters": 1832
+  },
+  {
+    "fromQid": "Q2551372",
+    "toQid": "Q2551380",
+    "fromName": "Кожуховская",
+    "toName": "Дубровка",
+    "lineQid": "Q582194",
+    "lineName": "Люблинско-Дмитровская линия",
+    "lineColor": "#A8D92D",
+    "distanceMeters": 1434
+  },
+  {
+    "fromQid": "Q2551372",
+    "toQid": "Q2551435",
+    "fromName": "Кожуховская",
+    "toName": "Печатники",
+    "lineQid": "Q582194",
+    "lineName": "Люблинско-Дмитровская линия",
+    "lineColor": "#A8D92D",
+    "distanceMeters": 2965
+  },
+  {
+    "fromQid": "Q2551405",
+    "toQid": "Q2605871",
+    "fromName": "Люблино",
+    "toName": "Братиславская",
+    "lineQid": "Q582194",
+    "lineName": "Люблинско-Дмитровская линия",
+    "lineColor": "#A8D92D",
+    "distanceMeters": 1894
+  },
+  {
+    "fromQid": "Q2605871",
+    "toQid": "Q971065",
+    "fromName": "Братиславская",
+    "toName": "Марьино",
+    "lineQid": "Q582194",
+    "lineName": "Люблинско-Дмитровская линия",
+    "lineColor": "#A8D92D",
+    "distanceMeters": 1275
+  },
+  {
+    "fromQid": "Q2631803",
+    "toQid": "Q971065",
+    "fromName": "Борисово",
+    "toName": "Марьино",
+    "lineQid": "Q582194",
+    "lineName": "Люблинско-Дмитровская линия",
+    "lineColor": "#A8D92D",
+    "distanceMeters": 1761
+  },
+  {
+    "fromQid": "Q2721394",
+    "toQid": "Q939190",
+    "fromName": "Сретенский бульвар",
+    "toName": "Чкаловская",
+    "lineQid": "Q582194",
+    "lineName": "Люблинско-Дмитровская линия",
+    "lineColor": "#A8D92D",
+    "distanceMeters": 1755
+  },
+  {
+    "fromQid": "Q4100403",
+    "toQid": "Q4491638",
+    "fromName": "Бутырская",
+    "toName": "Фонвизинская",
+    "lineQid": "Q582194",
+    "lineName": "Люблинско-Дмитровская линия",
+    "lineColor": "#A8D92D",
+    "distanceMeters": 1396
+  },
+  {
+    "fromQid": "Q4108589",
+    "toQid": "Q4332750",
+    "fromName": "Верхние Лихоборы",
+    "toName": "Окружная",
+    "lineQid": "Q582194",
+    "lineName": "Люблинско-Дмитровская линия",
+    "lineColor": "#A8D92D",
+    "distanceMeters": 1308
+  },
+  {
+    "fromQid": "Q4108589",
+    "toQid": "Q4413756",
+    "fromName": "Верхние Лихоборы",
+    "toName": "Селигерская",
+    "lineQid": "Q582194",
+    "lineName": "Люблинско-Дмитровская линия",
+    "lineColor": "#A8D92D",
+    "distanceMeters": 1294
+  },
+  {
+    "fromQid": "Q4413756",
+    "toQid": "Q4471102",
+    "fromName": "Селигерская",
+    "toName": "Яхромская",
+    "lineQid": "Q582194",
+    "lineName": "Люблинско-Дмитровская линия",
+    "lineColor": "#A8D92D",
+    "distanceMeters": 1654
+  },
+  {
+    "fromQid": "Q2541674",
+    "toQid": "Q2547428",
+    "fromName": "Деловой центр",
+    "toName": "Москва-Сити",
+    "lineQid": "Q834540",
+    "lineName": "Филёвская линия",
+    "lineColor": "#00BFFF",
+    "distanceMeters": 567
+  },
+  {
+    "fromQid": "Q4181601",
+    "toQid": "Q4259275",
+    "fromName": "Жулебино",
+    "toName": "Лермонтовский проспект",
+    "lineQid": "Q924028",
+    "lineName": "Таганско-Краснопресненская линия",
+    "lineColor": "#89339E",
+    "distanceMeters": 1940
+  },
+  {
+    "fromQid": "Q4181601",
+    "toQid": "Q4235947",
+    "fromName": "Жулебино",
+    "toName": "Котельники",
+    "lineQid": "Q924028",
+    "lineName": "Таганско-Краснопресненская линия",
+    "lineColor": "#89339E",
+    "distanceMeters": 1168
+  },
+  {
+    "fromQid": "Q15199514",
+    "toQid": "Q15242269",
+    "fromName": "Битцевский парк",
+    "toName": "Лесопарковая",
+    "lineQid": "Q678759",
+    "lineName": "Бутовская линия",
+    "lineColor": "#A1B3D4",
+    "distanceMeters": 2316
+  },
+  {
+    "fromQid": "Q15242269",
+    "toQid": "Q2369677",
+    "fromName": "Лесопарковая",
+    "toName": "Улица Старокачаловская",
+    "lineQid": "Q678759",
+    "lineName": "Бутовская линия",
+    "lineColor": "#A1B3D4",
+    "distanceMeters": 1413
+  },
+  {
+    "fromQid": "Q16487624",
+    "toQid": "Q4260380",
+    "fromName": "Авиамоторная",
+    "toName": "Лефортово",
+    "lineQid": "Q617574",
+    "lineName": "Большая кольцевая линия",
+    "lineColor": "#79CDCD",
+    "distanceMeters": 1436
+  },
+  {
+    "fromQid": "Q16487624",
+    "toQid": "Q4318640",
+    "fromName": "Авиамоторная",
+    "toName": "Нижегородская",
+    "lineQid": "Q617574",
+    "lineName": "Большая кольцевая линия",
+    "lineColor": "#79CDCD",
+    "distanceMeters": 2439
+  },
+  {
+    "fromQid": "Q1810822",
+    "toQid": "Q2721528",
+    "fromName": "Парк Победы",
+    "toName": "Славянский бульвар",
+    "lineQid": "Q626941",
+    "lineName": "Арбатско-Покровская линия",
+    "lineColor": "#2C75C4",
+    "distanceMeters": 2922
+  },
+  {
+    "fromQid": "Q2006479",
+    "toQid": "Q2556772",
+    "fromName": "Волоколамская",
+    "toName": "Мякинино",
+    "lineQid": "Q626941",
+    "lineName": "Арбатско-Покровская линия",
+    "lineColor": "#2C75C4",
+    "distanceMeters": 1104
+  },
+  {
+    "fromQid": "Q2006479",
+    "toQid": "Q2346375",
+    "fromName": "Волоколамская",
+    "toName": "Митино",
+    "lineQid": "Q626941",
+    "lineName": "Арбатско-Покровская линия",
+    "lineColor": "#2C75C4",
+    "distanceMeters": 1706
+  },
+  {
+    "fromQid": "Q16668821",
+    "toQid": "Q21140239",
+    "fromName": "Кунцевская",
+    "toName": "Давыдково",
+    "lineQid": "Q617574",
+    "lineName": "Большая кольцевая линия",
+    "lineColor": "#79CDCD",
+    "distanceMeters": 1756
+  },
+  {
+    "fromQid": "Q21140239",
+    "toQid": "Q21153156",
+    "fromName": "Давыдково",
+    "toName": "Аминьевская",
+    "lineQid": "Q617574",
+    "lineName": "Большая кольцевая линия",
+    "lineColor": "#79CDCD",
+    "distanceMeters": 2197
+  },
+  {
+    "fromQid": "Q21153124",
+    "toQid": "Q21153156",
+    "fromName": "Мичуринский проспект",
+    "toName": "Аминьевская",
+    "lineQid": "Q617574",
+    "lineName": "Большая кольцевая линия",
+    "lineColor": "#79CDCD",
+    "distanceMeters": 1613
+  },
+  {
+    "fromQid": "Q2346375",
+    "toQid": "Q2370028",
+    "fromName": "Митино",
+    "toName": "Пятницкое шоссе",
+    "lineQid": "Q626941",
+    "lineName": "Арбатско-Покровская линия",
+    "lineColor": "#2C75C4",
+    "distanceMeters": 1054
+  },
+  {
+    "fromQid": "Q2369677",
+    "toQid": "Q2626541",
+    "fromName": "Улица Старокачаловская",
+    "toName": "Улица Скобелевская",
+    "lineQid": "Q678759",
+    "lineName": "Бутовская линия",
+    "lineColor": "#A1B3D4",
+    "distanceMeters": 2712
+  },
+  {
+    "fromQid": "Q2369692",
+    "toQid": "Q2369705",
+    "fromName": "Бунинская аллея",
+    "toName": "Улица Горчакова",
+    "lineQid": "Q678759",
+    "lineName": "Бутовская линия",
+    "lineColor": "#A1B3D4",
+    "distanceMeters": 1010
+  },
+  {
+    "fromQid": "Q2369705",
+    "toQid": "Q936502",
+    "fromName": "Улица Горчакова",
+    "toName": "Бульвар Адмирала Ушакова",
+    "lineQid": "Q678759",
+    "lineName": "Бутовская линия",
+    "lineColor": "#A1B3D4",
+    "distanceMeters": 897
+  },
+  {
+    "fromQid": "Q2556772",
+    "toQid": "Q2721105",
+    "fromName": "Мякинино",
+    "toName": "Строгино",
+    "lineQid": "Q626941",
+    "lineName": "Арбатско-Покровская линия",
+    "lineColor": "#2C75C4",
+    "distanceMeters": 2632
+  },
+  {
+    "fromQid": "Q2626541",
+    "toQid": "Q936502",
+    "fromName": "Улица Скобелевская",
+    "toName": "Бульвар Адмирала Ушакова",
+    "lineQid": "Q678759",
+    "lineName": "Бутовская линия",
+    "lineColor": "#A1B3D4",
+    "distanceMeters": 768
+  },
+  {
+    "fromQid": "Q2721105",
+    "toQid": "Q2721146",
+    "fromName": "Строгино",
+    "toName": "Крылатское",
+    "lineQid": "Q626941",
+    "lineName": "Арбатско-Покровская линия",
+    "lineColor": "#2C75C4",
+    "distanceMeters": 5261
+  },
+  {
+    "fromQid": "Q2721105",
+    "toQid": "Q3540224",
+    "fromName": "Строгино",
+    "toName": "Троице-Лыково",
+    "lineQid": "Q626941",
+    "lineName": "Арбатско-Покровская линия",
+    "lineColor": "#2C75C4",
+    "distanceMeters": 1335
+  },
+  {
+    "fromQid": "Q2721146",
+    "toQid": "Q3540224",
+    "fromName": "Крылатское",
+    "toName": "Троице-Лыково",
+    "lineQid": "Q626941",
+    "lineName": "Арбатско-Покровская линия",
+    "lineColor": "#2C75C4",
+    "distanceMeters": 3951
+  },
+  {
+    "fromQid": "Q4260380",
+    "toQid": "Q4530866",
+    "fromName": "Лефортово",
+    "toName": "Электрозаводская",
+    "lineQid": "Q617574",
+    "lineName": "Большая кольцевая линия",
+    "lineColor": "#79CDCD",
+    "distanceMeters": 1824
+  },
+  {
+    "fromQid": "Q21152431",
+    "toQid": "Q4318640",
+    "fromName": "Текстильщики",
+    "toName": "Нижегородская",
+    "lineQid": "Q617574",
+    "lineName": "Большая кольцевая линия",
+    "lineColor": "#79CDCD",
+    "distanceMeters": 2672
+  },
+  {
+    "fromQid": "Q4283452",
+    "toQid": "Q4319339",
+    "fromName": "Марьина Роща",
+    "toName": "Савёловская",
+    "lineQid": "Q617574",
+    "lineName": "Большая кольцевая линия",
+    "lineColor": "#79CDCD",
+    "distanceMeters": 1971
+  },
+  {
+    "fromQid": "Q4319339",
+    "toQid": "Q4361260",
+    "fromName": "Савёловская",
+    "toName": "Петровский парк",
+    "lineQid": "Q617574",
+    "lineName": "Большая кольцевая линия",
+    "lineColor": "#79CDCD",
+    "distanceMeters": 1828
+  },
+  {
+    "fromQid": "Q4361260",
+    "toQid": "Q4498830",
+    "fromName": "Петровский парк",
+    "toName": "ЦСКА",
+    "lineQid": "Q617574",
+    "lineName": "Большая кольцевая линия",
+    "lineColor": "#79CDCD",
+    "distanceMeters": 1661
+  },
+  {
+    "fromQid": "Q4498830",
+    "toQid": "Q4500187",
+    "fromName": "ЦСКА",
+    "toName": "Хорошёвская",
+    "lineQid": "Q617574",
+    "lineName": "Большая кольцевая линия",
+    "lineColor": "#79CDCD",
+    "distanceMeters": 1466
+  },
+  {
+    "fromQid": "Q4473287",
+    "toQid": "Q4500187",
+    "fromName": "Народное Ополчение",
+    "toName": "Хорошёвская",
+    "lineQid": "Q617574",
+    "lineName": "Большая кольцевая линия",
+    "lineColor": "#79CDCD",
+    "distanceMeters": 2108
+  },
+  {
+    "fromQid": "Q4500187",
+    "toQid": "Q4522602",
+    "fromName": "Хорошёвская",
+    "toName": "Шелепиха",
+    "lineQid": "Q617574",
+    "lineName": "Большая кольцевая линия",
+    "lineColor": "#79CDCD",
+    "distanceMeters": 2162
+  },
+  {
+    "fromQid": "Q4427450",
+    "toQid": "Q4530866",
+    "fromName": "Сокольники",
+    "toName": "Электрозаводская",
+    "lineQid": "Q617574",
+    "lineName": "Большая кольцевая линия",
+    "lineColor": "#79CDCD",
+    "distanceMeters": 1868
+  },
+  {
+    "fromQid": "Q2721105",
+    "toQid": "Q3540224",
+    "fromName": "Строгино",
+    "toName": "Троице-Лыково",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 1335
+  },
+  {
+    "fromQid": "Q2721146",
+    "toQid": "Q3540224",
+    "fromName": "Крылатское",
+    "toName": "Троице-Лыково",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 3951
+  },
+  {
+    "fromQid": "Q1139323",
+    "toQid": "Q1191216",
+    "fromName": "Бульвар Рокоссовского",
+    "toName": "Черкизовская",
+    "lineQid": "Q729631",
+    "lineName": "Сокольническая линия",
+    "lineColor": "#D92B2C",
+    "distanceMeters": 1391
+  },
+  {
+    "fromQid": "Q1187140",
+    "toQid": "Q302147",
+    "fromName": "Цветной бульвар",
+    "toName": "Менделеевская",
+    "lineQid": "Q739170",
+    "lineName": "Серпуховско-Тимирязевская линия",
+    "lineColor": "#9F9F9F",
+    "distanceMeters": 1725
+  },
+  {
+    "fromQid": "Q1187140",
+    "toQid": "Q1316310",
+    "fromName": "Цветной бульвар",
+    "toName": "Чеховская",
+    "lineQid": "Q739170",
+    "lineName": "Серпуховско-Тимирязевская линия",
+    "lineColor": "#9F9F9F",
+    "distanceMeters": 871
+  },
+  {
+    "fromQid": "Q1187161",
+    "toQid": "Q1187479",
+    "fromName": "Тимирязевская",
+    "toName": "Петровско-Разумовская",
+    "lineQid": "Q739170",
+    "lineName": "Серпуховско-Тимирязевская линия",
+    "lineColor": "#9F9F9F",
+    "distanceMeters": 2105
+  },
+  {
+    "fromQid": "Q1187161",
+    "toQid": "Q1316425",
+    "fromName": "Тимирязевская",
+    "toName": "Дмитровская",
+    "lineQid": "Q739170",
+    "lineName": "Серпуховско-Тимирязевская линия",
+    "lineColor": "#9F9F9F",
+    "distanceMeters": 1334
+  },
+  {
+    "fromQid": "Q1187460",
+    "toQid": "Q669787",
+    "fromName": "Владыкино",
+    "toName": "Отрадное",
+    "lineQid": "Q739170",
+    "lineName": "Серпуховско-Тимирязевская линия",
+    "lineColor": "#9F9F9F",
+    "distanceMeters": 1994
+  },
+  {
+    "fromQid": "Q1187460",
+    "toQid": "Q1187479",
+    "fromName": "Владыкино",
+    "toName": "Петровско-Разумовская",
+    "lineQid": "Q739170",
+    "lineName": "Серпуховско-Тимирязевская линия",
+    "lineColor": "#9F9F9F",
+    "distanceMeters": 1489
+  },
+  {
+    "fromQid": "Q1187464",
+    "toQid": "Q1316310",
+    "fromName": "Боровицкая",
+    "toName": "Чеховская",
+    "lineQid": "Q739170",
+    "lineName": "Серпуховско-Тимирязевская линия",
+    "lineColor": "#9F9F9F",
+    "distanceMeters": 1527
+  },
+  {
+    "fromQid": "Q1187464",
+    "toQid": "Q280528",
+    "fromName": "Боровицкая",
+    "toName": "Полянка",
+    "lineQid": "Q739170",
+    "lineName": "Серпуховско-Тимирязевская линия",
+    "lineColor": "#9F9F9F",
+    "distanceMeters": 1638
+  },
+  {
+    "fromQid": "Q1187471",
+    "toQid": "Q932858",
+    "fromName": "Бибирево",
+    "toName": "Алтуфьево",
+    "lineQid": "Q739170",
+    "lineName": "Серпуховско-Тимирязевская линия",
+    "lineColor": "#9F9F9F",
+    "distanceMeters": 1817
+  },
+  {
+    "fromQid": "Q1187471",
+    "toQid": "Q669787",
+    "fromName": "Бибирево",
+    "toName": "Отрадное",
+    "lineQid": "Q739170",
+    "lineName": "Серпуховско-Тимирязевская линия",
+    "lineColor": "#9F9F9F",
+    "distanceMeters": 2350
+  },
+  {
+    "fromQid": "Q1187553",
+    "toQid": "Q1187604",
+    "fromName": "Аннино",
+    "toName": "Улица Академика Янгеля",
+    "lineQid": "Q739170",
+    "lineName": "Серпуховско-Тимирязевская линия",
+    "lineColor": "#9F9F9F",
+    "distanceMeters": 1395
+  },
+  {
+    "fromQid": "Q1187553",
+    "toQid": "Q1187596",
+    "fromName": "Аннино",
+    "toName": "Бульвар Дмитрия Донского",
+    "lineQid": "Q739170",
+    "lineName": "Серпуховско-Тимирязевская линия",
+    "lineColor": "#9F9F9F",
+    "distanceMeters": 1954
+  },
+  {
+    "fromQid": "Q1187586",
+    "toQid": "Q338822",
+    "fromName": "Тульская",
+    "toName": "Серпуховская",
+    "lineQid": "Q739170",
+    "lineName": "Серпуховско-Тимирязевская линия",
+    "lineColor": "#9F9F9F",
+    "distanceMeters": 2166
+  },
+  {
+    "fromQid": "Q1187604",
+    "toQid": "Q777410",
+    "fromName": "Улица Академика Янгеля",
+    "toName": "Пражская",
+    "lineQid": "Q739170",
+    "lineName": "Серпуховско-Тимирязевская линия",
+    "lineColor": "#9F9F9F",
+    "distanceMeters": 1920
+  },
+  {
+    "fromQid": "Q1187776",
+    "toQid": "Q777410",
+    "fromName": "Южная",
+    "toName": "Пражская",
+    "lineQid": "Q739170",
+    "lineName": "Серпуховско-Тимирязевская линия",
+    "lineColor": "#9F9F9F",
+    "distanceMeters": 1151
+  },
+  {
+    "fromQid": "Q1316293",
+    "toQid": "Q302147",
+    "fromName": "Савёловская",
+    "toName": "Менделеевская",
+    "lineQid": "Q739170",
+    "lineName": "Серпуховско-Тимирязевская линия",
+    "lineColor": "#9F9F9F",
+    "distanceMeters": 1466
+  },
+  {
+    "fromQid": "Q1316293",
+    "toQid": "Q1316425",
+    "fromName": "Савёловская",
+    "toName": "Дмитровская",
+    "lineQid": "Q739170",
+    "lineName": "Серпуховско-Тимирязевская линия",
+    "lineColor": "#9F9F9F",
+    "distanceMeters": 1467
+  },
+  {
+    "fromQid": "Q1652933",
+    "toQid": "Q2721503",
+    "fromName": "Алма-Атинская",
+    "toName": "Красногвардейская",
+    "lineQid": "Q834482",
+    "lineName": "Замоскворецкая линия",
+    "lineColor": "#4DBE52",
+    "distanceMeters": 2484
+  },
+  {
+    "fromQid": "Q2027823",
+    "toQid": "Q4400099",
+    "fromName": "Тропарёво",
+    "toName": "Румянцево",
+    "lineQid": "Q729631",
+    "lineName": "Сокольническая линия",
+    "lineColor": "#D92B2C",
+    "distanceMeters": 2397
+  },
+  {
+    "fromQid": "Q2371246",
+    "toQid": "Q2721285",
+    "fromName": "Кантемировская",
+    "toName": "Царицыно",
+    "lineQid": "Q834482",
+    "lineName": "Замоскворецкая линия",
+    "lineColor": "#4DBE52",
+    "distanceMeters": 1776
+  },
+  {
+    "fromQid": "Q24046577",
+    "toQid": "Q54842935",
+    "fromName": "Новомосковская",
+    "toName": "Потапово",
+    "lineQid": "Q729631",
+    "lineName": "Сокольническая линия",
+    "lineColor": "#D92B2C",
+    "distanceMeters": 1773
+  },
+  {
+    "fromQid": "Q24046577",
+    "toQid": "Q27921408",
+    "fromName": "Новомосковская",
+    "toName": "Ольховая",
+    "lineQid": "Q729631",
+    "lineName": "Сокольническая линия",
+    "lineColor": "#D92B2C",
+    "distanceMeters": 1162
+  },
+  {
+    "fromQid": "Q2547444",
+    "toQid": "Q2721285",
+    "fromName": "Орехово",
+    "toName": "Царицыно",
+    "lineQid": "Q834482",
+    "lineName": "Замоскворецкая линия",
+    "lineColor": "#4DBE52",
+    "distanceMeters": 1869
+  },
+  {
+    "fromQid": "Q2547444",
+    "toQid": "Q2547848",
+    "fromName": "Орехово",
+    "toName": "Домодедовская",
+    "lineQid": "Q834482",
+    "lineName": "Замоскворецкая линия",
+    "lineColor": "#4DBE52",
+    "distanceMeters": 1589
+  },
+  {
+    "fromQid": "Q2547848",
+    "toQid": "Q2721503",
+    "fromName": "Домодедовская",
+    "toName": "Красногвардейская",
+    "lineQid": "Q834482",
+    "lineName": "Замоскворецкая линия",
+    "lineColor": "#4DBE52",
+    "distanceMeters": 1623
+  },
+  {
+    "fromQid": "Q27888116",
+    "toQid": "Q27921408",
+    "fromName": "Прокшино",
+    "toName": "Ольховая",
+    "lineQid": "Q729631",
+    "lineName": "Сокольническая линия",
+    "lineColor": "#D92B2C",
+    "distanceMeters": 1837
+  },
+  {
+    "fromQid": "Q27888116",
+    "toQid": "Q27891514",
+    "fromName": "Прокшино",
+    "toName": "Филатов Луг",
+    "lineQid": "Q729631",
+    "lineName": "Сокольническая линия",
+    "lineColor": "#D92B2C",
+    "distanceMeters": 3005
+  },
+  {
+    "fromQid": "Q27891514",
+    "toQid": "Q4405703",
+    "fromName": "Филатов Луг",
+    "toName": "Саларьево",
+    "lineQid": "Q729631",
+    "lineName": "Сокольническая линия",
+    "lineColor": "#D92B2C",
+    "distanceMeters": 2615
+  },
+  {
+    "fromQid": "Q280528",
+    "toQid": "Q338822",
+    "fromName": "Полянка",
+    "toName": "Серпуховская",
+    "lineQid": "Q739170",
+    "lineName": "Серпуховско-Тимирязевская линия",
+    "lineColor": "#9F9F9F",
+    "distanceMeters": 1147
+  },
+  {
+    "fromQid": "Q4082593",
+    "toQid": "Q4472156",
+    "fromName": "Беломорская",
+    "toName": "Ховрино",
+    "lineQid": "Q834482",
+    "lineName": "Замоскворецкая линия",
+    "lineColor": "#4DBE52",
+    "distanceMeters": 1527
+  },
+  {
+    "fromQid": "Q4400099",
+    "toQid": "Q4405703",
+    "fromName": "Румянцево",
+    "toName": "Саларьево",
+    "lineQid": "Q729631",
+    "lineName": "Сокольническая линия",
+    "lineColor": "#D92B2C",
+    "distanceMeters": 1605
+  },
+  {
+    "fromQid": "Q1139323",
+    "toQid": "Q134722102",
+    "fromName": "Бульвар Рокоссовского",
+    "toName": "МГСУ",
+    "lineQid": "Q729631",
+    "lineName": "Сокольническая линия",
+    "lineColor": "#D92B2C",
+    "distanceMeters": 5318
+  },
+  {
+    "fromQid": "Q16676608",
+    "toQid": "Q1810822",
+    "fromName": "Минская",
+    "toName": "Парк Победы",
+    "lineQid": "Q1978532",
+    "lineName": "Солнцевская линия",
+    "lineColor": "#FBC81E",
+    "distanceMeters": 1776
+  },
+  {
+    "fromQid": "Q16676608",
+    "toQid": "Q4266347",
+    "fromName": "Минская",
+    "toName": "Ломоносовский проспект",
+    "lineQid": "Q1978532",
+    "lineName": "Солнцевская линия",
+    "lineColor": "#FBC81E",
+    "distanceMeters": 2287
+  },
+  {
+    "fromQid": "Q16691227",
+    "toQid": "Q4324873",
+    "fromName": "Рассказовка",
+    "toName": "Новопеределкино",
+    "lineQid": "Q1978532",
+    "lineName": "Солнцевская линия",
+    "lineColor": "#FBC81E",
+    "distanceMeters": 1522
+  },
+  {
+    "fromQid": "Q16691227",
+    "toQid": "Q28052628",
+    "fromName": "Рассказовка",
+    "toName": "Пыхтино",
+    "lineQid": "Q1978532",
+    "lineName": "Солнцевская линия",
+    "lineColor": "#FBC81E",
+    "distanceMeters": 2359
+  },
+  {
+    "fromQid": "Q16705780",
+    "toQid": "Q4427892",
+    "fromName": "Говорово",
+    "toName": "Солнцево",
+    "lineQid": "Q1978532",
+    "lineName": "Солнцевская линия",
+    "lineColor": "#FBC81E",
+    "distanceMeters": 1979
+  },
+  {
+    "fromQid": "Q16705780",
+    "toQid": "Q4340635",
+    "fromName": "Говорово",
+    "toName": "Озёрная",
+    "lineQid": "Q1978532",
+    "lineName": "Солнцевская линия",
+    "lineColor": "#FBC81E",
+    "distanceMeters": 2353
+  },
+  {
+    "fromQid": "Q1810822",
+    "toQid": "Q5254379",
+    "fromName": "Парк Победы",
+    "toName": "Деловой центр",
+    "lineQid": "Q1978532",
+    "lineName": "Солнцевская линия",
+    "lineColor": "#FBC81E",
+    "distanceMeters": 2032
+  },
+  {
+    "fromQid": "Q19899504",
+    "toQid": "Q2603956",
+    "fromName": "Третьяковская",
+    "toName": "Марксистская",
+    "lineQid": "Q55653111",
+    "lineName": "Калининская линия",
+    "lineColor": "#FBC81E",
+    "distanceMeters": 1642
+  },
+  {
+    "fromQid": "Q4094418",
+    "toQid": "Q4324873",
+    "fromName": "Боровское шоссе",
+    "toName": "Новопеределкино",
+    "lineQid": "Q1978532",
+    "lineName": "Солнцевская линия",
+    "lineColor": "#FBC81E",
+    "distanceMeters": 1368
+  },
+  {
+    "fromQid": "Q4094418",
+    "toQid": "Q4427892",
+    "fromName": "Боровское шоссе",
+    "toName": "Солнцево",
+    "lineQid": "Q1978532",
+    "lineName": "Солнцевская линия",
+    "lineColor": "#FBC81E",
+    "distanceMeters": 1331
+  },
+  {
+    "fromQid": "Q4157221",
+    "toQid": "Q4522602",
+    "fromName": "Деловой центр",
+    "toName": "Шелепиха",
+    "lineQid": "Q30890098",
+    "lineName": "Рублёво-Архангельская линия",
+    "lineColor": "#27303F",
+    "distanceMeters": 1349
+  },
+  {
+    "fromQid": "Q4234876",
+    "toQid": "Q4316614",
+    "fromName": "Лухмановская",
+    "toName": "Некрасовка",
+    "lineQid": "Q4226438",
+    "lineName": "Некрасовская линия",
+    "lineColor": "#DE64A1",
+    "distanceMeters": 1717
+  },
+  {
+    "fromQid": "Q4234876",
+    "toQid": "Q4406078",
+    "fromName": "Лухмановская",
+    "toName": "Улица Дмитриевского",
+    "lineQid": "Q4226438",
+    "lineName": "Некрасовская линия",
+    "lineColor": "#DE64A1",
+    "distanceMeters": 1341
+  },
+  {
+    "fromQid": "Q4234882",
+    "toQid": "Q4406078",
+    "fromName": "Косино",
+    "toName": "Улица Дмитриевского",
+    "lineQid": "Q4226438",
+    "lineName": "Некрасовская линия",
+    "lineColor": "#DE64A1",
+    "distanceMeters": 2071
+  },
+  {
+    "fromQid": "Q4234882",
+    "toQid": "Q4482924",
+    "fromName": "Косино",
+    "toName": "Юго-Восточная",
+    "lineQid": "Q4226438",
+    "lineName": "Некрасовская линия",
+    "lineColor": "#DE64A1",
+    "distanceMeters": 1865
+  },
+  {
+    "fromQid": "Q4266347",
+    "toQid": "Q4389673",
+    "fromName": "Ломоносовский проспект",
+    "toName": "Раменки",
+    "lineQid": "Q1978532",
+    "lineName": "Солнцевская линия",
+    "lineColor": "#FBC81E",
+    "distanceMeters": 1501
+  },
+  {
+    "fromQid": "Q4298337",
+    "toQid": "Q4389673",
+    "fromName": "Мичуринский проспект",
+    "toName": "Раменки",
+    "lineQid": "Q1978532",
+    "lineName": "Солнцевская линия",
+    "lineColor": "#FBC81E",
+    "distanceMeters": 1333
+  },
+  {
+    "fromQid": "Q4298337",
+    "toQid": "Q4340635",
+    "fromName": "Мичуринский проспект",
+    "toName": "Озёрная",
+    "lineQid": "Q1978532",
+    "lineName": "Солнцевская линия",
+    "lineColor": "#FBC81E",
+    "distanceMeters": 2961
+  },
+  {
+    "fromQid": "Q4318640",
+    "toQid": "Q4441334",
+    "fromName": "Нижегородская",
+    "toName": "Стахановская",
+    "lineQid": "Q4226438",
+    "lineName": "Некрасовская линия",
+    "lineColor": "#DE64A1",
+    "distanceMeters": 1531
+  },
+  {
+    "fromQid": "Q4332928",
+    "toQid": "Q4441334",
+    "fromName": "Окская",
+    "toName": "Стахановская",
+    "lineQid": "Q4226438",
+    "lineName": "Некрасовская линия",
+    "lineColor": "#DE64A1",
+    "distanceMeters": 2138
+  },
+  {
+    "fromQid": "Q4332928",
+    "toQid": "Q4482924",
+    "fromName": "Окская",
+    "toName": "Юго-Восточная",
+    "lineQid": "Q4226438",
+    "lineName": "Некрасовская линия",
+    "lineColor": "#DE64A1",
+    "distanceMeters": 2736
+  },
+  {
+    "fromQid": "Q114099143",
+    "toQid": "Q4522602",
+    "fromName": "Звенигородская",
+    "toName": "Шелепиха",
+    "lineQid": "Q30890098",
+    "lineName": "Рублёво-Архангельская линия",
+    "lineColor": "#27303F",
+    "distanceMeters": 1219
+  },
+  {
+    "fromQid": "Q4249651",
+    "toQid": "Q5254379",
+    "fromName": "Дорогомиловская",
+    "toName": "Деловой центр",
+    "lineQid": "Q1978532",
+    "lineName": "Солнцевская линия",
+    "lineColor": "#FBC81E",
+    "distanceMeters": 1781
+  },
+  {
+    "fromQid": "Q16654645",
+    "toQid": "Q21152364",
+    "fromName": "Зюзино",
+    "toName": "Воронцовская",
+    "lineQid": "Q617574",
+    "lineName": "Большая кольцевая линия",
+    "lineColor": "#79CDCD",
+    "distanceMeters": 1952
+  },
+  {
+    "fromQid": "Q16668821",
+    "toQid": "Q4455735",
+    "fromName": "Кунцевская",
+    "toName": "Терехово",
+    "lineQid": "Q617574",
+    "lineName": "Большая кольцевая линия",
+    "lineColor": "#79CDCD",
+    "distanceMeters": 2285
+  },
+  {
+    "fromQid": "Q16677183",
+    "toQid": "Q4473287",
+    "fromName": "Мнёвники",
+    "toName": "Народное Ополчение",
+    "lineQid": "Q617574",
+    "lineName": "Большая кольцевая линия",
+    "lineColor": "#79CDCD",
+    "distanceMeters": 1900
+  },
+  {
+    "fromQid": "Q16677183",
+    "toQid": "Q4455735",
+    "fromName": "Мнёвники",
+    "toName": "Терехово",
+    "lineQid": "Q617574",
+    "lineName": "Большая кольцевая линия",
+    "lineColor": "#79CDCD",
+    "distanceMeters": 1365
+  },
+  {
+    "fromQid": "Q16688954",
+    "toQid": "Q16709780",
+    "fromName": "Проспект Вернадского",
+    "toName": "Новаторская",
+    "lineQid": "Q617574",
+    "lineName": "Большая кольцевая линия",
+    "lineColor": "#79CDCD",
+    "distanceMeters": 1352
+  },
+  {
+    "fromQid": "Q16688954",
+    "toQid": "Q21153124",
+    "fromName": "Проспект Вернадского",
+    "toName": "Мичуринский проспект",
+    "lineQid": "Q617574",
+    "lineName": "Большая кольцевая линия",
+    "lineColor": "#79CDCD",
+    "distanceMeters": 1662
+  },
+  {
+    "fromQid": "Q16709780",
+    "toQid": "Q21152364",
+    "fromName": "Новаторская",
+    "toName": "Воронцовская",
+    "lineQid": "Q617574",
+    "lineName": "Большая кольцевая линия",
+    "lineColor": "#79CDCD",
+    "distanceMeters": 1775
+  },
+  {
+    "fromQid": "Q18399100",
+    "toQid": "Q4427450",
+    "fromName": "Рижская",
+    "toName": "Сокольники",
+    "lineQid": "Q617574",
+    "lineName": "Большая кольцевая линия",
+    "lineColor": "#79CDCD",
+    "distanceMeters": 2714
+  },
+  {
+    "fromQid": "Q18399100",
+    "toQid": "Q4283452",
+    "fromName": "Рижская",
+    "toName": "Марьина Роща",
+    "lineQid": "Q617574",
+    "lineName": "Большая кольцевая линия",
+    "lineColor": "#79CDCD",
+    "distanceMeters": 1268
+  },
+  {
+    "fromQid": "Q21152431",
+    "toQid": "Q4534059",
+    "fromName": "Текстильщики",
+    "toName": "Печатники",
+    "lineQid": "Q617574",
+    "lineName": "Большая кольцевая линия",
+    "lineColor": "#79CDCD",
+    "distanceMeters": 1543
+  },
+  {
+    "fromQid": "Q28946500",
+    "toQid": "Q4534059",
+    "fromName": "Нагатинский Затон",
+    "toName": "Печатники",
+    "lineQid": "Q617574",
+    "lineName": "Большая кольцевая линия",
+    "lineColor": "#79CDCD",
+    "distanceMeters": 1872
+  },
+  {
+    "fromQid": "Q28946500",
+    "toQid": "Q4311510",
+    "fromName": "Нагатинский Затон",
+    "toName": "Кленовый бульвар",
+    "lineQid": "Q617574",
+    "lineName": "Большая кольцевая линия",
+    "lineColor": "#79CDCD",
+    "distanceMeters": 1705
+  },
+  {
+    "fromQid": "Q4124191",
+    "toQid": "Q4365980",
+    "fromName": "Волхонка",
+    "toName": "Плющиха",
+    "lineQid": "Q585986",
+    "lineName": "Калининско-Солнцевская линия",
+    "lineColor": "#FBC81E",
+    "distanceMeters": 1358
+  },
+  {
+    "fromQid": "Q4163048",
+    "toQid": "Q4471102",
+    "fromName": "Лианозово",
+    "toName": "Яхромская",
+    "lineQid": "Q582194",
+    "lineName": "Люблинско-Дмитровская линия",
+    "lineColor": "#A8D92D",
+    "distanceMeters": 2032
+  },
+  {
+    "fromQid": "Q4163048",
+    "toQid": "Q46929050",
+    "fromName": "Лианозово",
+    "toName": "Физтех",
+    "lineQid": "Q582194",
+    "lineName": "Люблинско-Дмитровская линия",
+    "lineColor": "#A8D92D",
+    "distanceMeters": 2610
+  },
+  {
+    "fromQid": "Q4249651",
+    "toQid": "Q5254379",
+    "fromName": "Дорогомиловская",
+    "toName": "Деловой центр",
+    "lineQid": "Q585986",
+    "lineName": "Калининско-Солнцевская линия",
+    "lineColor": "#FBC81E",
+    "distanceMeters": 1781
+  },
+  {
+    "fromQid": "Q4249651",
+    "toQid": "Q4365980",
+    "fromName": "Дорогомиловская",
+    "toName": "Плющиха",
+    "lineQid": "Q585986",
+    "lineName": "Калининско-Солнцевская линия",
+    "lineColor": "#FBC81E",
+    "distanceMeters": 1131
+  },
+  {
+    "fromQid": "Q2551435",
+    "toQid": "Q73875878",
+    "fromName": "Печатники",
+    "toName": "Южный порт",
+    "lineQid": "Q582194",
+    "lineName": "Люблинско-Дмитровская линия",
+    "lineColor": "#A8D92D",
+    "distanceMeters": 1445
+  },
+  {
+    "fromQid": "Q2551372",
+    "toQid": "Q73875878",
+    "fromName": "Кожуховская",
+    "toName": "Южный порт",
+    "lineQid": "Q582194",
+    "lineName": "Люблинско-Дмитровская линия",
+    "lineColor": "#A8D92D",
+    "distanceMeters": 1521
+  },
+  {
+    "fromQid": "Q2721373",
+    "toQid": "Q4508476",
+    "fromName": "Медведково",
+    "toName": "Челобитьево",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 2310
+  },
+  {
+    "fromQid": "Q110319191",
+    "toQid": "Q114160731",
+    "fromName": "Строгино",
+    "toName": "Серебряный Бор",
+    "lineQid": "Q30890098",
+    "lineName": "Рублёво-Архангельская линия",
+    "lineColor": "#27303F",
+    "distanceMeters": 3849
+  },
+  {
+    "fromQid": "Q110319191",
+    "toQid": "Q114160751",
+    "fromName": "Строгино",
+    "toName": "Липовая Роща",
+    "lineQid": "Q30890098",
+    "lineName": "Рублёво-Архангельская линия",
+    "lineColor": "#27303F",
+    "distanceMeters": 1665
+  },
+  {
+    "fromQid": "Q111274801",
+    "toQid": "Q123905104",
+    "fromName": "ЗИЛ",
+    "toName": "Остров мечты",
+    "lineQid": "Q48952251",
+    "lineName": "Бирюлёвская линия",
+    "lineColor": "#AC1753",
+    "distanceMeters": 1679
+  },
+  {
+    "fromQid": "Q111274802",
+    "toQid": "Q123905105",
+    "fromName": "Кленовый бульвар (станция метро)",
+    "toName": "Курьяново",
+    "lineQid": "Q48952251",
+    "lineName": "Бирюлёвская линия",
+    "lineColor": "#AC1753",
+    "distanceMeters": 2389
+  },
+  {
+    "fromQid": "Q111274802",
+    "toQid": "Q123905104",
+    "fromName": "Кленовый бульвар (станция метро)",
+    "toName": "Остров мечты",
+    "lineQid": "Q48952251",
+    "lineName": "Бирюлёвская линия",
+    "lineColor": "#AC1753",
+    "distanceMeters": 1565
+  },
+  {
+    "fromQid": "Q114099143",
+    "toQid": "Q56315626",
+    "fromName": "Звенигородская",
+    "toName": "Народное ополчение",
+    "lineQid": "Q30890098",
+    "lineName": "Рублёво-Архангельская линия",
+    "lineColor": "#27303F",
+    "distanceMeters": 1970
+  },
+  {
+    "fromQid": "Q114135747",
+    "toQid": "Q56315626",
+    "fromName": "Бульвар Генерала Карбышева",
+    "toName": "Народное ополчение",
+    "lineQid": "Q30890098",
+    "lineName": "Рублёво-Архангельская линия",
+    "lineColor": "#27303F",
+    "distanceMeters": 1241
+  },
+  {
+    "fromQid": "Q114135747",
+    "toQid": "Q114160731",
+    "fromName": "Бульвар Генерала Карбышева",
+    "toName": "Серебряный Бор",
+    "lineQid": "Q30890098",
+    "lineName": "Рублёво-Архангельская линия",
+    "lineColor": "#27303F",
+    "distanceMeters": 1427
+  },
+  {
+    "fromQid": "Q114160751",
+    "toQid": "Q114160770",
+    "fromName": "Липовая Роща",
+    "toName": "Сберсити",
+    "lineQid": "Q30890098",
+    "lineName": "Рублёво-Архангельская линия",
+    "lineColor": "#27303F",
+    "distanceMeters": 2813
+  },
+  {
+    "fromQid": "Q114160770",
+    "toQid": "Q114160790",
+    "fromName": "Сберсити",
+    "toName": "Новорижская",
+    "lineQid": "Q30890098",
+    "lineName": "Рублёво-Архангельская линия",
+    "lineColor": "#27303F",
+    "distanceMeters": 2415
+  },
+  {
+    "fromQid": "Q114160790",
+    "toQid": "Q130558817",
+    "fromName": "Новорижская",
+    "toName": "Красногорская",
+    "lineQid": "Q30890098",
+    "lineName": "Рублёво-Архангельская линия",
+    "lineColor": "#27303F",
+    "distanceMeters": 1840
+  },
+  {
+    "fromQid": "Q123905105",
+    "toQid": "Q124325877",
+    "fromName": "Курьяново",
+    "toName": "Москворечье",
+    "lineQid": "Q48952251",
+    "lineName": "Бирюлёвская линия",
+    "lineColor": "#AC1753",
+    "distanceMeters": 2441
+  },
+  {
+    "fromQid": "Q124325877",
+    "toQid": "Q124325882",
+    "fromName": "Москворечье",
+    "toName": "Луганская",
+    "lineQid": "Q48952251",
+    "lineName": "Бирюлёвская линия",
+    "lineColor": "#AC1753",
+    "distanceMeters": 1566
+  },
+  {
+    "fromQid": "Q124325882",
+    "toQid": "Q124325887",
+    "fromName": "Луганская",
+    "toName": "Каспийская",
+    "lineQid": "Q48952251",
+    "lineName": "Бирюлёвская линия",
+    "lineColor": "#AC1753",
+    "distanceMeters": 2910
+  },
+  {
+    "fromQid": "Q124325887",
+    "toQid": "Q124325895",
+    "fromName": "Каспийская",
+    "toName": "Липецкая",
+    "lineQid": "Q48952251",
+    "lineName": "Бирюлёвская линия",
+    "lineColor": "#AC1753",
+    "distanceMeters": 1713
+  },
+  {
+    "fromQid": "Q124325895",
+    "toQid": "Q124325900",
+    "fromName": "Липецкая",
+    "toName": "Лебедянская",
+    "lineQid": "Q48952251",
+    "lineName": "Бирюлёвская линия",
+    "lineColor": "#AC1753",
+    "distanceMeters": 1099
+  },
+  {
+    "fromQid": "Q124325900",
+    "toQid": "Q124325902",
+    "fromName": "Лебедянская",
+    "toName": "Бирюлёво",
+    "lineQid": "Q48952251",
+    "lineName": "Бирюлёвская линия",
+    "lineColor": "#AC1753",
+    "distanceMeters": 1290
+  },
+  {
+    "fromQid": "Q130558815",
+    "toQid": "Q130558817",
+    "fromName": "Изумрудные холмы",
+    "toName": "Красногорская",
+    "lineQid": "Q30890098",
+    "lineName": "Рублёво-Архангельская линия",
+    "lineColor": "#27303F",
+    "distanceMeters": 1707
+  },
+  {
+    "fromQid": "Q113516344",
+    "toQid": "Q48953622",
+    "fromName": "ЗИЛ",
+    "toName": "Крымская",
+    "lineQid": "Q18239278",
+    "lineName": "Троицкая линия",
+    "lineColor": "#03795F",
+    "distanceMeters": 2651
+  },
+  {
+    "fromQid": "Q23670650",
+    "toQid": "Q51044787",
+    "fromName": "Коммунарка",
+    "toName": "Новомосковская",
+    "lineQid": "Q18239278",
+    "lineName": "Троицкая линия",
+    "lineColor": "#03795F",
+    "distanceMeters": 1422
+  },
+  {
+    "fromQid": "Q23670650",
+    "toQid": "Q23670652",
+    "fromName": "Коммунарка",
+    "toName": "Корниловская",
+    "lineQid": "Q18239278",
+    "lineName": "Троицкая линия",
+    "lineColor": "#03795F",
+    "distanceMeters": 2764
+  },
+  {
+    "fromQid": "Q23670652",
+    "toQid": "Q23670656",
+    "fromName": "Корниловская",
+    "toName": "Тютчевская",
+    "lineQid": "Q18239278",
+    "lineName": "Троицкая линия",
+    "lineColor": "#03795F",
+    "distanceMeters": 2032
+  },
+  {
+    "fromQid": "Q23670653",
+    "toQid": "Q23670654",
+    "fromName": "Университет дружбы народов",
+    "toName": "Генерала Тюленева",
+    "lineQid": "Q18239278",
+    "lineName": "Троицкая линия",
+    "lineColor": "#03795F",
+    "distanceMeters": 2829
+  },
+  {
+    "fromQid": "Q23670653",
+    "toQid": "Q23670655",
+    "fromName": "Университет дружбы народов",
+    "toName": "Новаторская",
+    "lineQid": "Q18239278",
+    "lineName": "Троицкая линия",
+    "lineColor": "#03795F",
+    "distanceMeters": 2668
+  },
+  {
+    "fromQid": "Q23670654",
+    "toQid": "Q23670656",
+    "fromName": "Генерала Тюленева",
+    "toName": "Тютчевская",
+    "lineQid": "Q18239278",
+    "lineName": "Троицкая линия",
+    "lineColor": "#03795F",
+    "distanceMeters": 1147
+  },
+  {
+    "fromQid": "Q23670655",
+    "toQid": "Q48956707",
+    "fromName": "Новаторская",
+    "toName": "Вавиловская",
+    "lineQid": "Q18239278",
+    "lineName": "Троицкая линия",
+    "lineColor": "#03795F",
+    "distanceMeters": 1814
+  },
+  {
+    "fromQid": "Q28052628",
+    "toQid": "Q28667665",
+    "fromName": "Пыхтино",
+    "toName": "Аэропорт Внуково",
+    "lineQid": "Q1978532",
+    "lineName": "Солнцевская линия",
+    "lineColor": "#FBC81E",
+    "distanceMeters": 2127
+  },
+  {
+    "fromQid": "Q2723878",
+    "toQid": "Q4498463",
+    "fromName": "Курская",
+    "toName": "Хмельницкая",
+    "lineQid": "Q626941",
+    "lineName": "Арбатско-Покровская линия",
+    "lineColor": "#2C75C4",
+    "distanceMeters": 1630
+  },
+  {
+    "fromQid": "Q2721257",
+    "toQid": "Q4498463",
+    "fromName": "Площадь Революции",
+    "toName": "Хмельницкая",
+    "lineQid": "Q626941",
+    "lineName": "Арбатско-Покровская линия",
+    "lineColor": "#2C75C4",
+    "distanceMeters": 730
+  },
+  {
+    "fromQid": "Q48953622",
+    "toQid": "Q48956705",
+    "fromName": "Крымская",
+    "toName": "Академическая",
+    "lineQid": "Q18239278",
+    "lineName": "Троицкая линия",
+    "lineColor": "#03795F",
+    "distanceMeters": 2198
+  },
+  {
+    "fromQid": "Q48956705",
+    "toQid": "Q48956707",
+    "fromName": "Академическая",
+    "toName": "Вавиловская",
+    "lineQid": "Q18239278",
+    "lineName": "Троицкая линия",
+    "lineColor": "#03795F",
+    "distanceMeters": 2146
+  },
+  {
+    "fromQid": "Q51044787",
+    "toQid": "Q63197728",
+    "fromName": "Новомосковская",
+    "toName": "Сосенки",
+    "lineQid": "Q18239278",
+    "lineName": "Троицкая линия",
+    "lineColor": "#03795F",
+    "distanceMeters": 2451
+  },
+  {
+    "fromQid": "Q63197728",
+    "toQid": "Q63197730",
+    "fromName": "Сосенки",
+    "toName": "Ракитки",
+    "lineQid": "Q18239278",
+    "lineName": "Троицкая линия",
+    "lineColor": "#03795F",
+    "distanceMeters": 1565
+  },
+  {
+    "fromQid": "Q63197730",
+    "toQid": "Q63197733",
+    "fromName": "Ракитки",
+    "toName": "Десна",
+    "lineQid": "Q18239278",
+    "lineName": "Троицкая линия",
+    "lineColor": "#03795F",
+    "distanceMeters": 2122
+  },
+  {
+    "fromQid": "Q63197733",
+    "toQid": "Q63197735",
+    "fromName": "Десна",
+    "toName": "Кедровая",
+    "lineQid": "Q18239278",
+    "lineName": "Троицкая линия",
+    "lineColor": "#03795F",
+    "distanceMeters": 2732
+  },
+  {
+    "fromQid": "Q63197735",
+    "toQid": "Q63197738",
+    "fromName": "Кедровая",
+    "toName": "Ватутинки",
+    "lineQid": "Q18239278",
+    "lineName": "Троицкая линия",
+    "lineColor": "#03795F",
+    "distanceMeters": 2813
+  },
+  {
+    "fromQid": "Q63197738",
+    "toQid": "Q63197742",
+    "fromName": "Ватутинки",
+    "toName": "Троицк",
+    "lineQid": "Q18239278",
+    "lineName": "Троицкая линия",
+    "lineColor": "#03795F",
+    "distanceMeters": 1999
+  },
+  {
+    "fromQid": "Q134722102",
+    "toQid": "Q134722109",
+    "fromName": "МГСУ",
+    "toName": "Ярославская",
+    "lineQid": "Q729631",
+    "lineName": "Сокольническая линия",
+    "lineColor": "#D92B2C",
+    "distanceMeters": null
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "slug": "yerevan",
+  "nameRu": "Ереван",
+  "nameEn": "Yerevan",
+  "country": "Armenia",
+  "region": "cis",
+  "networkQid": "Q320348",
+  "systemNameRu": "Ереванский метрополитен",
+  "systemNameEn": "Yerevan Metro",
+  "openedYear": 1981,
+  "officialMapUrl": "https://www.yer-metro.am/",
+  "wikiUrl": "https://ru.wikipedia.org/wiki/Список_станций_Ереванского_метрополитена",
+  "commonsQuery": "filetype:svg Yerevan Metro map",
+  "style": {
+    "grid": "curvilinear",
+    "font": "Armenian Sans",
+    "stationMarker": "circle",
+    "transferMarker": "ring"
+  },
+  "stats": {
+    "stationsCollected": 10,
+    "withCoordinates": 10,
+    "withOpenedYear": 9,
+    "withRidership": 0,
+    "edgesCollected": 7,
+    "linesCollected": 2
+  },
+  "referenceMap": {
+    "file": "data/references/yerevan.png",
+    "commonsTitle": "File:Yerevan Metro location map.svg",
+    "originalSvgUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/Yerevan_Metro_location_map.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sizeKb": 163
+  },
+  "error": null,
+  "cityQid": "Q1953",
+  "systemRidership": {
+    "annualMillions": 29,
+    "dailyThousands": 80,
+    "source": "ЗАО Ереванский метрополитен"
+  }
+}

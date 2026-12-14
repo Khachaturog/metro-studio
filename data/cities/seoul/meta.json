@@ -1,0 +1,44 @@
+{
+  "slug": "seoul",
+  "nameRu": "Сеул",
+  "nameEn": "Seoul",
+  "country": "South Korea",
+  "region": "world",
+  "networkQid": "Q16950",
+  "systemNameRu": "Сеульский метрополитен",
+  "systemNameEn": "Seoul Metropolitan Subway",
+  "openedYear": 1974,
+  "officialMapUrl": "http://www.seoulmetro.co.kr/en/cyberStation.do",
+  "wikiUrl": "https://en.wikipedia.org/wiki/List_of_Seoul_Metropolitan_Subway_stations",
+  "commonsQuery": "filetype:svg Seoul subway map",
+  "style": {
+    "grid": "octolinear + Line 2 ring",
+    "font": "Noto Sans KR",
+    "stationMarker": "coded-circle",
+    "transferMarker": "taegeuk-or-ring"
+  },
+  "stats": {
+    "stationsCollected": 554,
+    "withCoordinates": 550,
+    "withOpenedYear": 547,
+    "withRidership": 183,
+    "edgesCollected": 813,
+    "linesCollected": 38
+  },
+  "referenceMap": {
+    "file": "data/references/seoul.png",
+    "commonsTitle": "File:Seoul Subway Line 1 (ENG).svg",
+    "originalSvgUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Seoul_Subway_Line_1_%28ENG%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sizeKb": 862
+  },
+  "error": null,
+  "systemRidership": {
+    "annualMillions": 2400,
+    "dailyThousands": 6600,
+    "source": "Seoul Metro"
+  },
+  "ridershipDataset": {
+    "source": "Official operator stats (via en.wikipedia.org Infobox)",
+    "matchedStations": 183
+  }
+}

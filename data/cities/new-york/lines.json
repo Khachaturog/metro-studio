@@ -1,0 +1,32 @@
+[
+  {
+    "wikidataId": "Q1273068",
+    "nameRu": "железная дорога Статен-Айленда",
+    "nameEn": "Staten Island Railway",
+    "color": "#0000CD"
+  },
+  {
+    "wikidataId": "Q4262194",
+    "nameRu": "Линия Мертл-авеню, Би-эм-ти",
+    "nameEn": "BMT Myrtle Avenue Line",
+    "color": null
+  },
+  {
+    "wikidataId": "Q2372361",
+    "nameRu": "Линия Флашинг, Ай-ар-ти",
+    "nameEn": "IRT Flushing Line",
+    "color": "#B933AD"
+  },
+  {
+    "wikidataId": "Q5972266",
+    "nameRu": "Линия Рокавей, Ай-эн-ди",
+    "nameEn": "IND Rockaway Line",
+    "color": null
+  },
+  {
+    "wikidataId": "Q2332157",
+    "nameRu": "Линия Фултон-стрит, Ай-эн-ди",
+    "nameEn": "IND Fulton Street Line",
+    "color": null
+  }
+]

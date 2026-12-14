@@ -1,0 +1,45 @@
+{
+  "slug": "paris",
+  "nameRu": "Париж",
+  "nameEn": "Paris",
+  "country": "France",
+  "region": "world",
+  "networkQid": "Q50716",
+  "systemNameRu": "Парижский метрополитен",
+  "systemNameEn": "Paris Métro",
+  "openedYear": 1900,
+  "officialMapUrl": "https://www.ratp.fr/en/plans",
+  "wikiUrl": "https://en.wikipedia.org/wiki/List_of_Paris_M%C3%A9tro_stations",
+  "commonsQuery": "filetype:svg Paris Metro map",
+  "style": {
+    "grid": "geographic-hybrid",
+    "font": "Parisine",
+    "stationMarker": "colored-dot",
+    "transferMarker": "white-pill-black-border"
+  },
+  "stats": {
+    "stationsCollected": 382,
+    "withCoordinates": 381,
+    "withOpenedYear": 324,
+    "withRidership": 306,
+    "edgesCollected": 473,
+    "linesCollected": 19
+  },
+  "referenceMap": {
+    "file": "data/references/paris.png",
+    "commonsTitle": "File:Map Metro Paris 16.svg",
+    "originalSvgUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Map_Metro_Paris_16.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "sizeKb": 441
+  },
+  "error": null,
+  "systemRidership": {
+    "annualMillions": 1410,
+    "dailyThousands": 3860,
+    "source": "RATP / Île-de-France Mobilités"
+  },
+  "ridershipDataset": {
+    "source": "RATP Official Annual Station Validations",
+    "year": 2021,
+    "matchedStations": 306
+  }
+}

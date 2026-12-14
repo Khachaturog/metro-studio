@@ -1,0 +1,2042 @@
+[
+  {
+    "fromQid": "Q10276232",
+    "toQid": "Q602282",
+    "fromName": "Варшауэр штрассе",
+    "toName": "Шлезишес Тор",
+    "lineQid": "Q99702",
+    "lineName": "линия U3",
+    "lineColor": "#00A991",
+    "distanceMeters": 692
+  },
+  {
+    "fromQid": "Q167147",
+    "toQid": "Q21777872",
+    "fromName": "Рюдесхаймер Плац",
+    "toName": "Хайдельбергер Плац",
+    "lineQid": "Q99702",
+    "lineName": "линия U3",
+    "lineColor": "#00A991",
+    "distanceMeters": 725
+  },
+  {
+    "fromQid": "Q167147",
+    "toQid": "Q571339",
+    "fromName": "Рюдесхаймер Плац",
+    "toName": "Брайтенбахплац",
+    "lineQid": "Q99702",
+    "lineName": "линия U3",
+    "lineColor": "#00A991",
+    "distanceMeters": 885
+  },
+  {
+    "fromQid": "Q21777502",
+    "toQid": "Q21777872",
+    "fromName": "Фербеллинер Плац (станция метро, линия U3)",
+    "toName": "Хайдельбергер Плац",
+    "lineQid": "Q99702",
+    "lineName": "линия U3",
+    "lineColor": "#00A991",
+    "distanceMeters": 1236
+  },
+  {
+    "fromQid": "Q21777502",
+    "toQid": "Q571570",
+    "fromName": "Фербеллинер Плац (станция метро, линия U3)",
+    "toName": "Хоэнцоллернплац",
+    "lineQid": "Q99702",
+    "lineName": "линия U3",
+    "lineColor": "#00A991",
+    "distanceMeters": 726
+  },
+  {
+    "fromQid": "Q389214",
+    "toQid": "Q663945",
+    "fromName": "Онкель Томс Хютте",
+    "toName": "Крумме Ланке",
+    "lineQid": "Q99702",
+    "lineName": "линия U3",
+    "lineColor": "#00A991",
+    "distanceMeters": 1119
+  },
+  {
+    "fromQid": "Q389214",
+    "toQid": "Q681336",
+    "fromName": "Онкель Томс Хютте",
+    "toName": "Оскар-Хелене-Хайм",
+    "lineQid": "Q99702",
+    "lineName": "линия U3",
+    "lineColor": "#00A991",
+    "distanceMeters": 1111
+  },
+  {
+    "fromQid": "Q571331",
+    "toQid": "Q668585",
+    "fromName": "Тильплац",
+    "toName": "Далем-дорф",
+    "lineQid": "Q99702",
+    "lineName": "линия U3",
+    "lineColor": "#00A991",
+    "distanceMeters": 813
+  },
+  {
+    "fromQid": "Q571331",
+    "toQid": "Q681336",
+    "fromName": "Тильплац",
+    "toName": "Оскар-Хелене-Хайм",
+    "lineQid": "Q99702",
+    "lineName": "линия U3",
+    "lineColor": "#00A991",
+    "distanceMeters": 852
+  },
+  {
+    "fromQid": "Q571324",
+    "toQid": "Q571339",
+    "fromName": "Подбельскиаллее",
+    "toName": "Брайтенбахплац",
+    "lineQid": "Q99702",
+    "lineName": "линия U3",
+    "lineColor": "#00A991",
+    "distanceMeters": 819
+  },
+  {
+    "fromQid": "Q571570",
+    "toQid": "Q667046",
+    "fromName": "Хоэнцоллернплац",
+    "toName": "Шпихернштрассе",
+    "lineQid": "Q99702",
+    "lineName": "линия U3",
+    "lineColor": "#00A991",
+    "distanceMeters": 468
+  },
+  {
+    "fromQid": "Q597759",
+    "toQid": "Q602282",
+    "fromName": "Гёрлицер-Банхоф",
+    "toName": "Шлезишес Тор",
+    "lineQid": "Q99702",
+    "lineName": "линия U3",
+    "lineColor": "#00A991",
+    "distanceMeters": 943
+  },
+  {
+    "fromQid": "Q597759",
+    "toQid": "Q819768",
+    "fromName": "Гёрлицер-Банхоф",
+    "toName": "Котбуссер Тор",
+    "lineQid": "Q99702",
+    "lineName": "линия U3",
+    "lineColor": "#00A991",
+    "distanceMeters": 673
+  },
+  {
+    "fromQid": "Q658302",
+    "toQid": "Q704716",
+    "fromName": "Халлешес Тор",
+    "toName": "Мёкернбрюке",
+    "lineQid": "Q99702",
+    "lineName": "линия U3",
+    "lineColor": "#00A991",
+    "distanceMeters": 585
+  },
+  {
+    "fromQid": "Q658302",
+    "toQid": "Q689797",
+    "fromName": "Халлешес Тор",
+    "toName": "Принценштрассе",
+    "lineQid": "Q99702",
+    "lineName": "линия U3",
+    "lineColor": "#00A991",
+    "distanceMeters": 1017
+  },
+  {
+    "fromQid": "Q21272767",
+    "toQid": "Q519494",
+    "fromName": "Нойкёльн",
+    "toName": "Карл-Маркс-Штрассе",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 770
+  },
+  {
+    "fromQid": "Q21272767",
+    "toQid": "Q571836",
+    "fromName": "Нойкёльн",
+    "toName": "Гренцаллее",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 689
+  },
+  {
+    "fromQid": "Q519494",
+    "toQid": "Q628770",
+    "fromName": "Карл-Маркс-Штрассе",
+    "toName": "Ратхаус Нойкёльн",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 705
+  },
+  {
+    "fromQid": "Q571467",
+    "toQid": "Q638553",
+    "fromName": "Липшицаллее",
+    "toName": "Йоханнисталер Шоссе",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 809
+  },
+  {
+    "fromQid": "Q571467",
+    "toQid": "Q571841",
+    "fromName": "Липшицаллее",
+    "toName": "Вуцкиаллее",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 843
+  },
+  {
+    "fromQid": "Q571836",
+    "toQid": "Q666911",
+    "fromName": "Гренцаллее",
+    "toName": "Блашкоаллее",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 1321
+  },
+  {
+    "fromQid": "Q571845",
+    "toQid": "Q638553",
+    "fromName": "Бриц-Зюд",
+    "toName": "Йоханнисталер Шоссе",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 1022
+  },
+  {
+    "fromQid": "Q571845",
+    "toQid": "Q571855",
+    "fromName": "Бриц-Зюд",
+    "toName": "Пархимер Аллее",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 778
+  },
+  {
+    "fromQid": "Q571855",
+    "toQid": "Q666911",
+    "fromName": "Пархимер Аллее",
+    "toName": "Блашкоаллее",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 803
+  },
+  {
+    "fromQid": "Q628770",
+    "toQid": "Q658929",
+    "fromName": "Ратхаус Нойкёльн",
+    "toName": "Херманплац",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 830
+  },
+  {
+    "fromQid": "Q656081",
+    "toQid": "Q658929",
+    "fromName": "Зюдштерн",
+    "toName": "Херманплац",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 1189
+  },
+  {
+    "fromQid": "Q656081",
+    "toQid": "Q668618",
+    "fromName": "Зюдштерн",
+    "toName": "Гнайзенауштрассе",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 855
+  },
+  {
+    "fromQid": "Q657905",
+    "toQid": "Q704716",
+    "fromName": "Мерингдамм",
+    "toName": "Мёкернбрюке",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 697
+  },
+  {
+    "fromQid": "Q657905",
+    "toQid": "Q668618",
+    "fromName": "Мерингдамм",
+    "toName": "Гнайзенауштрассе",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 563
+  },
+  {
+    "fromQid": "Q17173458",
+    "toQid": "Q661876",
+    "fromName": "Александерплац",
+    "toName": "Вайнмайстерштрассе",
+    "lineQid": "Q99729",
+    "lineName": "линия U8",
+    "lineColor": "#00609E",
+    "distanceMeters": 733
+  },
+  {
+    "fromQid": "Q17173458",
+    "toQid": "Q27955418",
+    "fromName": "Александерплац",
+    "toName": "Jannowitzbrücke metro station",
+    "lineQid": "Q99729",
+    "lineName": "линия U8",
+    "lineColor": "#00609E",
+    "distanceMeters": 767
+  },
+  {
+    "fromQid": "Q1960809",
+    "toQid": "Q557577",
+    "fromName": "Leopoldplatz metro station",
+    "toName": "Amrumer Straße metro station",
+    "lineQid": "Q99744",
+    "lineName": "линия U9",
+    "lineColor": "#F38901",
+    "distanceMeters": 744
+  },
+  {
+    "fromQid": "Q1960809",
+    "toQid": "Q555986",
+    "fromName": "Leopoldplatz metro station",
+    "toName": "Nauener Platz metro station",
+    "lineQid": "Q99744",
+    "lineName": "линия U9",
+    "lineColor": "#F38901",
+    "distanceMeters": 808
+  },
+  {
+    "fromQid": "Q27955418",
+    "toQid": "Q663204",
+    "fromName": "Jannowitzbrücke metro station",
+    "toName": "Хайнрих-Хайне-Штрассе",
+    "lineQid": "Q99729",
+    "lineName": "линия U8",
+    "lineColor": "#00609E",
+    "distanceMeters": 550
+  },
+  {
+    "fromQid": "Q287552",
+    "toQid": "Q571400",
+    "fromName": "Hansaplatz metro station",
+    "toName": "Turmstraße metro station",
+    "lineQid": "Q99744",
+    "lineName": "линия U9",
+    "lineColor": "#F38901",
+    "distanceMeters": 899
+  },
+  {
+    "fromQid": "Q287552",
+    "toQid": "Q4024764",
+    "fromName": "Hansaplatz metro station",
+    "toName": "Зоологишер-Гартен",
+    "lineQid": "Q99744",
+    "lineName": "линия U9",
+    "lineColor": "#F38901",
+    "distanceMeters": 1463
+  },
+  {
+    "fromQid": "Q374225",
+    "toQid": "Q663204",
+    "fromName": "Морицплац",
+    "toName": "Хайнрих-Хайне-Штрассе",
+    "lineQid": "Q99729",
+    "lineName": "линия U8",
+    "lineColor": "#00609E",
+    "distanceMeters": 887
+  },
+  {
+    "fromQid": "Q374225",
+    "toQid": "Q819768",
+    "fromName": "Морицплац",
+    "toName": "Котбуссер Тор",
+    "lineQid": "Q99729",
+    "lineName": "линия U8",
+    "lineColor": "#00609E",
+    "distanceMeters": 695
+  },
+  {
+    "fromQid": "Q3761416",
+    "toQid": "Q663308",
+    "fromName": "Гезундбруннен",
+    "toName": "Вольташтрассе",
+    "lineQid": "Q99729",
+    "lineName": "линия U8",
+    "lineColor": "#00609E",
+    "distanceMeters": 764
+  },
+  {
+    "fromQid": "Q3761416",
+    "toQid": "Q571380",
+    "fromName": "Гезундбруннен",
+    "toName": "Pankstraße",
+    "lineQid": "Q99729",
+    "lineName": "линия U8",
+    "lineColor": "#00609E",
+    "distanceMeters": 661
+  },
+  {
+    "fromQid": "Q4019188",
+    "toQid": "Q555998",
+    "fromName": "Вестхафен",
+    "toName": "Birkenstraße metro station",
+    "lineQid": "Q99744",
+    "lineName": "линия U9",
+    "lineColor": "#F38901",
+    "distanceMeters": 516
+  },
+  {
+    "fromQid": "Q4019188",
+    "toQid": "Q557577",
+    "fromName": "Вестхафен",
+    "toName": "Amrumer Straße metro station",
+    "lineQid": "Q99744",
+    "lineName": "линия U9",
+    "lineColor": "#F38901",
+    "distanceMeters": 815
+  },
+  {
+    "fromQid": "Q4024764",
+    "toQid": "Q663933",
+    "fromName": "Зоологишер-Гартен",
+    "toName": "Курфюрстендам",
+    "lineQid": "Q99744",
+    "lineName": "линия U9",
+    "lineColor": "#F38901",
+    "distanceMeters": 190
+  },
+  {
+    "fromQid": "Q555998",
+    "toQid": "Q571400",
+    "fromName": "Birkenstraße metro station",
+    "toName": "Turmstraße metro station",
+    "lineQid": "Q99744",
+    "lineName": "линия U9",
+    "lineColor": "#F38901",
+    "distanceMeters": 709
+  },
+  {
+    "fromQid": "Q658929",
+    "toQid": "Q819495",
+    "fromName": "Херманплац",
+    "toName": "Боддинштрассе",
+    "lineQid": "Q99729",
+    "lineName": "линия U8",
+    "lineColor": "#00609E",
+    "distanceMeters": 701
+  },
+  {
+    "fromQid": "Q658929",
+    "toQid": "Q666868",
+    "fromName": "Херманплац",
+    "toName": "Шёнлайнштрассе",
+    "lineQid": "Q99729",
+    "lineName": "линия U8",
+    "lineColor": "#00609E",
+    "distanceMeters": 773
+  },
+  {
+    "fromQid": "Q661876",
+    "toQid": "Q663231",
+    "fromName": "Вайнмайстерштрассе",
+    "toName": "Розенталер Плац",
+    "lineQid": "Q99729",
+    "lineName": "линия U8",
+    "lineColor": "#00609E",
+    "distanceMeters": 500
+  },
+  {
+    "fromQid": "Q663231",
+    "toQid": "Q689293",
+    "fromName": "Розенталер Плац",
+    "toName": "Бернауэр Штрассе",
+    "lineQid": "Q99729",
+    "lineName": "линия U8",
+    "lineColor": "#00609E",
+    "distanceMeters": 886
+  },
+  {
+    "fromQid": "Q663308",
+    "toQid": "Q689293",
+    "fromName": "Вольташтрассе",
+    "toName": "Бернауэр Штрассе",
+    "lineQid": "Q99729",
+    "lineName": "линия U8",
+    "lineColor": "#00609E",
+    "distanceMeters": 567
+  },
+  {
+    "fromQid": "Q663933",
+    "toQid": "Q667046",
+    "fromName": "Курфюрстендам",
+    "toName": "Шпихернштрассе",
+    "lineQid": "Q99744",
+    "lineName": "линия U9",
+    "lineColor": "#F38901",
+    "distanceMeters": 878
+  },
+  {
+    "fromQid": "Q666868",
+    "toQid": "Q819768",
+    "fromName": "Шёнлайнштрассе",
+    "toName": "Котбуссер Тор",
+    "lineQid": "Q99729",
+    "lineName": "линия U8",
+    "lineColor": "#00609E",
+    "distanceMeters": 729
+  },
+  {
+    "fromQid": "Q571563",
+    "toQid": "Q667046",
+    "fromName": "Гюнцельштрассе",
+    "toName": "Шпихернштрассе",
+    "lineQid": "Q99744",
+    "lineName": "линия U9",
+    "lineColor": "#F38901",
+    "distanceMeters": 495
+  },
+  {
+    "fromQid": "Q668563",
+    "toQid": "Q819495",
+    "fromName": "Лайнештрассе",
+    "toName": "Боддинштрассе",
+    "lineQid": "Q99729",
+    "lineName": "линия U8",
+    "lineColor": "#00609E",
+    "distanceMeters": 829
+  },
+  {
+    "fromQid": "Q21235258",
+    "toQid": "Q668563",
+    "fromName": "Херманштрассе",
+    "toName": "Лайнештрассе",
+    "lineQid": "Q99729",
+    "lineName": "линия U8",
+    "lineColor": "#00609E",
+    "distanceMeters": 648
+  },
+  {
+    "fromQid": "Q10276232",
+    "toQid": "Q602282",
+    "fromName": "Варшауэр штрассе",
+    "toName": "Шлезишес Тор",
+    "lineQid": "Q99691",
+    "lineName": "линия U1",
+    "lineColor": "#65BD00",
+    "distanceMeters": 692
+  },
+  {
+    "fromQid": "Q17173458",
+    "toQid": "Q658790",
+    "fromName": "Александерплац",
+    "toName": "Роза-Люксембург-Плац",
+    "lineQid": "Q99697",
+    "lineName": "линия U2",
+    "lineColor": "#EA5006",
+    "distanceMeters": 779
+  },
+  {
+    "fromQid": "Q17173458",
+    "toQid": "Q657893",
+    "fromName": "Александерплац",
+    "toName": "Клостерштрассе",
+    "lineQid": "Q99697",
+    "lineName": "линия U2",
+    "lineColor": "#EA5006",
+    "distanceMeters": 589
+  },
+  {
+    "fromQid": "Q32661454",
+    "toQid": "Q658790",
+    "fromName": "Зенефельдерплац",
+    "toName": "Роза-Люксембург-Плац",
+    "lineQid": "Q99697",
+    "lineName": "линия U2",
+    "lineColor": "#EA5006",
+    "distanceMeters": 484
+  },
+  {
+    "fromQid": "Q32661454",
+    "toQid": "Q571382",
+    "fromName": "Зенефельдерплац",
+    "toName": "Эберсвальдер-штрассе",
+    "lineQid": "Q99697",
+    "lineName": "линия U2",
+    "lineColor": "#EA5006",
+    "distanceMeters": 1029
+  },
+  {
+    "fromQid": "Q374881",
+    "toQid": "Q678372",
+    "fromName": "Бюловштрассе",
+    "toName": "Глайсдрайэкк",
+    "lineQid": "Q99697",
+    "lineName": "линия U2",
+    "lineColor": "#EA5006",
+    "distanceMeters": 755
+  },
+  {
+    "fromQid": "Q374881",
+    "toQid": "Q571039",
+    "fromName": "Бюловштрассе",
+    "toName": "Ноллендорфплац",
+    "lineQid": "Q99697",
+    "lineName": "линия U2",
+    "lineColor": "#EA5006",
+    "distanceMeters": 670
+  },
+  {
+    "fromQid": "Q3909578",
+    "toQid": "Q658405",
+    "fromName": "Потсдамская площадь",
+    "toName": "Мендельсон-Бартольди-Парк",
+    "lineQid": "Q99697",
+    "lineName": "линия U2",
+    "lineColor": "#EA5006",
+    "distanceMeters": 629
+  },
+  {
+    "fromQid": "Q3909578",
+    "toQid": "Q658391",
+    "fromName": "Потсдамская площадь",
+    "toName": "Anton-Wilhelm-Amo-Straße metro station",
+    "lineQid": "Q99697",
+    "lineName": "линия U2",
+    "lineColor": "#EA5006",
+    "distanceMeters": 520
+  },
+  {
+    "fromQid": "Q4024764",
+    "toQid": "Q692727",
+    "fromName": "Зоологишер-Гартен",
+    "toName": "Виттенбергплац",
+    "lineQid": "Q99697",
+    "lineName": "линия U2",
+    "lineColor": "#EA5006",
+    "distanceMeters": 807
+  },
+  {
+    "fromQid": "Q4024764",
+    "toQid": "Q658361",
+    "fromName": "Зоологишер-Гартен",
+    "toName": "Эрнст-Ройтер-плац",
+    "lineQid": "Q99697",
+    "lineName": "линия U2",
+    "lineColor": "#EA5006",
+    "distanceMeters": 996
+  },
+  {
+    "fromQid": "Q47014936",
+    "toQid": "Q570906",
+    "fromName": "Schönhauser Allee (metro station)",
+    "toName": "Винеташтрассе",
+    "lineQid": "Q99697",
+    "lineName": "линия U2",
+    "lineColor": "#EA5006",
+    "distanceMeters": 1094
+  },
+  {
+    "fromQid": "Q47014936",
+    "toQid": "Q571382",
+    "fromName": "Schönhauser Allee (metro station)",
+    "toName": "Эберсвальдер-штрассе",
+    "lineQid": "Q99697",
+    "lineName": "линия U2",
+    "lineColor": "#EA5006",
+    "distanceMeters": 858
+  },
+  {
+    "fromQid": "Q568224",
+    "toQid": "Q663933",
+    "fromName": "Уландштрассе",
+    "toName": "Курфюрстендам",
+    "lineQid": "Q99691",
+    "lineName": "линия U1",
+    "lineColor": "#65BD00",
+    "distanceMeters": 523
+  },
+  {
+    "fromQid": "Q569489",
+    "toQid": "Q656523",
+    "fromName": "Шпиттельмаркт",
+    "toName": "Хаусфогтайплац",
+    "lineQid": "Q99697",
+    "lineName": "линия U2",
+    "lineColor": "#EA5006",
+    "distanceMeters": 517
+  },
+  {
+    "fromQid": "Q569489",
+    "toQid": "Q657871",
+    "fromName": "Шпиттельмаркт",
+    "toName": "Мэркишес Музеум",
+    "lineQid": "Q99697",
+    "lineName": "линия U2",
+    "lineColor": "#EA5006",
+    "distanceMeters": 369
+  },
+  {
+    "fromQid": "Q21712049",
+    "toQid": "Q570906",
+    "fromName": "Pankow metro station",
+    "toName": "Винеташтрассе",
+    "lineQid": "Q99697",
+    "lineName": "линия U2",
+    "lineColor": "#EA5006",
+    "distanceMeters": 854
+  },
+  {
+    "fromQid": "Q571039",
+    "toQid": "Q692727",
+    "fromName": "Ноллендорфплац",
+    "toName": "Виттенбергплац",
+    "lineQid": "Q99697",
+    "lineName": "линия U2",
+    "lineColor": "#EA5006",
+    "distanceMeters": 796
+  },
+  {
+    "fromQid": "Q571039",
+    "toQid": "Q692727",
+    "fromName": "Ноллендорфплац",
+    "toName": "Виттенбергплац",
+    "lineQid": "Q99691",
+    "lineName": "линия U1",
+    "lineColor": "#65BD00",
+    "distanceMeters": 796
+  },
+  {
+    "fromQid": "Q571039",
+    "toQid": "Q690203",
+    "fromName": "Ноллендорфплац",
+    "toName": "Курфюрстенштрассе",
+    "lineQid": "Q99691",
+    "lineName": "линия U1",
+    "lineColor": "#65BD00",
+    "distanceMeters": 553
+  },
+  {
+    "fromQid": "Q571039",
+    "toQid": "Q690203",
+    "fromName": "Ноллендорфплац",
+    "toName": "Курфюрстенштрассе",
+    "lineQid": "Q99702",
+    "lineName": "линия U3",
+    "lineColor": "#00A991",
+    "distanceMeters": 553
+  },
+  {
+    "fromQid": "Q571039",
+    "toQid": "Q692727",
+    "fromName": "Ноллендорфплац",
+    "toName": "Виттенбергплац",
+    "lineQid": "Q99702",
+    "lineName": "линия U3",
+    "lineColor": "#00A991",
+    "distanceMeters": 796
+  },
+  {
+    "fromQid": "Q571324",
+    "toQid": "Q668585",
+    "fromName": "Подбельскиаллее",
+    "toName": "Далем-дорф",
+    "lineQid": "Q99702",
+    "lineName": "линия U3",
+    "lineColor": "#00A991",
+    "distanceMeters": 958
+  },
+  {
+    "fromQid": "Q597759",
+    "toQid": "Q602282",
+    "fromName": "Гёрлицер-Банхоф",
+    "toName": "Шлезишес Тор",
+    "lineQid": "Q99691",
+    "lineName": "линия U1",
+    "lineColor": "#65BD00",
+    "distanceMeters": 943
+  },
+  {
+    "fromQid": "Q597759",
+    "toQid": "Q819768",
+    "fromName": "Гёрлицер-Банхоф",
+    "toName": "Котбуссер Тор",
+    "lineQid": "Q99691",
+    "lineName": "линия U1",
+    "lineColor": "#65BD00",
+    "distanceMeters": 673
+  },
+  {
+    "fromQid": "Q656401",
+    "toQid": "Q656441",
+    "fromName": "Ruhleben station",
+    "toName": "Olympia-Stadion station",
+    "lineQid": "Q99697",
+    "lineName": "линия U2",
+    "lineColor": "#EA5006",
+    "distanceMeters": 1095
+  },
+  {
+    "fromQid": "Q656409",
+    "toQid": "Q657857",
+    "fromName": "Kaiserdamm",
+    "toName": "Theodor-Heuss-Platz",
+    "lineQid": "Q99697",
+    "lineName": "линия U2",
+    "lineColor": "#EA5006",
+    "distanceMeters": 620
+  },
+  {
+    "fromQid": "Q656409",
+    "toQid": "Q657879",
+    "fromName": "Kaiserdamm",
+    "toName": "Софи-Шарлотте-Плац",
+    "lineQid": "Q99697",
+    "lineName": "линия U2",
+    "lineColor": "#EA5006",
+    "distanceMeters": 983
+  },
+  {
+    "fromQid": "Q656431",
+    "toQid": "Q656441",
+    "fromName": "Neu-Westend",
+    "toName": "Olympia-Stadion station",
+    "lineQid": "Q99697",
+    "lineName": "линия U2",
+    "lineColor": "#EA5006",
+    "distanceMeters": 774
+  },
+  {
+    "fromQid": "Q656431",
+    "toQid": "Q657857",
+    "fromName": "Neu-Westend",
+    "toName": "Theodor-Heuss-Platz",
+    "lineQid": "Q99697",
+    "lineName": "линия U2",
+    "lineColor": "#EA5006",
+    "distanceMeters": 1036
+  },
+  {
+    "fromQid": "Q656523",
+    "toQid": "Q660066",
+    "fromName": "Хаусфогтайплац",
+    "toName": "Штадтмитте",
+    "lineQid": "Q99697",
+    "lineName": "линия U2",
+    "lineColor": "#EA5006",
+    "distanceMeters": 501
+  },
+  {
+    "fromQid": "Q657871",
+    "toQid": "Q657893",
+    "fromName": "Мэркишес Музеум",
+    "toName": "Клостерштрассе",
+    "lineQid": "Q99697",
+    "lineName": "линия U2",
+    "lineColor": "#EA5006",
+    "distanceMeters": 515
+  },
+  {
+    "fromQid": "Q657879",
+    "toQid": "Q686132",
+    "fromName": "Софи-Шарлотте-Плац",
+    "toName": "Бисмаркштрассе",
+    "lineQid": "Q99697",
+    "lineName": "линия U2",
+    "lineColor": "#EA5006",
+    "distanceMeters": 567
+  },
+  {
+    "fromQid": "Q658302",
+    "toQid": "Q689797",
+    "fromName": "Халлешес Тор",
+    "toName": "Принценштрассе",
+    "lineQid": "Q99691",
+    "lineName": "линия U1",
+    "lineColor": "#65BD00",
+    "distanceMeters": 1017
+  },
+  {
+    "fromQid": "Q658302",
+    "toQid": "Q704716",
+    "fromName": "Халлешес Тор",
+    "toName": "Мёкернбрюке",
+    "lineQid": "Q99691",
+    "lineName": "линия U1",
+    "lineColor": "#65BD00",
+    "distanceMeters": 585
+  },
+  {
+    "fromQid": "Q658361",
+    "toQid": "Q869501",
+    "fromName": "Эрнст-Ройтер-плац",
+    "toName": "Дойче Опера",
+    "lineQid": "Q99697",
+    "lineName": "линия U2",
+    "lineColor": "#EA5006",
+    "distanceMeters": 789
+  },
+  {
+    "fromQid": "Q658391",
+    "toQid": "Q660066",
+    "fromName": "Anton-Wilhelm-Amo-Straße metro station",
+    "toName": "Штадтмитте",
+    "lineQid": "Q99697",
+    "lineName": "линия U2",
+    "lineColor": "#EA5006",
+    "distanceMeters": 322
+  },
+  {
+    "fromQid": "Q663933",
+    "toQid": "Q692727",
+    "fromName": "Курфюрстендам",
+    "toName": "Виттенбергплац",
+    "lineQid": "Q99691",
+    "lineName": "линия U1",
+    "lineColor": "#65BD00",
+    "distanceMeters": 738
+  },
+  {
+    "fromQid": "Q667035",
+    "toQid": "Q692727",
+    "fromName": "Аугсбургер Штрассе",
+    "toName": "Виттенбергплац",
+    "lineQid": "Q99702",
+    "lineName": "линия U3",
+    "lineColor": "#00A991",
+    "distanceMeters": 477
+  },
+  {
+    "fromQid": "Q667035",
+    "toQid": "Q667046",
+    "fromName": "Аугсбургер Штрассе",
+    "toName": "Шпихернштрассе",
+    "lineQid": "Q99702",
+    "lineName": "линия U3",
+    "lineColor": "#00A991",
+    "distanceMeters": 609
+  },
+  {
+    "fromQid": "Q658405",
+    "toQid": "Q678372",
+    "fromName": "Мендельсон-Бартольди-Парк",
+    "toName": "Глайсдрайэкк",
+    "lineQid": "Q99697",
+    "lineName": "линия U2",
+    "lineColor": "#EA5006",
+    "distanceMeters": 490
+  },
+  {
+    "fromQid": "Q678372",
+    "toQid": "Q690203",
+    "fromName": "Глайсдрайэкк",
+    "toName": "Курфюрстенштрассе",
+    "lineQid": "Q99691",
+    "lineName": "линия U1",
+    "lineColor": "#65BD00",
+    "distanceMeters": 824
+  },
+  {
+    "fromQid": "Q678372",
+    "toQid": "Q690203",
+    "fromName": "Глайсдрайэкк",
+    "toName": "Курфюрстенштрассе",
+    "lineQid": "Q99702",
+    "lineName": "линия U3",
+    "lineColor": "#00A991",
+    "distanceMeters": 824
+  },
+  {
+    "fromQid": "Q678372",
+    "toQid": "Q704716",
+    "fromName": "Глайсдрайэкк",
+    "toName": "Мёкернбрюке",
+    "lineQid": "Q99691",
+    "lineName": "линия U1",
+    "lineColor": "#65BD00",
+    "distanceMeters": 589
+  },
+  {
+    "fromQid": "Q678372",
+    "toQid": "Q704716",
+    "fromName": "Глайсдрайэкк",
+    "toName": "Мёкернбрюке",
+    "lineQid": "Q99702",
+    "lineName": "линия U3",
+    "lineColor": "#00A991",
+    "distanceMeters": 589
+  },
+  {
+    "fromQid": "Q689797",
+    "toQid": "Q819768",
+    "fromName": "Принценштрассе",
+    "toName": "Котбуссер Тор",
+    "lineQid": "Q99691",
+    "lineName": "линия U1",
+    "lineColor": "#65BD00",
+    "distanceMeters": 814
+  },
+  {
+    "fromQid": "Q689797",
+    "toQid": "Q819768",
+    "fromName": "Принценштрассе",
+    "toName": "Котбуссер Тор",
+    "lineQid": "Q99702",
+    "lineName": "линия U3",
+    "lineColor": "#00A991",
+    "distanceMeters": 814
+  },
+  {
+    "fromQid": "Q686132",
+    "toQid": "Q869501",
+    "fromName": "Бисмаркштрассе",
+    "toName": "Дойче Опера",
+    "lineQid": "Q99697",
+    "lineName": "линия U2",
+    "lineColor": "#EA5006",
+    "distanceMeters": 381
+  },
+  {
+    "fromQid": "Q202101",
+    "toQid": "Q571570",
+    "fromName": "Nürnberger Platz",
+    "toName": "Хоэнцоллернплац",
+    "lineQid": null,
+    "lineName": null,
+    "lineColor": null,
+    "distanceMeters": 820
+  },
+  {
+    "fromQid": "Q10275871",
+    "toQid": "Q570926",
+    "fromName": "Innsbrucker Platz metro station",
+    "toName": "Ратхаус-Шёнеберг",
+    "lineQid": "Q99708",
+    "lineName": "линия U4",
+    "lineColor": "#FFD900",
+    "distanceMeters": 520
+  },
+  {
+    "fromQid": "Q117663547",
+    "toQid": "Q2465837",
+    "fromName": "Alexanderplatz underground station (U5)",
+    "toName": "Rotes Rathaus metro station",
+    "lineQid": "Q99711",
+    "lineName": "линия U5",
+    "lineColor": "#672F17",
+    "distanceMeters": 496
+  },
+  {
+    "fromQid": "Q117663547",
+    "toQid": "Q552899",
+    "fromName": "Alexanderplatz underground station (U5)",
+    "toName": "Шиллингштрассе",
+    "lineQid": "Q99711",
+    "lineName": "линия U5",
+    "lineColor": "#672F17",
+    "distanceMeters": 547
+  },
+  {
+    "fromQid": "Q17173458",
+    "toQid": "Q2465837",
+    "fromName": "Александерплац",
+    "toName": "Rotes Rathaus metro station",
+    "lineQid": "Q99711",
+    "lineName": "линия U5",
+    "lineColor": "#672F17",
+    "distanceMeters": 382
+  },
+  {
+    "fromQid": "Q17173458",
+    "toQid": "Q552899",
+    "fromName": "Александерплац",
+    "toName": "Шиллингштрассе",
+    "lineQid": "Q99711",
+    "lineName": "линия U5",
+    "lineColor": "#672F17",
+    "distanceMeters": 673
+  },
+  {
+    "fromQid": "Q178685",
+    "toQid": "Q668574",
+    "fromName": "Виктория-Луизе-Плац",
+    "toName": "Байеришер Плац",
+    "lineQid": "Q99708",
+    "lineName": "линия U4",
+    "lineColor": "#FFD900",
+    "distanceMeters": 886
+  },
+  {
+    "fromQid": "Q178685",
+    "toQid": "Q571039",
+    "fromName": "Виктория-Луизе-Плац",
+    "toName": "Ноллендорфплац",
+    "lineQid": "Q99708",
+    "lineName": "линия U4",
+    "lineColor": "#FFD900",
+    "distanceMeters": 828
+  },
+  {
+    "fromQid": "Q1960809",
+    "toQid": "Q4018733",
+    "fromName": "Leopoldplatz metro station",
+    "toName": "U-Bahnhof Wedding",
+    "lineQid": "Q99720",
+    "lineName": "линия U6",
+    "lineColor": "#9070C1",
+    "distanceMeters": 650
+  },
+  {
+    "fromQid": "Q1960809",
+    "toQid": "Q554391",
+    "fromName": "Leopoldplatz metro station",
+    "toName": "Seestraße",
+    "lineQid": "Q99720",
+    "lineName": "линия U6",
+    "lineColor": "#9070C1",
+    "distanceMeters": 662
+  },
+  {
+    "fromQid": "Q201849",
+    "toQid": "Q660066",
+    "fromName": "Kochstraße",
+    "toName": "Штадтмитте",
+    "lineQid": "Q99720",
+    "lineName": "линия U6",
+    "lineColor": "#9070C1",
+    "distanceMeters": 706
+  },
+  {
+    "fromQid": "Q201849",
+    "toQid": "Q658302",
+    "fromName": "Kochstraße",
+    "toName": "Халлешес Тор",
+    "lineQid": "Q99720",
+    "lineName": "линия U6",
+    "lineColor": "#9070C1",
+    "distanceMeters": 903
+  },
+  {
+    "fromQid": "Q253850",
+    "toQid": "Q559239",
+    "fromName": "Rehberge",
+    "toName": "Afrikanische Straße",
+    "lineQid": "Q99720",
+    "lineName": "линия U6",
+    "lineColor": "#9070C1",
+    "distanceMeters": 578
+  },
+  {
+    "fromQid": "Q253850",
+    "toQid": "Q554391",
+    "fromName": "Rehberge",
+    "toName": "Seestraße",
+    "lineQid": "Q99720",
+    "lineName": "линия U6",
+    "lineColor": "#9070C1",
+    "distanceMeters": 997
+  },
+  {
+    "fromQid": "Q262168",
+    "toQid": "Q554481",
+    "fromName": "Альт-Мариендорф",
+    "toName": "Westphalweg",
+    "lineQid": "Q99720",
+    "lineName": "линия U6",
+    "lineColor": "#9070C1",
+    "distanceMeters": 776
+  },
+  {
+    "fromQid": "Q3752007",
+    "toQid": "Q473901",
+    "fromName": "Frankfurter Allee metro station",
+    "toName": "Магдалененштрассе",
+    "lineQid": "Q99711",
+    "lineName": "линия U5",
+    "lineColor": "#672F17",
+    "distanceMeters": 735
+  },
+  {
+    "fromQid": "Q3752007",
+    "toQid": "Q552891",
+    "fromName": "Frankfurter Allee metro station",
+    "toName": "Замаритерштрассе",
+    "lineQid": "Q99711",
+    "lineName": "линия U5",
+    "lineColor": "#672F17",
+    "distanceMeters": 771
+  },
+  {
+    "fromQid": "Q1737815",
+    "toQid": "Q3753274",
+    "fromName": "Унтер-ден-Линден",
+    "toName": "Friedrichstraße metro station",
+    "lineQid": "Q99720",
+    "lineName": "линия U6",
+    "lineColor": "#9070C1",
+    "distanceMeters": 348
+  },
+  {
+    "fromQid": "Q3753274",
+    "toQid": "Q571485",
+    "fromName": "Friedrichstraße metro station",
+    "toName": "Oranienburger Tor metro station",
+    "lineQid": "Q99720",
+    "lineName": "линия U6",
+    "lineColor": "#9070C1",
+    "distanceMeters": 534
+  },
+  {
+    "fromQid": "Q3753274",
+    "toQid": "Q571479",
+    "fromName": "Friedrichstraße metro station",
+    "toName": "Францёзише Штрассе",
+    "lineQid": "Q99720",
+    "lineName": "линия U6",
+    "lineColor": "#9070C1",
+    "distanceMeters": 602
+  },
+  {
+    "fromQid": "Q3831986",
+    "toQid": "Q429781",
+    "fromName": "Lichtenberg metro station",
+    "toName": "Фридрихсфельде",
+    "lineQid": "Q99711",
+    "lineName": "линия U5",
+    "lineColor": "#672F17",
+    "distanceMeters": 1214
+  },
+  {
+    "fromQid": "Q3831986",
+    "toQid": "Q473901",
+    "fromName": "Lichtenberg metro station",
+    "toName": "Магдалененштрассе",
+    "lineQid": "Q99711",
+    "lineName": "линия U5",
+    "lineColor": "#672F17",
+    "distanceMeters": 710
+  },
+  {
+    "fromQid": "Q3983109",
+    "toQid": "Q557543",
+    "fromName": "Tempelhof (Südring) metro station",
+    "toName": "Paradestraße metro station",
+    "lineQid": "Q99720",
+    "lineName": "линия U6",
+    "lineColor": "#9070C1",
+    "distanceMeters": 814
+  },
+  {
+    "fromQid": "Q3983109",
+    "toQid": "Q559212",
+    "fromName": "Tempelhof (Südring) metro station",
+    "toName": "Alt-Tempelhof metro station",
+    "lineQid": "Q99720",
+    "lineName": "линия U6",
+    "lineColor": "#9070C1",
+    "distanceMeters": 535
+  },
+  {
+    "fromQid": "Q4018733",
+    "toQid": "Q559249",
+    "fromName": "U-Bahnhof Wedding",
+    "toName": "Reinickendorfer Straße",
+    "lineQid": "Q99720",
+    "lineName": "линия U6",
+    "lineColor": "#9070C1",
+    "distanceMeters": 408
+  },
+  {
+    "fromQid": "Q429781",
+    "toQid": "Q570954",
+    "fromName": "Фридрихсфельде",
+    "toName": "Тирпарк",
+    "lineQid": "Q99711",
+    "lineName": "линия U5",
+    "lineColor": "#672F17",
+    "distanceMeters": 1294
+  },
+  {
+    "fromQid": "Q525185",
+    "toQid": "Q656090",
+    "fromName": "Borsigwerke",
+    "toName": "Альт-Тегель",
+    "lineQid": "Q99720",
+    "lineName": "линия U6",
+    "lineColor": "#9070C1",
+    "distanceMeters": 956
+  },
+  {
+    "fromQid": "Q525185",
+    "toQid": "Q557566",
+    "fromName": "Borsigwerke",
+    "toName": "Holzhauser Straße",
+    "lineQid": "Q99720",
+    "lineName": "линия U6",
+    "lineColor": "#9070C1",
+    "distanceMeters": 767
+  },
+  {
+    "fromQid": "Q551768",
+    "toQid": "Q568627",
+    "fromName": "Вебервизе",
+    "toName": "Франкфуртер Тор",
+    "lineQid": "Q99711",
+    "lineName": "линия U5",
+    "lineColor": "#672F17",
+    "distanceMeters": 630
+  },
+  {
+    "fromQid": "Q551768",
+    "toQid": "Q570999",
+    "fromName": "Вебервизе",
+    "toName": "Штраусбергер Плац",
+    "lineQid": "Q99711",
+    "lineName": "линия U5",
+    "lineColor": "#672F17",
+    "distanceMeters": 968
+  },
+  {
+    "fromQid": "Q552891",
+    "toQid": "Q568627",
+    "fromName": "Замаритерштрассе",
+    "toName": "Франкфуртер Тор",
+    "lineQid": "Q99711",
+    "lineName": "линия U5",
+    "lineColor": "#672F17",
+    "distanceMeters": 706
+  },
+  {
+    "fromQid": "Q552899",
+    "toQid": "Q570999",
+    "fromName": "Шиллингштрассе",
+    "toName": "Штраусбергер Плац",
+    "lineQid": "Q99711",
+    "lineName": "линия U5",
+    "lineColor": "#672F17",
+    "distanceMeters": 668
+  },
+  {
+    "fromQid": "Q553146",
+    "toQid": "Q557543",
+    "fromName": "Плац дер Люфтбрюке",
+    "toName": "Paradestraße metro station",
+    "lineQid": "Q99720",
+    "lineName": "линия U6",
+    "lineColor": "#9070C1",
+    "distanceMeters": 834
+  },
+  {
+    "fromQid": "Q553146",
+    "toQid": "Q657905",
+    "fromName": "Плац дер Люфтбрюке",
+    "toName": "Мерингдамм",
+    "lineQid": "Q99720",
+    "lineName": "линия U6",
+    "lineColor": "#9070C1",
+    "distanceMeters": 942
+  },
+  {
+    "fromQid": "Q554360",
+    "toQid": "Q559249",
+    "fromName": "Schwartzkopffstraße",
+    "toName": "Reinickendorfer Straße",
+    "lineQid": "Q99720",
+    "lineName": "линия U6",
+    "lineColor": "#9070C1",
+    "distanceMeters": 693
+  },
+  {
+    "fromQid": "Q554360",
+    "toQid": "Q554399",
+    "fromName": "Schwartzkopffstraße",
+    "toName": "Naturkundemuseum metro station",
+    "lineQid": "Q99720",
+    "lineName": "линия U6",
+    "lineColor": "#9070C1",
+    "distanceMeters": 585
+  },
+  {
+    "fromQid": "Q554399",
+    "toQid": "Q571485",
+    "fromName": "Naturkundemuseum metro station",
+    "toName": "Oranienburger Tor metro station",
+    "lineQid": "Q99720",
+    "lineName": "линия U6",
+    "lineColor": "#9070C1",
+    "distanceMeters": 770
+  },
+  {
+    "fromQid": "Q554481",
+    "toQid": "Q637870",
+    "fromName": "Westphalweg",
+    "toName": "Ullsteinstraße",
+    "lineQid": "Q99720",
+    "lineName": "линия U6",
+    "lineColor": "#9070C1",
+    "distanceMeters": 872
+  },
+  {
+    "fromQid": "Q555916",
+    "toQid": "Q559239",
+    "fromName": "Kurt-Schumacher-Platz",
+    "toName": "Afrikanische Straße",
+    "lineQid": "Q99720",
+    "lineName": "линия U6",
+    "lineColor": "#9070C1",
+    "distanceMeters": 671
+  },
+  {
+    "fromQid": "Q555916",
+    "toQid": "Q557586",
+    "fromName": "Kurt-Schumacher-Platz",
+    "toName": "Scharnweberstraße",
+    "lineQid": "Q99720",
+    "lineName": "линия U6",
+    "lineColor": "#9070C1",
+    "distanceMeters": 1006
+  },
+  {
+    "fromQid": "Q557566",
+    "toQid": "Q557582",
+    "fromName": "Holzhauser Straße",
+    "toName": "Otisstraße",
+    "lineQid": "Q99720",
+    "lineName": "линия U6",
+    "lineColor": "#9070C1",
+    "distanceMeters": 692
+  },
+  {
+    "fromQid": "Q557582",
+    "toQid": "Q557586",
+    "fromName": "Otisstraße",
+    "toName": "Scharnweberstraße",
+    "lineQid": "Q99720",
+    "lineName": "линия U6",
+    "lineColor": "#9070C1",
+    "distanceMeters": 819
+  },
+  {
+    "fromQid": "Q559212",
+    "toQid": "Q559226",
+    "fromName": "Alt-Tempelhof metro station",
+    "toName": "Kaiserin-Augusta-Straße",
+    "lineQid": "Q99720",
+    "lineName": "линия U6",
+    "lineColor": "#9070C1",
+    "distanceMeters": 651
+  },
+  {
+    "fromQid": "Q559226",
+    "toQid": "Q637870",
+    "fromName": "Kaiserin-Augusta-Straße",
+    "toName": "Ullsteinstraße",
+    "lineQid": "Q99720",
+    "lineName": "линия U6",
+    "lineColor": "#9070C1",
+    "distanceMeters": 709
+  },
+  {
+    "fromQid": "Q570926",
+    "toQid": "Q668574",
+    "fromName": "Ратхаус-Шёнеберг",
+    "toName": "Байеришер Плац",
+    "lineQid": "Q99708",
+    "lineName": "линия U4",
+    "lineColor": "#FFD900",
+    "distanceMeters": 591
+  },
+  {
+    "fromQid": "Q571479",
+    "toQid": "Q660066",
+    "fromName": "Францёзише Штрассе",
+    "toName": "Штадтмитте",
+    "lineQid": "Q99720",
+    "lineName": "линия U6",
+    "lineColor": "#9070C1",
+    "distanceMeters": 281
+  },
+  {
+    "fromQid": "Q657905",
+    "toQid": "Q658302",
+    "fromName": "Мерингдамм",
+    "toName": "Халлешес Тор",
+    "lineQid": "Q99720",
+    "lineName": "линия U6",
+    "lineColor": "#9070C1",
+    "distanceMeters": 472
+  },
+  {
+    "fromQid": "Q1737815",
+    "toQid": "Q660066",
+    "fromName": "Унтер-ден-Линден",
+    "toName": "Штадтмитте",
+    "lineQid": "Q99720",
+    "lineName": "линия U6",
+    "lineColor": "#9070C1",
+    "distanceMeters": 535
+  },
+  {
+    "fromQid": "Q662201",
+    "toQid": "Q686132",
+    "fromName": "Рихард-Вагнер-Плац",
+    "toName": "Бисмаркштрассе",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 686
+  },
+  {
+    "fromQid": "Q571393",
+    "toQid": "Q662201",
+    "fromName": "Мирендорфплац",
+    "toName": "Рихард-Вагнер-Плац",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 993
+  },
+  {
+    "fromQid": "Q571170",
+    "toQid": "Q668574",
+    "fromName": "Айзенахер Штрассе",
+    "toName": "Байеришер Плац",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 688
+  },
+  {
+    "fromQid": "Q637739",
+    "toQid": "Q668574",
+    "fromName": "Берлинер Штрассе",
+    "toName": "Байеришер Плац",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 651
+  },
+  {
+    "fromQid": "Q12011022",
+    "toQid": "Q704716",
+    "fromName": "Йоркштрассе (станция метро)",
+    "toName": "Мёкернбрюке",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 1056
+  },
+  {
+    "fromQid": "Q110977221",
+    "toQid": "Q553140",
+    "fromName": "U-Bahnhof Wuhletal",
+    "toName": "Kaulsdorf-Nord",
+    "lineQid": "Q99711",
+    "lineName": "линия U5",
+    "lineColor": "#672F17",
+    "distanceMeters": 1320
+  },
+  {
+    "fromQid": "Q110977221",
+    "toQid": "Q551802",
+    "fromName": "U-Bahnhof Wuhletal",
+    "toName": "Elsterwerdaer Platz",
+    "lineQid": "Q99711",
+    "lineName": "линия U5",
+    "lineColor": "#672F17",
+    "distanceMeters": 1303
+  },
+  {
+    "fromQid": "Q12011022",
+    "toQid": "Q571161",
+    "fromName": "Йоркштрассе (станция метро)",
+    "toName": "Клайстпарк",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 767
+  },
+  {
+    "fromQid": "Q1459924",
+    "toQid": "Q2465837",
+    "fromName": "Museumsinsel metro station",
+    "toName": "Rotes Rathaus metro station",
+    "lineQid": "Q99711",
+    "lineName": "линия U5",
+    "lineColor": "#672F17",
+    "distanceMeters": 687
+  },
+  {
+    "fromQid": "Q1459924",
+    "toQid": "Q1737815",
+    "fromName": "Museumsinsel metro station",
+    "toName": "Унтер-ден-Линден",
+    "lineQid": "Q99711",
+    "lineName": "линия U5",
+    "lineColor": "#672F17",
+    "distanceMeters": 631
+  },
+  {
+    "fromQid": "Q1737815",
+    "toQid": "Q3643649",
+    "fromName": "Унтер-ден-Линден",
+    "toName": "Бранденбургские ворота (станция метро)",
+    "lineQid": "Q99711",
+    "lineName": "линия U5",
+    "lineColor": "#672F17",
+    "distanceMeters": 550
+  },
+  {
+    "fromQid": "Q19951075",
+    "toQid": "Q638526",
+    "fromName": "Юнгфернхайде",
+    "toName": "Якоб-Кайзер-Плац",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 789
+  },
+  {
+    "fromQid": "Q19951075",
+    "toQid": "Q571393",
+    "fromName": "Юнгфернхайде",
+    "toName": "Мирендорфплац",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 572
+  },
+  {
+    "fromQid": "Q3643649",
+    "toQid": "Q694848",
+    "fromName": "Бранденбургские ворота (станция метро)",
+    "toName": "Бундестаг",
+    "lineQid": "Q99711",
+    "lineName": "линия U5",
+    "lineColor": "#672F17",
+    "distanceMeters": 666
+  },
+  {
+    "fromQid": "Q3783674",
+    "toQid": "Q694848",
+    "fromName": "Центральный вокзал Берлина",
+    "toName": "Бундестаг",
+    "lineQid": "Q99711",
+    "lineName": "линия U5",
+    "lineColor": "#672F17",
+    "distanceMeters": 633
+  },
+  {
+    "fromQid": "Q4482920",
+    "toQid": "Q571397",
+    "fromName": "Фербеллинер Плац (станция метро, линия U7)",
+    "toName": "Блиссештрассе",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 647
+  },
+  {
+    "fromQid": "Q4482920",
+    "toQid": "Q571019",
+    "fromName": "Фербеллинер Плац (станция метро, линия U7)",
+    "toName": "Констанцер Штрассе",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 538
+  },
+  {
+    "fromQid": "Q550317",
+    "toQid": "Q557558",
+    "fromName": "Hönow metro station",
+    "toName": "Louis-Lewin-Straße metro station",
+    "lineQid": "Q99711",
+    "lineName": "линия U5",
+    "lineColor": "#672F17",
+    "distanceMeters": 1055
+  },
+  {
+    "fromQid": "Q551802",
+    "toQid": "Q551805",
+    "fromName": "Elsterwerdaer Platz",
+    "toName": "Бисдорф-Зюд",
+    "lineQid": "Q99711",
+    "lineName": "линия U5",
+    "lineColor": "#672F17",
+    "distanceMeters": 1119
+  },
+  {
+    "fromQid": "Q551805",
+    "toQid": "Q570954",
+    "fromName": "Бисдорф-Зюд",
+    "toName": "Тирпарк",
+    "lineQid": "Q99711",
+    "lineName": "линия U5",
+    "lineColor": "#672F17",
+    "distanceMeters": 1613
+  },
+  {
+    "fromQid": "Q553140",
+    "toQid": "Q556003",
+    "fromName": "Kaulsdorf-Nord",
+    "toName": "Kienberg (Gärten der Welt) metro station",
+    "lineQid": "Q99711",
+    "lineName": "линия U5",
+    "lineColor": "#672F17",
+    "distanceMeters": 853
+  },
+  {
+    "fromQid": "Q556003",
+    "toQid": "Q557547",
+    "fromName": "Kienberg (Gärten der Welt) metro station",
+    "toName": "Cottbusser Platz metro station",
+    "lineQid": "Q99711",
+    "lineName": "линия U5",
+    "lineColor": "#672F17",
+    "distanceMeters": 709
+  },
+  {
+    "fromQid": "Q557547",
+    "toQid": "Q571676",
+    "fromName": "Cottbusser Platz metro station",
+    "toName": "Hellersdorf metro station",
+    "lineQid": "Q99711",
+    "lineName": "линия U5",
+    "lineColor": "#672F17",
+    "distanceMeters": 743
+  },
+  {
+    "fromQid": "Q557558",
+    "toQid": "Q571676",
+    "fromName": "Louis-Lewin-Straße metro station",
+    "toName": "Hellersdorf metro station",
+    "lineQid": "Q99711",
+    "lineName": "линия U5",
+    "lineColor": "#672F17",
+    "distanceMeters": 844
+  },
+  {
+    "fromQid": "Q570911",
+    "toQid": "Q663264",
+    "fromName": "Рордамм",
+    "toName": "Зименсдамм",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 717
+  },
+  {
+    "fromQid": "Q570911",
+    "toQid": "Q570943",
+    "fromName": "Рордамм",
+    "toName": "Паульштернштрассе",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 1000
+  },
+  {
+    "fromQid": "Q570916",
+    "toQid": "Q663212",
+    "fromName": "Хазельхорст",
+    "toName": "Цитаделле",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 1022
+  },
+  {
+    "fromQid": "Q570916",
+    "toQid": "Q570943",
+    "fromName": "Хазельхорст",
+    "toName": "Паульштернштрассе",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 1019
+  },
+  {
+    "fromQid": "Q570939",
+    "toQid": "Q570961",
+    "fromName": "Аденауэрплац",
+    "toName": "Вильмерсдорфер-штрассе",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 773
+  },
+  {
+    "fromQid": "Q570939",
+    "toQid": "Q571019",
+    "fromName": "Аденауэрплац",
+    "toName": "Констанцер Штрассе",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 640
+  },
+  {
+    "fromQid": "Q570961",
+    "toQid": "Q686132",
+    "fromName": "Вильмерсдорфер-штрассе",
+    "toName": "Бисмаркштрассе",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 537
+  },
+  {
+    "fromQid": "Q571025",
+    "toQid": "Q663264",
+    "fromName": "Халемвег",
+    "toName": "Зименсдамм",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 902
+  },
+  {
+    "fromQid": "Q571025",
+    "toQid": "Q638526",
+    "fromName": "Халемвег",
+    "toName": "Якоб-Кайзер-Плац",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 473
+  },
+  {
+    "fromQid": "Q571161",
+    "toQid": "Q571170",
+    "fromName": "Клайстпарк",
+    "toName": "Айзенахер Штрассе",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 688
+  },
+  {
+    "fromQid": "Q571397",
+    "toQid": "Q637739",
+    "fromName": "Блиссештрассе",
+    "toName": "Берлинер Штрассе",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 605
+  },
+  {
+    "fromQid": "Q571402",
+    "toQid": "Q650704",
+    "fromName": "Альтштадт Шпандау",
+    "toName": "Ратхаус Шпандау",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 598
+  },
+  {
+    "fromQid": "Q571402",
+    "toQid": "Q663212",
+    "fromName": "Альтштадт Шпандау",
+    "toName": "Цитаделле",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 780
+  },
+  {
+    "fromQid": "Q571841",
+    "toQid": "Q572096",
+    "fromName": "Вуцкиаллее",
+    "toName": "Цвиккауэр Дамм",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 603
+  },
+  {
+    "fromQid": "Q572096",
+    "toQid": "Q660024",
+    "fromName": "Цвиккауэр Дамм",
+    "toName": "Рудов",
+    "lineQid": "Q99725",
+    "lineName": "линия U7",
+    "lineColor": "#34A0D2",
+    "distanceMeters": 1176
+  },
+  {
+    "fromQid": "Q10276235",
+    "toQid": "Q554477",
+    "fromName": "Wittenau metro station",
+    "toName": "Rathaus Reinickendorf station",
+    "lineQid": "Q99729",
+    "lineName": "линия U8",
+    "lineColor": "#00609E",
+    "distanceMeters": 1024
+  },
+  {
+    "fromQid": "Q28945859",
+    "toQid": "Q554474",
+    "fromName": "Rathaus Steglitz metro station",
+    "toName": "Шлосштрассе (станция метро)",
+    "lineQid": "Q99744",
+    "lineName": "линия U9",
+    "lineColor": "#F38901",
+    "distanceMeters": 509
+  },
+  {
+    "fromQid": "Q29964084",
+    "toQid": "Q555939",
+    "fromName": "Karl-Bonhoeffer-Nervenklinik metro station",
+    "toName": "Lindauer Allee",
+    "lineQid": "Q99729",
+    "lineName": "линия U8",
+    "lineColor": "#00609E",
+    "distanceMeters": 636
+  },
+  {
+    "fromQid": "Q29964084",
+    "toQid": "Q554477",
+    "fromName": "Karl-Bonhoeffer-Nervenklinik metro station",
+    "toName": "Rathaus Reinickendorf station",
+    "lineQid": "Q99729",
+    "lineName": "линия U8",
+    "lineColor": "#00609E",
+    "distanceMeters": 1154
+  },
+  {
+    "fromQid": "Q3647008",
+    "toQid": "Q637739",
+    "fromName": "Bundesplatz metro station",
+    "toName": "Берлинер Штрассе",
+    "lineQid": "Q99744",
+    "lineName": "линия U9",
+    "lineColor": "#F38901",
+    "distanceMeters": 1028
+  },
+  {
+    "fromQid": "Q3647008",
+    "toQid": "Q559207",
+    "fromName": "Bundesplatz metro station",
+    "toName": "Фридрих-Вильгельм-Плац (станция метро)",
+    "lineQid": "Q99744",
+    "lineName": "линия U9",
+    "lineColor": "#F38901",
+    "distanceMeters": 683
+  },
+  {
+    "fromQid": "Q554474",
+    "toQid": "Q638584",
+    "fromName": "Шлосштрассе (станция метро)",
+    "toName": "Вальтер-Шрайбер-Плац",
+    "lineQid": "Q99744",
+    "lineName": "линия U9",
+    "lineColor": "#F38901",
+    "distanceMeters": 533
+  },
+  {
+    "fromQid": "Q555939",
+    "toQid": "Q557562",
+    "fromName": "Lindauer Allee",
+    "toName": "Paracelsus-Bad",
+    "lineQid": "Q99729",
+    "lineName": "линия U8",
+    "lineColor": "#00609E",
+    "distanceMeters": 685
+  },
+  {
+    "fromQid": "Q555986",
+    "toQid": "Q662217",
+    "fromName": "Nauener Platz metro station",
+    "toName": "Osloer Straße metro station",
+    "lineQid": "Q99744",
+    "lineName": "линия U9",
+    "lineColor": "#F38901",
+    "distanceMeters": 717
+  },
+  {
+    "fromQid": "Q555992",
+    "toQid": "Q557513",
+    "fromName": "Franz-Neumann-Platz (Am Schäfersee)",
+    "toName": "Residenzstraße",
+    "lineQid": "Q99729",
+    "lineName": "линия U8",
+    "lineColor": "#00609E",
+    "distanceMeters": 745
+  },
+  {
+    "fromQid": "Q555992",
+    "toQid": "Q662217",
+    "fromName": "Franz-Neumann-Platz (Am Schäfersee)",
+    "toName": "Osloer Straße metro station",
+    "lineQid": "Q99729",
+    "lineName": "линия U8",
+    "lineColor": "#00609E",
+    "distanceMeters": 1087
+  },
+  {
+    "fromQid": "Q557513",
+    "toQid": "Q557562",
+    "fromName": "Residenzstraße",
+    "toName": "Paracelsus-Bad",
+    "lineQid": "Q99729",
+    "lineName": "линия U8",
+    "lineColor": "#00609E",
+    "distanceMeters": 841
+  },
+  {
+    "fromQid": "Q559207",
+    "toQid": "Q638584",
+    "fromName": "Фридрих-Вильгельм-Плац (станция метро)",
+    "toName": "Вальтер-Шрайбер-Плац",
+    "lineQid": "Q99744",
+    "lineName": "линия U9",
+    "lineColor": "#F38901",
+    "distanceMeters": 772
+  },
+  {
+    "fromQid": "Q571380",
+    "toQid": "Q662217",
+    "fromName": "Pankstraße",
+    "toName": "Osloer Straße metro station",
+    "lineQid": "Q99729",
+    "lineName": "линия U8",
+    "lineColor": "#00609E",
+    "distanceMeters": 757
+  },
+  {
+    "fromQid": "Q571563",
+    "toQid": "Q637739",
+    "fromName": "Гюнцельштрассе",
+    "toName": "Берлинер Штрассе",
+    "lineQid": "Q99744",
+    "lineName": "линия U9",
+    "lineColor": "#F38901",
+    "distanceMeters": 525
+  }
+]

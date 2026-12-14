@@ -1,0 +1,5769 @@
+[
+  {
+    "wikidataId": "Q1146210",
+    "nameRu": "Custom House station",
+    "nameEn": "Custom House station",
+    "lat": 51.509639,
+    "lng": 0.025894,
+    "openedYear": 1855,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Crossrail",
+      "Docklands Light Railway",
+      "Доклендское лёгкое метро"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Custom_House_station"
+  },
+  {
+    "wikidataId": "Q105495211",
+    "nameRu": "Kensington (Olympia)",
+    "nameEn": "Kensington (Olympia)",
+    "lat": 51.497658,
+    "lng": -0.210186,
+    "openedYear": 1862,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "District line",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null
+  },
+  {
+    "wikidataId": "Q616218",
+    "nameRu": "Бейкер-стрит",
+    "nameEn": "Baker Street tube station",
+    "lat": 51.52274,
+    "lng": -0.15669,
+    "openedYear": 1863,
+    "annualRidership": 22920000,
+    "dailyRidership": 62795,
+    "lines": [
+      "Bakerloo line",
+      "Circle line",
+      "Hammersmith & City line",
+      "Jubilee line",
+      "Metropolitan line",
+      "Кольцевая линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%B9%D0%BA%D0%B5%D1%80-%D1%81%D1%82%D1%80%D0%B8%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Baker_Street_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1284426",
+    "nameRu": "Эджвер-роуд",
+    "nameEn": "Edgware Road tube station",
+    "lat": 51.52,
+    "lng": -0.167778,
+    "openedYear": 1863,
+    "annualRidership": 5960000,
+    "dailyRidership": 16329,
+    "lines": [
+      "Circle line",
+      "District line",
+      "Hammersmith & City line",
+      "Кольцевая линия",
+      "линия Дистрикт",
+      "линия Хаммерсмит-энд-Сити"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%AD%D0%B4%D0%B6%D0%B2%D0%B5%D1%80-%D1%80%D0%BE%D1%83%D0%B4_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%BB%D0%B8%D0%BD%D0%B8%D0%B8_%D0%94%D0%B8%D1%81%D1%82%D1%80%D0%B8%D0%BA%D1%82,_%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%B5%D0%B2%D0%B0%D1%8F_%D0%B8_%D0%A5%D0%B0%D0%BC%D0%BC%D0%B5%D1%80%D1%81%D0%BC%D0%B8%D1%82-%D1%8D%D0%BD%D0%B4-%D0%A1%D0%B8%D1%82%D0%B8)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Edgware_Road_tube_station_(Circle,_District_and_Hammersmith_%26_City_lines)",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1366453",
+    "nameRu": "Юстон-сквер",
+    "nameEn": "Euston Square tube station",
+    "lat": 51.5258,
+    "lng": -0.1358,
+    "openedYear": 1863,
+    "annualRidership": 12260000,
+    "dailyRidership": 33589,
+    "lines": [
+      "Circle line",
+      "Hammersmith & City line",
+      "Metropolitan line",
+      "Кольцевая линия",
+      "линия Метрополитэн",
+      "линия Хаммерсмит-энд-Сити"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%AE%D1%81%D1%82%D0%BE%D0%BD-%D1%81%D0%BA%D0%B2%D0%B5%D1%80_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Euston_Square_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q800754",
+    "nameRu": "Фаррингдон (станция)",
+    "nameEn": "Farringdon station",
+    "lat": 51.520556,
+    "lng": -0.105,
+    "openedYear": 1863,
+    "annualRidership": 41260000,
+    "dailyRidership": 113041,
+    "lines": [
+      "Circle line",
+      "Hammersmith & City line",
+      "Metropolitan line",
+      "Thameslink",
+      "Кольцевая линия",
+      "линия Метрополитэн"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D1%80%D1%80%D0%B8%D0%BD%D0%B3%D0%B4%D0%BE%D0%BD_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Farringdon_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q946924",
+    "nameRu": "Грейт-Портленд-стрит",
+    "nameEn": "Great Portland Street",
+    "lat": 51.5238,
+    "lng": -0.1438,
+    "openedYear": 1863,
+    "annualRidership": 5920000,
+    "dailyRidership": 16219,
+    "lines": [
+      "Circle line",
+      "Hammersmith & City line",
+      "Metropolitan line",
+      "Кольцевая линия",
+      "линия Метрополитэн",
+      "линия Хаммерсмит-энд-Сити"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D0%B5%D0%B9%D1%82-%D0%9F%D0%BE%D1%80%D1%82%D0%BB%D0%B5%D0%BD%D0%B4-%D1%81%D1%82%D1%80%D0%B8%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Great_Portland_Street_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q826120",
+    "nameRu": "Кингс-Кросс Сент-Панкрасс",
+    "nameEn": "King's Cross St Pancras tube station",
+    "lat": 51.5302,
+    "lng": -0.1241,
+    "openedYear": 1863,
+    "annualRidership": 77130000,
+    "dailyRidership": 211315,
+    "lines": [
+      "Circle line",
+      "Hammersmith & City line",
+      "Metropolitan line",
+      "Northern line",
+      "Piccadilly line",
+      "Victoria line"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B8%D0%BD%D0%B3%D1%81-%D0%9A%D1%80%D0%BE%D1%81%D1%81_%D0%A1%D0%B5%D0%BD%D1%82-%D0%9F%D0%B0%D0%BD%D0%BA%D1%80%D0%B0%D1%81_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/King%27s_Cross_St_Pancras_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q29378866",
+    "nameRu": "Paddington (Bishop's Road) tube station",
+    "nameEn": "Paddington (Bishop's Road) tube station",
+    "lat": 51.518578,
+    "lng": -0.17847,
+    "openedYear": 1863,
+    "annualRidership": 56370000,
+    "dailyRidership": 154438,
+    "lines": [
+      "Circle line",
+      "Hammersmith & City line",
+      "Кольцевая линия",
+      "линия Хаммерсмит-энд-Сити"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Paddington_tube_station_(Circle_and_Hammersmith_%26_City_lines)",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q3360320",
+    "nameRu": "Паддингтон (станция метро)",
+    "nameEn": "Paddington (Praed Street) tube station",
+    "lat": 51.5173,
+    "lng": -0.1774,
+    "openedYear": 1863,
+    "annualRidership": 56370000,
+    "dailyRidership": 154438,
+    "lines": [
+      "Bakerloo line",
+      "Circle line",
+      "District line",
+      "Кольцевая линия",
+      "линия Бейкерлоо",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D0%B4%D0%B4%D0%B8%D0%BD%D0%B3%D1%82%D0%BE%D0%BD_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%BB%D0%B8%D0%BD%D0%B8%D0%B8_%D0%91%D0%B5%D0%B9%D0%BA%D0%B5%D1%80%D0%BB%D0%BE%D0%BE,_%D0%94%D0%B8%D1%81%D1%82%D1%80%D0%B8%D0%BA%D1%82_%D0%B8_%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%B5%D0%B2%D0%B0%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Paddington_tube_station_(Bakerloo,_Circle_and_District_lines)",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q301995",
+    "nameRu": "Голдхок-роуд",
+    "nameEn": "Goldhawk Road tube station",
+    "lat": 51.502,
+    "lng": -0.227,
+    "openedYear": 1864,
+    "annualRidership": 1900000,
+    "dailyRidership": 5205,
+    "lines": [
+      "Circle line",
+      "Hammersmith & City line",
+      "Кольцевая линия",
+      "линия Хаммерсмит-энд-Сити"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%BB%D0%B4%D1%85%D0%BE%D0%BA-%D1%80%D0%BE%D1%83%D0%B4_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Goldhawk_Road_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1762419",
+    "nameRu": "Хаммерсмит",
+    "nameEn": "Hammersmith tube station",
+    "lat": 51.494277,
+    "lng": -0.225037,
+    "openedYear": 1864,
+    "annualRidership": 9920000,
+    "dailyRidership": 27178,
+    "lines": [
+      "Circle line",
+      "Hammersmith & City line",
+      "Кольцевая линия",
+      "линия Хаммерсмит-энд-Сити"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D0%BC%D0%BC%D0%B5%D1%80%D1%81%D0%BC%D0%B8%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%BB%D0%B8%D0%BD%D0%B8%D0%B8_%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%B5%D0%B2%D0%B0%D1%8F_%D0%B8_%D0%A5%D0%B0%D0%BC%D0%BC%D0%B5%D1%80%D1%81%D0%BC%D0%B8%D1%82-%D1%8D%D0%BD%D0%B4-%D0%A1%D0%B8%D1%82%D0%B8)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hammersmith_tube_station_(Circle_and_Hammersmith_%26_City_lines)",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1411854",
+    "nameRu": "Лэдброк-Гроув",
+    "nameEn": "Ladbroke Grove tube station",
+    "lat": 51.5172,
+    "lng": -0.2106,
+    "openedYear": 1864,
+    "annualRidership": 6130000,
+    "dailyRidership": 16795,
+    "lines": [
+      "Circle line",
+      "Hammersmith & City line",
+      "Кольцевая линия",
+      "линия Хаммерсмит-энд-Сити"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9B%D1%8D%D0%B4%D0%B1%D1%80%D0%BE%D0%BA-%D0%93%D1%80%D0%BE%D1%83%D0%B2_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ladbroke_Grove_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1857909",
+    "nameRu": "Шеффердс Буш Маркет",
+    "nameEn": "Shepherd's Bush Market tube station",
+    "lat": 51.505833,
+    "lng": -0.226389,
+    "openedYear": 1864,
+    "annualRidership": 3400000,
+    "dailyRidership": 9315,
+    "lines": [
+      "Circle line",
+      "Hammersmith & City line",
+      "Кольцевая линия",
+      "линия Хаммерсмит-энд-Сити"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B5%D0%BF%D0%B5%D1%80%D0%B4%D1%81-%D0%91%D1%83%D1%88-%D0%9C%D0%B0%D1%80%D0%BA%D0%B5%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Shepherd%27s_Bush_Market_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q38876",
+    "nameRu": "Барбикэн",
+    "nameEn": "Barbican tube station",
+    "lat": 51.5202,
+    "lng": -0.0977,
+    "openedYear": 1865,
+    "annualRidership": 5380000,
+    "dailyRidership": 14740,
+    "lines": [
+      "Circle line",
+      "Hammersmith & City line",
+      "Metropolitan line",
+      "Кольцевая линия",
+      "линия Метрополитэн",
+      "линия Хаммерсмит-энд-Сити"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D1%80%D0%B1%D0%B8%D0%BA%D0%B0%D0%BD_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Barbican_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q450526",
+    "nameRu": "Blake Hall tube station",
+    "nameEn": "Blake Hall tube station",
+    "lat": 51.71134,
+    "lng": 0.20444,
+    "openedYear": 1865,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Blake_Hall_tube_station"
+  },
+  {
+    "wikidataId": "Q801210",
+    "nameRu": "Мургейт",
+    "nameEn": "Moorgate tube station",
+    "lat": 51.5186,
+    "lng": -0.0886,
+    "openedYear": 1865,
+    "annualRidership": 26930000,
+    "dailyRidership": 73781,
+    "lines": [
+      "Circle line",
+      "Hammersmith & City line",
+      "Metropolitan line",
+      "Northern line",
+      "Кольцевая линия",
+      "Северная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%80%D0%B3%D0%B5%D0%B9%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Moorgate_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q450510",
+    "nameRu": "North Weald railway station",
+    "nameEn": "North Weald railway station",
+    "lat": 51.7117,
+    "lng": 0.1617,
+    "openedYear": 1865,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/North_Weald_railway_station"
+  },
+  {
+    "wikidataId": "Q801595",
+    "nameRu": "West Brompton station",
+    "nameEn": "West Brompton station",
+    "lat": 51.487222,
+    "lng": -0.195556,
+    "openedYear": 1866,
+    "annualRidership": 5080000,
+    "dailyRidership": 13918,
+    "lines": [
+      "District line",
+      "West London Line",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/West_Brompton_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1857925",
+    "nameRu": "Уэстбурн-парк",
+    "nameEn": "Westbourne Park tube station",
+    "lat": 51.521111,
+    "lng": -0.201111,
+    "openedYear": 1866,
+    "annualRidership": 3920000,
+    "dailyRidership": 10740,
+    "lines": [
+      "Circle line",
+      "Hammersmith & City line",
+      "Кольцевая линия",
+      "линия Хаммерсмит-энд-Сити"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A3%D1%8D%D1%81%D1%82%D0%B1%D0%BE%D1%80%D0%BD-%D0%BF%D0%B0%D1%80%D0%BA_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Westbourne_Park_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q801623",
+    "nameRu": "Willesden Junction station",
+    "nameEn": "Willesden Junction station",
+    "lat": 51.531944,
+    "lng": -0.244167,
+    "openedYear": 1866,
+    "annualRidership": 4610000,
+    "dailyRidership": 12630,
+    "lines": [
+      "Bakerloo line",
+      "линия Бейкерлоо"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Willesden_Junction_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1277850",
+    "nameRu": "East Finchley tube station",
+    "nameEn": "East Finchley tube station",
+    "lat": 51.58705,
+    "lng": -0.164856,
+    "openedYear": 1867,
+    "annualRidership": 5510000,
+    "dailyRidership": 15096,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/East_Finchley_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q617824",
+    "nameRu": "Highgate tube station",
+    "nameEn": "Highgate tube station",
+    "lat": 51.577778,
+    "lng": -0.145833,
+    "openedYear": 1867,
+    "annualRidership": 4640000,
+    "dailyRidership": 12712,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Highgate_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1670635",
+    "nameRu": "Mill Hill East tube station",
+    "nameEn": "Mill Hill East tube station",
+    "lat": 51.608333,
+    "lng": -0.210278,
+    "openedYear": 1867,
+    "annualRidership": 1620000,
+    "dailyRidership": 4438,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Mill_Hill_East_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q812631",
+    "nameRu": "Бэйсуотер",
+    "nameEn": "Bayswater tube station",
+    "lat": 51.512,
+    "lng": -0.188,
+    "openedYear": 1868,
+    "annualRidership": 3860000,
+    "dailyRidership": 10575,
+    "lines": [
+      "Circle line",
+      "District line",
+      "Кольцевая линия",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%B9%D1%81%D1%83%D0%BE%D1%82%D0%B5%D1%80_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Bayswater_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1431088",
+    "nameRu": "Глостер-роуд",
+    "nameEn": "Gloucester Road tube station",
+    "lat": 51.4947,
+    "lng": -0.183,
+    "openedYear": 1868,
+    "annualRidership": 12030000,
+    "dailyRidership": 32959,
+    "lines": [
+      "Circle line",
+      "District line",
+      "Piccadilly line",
+      "Кольцевая линия",
+      "линия Дистрикт",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%93%D0%BB%D0%BE%D1%81%D1%82%D0%B5%D1%80-%D0%A0%D0%BE%D1%83%D0%B4_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Gloucester_Road_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q634345",
+    "nameRu": "Хай-стрит Кенсингтон",
+    "nameEn": "High Street Kensington tube station",
+    "lat": 51.5008,
+    "lng": -0.1925,
+    "openedYear": 1868,
+    "annualRidership": 10200000,
+    "dailyRidership": 27945,
+    "lines": [
+      "Circle line",
+      "District line",
+      "Кольцевая линия",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D0%B9-%D1%81%D1%82%D1%80%D0%B8%D1%82_%D0%9A%D0%B5%D0%BD%D1%81%D0%B8%D0%BD%D0%B3%D1%82%D0%BE%D0%BD_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/High_Street_Kensington_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q91938071",
+    "nameRu": "Kentish Town tube station",
+    "nameEn": "Kentish Town tube station",
+    "lat": 51.5504,
+    "lng": -0.1406,
+    "openedYear": 1868,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null
+  },
+  {
+    "wikidataId": "Q736375",
+    "nameRu": "Лэтимер-роуд",
+    "nameEn": "Latimer Road tube station",
+    "lat": 51.513889,
+    "lng": -0.217222,
+    "openedYear": 1868,
+    "annualRidership": 3090000,
+    "dailyRidership": 8466,
+    "lines": [
+      "Circle line",
+      "Hammersmith & City line",
+      "Кольцевая линия",
+      "линия Хаммерсмит-энд-Сити"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9B%D1%8D%D1%82%D0%B8%D0%BC%D0%B5%D1%80-%D1%80%D0%BE%D1%83%D0%B4_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Latimer_Road_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q452178",
+    "nameRu": "Lord's tube station",
+    "nameEn": "Lord's tube station",
+    "lat": 51.53,
+    "lng": -0.169167,
+    "openedYear": 1868,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Metropolitan line",
+      "линия Метрополитэн"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Lord%27s_tube_station"
+  },
+  {
+    "wikidataId": "Q451981",
+    "nameRu": "Marlborough Road tube station",
+    "nameEn": "Marlborough Road tube station",
+    "lat": 51.536111,
+    "lng": -0.176667,
+    "openedYear": 1868,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Metropolitan line",
+      "линия Метрополитэн"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Marlborough_Road_tube_station"
+  },
+  {
+    "wikidataId": "Q1803672",
+    "nameRu": "Ноттинг-хилл Гейт",
+    "nameEn": "Notting Hill Gate tube station",
+    "lat": 51.509,
+    "lng": -0.197,
+    "openedYear": 1868,
+    "annualRidership": 12830000,
+    "dailyRidership": 35151,
+    "lines": [
+      "Central line",
+      "Circle line",
+      "District line",
+      "Кольцевая линия",
+      "Центральная линия",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D1%82%D1%82%D0%B8%D0%BD%D0%B3-%D1%85%D0%B8%D0%BB%D0%BB_%D0%93%D0%B5%D0%B9%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Notting_Hill_Gate_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1530578",
+    "nameRu": "Слоун-сквер",
+    "nameEn": "Sloane Square tube station",
+    "lat": 51.4925,
+    "lng": -0.1566,
+    "openedYear": 1868,
+    "annualRidership": 14240000,
+    "dailyRidership": 39014,
+    "lines": [
+      "Circle line",
+      "District line",
+      "Кольцевая линия",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BB%D0%BE%D1%83%D0%BD-%D1%81%D0%BA%D0%B2%D0%B5%D1%80_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Sloane_Square_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q976035",
+    "nameRu": "Южный Кенсингтон",
+    "nameEn": "South Kensington",
+    "lat": 51.4941,
+    "lng": -0.1738,
+    "openedYear": 1868,
+    "annualRidership": 29480000,
+    "dailyRidership": 80767,
+    "lines": [
+      "Circle line",
+      "District line",
+      "Piccadilly line",
+      "Кольцевая линия",
+      "линия Дистрикт",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%AE%D0%B6%D0%BD%D1%8B%D0%B9_%D0%9A%D0%B5%D0%BD%D1%81%D0%B8%D0%BD%D0%B3%D1%82%D0%BE%D0%BD_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/South_Kensington_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1567095",
+    "nameRu": "Сент-Джеймсский парк",
+    "nameEn": "St. James's Park tube station",
+    "lat": 51.4994,
+    "lng": -0.1344,
+    "openedYear": 1868,
+    "annualRidership": 10570000,
+    "dailyRidership": 28959,
+    "lines": [
+      "Circle line",
+      "District line",
+      "Кольцевая линия",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BD%D1%82-%D0%94%D0%B6%D0%B5%D0%B9%D0%BC%D1%81%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/St_James%27s_Park_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q486501",
+    "nameRu": "Swiss Cottage (Metropolitan line) tube station",
+    "nameEn": "Swiss Cottage (Metropolitan line) tube station",
+    "lat": 51.543611,
+    "lng": -0.176667,
+    "openedYear": 1868,
+    "annualRidership": 5620000,
+    "dailyRidership": 15397,
+    "lines": [
+      "Metropolitan line",
+      "линия Метрополитэн"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Swiss_Cottage_tube_station_(1868%E2%80%931940)",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q3090826",
+    "nameRu": "Victoria tube station",
+    "nameEn": "Victoria tube station",
+    "lat": 51.4966,
+    "lng": -0.1448,
+    "openedYear": 1868,
+    "annualRidership": 62690000,
+    "dailyRidership": 171753,
+    "lines": [
+      "Circle line",
+      "District line",
+      "Victoria line",
+      "Кольцевая линия",
+      "линия Виктория",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Victoria_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1135834",
+    "nameRu": "Вестминстер",
+    "nameEn": "Westminster tube station",
+    "lat": 51.5011,
+    "lng": -0.12525,
+    "openedYear": 1868,
+    "annualRidership": 19610000,
+    "dailyRidership": 53726,
+    "lines": [
+      "Circle line",
+      "District line",
+      "Jubilee line",
+      "Кольцевая линия",
+      "Юбилейная линия",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D1%81%D1%82%D0%BC%D0%B8%D0%BD%D1%81%D1%82%D0%B5%D1%80_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Westminster_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q800858",
+    "nameRu": "Gunnersbury station",
+    "nameEn": "Gunnersbury station",
+    "lat": 51.491264,
+    "lng": -0.275742,
+    "openedYear": 1869,
+    "annualRidership": 3850000,
+    "dailyRidership": 10548,
+    "lines": [
+      "District line",
+      "North London line",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Gunnersbury_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q801000",
+    "nameRu": "Kew Gardens station",
+    "nameEn": "Kew Gardens station",
+    "lat": 51.477139,
+    "lng": -0.284981,
+    "openedYear": 1869,
+    "annualRidership": 3080000,
+    "dailyRidership": 8438,
+    "lines": [
+      "District line",
+      "North London line",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kew_Gardens_station_(London)",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q801366",
+    "nameRu": "Richmond station",
+    "nameEn": "Richmond station",
+    "lat": 51.463189,
+    "lng": -0.300619,
+    "openedYear": 1869,
+    "annualRidership": 11970000,
+    "dailyRidership": 32795,
+    "lines": [
+      "District line",
+      "North London line",
+      "Waterloo–Reading Line",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Richmond_station_(London)",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q519434",
+    "nameRu": "Тернем-Грин",
+    "nameEn": "Turnham Green tube station",
+    "lat": 51.495278,
+    "lng": -0.255,
+    "openedYear": 1869,
+    "annualRidership": 5030000,
+    "dailyRidership": 13781,
+    "lines": [
+      "District line",
+      "Piccadilly line",
+      "линия Дистрикт",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D1%80%D0%BD%D0%B5%D0%BC-%D0%93%D1%80%D0%B8%D0%BD_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Turnham_Green_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q7904036",
+    "nameRu": "Uxbridge Road tube station",
+    "nameEn": "Uxbridge Road tube station",
+    "lat": 51.5054,
+    "lng": -0.2169,
+    "openedYear": 1869,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Metropolitan line",
+      "West London Railway",
+      "линия Метрополитэн"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Uxbridge_Road_tube_station"
+  },
+  {
+    "wikidataId": "Q1334978",
+    "nameRu": "Эмбанкмент",
+    "nameEn": "Embankment tube station",
+    "lat": 51.50722,
+    "lng": -0.12235,
+    "openedYear": 1870,
+    "annualRidership": 17970000,
+    "dailyRidership": 49233,
+    "lines": [
+      "Bakerloo line",
+      "Circle line",
+      "District line",
+      "Northern line",
+      "Кольцевая линия",
+      "Северная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BC%D0%B1%D0%B0%D0%BD%D0%BA%D0%BC%D0%B5%D0%BD%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Embankment_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1431071",
+    "nameRu": "Темпл",
+    "nameEn": "Temple tube station",
+    "lat": 51.51095,
+    "lng": -0.11433,
+    "openedYear": 1870,
+    "annualRidership": 8250000,
+    "dailyRidership": 22603,
+    "lines": [
+      "Circle line",
+      "District line",
+      "Кольцевая линия",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BC%D0%BF%D0%BB_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Temple_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1277562",
+    "nameRu": "Earl’s Court tube station",
+    "nameEn": "Earl’s Court tube station",
+    "lat": 51.491879,
+    "lng": -0.193587,
+    "openedYear": 1871,
+    "annualRidership": 16590000,
+    "dailyRidership": 45452,
+    "lines": [
+      "District line",
+      "Piccadilly line",
+      "линия Дистрикт",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Earl%27s_Court_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1477336",
+    "nameRu": "Мэншн Хаус",
+    "nameEn": "Mansion House tube station",
+    "lat": 51.5122,
+    "lng": -0.0941,
+    "openedYear": 1871,
+    "annualRidership": 4500000,
+    "dailyRidership": 12329,
+    "lines": [
+      "Circle line",
+      "District line",
+      "Кольцевая линия",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D1%8D%D0%BD%D1%88%D0%BD_%D0%A5%D0%B0%D1%83%D1%81_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Mansion_House_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1757115",
+    "nameRu": "Ройал Оук",
+    "nameEn": "Royal Oak tube station",
+    "lat": 51.519167,
+    "lng": -0.188056,
+    "openedYear": 1871,
+    "annualRidership": 2230000,
+    "dailyRidership": 6110,
+    "lines": [
+      "Circle line",
+      "Hammersmith & City line",
+      "Кольцевая линия",
+      "линия Хаммерсмит-энд-Сити"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B9%D0%B0%D0%BB_%D0%9E%D1%83%D0%BA_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Royal_Oak_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q7486929",
+    "nameRu": "Станция «Хаммерсмит» (Дистрикт, Пиккадилли)",
+    "nameEn": "Hammersmith tube station",
+    "lat": 51.492778,
+    "lng": -0.224444,
+    "openedYear": 1874,
+    "annualRidership": 9920000,
+    "dailyRidership": 27178,
+    "lines": [
+      "District line",
+      "Piccadilly line",
+      "линия Дистрикт",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D0%BC%D0%BC%D0%B5%D1%80%D1%81%D0%BC%D0%B8%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%BB%D0%B8%D0%BD%D0%B8%D0%B8_%D0%94%D0%B8%D1%81%D1%82%D1%80%D0%B8%D0%BA%D1%82_%D0%B8_%D0%9F%D0%B8%D0%BA%D0%B0%D0%B4%D0%B8%D0%BB%D0%BB%D0%B8)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hammersmith_tube_station_(District_and_Piccadilly_lines)",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q944664",
+    "nameRu": "West Kensington tube station",
+    "nameEn": "West Kensington tube station",
+    "lat": 51.490833,
+    "lng": -0.206389,
+    "openedYear": 1874,
+    "annualRidership": 3990000,
+    "dailyRidership": 10932,
+    "lines": [
+      "District line",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/West_Kensington_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q3257126",
+    "nameRu": "Ливерпуль-стрит",
+    "nameEn": "Liverpool Street tube station",
+    "lat": 51.5186,
+    "lng": -0.0813,
+    "openedYear": 1875,
+    "annualRidership": 61200000,
+    "dailyRidership": 167671,
+    "lines": [
+      "Central line",
+      "Circle line",
+      "Hammersmith & City line",
+      "Metropolitan line",
+      "Кольцевая линия",
+      "Центральная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B8%D0%B2%D0%B5%D1%80%D0%BF%D1%83%D0%BB%D1%8C-%D1%81%D1%82%D1%80%D0%B8%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": null,
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q782929",
+    "nameRu": "Олдгейт",
+    "nameEn": "Aldgate tube station",
+    "lat": 51.514,
+    "lng": -0.076,
+    "openedYear": 1876,
+    "annualRidership": 7590000,
+    "dailyRidership": 20795,
+    "lines": [
+      "Circle line",
+      "Metropolitan line",
+      "Кольцевая линия",
+      "линия Метрополитэн"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BB%D0%B4%D0%B3%D0%B5%D0%B9%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Aldgate_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1426090",
+    "nameRu": "Shoreditch",
+    "nameEn": "Shoreditch",
+    "lat": 51.522778,
+    "lng": -0.070833,
+    "openedYear": 1876,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "East London Line",
+      "Линия Восточного Лондона"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Shoreditch_tube_station"
+  },
+  {
+    "wikidataId": "Q605723",
+    "nameRu": "Уайтчепел (станция)",
+    "nameEn": "Whitechapel station",
+    "lat": 51.519444,
+    "lng": -0.061111,
+    "openedYear": 1876,
+    "annualRidership": 18280000,
+    "dailyRidership": 50082,
+    "lines": [
+      "Crossrail",
+      "District line",
+      "East London Line",
+      "Hammersmith & City line",
+      "Линия Восточного Лондона",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A3%D0%B0%D0%B9%D1%82%D1%87%D0%B5%D0%BF%D0%B5%D0%BB_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Whitechapel_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q768560",
+    "nameRu": "Ревенскорт-парк",
+    "nameEn": "Ravenscourt Park tube station",
+    "lat": 51.494167,
+    "lng": -0.235833,
+    "openedYear": 1877,
+    "annualRidership": 2730000,
+    "dailyRidership": 7479,
+    "lines": [
+      "District line",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ravenscourt_Park_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q344481",
+    "nameRu": "Acton Town tube station",
+    "nameEn": "Acton Town tube station",
+    "lat": 51.502778,
+    "lng": -0.28,
+    "openedYear": 1879,
+    "annualRidership": 5060000,
+    "dailyRidership": 13863,
+    "lines": [
+      "District line",
+      "Piccadilly line",
+      "линия Дистрикт",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Acton_Town_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1074875",
+    "nameRu": "Chiswick Park tube station",
+    "nameEn": "Chiswick Park tube station",
+    "lat": 51.494383,
+    "lng": -0.267751,
+    "openedYear": 1879,
+    "annualRidership": 2190000,
+    "dailyRidership": 6000,
+    "lines": [
+      "District line",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Chiswick_Park_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q800705",
+    "nameRu": "Ealing Broadway station",
+    "nameEn": "Ealing Broadway station",
+    "lat": 51.514722,
+    "lng": -0.301389,
+    "openedYear": 1879,
+    "annualRidership": 17080000,
+    "dailyRidership": 46795,
+    "lines": [
+      "Central line",
+      "District line",
+      "Центральная линия",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ealing_Broadway_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1276908",
+    "nameRu": "Ealing Common tube station",
+    "nameEn": "Ealing Common tube station",
+    "lat": 51.51016,
+    "lng": -0.28825,
+    "openedYear": 1879,
+    "annualRidership": 1930000,
+    "dailyRidership": 5288,
+    "lines": [
+      "District line",
+      "Piccadilly line",
+      "линия Дистрикт",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ealing_Common_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1300073",
+    "nameRu": "Финчли-роуд",
+    "nameEn": "Finchley Road tube station",
+    "lat": 51.5472,
+    "lng": -0.18027,
+    "openedYear": 1879,
+    "annualRidership": 7600000,
+    "dailyRidership": 20822,
+    "lines": [
+      "Jubilee line",
+      "Metropolitan line",
+      "Юбилейная линия",
+      "линия Метрополитэн"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A4%D0%B8%D0%BD%D1%87%D0%BB%D0%B8_%D0%A0%D0%BE%D1%83%D0%B4_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Finchley_Road_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1741248",
+    "nameRu": "Kilburn tube station",
+    "nameEn": "Kilburn tube station",
+    "lat": 51.547222,
+    "lng": -0.204722,
+    "openedYear": 1879,
+    "annualRidership": 5550000,
+    "dailyRidership": 15205,
+    "lines": [
+      "Jubilee line",
+      "Юбилейная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kilburn_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1857089",
+    "nameRu": "Вест-Хамстед",
+    "nameEn": "West Hampstead tube station",
+    "lat": 51.546944,
+    "lng": -0.190556,
+    "openedYear": 1879,
+    "annualRidership": 8430000,
+    "dailyRidership": 23096,
+    "lines": [
+      "Jubilee line",
+      "Юбилейная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/West_Hampstead_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1857104",
+    "nameRu": "Willesden Green tube station",
+    "nameEn": "Willesden Green tube station",
+    "lat": 51.549167,
+    "lng": -0.221667,
+    "openedYear": 1879,
+    "annualRidership": 5800000,
+    "dailyRidership": 15890,
+    "lines": [
+      "Jubilee line",
+      "Юбилейная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Willesden_Green_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1473616",
+    "nameRu": "Fulham Broadway tube station",
+    "nameEn": "Fulham Broadway tube station",
+    "lat": 51.480556,
+    "lng": -0.194444,
+    "openedYear": 1880,
+    "annualRidership": 6890000,
+    "dailyRidership": 18877,
+    "lines": [
+      "District line",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Fulham_Broadway_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q654577",
+    "nameRu": "Harrow-on-the-Hill",
+    "nameEn": "Harrow-on-the-Hill station",
+    "lat": 51.5794,
+    "lng": -0.337,
+    "openedYear": 1880,
+    "annualRidership": 8640000,
+    "dailyRidership": 23671,
+    "lines": [
+      "London–Aylesbury line",
+      "Metropolitan line",
+      "линия Метрополитэн"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D1%80%D1%80%D0%BE%D1%83-%D0%BE%D0%BD-%D1%82%D0%B5-%D0%A5%D0%B8%D0%BB%D0%BB_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Harrow-on-the-Hill_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1857076",
+    "nameRu": "Нисден",
+    "nameEn": "Neasden tube station",
+    "lat": 51.554167,
+    "lng": -0.250278,
+    "openedYear": 1880,
+    "annualRidership": 2640000,
+    "dailyRidership": 7233,
+    "lines": [
+      "Jubilee line",
+      "Юбилейная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Neasden_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1457814",
+    "nameRu": "Парсонс Грин",
+    "nameEn": "Parsons Green tube station",
+    "lat": 51.475278,
+    "lng": -0.201111,
+    "openedYear": 1880,
+    "annualRidership": 5800000,
+    "dailyRidership": 15890,
+    "lines": [
+      "District line",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Parsons_Green_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1974794",
+    "nameRu": "Putney Bridge tube station",
+    "nameEn": "Putney Bridge tube station",
+    "lat": 51.468278,
+    "lng": -0.20875,
+    "openedYear": 1880,
+    "annualRidership": 4940000,
+    "dailyRidership": 13534,
+    "lines": [
+      "District line",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Putney_Bridge_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q894569",
+    "nameRu": "Boston Manor tube station",
+    "nameEn": "Boston Manor tube station",
+    "lat": 51.4955,
+    "lng": -0.3252,
+    "openedYear": 1883,
+    "annualRidership": 1420000,
+    "dailyRidership": 3890,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Boston_Manor_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q451951",
+    "nameRu": "Hounslow Town tube station",
+    "nameEn": "Hounslow Town tube station",
+    "lat": 51.471667,
+    "lng": -0.354444,
+    "openedYear": 1883,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hounslow_Town_tube_station"
+  },
+  {
+    "wikidataId": "Q31388832",
+    "nameRu": "Osterley & Spring Grove tube station",
+    "nameEn": "Osterley & Spring Grove tube station",
+    "lat": 51.483056,
+    "lng": -0.348333,
+    "openedYear": 1883,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Osterley_%26_Spring_Grove_tube_station"
+  },
+  {
+    "wikidataId": "Q2304475",
+    "nameRu": "South Ealing tube station",
+    "nameEn": "South Ealing tube station",
+    "lat": 51.501111,
+    "lng": -0.307222,
+    "openedYear": 1883,
+    "annualRidership": 2240000,
+    "dailyRidership": 6137,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/South_Ealing_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1431064",
+    "nameRu": "Олдгейт-Ист",
+    "nameEn": "Aldgate East tube station",
+    "lat": 51.5152,
+    "lng": -0.0722,
+    "openedYear": 1884,
+    "annualRidership": 12320000,
+    "dailyRidership": 33753,
+    "lines": [
+      "District line",
+      "Hammersmith & City line",
+      "линия Дистрикт",
+      "линия Хаммерсмит-энд-Сити"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BB%D0%B4%D0%B3%D0%B5%D0%B9%D1%82-%D0%98%D1%81%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Aldgate_East_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q806704",
+    "nameRu": "Бэнк и Моньюмент",
+    "nameEn": "Bank and Monument stations",
+    "lat": 51.513,
+    "lng": -0.088,
+    "openedYear": 1884,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Central line",
+      "Circle line",
+      "District line",
+      "Docklands Light Railway",
+      "Northern line",
+      "Waterloo & City line"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D1%8D%D0%BD%D0%BA_%D0%B8_%D0%9C%D0%BE%D0%BD%D1%8C%D1%8E%D0%BC%D0%B5%D0%BD%D1%82",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Bank_and_Monument_stations"
+  },
+  {
+    "wikidataId": "Q21436549",
+    "nameRu": "Кэннон Стрит",
+    "nameEn": "Cannon Street station",
+    "lat": 51.51138,
+    "lng": -0.09036,
+    "openedYear": 1884,
+    "annualRidership": 4310000,
+    "dailyRidership": 11808,
+    "lines": [
+      "Circle line",
+      "District line",
+      "Кольцевая линия",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D1%8D%D0%BD%D0%BD%D0%BE%D0%BD_%D0%A1%D1%82%D1%80%D0%B8%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Cannon_Street_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q978377",
+    "nameRu": "Hounslow West tube station",
+    "nameEn": "Hounslow West tube station",
+    "lat": 51.473611,
+    "lng": -0.385556,
+    "openedYear": 1884,
+    "annualRidership": 2930000,
+    "dailyRidership": 8027,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hounslow_West_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1770259",
+    "nameRu": "Mark Lane tube station",
+    "nameEn": "Mark Lane tube station",
+    "lat": 51.510556,
+    "lng": -0.08,
+    "openedYear": 1884,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Circle line",
+      "District line",
+      "Кольцевая линия",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Mark_Lane_tube_station"
+  },
+  {
+    "wikidataId": "Q115974392",
+    "nameRu": "Monument tube station",
+    "nameEn": "Monument tube station",
+    "lat": 51.5107,
+    "lng": -0.08608,
+    "openedYear": 1884,
+    "annualRidership": 40070000,
+    "dailyRidership": 109781,
+    "lines": [
+      "Circle line",
+      "District line",
+      "Кольцевая линия",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q2324010",
+    "nameRu": "St Mary's tube station",
+    "nameEn": "St Mary's tube station",
+    "lat": 51.517778,
+    "lng": -0.064583,
+    "openedYear": 1884,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/St_Mary%27s_(Whitechapel_Road)_tube_station"
+  },
+  {
+    "wikidataId": "Q1628404",
+    "nameRu": "Hornchurch tube station",
+    "nameEn": "Hornchurch tube station",
+    "lat": 51.553889,
+    "lng": 0.218889,
+    "openedYear": 1885,
+    "annualRidership": 1650000,
+    "dailyRidership": 4521,
+    "lines": [
+      "District line",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hornchurch_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1924802",
+    "nameRu": "Пиннер",
+    "nameEn": "Pinner tube station",
+    "lat": 51.5928,
+    "lng": -0.3806,
+    "openedYear": 1885,
+    "annualRidership": 2530000,
+    "dailyRidership": 6932,
+    "lines": [
+      "Metropolitan line",
+      "линия Метрополитэн"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BD%D0%BD%D0%B5%D1%80_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Pinner_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q801547",
+    "nameRu": "Апминстер",
+    "nameEn": "Upminster station",
+    "lat": 51.559167,
+    "lng": 0.251111,
+    "openedYear": 1885,
+    "annualRidership": 4680000,
+    "dailyRidership": 12822,
+    "lines": [
+      "District line",
+      "Liberty line",
+      "London, Tilbury and Southend line",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D0%BF%D0%BC%D0%B8%D0%BD%D1%81%D1%82%D0%B5%D1%80_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Upminster_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q16039690",
+    "nameRu": "Blackfriars tube station",
+    "nameEn": "Blackfriars tube station",
+    "lat": 51.5114,
+    "lng": -0.10362,
+    "openedYear": 1886,
+    "annualRidership": 11140000,
+    "dailyRidership": 30521,
+    "lines": [
+      "Circle line",
+      "District line",
+      "Кольцевая линия",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Blackfriars_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1439481",
+    "nameRu": "Hounslow Central tube station",
+    "nameEn": "Hounslow Central tube station",
+    "lat": 51.471389,
+    "lng": -0.366389,
+    "openedYear": 1886,
+    "annualRidership": 3240000,
+    "dailyRidership": 8877,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hounslow_Central_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q631448",
+    "nameRu": "Норсвуд",
+    "nameEn": "Northwood tube station",
+    "lat": 51.6109,
+    "lng": -0.4244,
+    "openedYear": 1887,
+    "annualRidership": 2190000,
+    "dailyRidership": 6000,
+    "lines": [
+      "Metropolitan line",
+      "линия Метрополитэн"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D1%80%D1%82%D0%B2%D1%83%D0%B4_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Northwood_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q801365",
+    "nameRu": "Рикмэнсворс (станция)",
+    "nameEn": "Rickmansworth station",
+    "lat": 51.64027,
+    "lng": -0.47333,
+    "openedYear": 1887,
+    "annualRidership": 1880000,
+    "dailyRidership": 5151,
+    "lines": [
+      "London–Aylesbury line",
+      "Metropolitan line",
+      "линия Метрополитэн"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B8%D0%BA%D0%BC%D0%B5%D0%BD%D1%81%D1%83%D1%8D%D1%80%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Rickmansworth_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q800618",
+    "nameRu": "Челфонт-энд-Лэтимер (станция)",
+    "nameEn": "Chalfont & Latimer station",
+    "lat": 51.6679,
+    "lng": -0.561,
+    "openedYear": 1889,
+    "annualRidership": 1520000,
+    "dailyRidership": 4164,
+    "lines": [
+      "Chesham branch",
+      "London–Aylesbury line",
+      "Metropolitan line",
+      "линия Метрополитэн"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D0%BB%D1%84%D0%BE%D0%BD%D1%82-%D1%8D%D0%BD%D0%B4-%D0%9B%D1%8D%D1%82%D0%B8%D0%BC%D0%B5%D1%80_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Chalfont_%26_Latimer_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q138914",
+    "nameRu": "Чешам",
+    "nameEn": "Chesham tube station",
+    "lat": 51.70508,
+    "lng": -0.611149,
+    "openedYear": 1889,
+    "annualRidership": 1020000,
+    "dailyRidership": 2795,
+    "lines": [
+      "Metropolitan line",
+      "линия Метрополитэн"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D1%88%D0%B5%D0%BC_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Chesham_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1277984",
+    "nameRu": "East Putney tube station",
+    "nameEn": "East Putney tube station",
+    "lat": 51.4587,
+    "lng": -0.2113,
+    "openedYear": 1889,
+    "annualRidership": 6110000,
+    "dailyRidership": 16740,
+    "lines": [
+      "District line",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/East_Putney_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1974786",
+    "nameRu": "Southfields tube station",
+    "nameEn": "Southfields tube station",
+    "lat": 51.445,
+    "lng": -0.206389,
+    "openedYear": 1889,
+    "annualRidership": 5140000,
+    "dailyRidership": 14082,
+    "lines": [
+      "District line",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Southfields_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q113112546",
+    "nameRu": "Wimbledon",
+    "nameEn": "Wimbledon",
+    "lat": 51.421111,
+    "lng": -0.206111,
+    "openedYear": 1889,
+    "annualRidership": 17400000,
+    "dailyRidership": 47671,
+    "lines": [
+      "District line",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1974778",
+    "nameRu": "Wimbledon Park tube station",
+    "nameEn": "Wimbledon Park tube station",
+    "lat": 51.43405,
+    "lng": -0.19904,
+    "openedYear": 1889,
+    "annualRidership": 1920000,
+    "dailyRidership": 5260,
+    "lines": [
+      "District line",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Wimbledon_Park_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q894073",
+    "nameRu": "Боро (станция метро)",
+    "nameEn": "Borough tube station",
+    "lat": 51.501111,
+    "lng": -0.093889,
+    "openedYear": 1890,
+    "annualRidership": 4180000,
+    "dailyRidership": 11452,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D0%BE_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Borough_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1481451",
+    "nameRu": "Элефант-энд-Касл",
+    "nameEn": "Elephant & Castle tube station",
+    "lat": 51.495556,
+    "lng": -0.100556,
+    "openedYear": 1890,
+    "annualRidership": 14130000,
+    "dailyRidership": 38712,
+    "lines": [
+      "Bakerloo line",
+      "Northern line",
+      "Северная линия",
+      "линия Бейкерлоо"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Elephant_%26_Castle_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1738951",
+    "nameRu": "Kennington tube station",
+    "nameEn": "Kennington tube station",
+    "lat": 51.488611,
+    "lng": -0.105556,
+    "openedYear": 1890,
+    "annualRidership": 4930000,
+    "dailyRidership": 13507,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kennington_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1684782",
+    "nameRu": "King William Street tube station",
+    "nameEn": "King William Street tube station",
+    "lat": 51.510278,
+    "lng": -0.086944,
+    "openedYear": 1890,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "City and South London Railway"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/King_William_Street_tube_station"
+  },
+  {
+    "wikidataId": "Q426804",
+    "nameRu": "Oval tube station",
+    "nameEn": "Oval tube station",
+    "lat": 51.481944,
+    "lng": -0.1125,
+    "openedYear": 1890,
+    "annualRidership": 5410000,
+    "dailyRidership": 14822,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Oval_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1549562",
+    "nameRu": "Stockwell tube station",
+    "nameEn": "Stockwell tube station",
+    "lat": 51.4725,
+    "lng": -0.122222,
+    "openedYear": 1890,
+    "annualRidership": 7600000,
+    "dailyRidership": 20822,
+    "lines": [
+      "Northern line",
+      "Victoria line",
+      "Северная линия",
+      "линия Виктория"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Stockwell_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q800384",
+    "nameRu": "Амершам (станция)",
+    "nameEn": "Amersham station",
+    "lat": 51.674108,
+    "lng": -0.6074,
+    "openedYear": 1892,
+    "annualRidership": 1900000,
+    "dailyRidership": 5205,
+    "lines": [
+      "London–Aylesbury line",
+      "Metropolitan line",
+      "линия Метрополитэн"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D0%BC%D0%B5%D1%80%D1%88%D0%B5%D0%BC_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Amersham_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q956849",
+    "nameRu": "Парк Уэмбли",
+    "nameEn": "Wembley Park tube station",
+    "lat": 51.563611,
+    "lng": -0.279444,
+    "openedYear": 1893,
+    "annualRidership": 16530000,
+    "dailyRidership": 45288,
+    "lines": [
+      "Jubilee line",
+      "Metropolitan line",
+      "Юбилейная линия",
+      "линия Метрополитэн"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%BA_%D0%A3%D1%8D%D0%BC%D0%B1%D0%BB%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Wembley_Park_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q140030077",
+    "nameRu": "Bank tube station",
+    "nameEn": "Bank tube station",
+    "lat": 51.513356,
+    "lng": -0.088899,
+    "openedYear": 1898,
+    "annualRidership": 40070000,
+    "dailyRidership": 109781,
+    "lines": [
+      "Central line",
+      "Northern line",
+      "Waterloo & City line",
+      "Северная линия",
+      "Центральная линия",
+      "линия Ватерлоо-энд-Сити"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q10319641",
+    "nameRu": "Ватерлоо (станция метро)",
+    "nameEn": "Waterloo tube station",
+    "lat": 51.5025,
+    "lng": -0.113,
+    "openedYear": 1898,
+    "annualRidership": 77390000,
+    "dailyRidership": 212027,
+    "lines": [
+      "Bakerloo line",
+      "Jubilee line",
+      "Northern line",
+      "Waterloo & City line",
+      "Северная линия",
+      "Юбилейная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D1%82%D0%B5%D1%80%D0%BB%D0%BE%D0%BE_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Waterloo_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q800623",
+    "nameRu": "Чорливуд (станция)",
+    "nameEn": "Chorleywood station",
+    "lat": 51.6542,
+    "lng": -0.5183,
+    "openedYear": 1899,
+    "annualRidership": 1400000,
+    "dailyRidership": 3836,
+    "lines": [
+      "London–Aylesbury line",
+      "Metropolitan line",
+      "линия Метрополитэн"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A7%D0%BE%D1%80%D0%BB%D0%B8%D0%B2%D1%83%D0%B4_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Chorleywood_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q892189",
+    "nameRu": "Бонд-стрит",
+    "nameEn": "Bond Street tube station",
+    "lat": 51.514444,
+    "lng": -0.149444,
+    "openedYear": 1900,
+    "annualRidership": 41110000,
+    "dailyRidership": 112630,
+    "lines": [
+      "Central line",
+      "Jubilee line",
+      "Центральная линия",
+      "Юбилейная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%BD%D0%B4-%D1%81%D1%82%D1%80%D0%B8%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Bond_Street_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q450810",
+    "nameRu": "British Museum tube station",
+    "nameEn": "British Museum tube station",
+    "lat": 51.5175,
+    "lng": -0.122778,
+    "openedYear": 1900,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/British_Museum_tube_station"
+  },
+  {
+    "wikidataId": "Q1061682",
+    "nameRu": "Chancery Lane tube station",
+    "nameEn": "Chancery Lane tube station",
+    "lat": 51.518333,
+    "lng": -0.111111,
+    "openedYear": 1900,
+    "annualRidership": 8720000,
+    "dailyRidership": 23890,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Chancery_Lane_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1095075",
+    "nameRu": "Clapham Common tube station",
+    "nameEn": "Clapham Common tube station",
+    "lat": 51.461807,
+    "lng": -0.138329,
+    "openedYear": 1900,
+    "annualRidership": 8120000,
+    "dailyRidership": 22247,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Clapham_Common_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1095082",
+    "nameRu": "Clapham North tube station",
+    "nameEn": "Clapham North tube station",
+    "lat": 51.465,
+    "lng": -0.13,
+    "openedYear": 1900,
+    "annualRidership": 5180000,
+    "dailyRidership": 14192,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Clapham_North_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q615430",
+    "nameRu": "Holland Park tube station",
+    "nameEn": "Holland Park tube station",
+    "lat": 51.507222,
+    "lng": -0.205556,
+    "openedYear": 1900,
+    "annualRidership": 2950000,
+    "dailyRidership": 8082,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Holland_Park_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1431057",
+    "nameRu": "Ланкастер-Гейт",
+    "nameEn": "Lancaster Gate tube station",
+    "lat": 51.51175,
+    "lng": -0.175472,
+    "openedYear": 1900,
+    "annualRidership": 3090000,
+    "dailyRidership": 8466,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Lancaster_Gate_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q11762492",
+    "nameRu": "Лондон-бридж",
+    "nameEn": "London Bridge tube station",
+    "lat": 51.5056,
+    "lng": -0.0883,
+    "openedYear": 1900,
+    "annualRidership": 57890000,
+    "dailyRidership": 158603,
+    "lines": [
+      "Jubilee line",
+      "Northern line",
+      "Северная линия",
+      "Юбилейная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q786259",
+    "nameRu": "Marble Arch tube station",
+    "nameEn": "Marble Arch tube station",
+    "lat": 51.513333,
+    "lng": -0.158333,
+    "openedYear": 1900,
+    "annualRidership": 9200000,
+    "dailyRidership": 25205,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Marble_Arch_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q678791",
+    "nameRu": "Оксфордская площадь",
+    "nameEn": "Oxford Circus tube station",
+    "lat": 51.515278,
+    "lng": -0.141667,
+    "openedYear": 1900,
+    "annualRidership": 53180000,
+    "dailyRidership": 145699,
+    "lines": [
+      "Bakerloo line",
+      "Central line",
+      "Victoria line",
+      "Центральная линия",
+      "линия Бейкерлоо",
+      "линия Виктория"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BA%D1%81%D1%84%D0%BE%D1%80%D0%B4%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Oxford_Circus_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q649184",
+    "nameRu": "Queensway tube station",
+    "nameEn": "Queensway tube station",
+    "lat": 51.510278,
+    "lng": -0.1875,
+    "openedYear": 1900,
+    "annualRidership": 6010000,
+    "dailyRidership": 16466,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Queensway_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1211566",
+    "nameRu": "Shepherd's Bush tube station",
+    "nameEn": "Shepherd's Bush tube station",
+    "lat": 51.504444,
+    "lng": -0.218889,
+    "openedYear": 1900,
+    "annualRidership": 13250000,
+    "dailyRidership": 36301,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Shepherd%27s_Bush_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1431081",
+    "nameRu": "St. Paul's tube station",
+    "nameEn": "St. Paul's tube station",
+    "lat": 51.514944,
+    "lng": -0.0975,
+    "openedYear": 1900,
+    "annualRidership": 9420000,
+    "dailyRidership": 25808,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/St_Paul%27s_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1431094",
+    "nameRu": "Тоттенхэм-Корт-Роуд",
+    "nameEn": "Tottenham Court Road tube station",
+    "lat": 51.516111,
+    "lng": -0.130833,
+    "openedYear": 1900,
+    "annualRidership": 62060000,
+    "dailyRidership": 170027,
+    "lines": [
+      "Central line",
+      "Northern line",
+      "Северная линия",
+      "Центральная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D1%82%D1%82%D0%B5%D0%BD%D1%85%D1%8D%D0%BC-%D0%9A%D0%BE%D1%80%D1%82-%D1%80%D0%BE%D1%83%D0%B4_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Tottenham_Court_Road_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q531444",
+    "nameRu": "Энджел",
+    "nameEn": "Angel tube station",
+    "lat": 51.53153,
+    "lng": -0.1049,
+    "openedYear": 1901,
+    "annualRidership": 12680000,
+    "dailyRidership": 34740,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BD%D0%B4%D0%B6%D0%B5%D0%BB_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Angel_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1093983",
+    "nameRu": "Сити-Роуд",
+    "nameEn": "City Road tube station",
+    "lat": 51.529722,
+    "lng": -0.0975,
+    "openedYear": 1901,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/City_Road_tube_station"
+  },
+  {
+    "wikidataId": "Q801299",
+    "nameRu": "Олд-Стрит",
+    "nameEn": "Old Street station",
+    "lat": 51.526111,
+    "lng": -0.087778,
+    "openedYear": 1901,
+    "annualRidership": 16540000,
+    "dailyRidership": 45315,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Old_Street_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q801601",
+    "nameRu": "Вест-Хэм (станция)",
+    "nameEn": "West Ham station",
+    "lat": 51.528611,
+    "lng": 0.004722,
+    "openedYear": 1901,
+    "annualRidership": 5490000,
+    "dailyRidership": 15041,
+    "lines": [
+      "District line",
+      "Hammersmith & City line",
+      "Jubilee line",
+      "London, Tilbury and Southend line",
+      "Юбилейная линия",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D1%81%D1%82-%D0%A5%D1%8D%D0%BC_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/West_Ham_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q800451",
+    "nameRu": "Баркинг",
+    "nameEn": "Barking station",
+    "lat": 51.5393,
+    "lng": 0.0817,
+    "openedYear": 1902,
+    "annualRidership": 18230000,
+    "dailyRidership": 49945,
+    "lines": [
+      "District line",
+      "Hammersmith & City line",
+      "London, Tilbury and Southend line",
+      "линия Дистрикт",
+      "линия Хаммерсмит-энд-Сити"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D1%80%D0%BA%D0%B8%D0%BD%D0%B3_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Barking_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q895388",
+    "nameRu": "Боу-роуд",
+    "nameEn": "Bow Road tube station",
+    "lat": 51.52722,
+    "lng": -0.02472,
+    "openedYear": 1902,
+    "annualRidership": 4350000,
+    "dailyRidership": 11918,
+    "lines": [
+      "District line",
+      "Hammersmith & City line",
+      "линия Дистрикт",
+      "линия Хаммерсмит-энд-Сити"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D1%83-%D0%A0%D0%BE%D1%83%D0%B4_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Bow_Road_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q926679",
+    "nameRu": "Бромли-бай-Боу",
+    "nameEn": "Bromley-by-Bow tube station",
+    "lat": 51.524,
+    "lng": -0.0113,
+    "openedYear": 1902,
+    "annualRidership": 3920000,
+    "dailyRidership": 10740,
+    "lines": [
+      "District line",
+      "Hammersmith & City line",
+      "линия Дистрикт",
+      "линия Хаммерсмит-энд-Сити"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D0%BE%D0%BC%D0%BB%D0%B8-%D0%B1%D0%B0%D0%B9-%D0%91%D0%BE%D1%83_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Bromley-by-Bow_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1157204",
+    "nameRu": "Dagenham East tube station",
+    "nameEn": "Dagenham East tube station",
+    "lat": 51.544444,
+    "lng": 0.165556,
+    "openedYear": 1902,
+    "annualRidership": 2700000,
+    "dailyRidership": 7397,
+    "lines": [
+      "District line",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Dagenham_East_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1269975",
+    "nameRu": "Ист-Хэм",
+    "nameEn": "East Ham tube station",
+    "lat": 51.539,
+    "lng": 0.0516,
+    "openedYear": 1902,
+    "annualRidership": 11120000,
+    "dailyRidership": 30466,
+    "lines": [
+      "District line",
+      "Hammersmith & City line",
+      "линия Дистрикт",
+      "линия Хаммерсмит-энд-Сити"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D1%82-%D0%A5%D1%8D%D0%BC_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/East_Ham_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q784876",
+    "nameRu": "Майл-Энд",
+    "nameEn": "Mile End tube station",
+    "lat": 51.525,
+    "lng": -0.033,
+    "openedYear": 1902,
+    "annualRidership": 11280000,
+    "dailyRidership": 30904,
+    "lines": [
+      "Central line",
+      "District line",
+      "Hammersmith & City line",
+      "Центральная линия",
+      "линия Дистрикт",
+      "линия Хаммерсмит-энд-Сити"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%B9%D0%BB-%D0%AD%D0%BD%D0%B4_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Mile_End_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1326180",
+    "nameRu": "Плейстоу",
+    "nameEn": "Plaistow tube station",
+    "lat": 51.53138,
+    "lng": 0.01722,
+    "openedYear": 1902,
+    "annualRidership": 4660000,
+    "dailyRidership": 12767,
+    "lines": [
+      "District line",
+      "Hammersmith & City line",
+      "линия Дистрикт",
+      "линия Хаммерсмит-энд-Сити"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BB%D0%B5%D0%B9%D1%81%D1%82%D0%BE%D1%83_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Plaistow_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1891699",
+    "nameRu": "Степни-Грин",
+    "nameEn": "Stepney Green tube station",
+    "lat": 51.521944,
+    "lng": -0.046389,
+    "openedYear": 1902,
+    "annualRidership": 5450000,
+    "dailyRidership": 14932,
+    "lines": [
+      "District line",
+      "Hammersmith & City line",
+      "линия Дистрикт",
+      "линия Хаммерсмит-энд-Сити"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D0%BF%D0%BD%D0%B8-%D0%93%D1%80%D0%B8%D0%BD_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Stepney_Green_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1649850",
+    "nameRu": "Аптон-парк",
+    "nameEn": "Upton Park tube station",
+    "lat": 51.535,
+    "lng": 0.0344,
+    "openedYear": 1902,
+    "annualRidership": 11750000,
+    "dailyRidership": 32192,
+    "lines": [
+      "District line",
+      "Hammersmith & City line",
+      "линия Дистрикт",
+      "линия Хаммерсмит-энд-Сити"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D0%BF%D1%82%D0%BE%D0%BD-%D0%BF%D0%B0%D1%80%D0%BA_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Upton_Park_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1488320",
+    "nameRu": "Альпертон",
+    "nameEn": "Alperton tube station",
+    "lat": 51.540833,
+    "lng": -0.299722,
+    "openedYear": 1903,
+    "annualRidership": 2590000,
+    "dailyRidership": 7096,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Alperton_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q808290",
+    "nameRu": "Barkingside tube station",
+    "nameEn": "Barkingside tube station",
+    "lat": 51.585833,
+    "lng": 0.088611,
+    "openedYear": 1903,
+    "annualRidership": 1260000,
+    "dailyRidership": 3452,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Barkingside_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q597571",
+    "nameRu": "Чигуэлл",
+    "nameEn": "Chigwell",
+    "lat": 51.617778,
+    "lng": 0.075556,
+    "openedYear": 1903,
+    "annualRidership": 310000,
+    "dailyRidership": 849,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Chigwell_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1393332",
+    "nameRu": "Fairlop tube station",
+    "nameEn": "Fairlop tube station",
+    "lat": 51.595833,
+    "lng": 0.091111,
+    "openedYear": 1903,
+    "annualRidership": 960000,
+    "dailyRidership": 2630,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Fairlop_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1569388",
+    "nameRu": "Hainault tube station",
+    "nameEn": "Hainault tube station",
+    "lat": 51.603333,
+    "lng": 0.093333,
+    "openedYear": 1903,
+    "annualRidership": 3030000,
+    "dailyRidership": 8301,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hainault_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q744426",
+    "nameRu": "Newbury Park tube station",
+    "nameEn": "Newbury Park tube station",
+    "lat": 51.575556,
+    "lng": 0.09,
+    "openedYear": 1903,
+    "annualRidership": 3310000,
+    "dailyRidership": 9068,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Newbury_Park_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1272075",
+    "nameRu": "North Ealing",
+    "nameEn": "North Ealing tube station",
+    "lat": 51.51755,
+    "lng": -0.289053,
+    "openedYear": 1903,
+    "annualRidership": 620000,
+    "dailyRidership": 1699,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/North_Ealing_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q2052560",
+    "nameRu": "Park Royal & Twyford Abbey tube station",
+    "nameEn": "Park Royal & Twyford Abbey tube station",
+    "lat": 51.5314,
+    "lng": -0.289444,
+    "openedYear": 1903,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Park_Royal_%26_Twyford_Abbey_tube_station"
+  },
+  {
+    "wikidataId": "Q946831",
+    "nameRu": "Южный Харроу",
+    "nameEn": "South Harrow tube station",
+    "lat": 51.564722,
+    "lng": -0.352222,
+    "openedYear": 1903,
+    "annualRidership": 2080000,
+    "dailyRidership": 5699,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%AE%D0%B6%D0%BD%D1%8B%D0%B9_%D0%A5%D0%B0%D1%80%D1%80%D0%BE%D1%83_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/South_Harrow_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q2121603",
+    "nameRu": "Садбери-хилл",
+    "nameEn": "Sudbury Hill tube station",
+    "lat": 51.556944,
+    "lng": -0.336389,
+    "openedYear": 1903,
+    "annualRidership": 1700000,
+    "dailyRidership": 4658,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%B4%D0%B1%D0%B5%D1%80%D0%B8-%D1%85%D0%B8%D0%BB%D0%BB_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Sudbury_Hill_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1768993",
+    "nameRu": "Садбери-таун",
+    "nameEn": "Sudbury Town tube station",
+    "lat": 51.550833,
+    "lng": -0.315556,
+    "openedYear": 1903,
+    "annualRidership": 1670000,
+    "dailyRidership": 4575,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Sudbury_Town_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q21272787",
+    "nameRu": "Finsbury Park tube station",
+    "nameEn": "Finsbury Park tube station",
+    "lat": 51.564722,
+    "lng": -0.106389,
+    "openedYear": 1904,
+    "annualRidership": 21220000,
+    "dailyRidership": 58137,
+    "lines": [
+      "Piccadilly line",
+      "Victoria line",
+      "линия Виктория",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q800841",
+    "nameRu": "Greenford station",
+    "nameEn": "Greenford station",
+    "lat": 51.5425,
+    "lng": -0.345833,
+    "openedYear": 1904,
+    "annualRidership": 3270000,
+    "dailyRidership": 8959,
+    "lines": [
+      "Central line",
+      "West Ealing Loop, West Ealing Junction to Greenford West Junction",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Greenford_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q477733",
+    "nameRu": "Райслип-мэнор",
+    "nameEn": "Ruislip Manor tube station",
+    "lat": 51.573333,
+    "lng": -0.4125,
+    "openedYear": 1904,
+    "annualRidership": 1420000,
+    "dailyRidership": 3890,
+    "lines": [
+      "Metropolitan line",
+      "Piccadilly line",
+      "линия Метрополитэн",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B9%D1%81%D0%BB%D0%B8%D0%BF-%D0%BC%D1%8D%D0%BD%D0%BE%D1%80_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ruislip_Manor_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1287877",
+    "nameRu": "Райслип",
+    "nameEn": "Ruislip tube station",
+    "lat": 51.57149,
+    "lng": -0.421241,
+    "openedYear": 1904,
+    "annualRidership": 1490000,
+    "dailyRidership": 4082,
+    "lines": [
+      "Metropolitan line",
+      "Piccadilly line",
+      "линия Метрополитэн",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B9%D1%81%D0%BB%D0%B8%D0%BF_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ruislip_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1757126",
+    "nameRu": "Аксбридж",
+    "nameEn": "Uxbridge tube station",
+    "lat": 51.5459,
+    "lng": -0.4783,
+    "openedYear": 1904,
+    "annualRidership": 5430000,
+    "dailyRidership": 14877,
+    "lines": [
+      "Metropolitan line",
+      "Piccadilly line",
+      "линия Метрополитэн",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Uxbridge_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q808729",
+    "nameRu": "Баронс-корт",
+    "nameEn": "Barons Court tube station",
+    "lat": 51.490556,
+    "lng": -0.213611,
+    "openedYear": 1905,
+    "annualRidership": 5730000,
+    "dailyRidership": 15699,
+    "lines": [
+      "District line",
+      "Piccadilly line",
+      "линия Дистрикт",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Barons_Court_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q729399",
+    "nameRu": "Икенхам",
+    "nameEn": "Ickenham tube station",
+    "lat": 51.561944,
+    "lng": -0.441944,
+    "openedYear": 1905,
+    "annualRidership": 870000,
+    "dailyRidership": 2384,
+    "lines": [
+      "Metropolitan line",
+      "Piccadilly line",
+      "линия Метрополитэн",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%98%D0%BA%D0%B5%D0%BD%D0%B5%D0%BC_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ickenham_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q262548",
+    "nameRu": "Arsenal tube station",
+    "nameEn": "Arsenal tube station",
+    "lat": 51.558611,
+    "lng": -0.105833,
+    "openedYear": 1906,
+    "annualRidership": 2270000,
+    "dailyRidership": 6219,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Arsenal_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q926936",
+    "nameRu": "Brompton Road tube station",
+    "nameEn": "Brompton Road tube station",
+    "lat": 51.4971,
+    "lng": -0.1689,
+    "openedYear": 1906,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Brompton_Road_tube_station"
+  },
+  {
+    "wikidataId": "Q1026585",
+    "nameRu": "Caledonian Road tube station",
+    "nameEn": "Caledonian Road tube station",
+    "lat": 51.548333,
+    "lng": -0.118611,
+    "openedYear": 1906,
+    "annualRidership": 3850000,
+    "dailyRidership": 10548,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Caledonian_Road_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q795322",
+    "nameRu": "Чаринг-Кросс (станция метро)",
+    "nameEn": "Charing Cross tube station",
+    "lat": 51.508056,
+    "lng": -0.124722,
+    "openedYear": 1906,
+    "annualRidership": 16510000,
+    "dailyRidership": 45233,
+    "lines": [
+      "Bakerloo line",
+      "Northern line",
+      "Северная линия",
+      "линия Бейкерлоо"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B0%D1%80%D0%B8%D0%BD%D0%B3-%D0%9A%D1%80%D0%BE%D1%81%D1%81_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Charing_Cross_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1278097",
+    "nameRu": "Исткот (станция метро)",
+    "nameEn": "Eastcote tube station",
+    "lat": 51.576584,
+    "lng": -0.397024,
+    "openedYear": 1906,
+    "annualRidership": 2210000,
+    "dailyRidership": 6055,
+    "lines": [
+      "Metropolitan line",
+      "Piccadilly line",
+      "линия Метрополитэн",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%98%D1%81%D1%82%D0%BA%D0%BE%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Eastcote_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1366462",
+    "nameRu": "Зелёный Парк",
+    "nameEn": "Green Park tube station",
+    "lat": 51.506939,
+    "lng": -0.142994,
+    "openedYear": 1906,
+    "annualRidership": 31100000,
+    "dailyRidership": 85205,
+    "lines": [
+      "Jubilee line",
+      "Piccadilly line",
+      "Victoria line",
+      "Юбилейная линия",
+      "линия Виктория",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D0%B8%D0%BD-%D0%BF%D0%B0%D1%80%D0%BA_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Green_Park_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1433544",
+    "nameRu": "Holborn tube station",
+    "nameEn": "Holborn tube station",
+    "lat": 51.517222,
+    "lng": -0.12,
+    "openedYear": 1906,
+    "annualRidership": 20840000,
+    "dailyRidership": 57096,
+    "lines": [
+      "Central line",
+      "Piccadilly line",
+      "Центральная линия",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Holborn_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1624885",
+    "nameRu": "Holloway Road tube station",
+    "nameEn": "Holloway Road tube station",
+    "lat": 51.553056,
+    "lng": -0.111944,
+    "openedYear": 1906,
+    "annualRidership": 5270000,
+    "dailyRidership": 14438,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Holloway_Road_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1279102",
+    "nameRu": "Гайд Парк Корнер",
+    "nameEn": "Hyde Park Corner tube station",
+    "lat": 51.502778,
+    "lng": -0.152778,
+    "openedYear": 1906,
+    "annualRidership": 3610000,
+    "dailyRidership": 9890,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%93%D0%B0%D0%B9%D0%B4-%D0%BF%D0%B0%D1%80%D0%BA-%D0%BA%D0%BE%D1%80%D0%BD%D0%B5%D1%80_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hyde_Park_Corner_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1757120",
+    "nameRu": "Найтсбридж",
+    "nameEn": "Knightsbridge tube station",
+    "lat": 51.501667,
+    "lng": -0.160833,
+    "openedYear": 1906,
+    "annualRidership": 14260000,
+    "dailyRidership": 39068,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D0%B9%D1%82%D1%81%D0%B1%D1%80%D0%B8%D0%B4%D0%B6_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Knightsbridge_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1549587",
+    "nameRu": "Северный Ламбет (станция метро)",
+    "nameEn": "Lambeth North tube station",
+    "lat": 51.498889,
+    "lng": -0.111667,
+    "openedYear": 1906,
+    "annualRidership": 2730000,
+    "dailyRidership": 7479,
+    "lines": [
+      "Bakerloo line",
+      "линия Бейкерлоо"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D1%8B%D0%B9_%D0%9B%D0%B0%D0%BC%D0%B1%D0%B5%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Lambeth_North_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q2538959",
+    "nameRu": "Leicester Square tube station",
+    "nameEn": "Leicester Square tube station",
+    "lat": 51.511389,
+    "lng": -0.128056,
+    "openedYear": 1906,
+    "annualRidership": 27560000,
+    "dailyRidership": 75507,
+    "lines": [
+      "Northern line",
+      "Piccadilly line",
+      "Северная линия",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Leicester_Square_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q26448",
+    "nameRu": "Площадь Пикадилли",
+    "nameEn": "Piccadilly Circus tube station",
+    "lat": 51.509652,
+    "lng": -0.134505,
+    "openedYear": 1906,
+    "annualRidership": 28490000,
+    "dailyRidership": 78055,
+    "lines": [
+      "Bakerloo line",
+      "Piccadilly line",
+      "линия Бейкерлоо",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Piccadilly_Circus_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q2120040",
+    "nameRu": "Рейнерс Лейн",
+    "nameEn": "Rayners Lane tube station",
+    "lat": 51.575111,
+    "lng": -0.371028,
+    "openedYear": 1906,
+    "annualRidership": 3390000,
+    "dailyRidership": 9288,
+    "lines": [
+      "Metropolitan line",
+      "Piccadilly line",
+      "линия Метрополитэн",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D0%B9%D0%BD%D0%B5%D1%80%D1%81_%D0%9B%D0%B5%D0%B9%D0%BD_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Rayners_Lane_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1259474",
+    "nameRu": "Риджентс-парк",
+    "nameEn": "Regent's Park tube station",
+    "lat": 51.523333,
+    "lng": -0.146667,
+    "openedYear": 1906,
+    "annualRidership": 2310000,
+    "dailyRidership": 6329,
+    "lines": [
+      "Bakerloo line",
+      "линия Бейкерлоо"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B8%D0%B4%D0%B6%D0%B5%D0%BD%D1%82%D1%81-%D0%BF%D0%B0%D1%80%D0%BA_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Regent%27s_Park_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1377634",
+    "nameRu": "Russell Square tube station",
+    "nameEn": "Russell Square tube station",
+    "lat": 51.523056,
+    "lng": -0.124444,
+    "openedYear": 1906,
+    "annualRidership": 8940000,
+    "dailyRidership": 24493,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Russell_Square_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q801433",
+    "nameRu": "Seven Sisters station",
+    "nameEn": "Seven Sisters station",
+    "lat": 51.582931,
+    "lng": -0.073306,
+    "openedYear": 1906,
+    "annualRidership": 12710000,
+    "dailyRidership": 34822,
+    "lines": [
+      "London Liverpool Street to Cheshunt",
+      "London Liverpool Street to Enfield Town",
+      "Victoria line",
+      "линия Виктория"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q2600828",
+    "nameRu": "York Road tube station",
+    "nameEn": "York Road tube station",
+    "lat": 51.538333,
+    "lng": -0.1225,
+    "openedYear": 1906,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/York_Road_tube_station"
+  },
+  {
+    "wikidataId": "Q990658",
+    "nameRu": "Олдвич",
+    "nameEn": "Aldwych tube station",
+    "lat": 51.51215,
+    "lng": -0.11595,
+    "openedYear": 1907,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BB%D0%B4%D0%B2%D0%B8%D1%87_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Aldwych_tube_station"
+  },
+  {
+    "wikidataId": "Q636351",
+    "nameRu": "Archway tube station",
+    "nameEn": "Archway tube station",
+    "lat": 51.565556,
+    "lng": -0.135,
+    "openedYear": 1907,
+    "annualRidership": 7330000,
+    "dailyRidership": 20082,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Archway_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q604060",
+    "nameRu": "Белсайз-Парк",
+    "nameEn": "Belsize Park tube station",
+    "lat": 51.550422,
+    "lng": -0.164312,
+    "openedYear": 1907,
+    "annualRidership": 5270000,
+    "dailyRidership": 14438,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Belsize_Park_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1028430",
+    "nameRu": "Камден-Таун",
+    "nameEn": "Camden Town tube station",
+    "lat": 51.539167,
+    "lng": -0.1425,
+    "openedYear": 1907,
+    "annualRidership": 18770000,
+    "dailyRidership": 51425,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Camden_Town_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q599135",
+    "nameRu": "Чалк-Фарм",
+    "nameEn": "Chalk Farm tube station",
+    "lat": 51.544167,
+    "lng": -0.153333,
+    "openedYear": 1907,
+    "annualRidership": 4940000,
+    "dailyRidership": 13534,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Chalk_Farm_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q38879",
+    "nameRu": "Covent Garden tube station",
+    "nameEn": "Covent Garden tube station",
+    "lat": 51.513056,
+    "lng": -0.124444,
+    "openedYear": 1907,
+    "annualRidership": 13520000,
+    "dailyRidership": 37041,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Covent_Garden_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q450893",
+    "nameRu": "Down Street tube station",
+    "nameEn": "Down Street tube station",
+    "lat": 51.504444,
+    "lng": -0.1475,
+    "openedYear": 1907,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Down_Street_tube_station"
+  },
+  {
+    "wikidataId": "Q1347608",
+    "nameRu": "Эджвер-роуд",
+    "nameEn": "Edgware Road tube station",
+    "lat": 51.520245,
+    "lng": -0.170268,
+    "openedYear": 1907,
+    "annualRidership": 5960000,
+    "dailyRidership": 16329,
+    "lines": [
+      "Bakerloo line",
+      "линия Бейкерлоо"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%AD%D0%B4%D0%B6%D0%B2%D0%B5%D1%80-%D1%80%D0%BE%D1%83%D0%B4_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F_%D0%91%D0%B5%D0%B9%D0%BA%D0%B5%D1%80%D0%BB%D0%BE%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Edgware_Road_tube_station_(Bakerloo_line)",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1378779",
+    "nameRu": "Юстон",
+    "nameEn": "Euston tube station",
+    "lat": 51.5284,
+    "lng": -0.1331,
+    "openedYear": 1907,
+    "annualRidership": 33190000,
+    "dailyRidership": 90932,
+    "lines": [
+      "Northern line",
+      "Victoria line",
+      "Северная линия",
+      "линия Виктория"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%AE%D1%81%D1%82%D0%BE%D0%BD_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Euston_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q2167448",
+    "nameRu": "Golders Green tube station",
+    "nameEn": "Golders Green tube station",
+    "lat": 51.5725,
+    "lng": -0.194167,
+    "openedYear": 1907,
+    "annualRidership": 6240000,
+    "dailyRidership": 17096,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Golders_Green_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q746880",
+    "nameRu": "Goodge Street tube station",
+    "nameEn": "Goodge Street tube station",
+    "lat": 51.520833,
+    "lng": -0.134444,
+    "openedYear": 1907,
+    "annualRidership": 5440000,
+    "dailyRidership": 14904,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Goodge_Street_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1573996",
+    "nameRu": "Хампстед",
+    "nameEn": "Hampstead tube station",
+    "lat": 51.556944,
+    "lng": -0.178333,
+    "openedYear": 1907,
+    "annualRidership": 4110000,
+    "dailyRidership": 11260,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hampstead_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q3296287",
+    "nameRu": "Марлибон",
+    "nameEn": "Marylebone tube station",
+    "lat": 51.5223,
+    "lng": -0.1634,
+    "openedYear": 1907,
+    "annualRidership": 8860000,
+    "dailyRidership": 24274,
+    "lines": [
+      "Bakerloo line",
+      "линия Бейкерлоо"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1890387",
+    "nameRu": "Морнингтон-Кресент",
+    "nameEn": "Mornington Crescent tube station",
+    "lat": 51.534304,
+    "lng": -0.138862,
+    "openedYear": 1907,
+    "annualRidership": 2960000,
+    "dailyRidership": 8110,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Mornington_Crescent_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1532858",
+    "nameRu": "South Kentish Town tube station",
+    "nameEn": "South Kentish Town tube station",
+    "lat": 51.545278,
+    "lng": -0.141667,
+    "openedYear": 1907,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/South_Kentish_Town_tube_station"
+  },
+  {
+    "wikidataId": "Q1780856",
+    "nameRu": "Tufnell Park tube station",
+    "nameEn": "Tufnell Park tube station",
+    "lat": 51.556944,
+    "lng": -0.138333,
+    "openedYear": 1907,
+    "annualRidership": 4910000,
+    "dailyRidership": 13452,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Tufnell_Park_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1366438",
+    "nameRu": "Уоррен-Стрит",
+    "nameEn": "Warren Street tube station",
+    "lat": 51.524722,
+    "lng": -0.138333,
+    "openedYear": 1907,
+    "annualRidership": 14780000,
+    "dailyRidership": 40493,
+    "lines": [
+      "Northern line",
+      "Victoria line",
+      "Северная линия",
+      "линия Виктория"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A3%D0%BE%D1%80%D1%80%D0%B5%D0%BD-%D1%81%D1%82%D1%80%D0%B8%D1%82_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Warren_Street_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q764016",
+    "nameRu": "Northfields tube station",
+    "nameEn": "Northfields tube station",
+    "lat": 51.499386,
+    "lng": -0.314256,
+    "openedYear": 1908,
+    "annualRidership": 2580000,
+    "dailyRidership": 7068,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Northfields_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1974765",
+    "nameRu": "Прэстон Роад",
+    "nameEn": "Preston Road tube station",
+    "lat": 51.572222,
+    "lng": -0.295278,
+    "openedYear": 1908,
+    "annualRidership": 2520000,
+    "dailyRidership": 6904,
+    "lines": [
+      "Metropolitan line",
+      "линия Метрополитэн"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B5%D1%81%D1%82%D0%BE%D0%BD-%D1%80%D0%BE%D1%83%D0%B4_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Preston_Road_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q801459",
+    "nameRu": "South Ruislip station",
+    "nameEn": "South Ruislip station",
+    "lat": 51.556389,
+    "lng": -0.398611,
+    "openedYear": 1908,
+    "annualRidership": 1620000,
+    "dailyRidership": 4438,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/South_Ruislip_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q2593086",
+    "nameRu": "Wood Lane (Central line) tube station",
+    "nameEn": "Wood Lane (Central line) tube station",
+    "lat": 51.509114,
+    "lng": -0.224361,
+    "openedYear": 1908,
+    "annualRidership": 5200000,
+    "dailyRidership": 14247,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Wood_Lane_tube_station_(Central_line)",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q2593088",
+    "nameRu": "Wood Lane (Metropolitan line) tube station",
+    "nameEn": "Wood Lane (Metropolitan line) tube station",
+    "lat": 51.509,
+    "lng": -0.225031,
+    "openedYear": 1908,
+    "annualRidership": 5200000,
+    "dailyRidership": 14247,
+    "lines": [
+      "Metropolitan line",
+      "линия Метрополитэн"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Wood_Lane_tube_station_(Metropolitan_line)",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1235761",
+    "nameRu": "Dollis Hill tube station",
+    "nameEn": "Dollis Hill tube station",
+    "lat": 51.551944,
+    "lng": -0.238611,
+    "openedYear": 1909,
+    "annualRidership": 3180000,
+    "dailyRidership": 8712,
+    "lines": [
+      "Jubilee line",
+      "Юбилейная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Dollis_Hill_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1631346",
+    "nameRu": "Hounslow East tube station",
+    "nameEn": "Hounslow East tube station",
+    "lat": 51.473056,
+    "lng": -0.356389,
+    "openedYear": 1909,
+    "annualRidership": 3460000,
+    "dailyRidership": 9479,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hounslow_East_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1447922",
+    "nameRu": "Мур Парк",
+    "nameEn": "Moor Park tube station",
+    "lat": 51.63,
+    "lng": -0.431,
+    "openedYear": 1910,
+    "annualRidership": 830000,
+    "dailyRidership": 2274,
+    "lines": [
+      "Metropolitan line",
+      "линия Метрополитэн"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D1%80_%D0%9F%D0%B0%D1%80%D0%BA_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Moor_Park_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q800892",
+    "nameRu": "Harlesden station",
+    "nameEn": "Harlesden station",
+    "lat": 51.536111,
+    "lng": -0.2575,
+    "openedYear": 1912,
+    "annualRidership": 2700000,
+    "dailyRidership": 7397,
+    "lines": [
+      "Bakerloo line",
+      "линия Бейкерлоо"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Harlesden_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q730267",
+    "nameRu": "North Wembley station",
+    "nameEn": "North Wembley station",
+    "lat": 51.562222,
+    "lng": -0.304167,
+    "openedYear": 1912,
+    "annualRidership": 1390000,
+    "dailyRidership": 3808,
+    "lines": [
+      "Bakerloo line",
+      "линия Бейкерлоо"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/North_Wembley_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1342356",
+    "nameRu": "Stamford Brook tube station",
+    "nameEn": "Stamford Brook tube station",
+    "lat": 51.495,
+    "lng": -0.245833,
+    "openedYear": 1912,
+    "annualRidership": 2270000,
+    "dailyRidership": 6219,
+    "lines": [
+      "District line",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Stamford_Brook_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q801474",
+    "nameRu": "Stonebridge Park station",
+    "nameEn": "Stonebridge Park station",
+    "lat": 51.543889,
+    "lng": -0.275278,
+    "openedYear": 1912,
+    "annualRidership": 2490000,
+    "dailyRidership": 6822,
+    "lines": [
+      "Bakerloo line",
+      "линия Бейкерлоо"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Stonebridge_Park_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1974740",
+    "nameRu": "Западный Харроу",
+    "nameEn": "West Harrow tube station",
+    "lat": 51.579722,
+    "lng": -0.353333,
+    "openedYear": 1913,
+    "annualRidership": 1220000,
+    "dailyRidership": 3342,
+    "lines": [
+      "Metropolitan line",
+      "линия Метрополитэн"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D1%8B%D0%B9_%D0%A5%D0%B0%D1%80%D1%80%D0%BE%D1%83_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/West_Harrow_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q949382",
+    "nameRu": "Килберн-парк",
+    "nameEn": "Kilburn Park tube station",
+    "lat": 51.535,
+    "lng": -0.193889,
+    "openedYear": 1915,
+    "annualRidership": 2740000,
+    "dailyRidership": 7507,
+    "lines": [
+      "Bakerloo line",
+      "линия Бейкерлоо"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B8%D0%BB%D0%B1%D0%B5%D1%80%D0%BD-%D0%BF%D0%B0%D1%80%D0%BA_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kilburn_Park_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1885195",
+    "nameRu": "Мэйде-Вейл",
+    "nameEn": "Maida Vale tube station",
+    "lat": 51.529722,
+    "lng": -0.185556,
+    "openedYear": 1915,
+    "annualRidership": 2870000,
+    "dailyRidership": 7863,
+    "lines": [
+      "Bakerloo line",
+      "линия Бейкерлоо"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D1%8D%D0%B9%D0%B4%D0%B5-%D0%92%D0%B5%D0%B9%D0%BB_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Maida_Vale_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q645943",
+    "nameRu": "Северный Харроу",
+    "nameEn": "North Harrow tube station",
+    "lat": 51.585,
+    "lng": -0.3625,
+    "openedYear": 1915,
+    "annualRidership": 1480000,
+    "dailyRidership": 4055,
+    "lines": [
+      "Metropolitan line",
+      "линия Метрополитэн"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D1%8B%D0%B9_%D0%A5%D0%B0%D1%80%D1%80%D0%BE%D1%83_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/North_Harrow_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q801347",
+    "nameRu": "Королевский парк",
+    "nameEn": "Queen's Park station",
+    "lat": 51.533889,
+    "lng": -0.204722,
+    "openedYear": 1915,
+    "annualRidership": 4740000,
+    "dailyRidership": 12986,
+    "lines": [
+      "Bakerloo line",
+      "линия Бейкерлоо"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Queen%27s_Park_station_(England)",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1486729",
+    "nameRu": "Ворик-авеню",
+    "nameEn": "Warwick Avenue tube station",
+    "lat": 51.523363,
+    "lng": -0.183981,
+    "openedYear": 1915,
+    "annualRidership": 3130000,
+    "dailyRidership": 8575,
+    "lines": [
+      "Bakerloo line",
+      "линия Бейкерлоо"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D1%80%D0%B8%D0%BA-%D0%B0%D0%B2%D0%B5%D0%BD%D1%8E_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Warwick_Avenue_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q800999",
+    "nameRu": "Кенсал-грин",
+    "nameEn": "Kensal Green station",
+    "lat": 51.530556,
+    "lng": -0.225,
+    "openedYear": 1916,
+    "annualRidership": 1980000,
+    "dailyRidership": 5425,
+    "lines": [
+      "Bakerloo line",
+      "линия Бейкерлоо"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kensal_Green_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q800896",
+    "nameRu": "станция Харроу-энд-Уэлдстоун",
+    "nameEn": "Harrow & Wealdstone station",
+    "lat": 51.592393,
+    "lng": -0.334404,
+    "openedYear": 1917,
+    "annualRidership": 5140000,
+    "dailyRidership": 14082,
+    "lines": [
+      "Bakerloo line",
+      "Watford DC Line",
+      "линия Бейкерлоо"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Harrow_%26_Wealdstone_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q801001",
+    "nameRu": "Kenton railway station",
+    "nameEn": "Kenton railway station",
+    "lat": 51.581667,
+    "lng": -0.316389,
+    "openedYear": 1917,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Bakerloo line",
+      "линия Бейкерлоо"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kenton_station"
+  },
+  {
+    "wikidataId": "Q801594",
+    "nameRu": "Уэмбли-Централ",
+    "nameEn": "Wembley Central station",
+    "lat": 51.552222,
+    "lng": -0.296667,
+    "openedYear": 1917,
+    "annualRidership": 4940000,
+    "dailyRidership": 13534,
+    "lines": [
+      "Bakerloo line",
+      "линия Бейкерлоо"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Wembley_Central_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1277721",
+    "nameRu": "East Acton tube station",
+    "nameEn": "East Acton tube station",
+    "lat": 51.516389,
+    "lng": -0.2475,
+    "openedYear": 1920,
+    "annualRidership": 3690000,
+    "dailyRidership": 10110,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/East_Acton_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1828818",
+    "nameRu": "Brent Cross tube station",
+    "nameEn": "Brent Cross tube station",
+    "lat": 51.576823,
+    "lng": -0.213413,
+    "openedYear": 1923,
+    "annualRidership": 1820000,
+    "dailyRidership": 4986,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Brent_Cross_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1308799",
+    "nameRu": "Хендон-Сентрал",
+    "nameEn": "Hendon Central tube station",
+    "lat": 51.583056,
+    "lng": -0.226111,
+    "openedYear": 1923,
+    "annualRidership": 7330000,
+    "dailyRidership": 20082,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hendon_Central_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q570560",
+    "nameRu": "Хиллингдон",
+    "nameEn": "Hillingdon tube station",
+    "lat": 51.5538,
+    "lng": -0.45,
+    "openedYear": 1923,
+    "annualRidership": 1440000,
+    "dailyRidership": 3945,
+    "lines": [
+      "Metropolitan line",
+      "Piccadilly line",
+      "линия Метрополитэн",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B8%D0%BB%D0%BB%D0%B8%D0%BD%D0%B3%D0%B4%D0%BE%D0%BD_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hillingdon_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q83842",
+    "nameRu": "North Acton tube station",
+    "nameEn": "North Acton tube station",
+    "lat": 51.523333,
+    "lng": -0.259722,
+    "openedYear": 1923,
+    "annualRidership": 6110000,
+    "dailyRidership": 16740,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/North_Acton_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1974743",
+    "nameRu": "Норсвик Парк",
+    "nameEn": "Northwick Park tube station",
+    "lat": 51.578611,
+    "lng": -0.318611,
+    "openedYear": 1923,
+    "annualRidership": 3220000,
+    "dailyRidership": 8822,
+    "lines": [
+      "Metropolitan line",
+      "линия Метрополитэн"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D1%80%D1%81%D0%B2%D0%B8%D0%BA_%D0%9F%D0%B0%D1%80%D0%BA_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Northwick_Park_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1363805",
+    "nameRu": "West Acton tube station",
+    "nameEn": "West Acton tube station",
+    "lat": 51.517781,
+    "lng": -0.280831,
+    "openedYear": 1923,
+    "annualRidership": 1110000,
+    "dailyRidership": 3041,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/West_Acton_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q913515",
+    "nameRu": "Бернт-Ок",
+    "nameEn": "Burnt Oak tube station",
+    "lat": 51.602778,
+    "lng": -0.263889,
+    "openedYear": 1924,
+    "annualRidership": 4690000,
+    "dailyRidership": 12849,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Burnt_Oak_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1108796",
+    "nameRu": "Колиндейл",
+    "nameEn": "Colindale tube station",
+    "lat": 51.595556,
+    "lng": -0.25,
+    "openedYear": 1924,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Colindale_tube_station"
+  },
+  {
+    "wikidataId": "Q727723",
+    "nameRu": "Edgware tube station",
+    "nameEn": "Edgware tube station",
+    "lat": 51.613889,
+    "lng": -0.274167,
+    "openedYear": 1924,
+    "annualRidership": 4030000,
+    "dailyRidership": 11041,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Edgware_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q607324",
+    "nameRu": "Кроксли",
+    "nameEn": "Croxley tube station",
+    "lat": 51.6475,
+    "lng": -0.4413,
+    "openedYear": 1925,
+    "annualRidership": 900000,
+    "dailyRidership": 2466,
+    "lines": [
+      "Metropolitan line",
+      "линия Метрополитэн"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D1%80%D0%BE%D0%BA%D1%81%D0%BB%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Croxley_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q19819",
+    "nameRu": "Вэтфорд",
+    "nameEn": "Watford tube station",
+    "lat": 51.6575,
+    "lng": -0.4175,
+    "openedYear": 1925,
+    "annualRidership": 1700000,
+    "dailyRidership": 4658,
+    "lines": [
+      "Metropolitan line",
+      "линия Метрополитэн"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A3%D0%BE%D1%82%D1%84%D0%BE%D1%80%D0%B4_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Watford_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q813772",
+    "nameRu": "Биконтри",
+    "nameEn": "Becontree tube station",
+    "lat": 51.540278,
+    "lng": 0.126667,
+    "openedYear": 1926,
+    "annualRidership": 2960000,
+    "dailyRidership": 8110,
+    "lines": [
+      "District line",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Becontree_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1095083",
+    "nameRu": "Clapham South tube station",
+    "nameEn": "Clapham South tube station",
+    "lat": 51.452714,
+    "lng": -0.147867,
+    "openedYear": 1926,
+    "annualRidership": 6610000,
+    "dailyRidership": 18110,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Clapham_South_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1109527",
+    "nameRu": "Colliers Wood",
+    "nameEn": "Colliers Wood",
+    "lat": 51.418167,
+    "lng": -0.177913,
+    "openedYear": 1926,
+    "annualRidership": 5540000,
+    "dailyRidership": 15178,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Colliers_Wood_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1947443",
+    "nameRu": "Morden tube station",
+    "nameEn": "Morden tube station",
+    "lat": 51.402222,
+    "lng": -0.195,
+    "openedYear": 1926,
+    "annualRidership": 8700000,
+    "dailyRidership": 23836,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Morden_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1974760",
+    "nameRu": "South Wimbledon tube station",
+    "nameEn": "South Wimbledon tube station",
+    "lat": 51.415275,
+    "lng": -0.192079,
+    "openedYear": 1926,
+    "annualRidership": 3800000,
+    "dailyRidership": 10411,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/South_Wimbledon_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1424421",
+    "nameRu": "Tooting Bec",
+    "nameEn": "Tooting Bec",
+    "lat": 51.435841,
+    "lng": -0.159686,
+    "openedYear": 1926,
+    "annualRidership": 6520000,
+    "dailyRidership": 17863,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Tooting_Bec_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q685100",
+    "nameRu": "Tooting Broadway tube station",
+    "nameEn": "Tooting Broadway tube station",
+    "lat": 51.427599,
+    "lng": -0.168001,
+    "openedYear": 1926,
+    "annualRidership": 12710000,
+    "dailyRidership": 34822,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Tooting_Broadway_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1663773",
+    "nameRu": "Парк-Ройал",
+    "nameEn": "Park Royal tube station",
+    "lat": 51.526944,
+    "lng": -0.284167,
+    "openedYear": 1931,
+    "annualRidership": 1720000,
+    "dailyRidership": 4712,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Park_Royal_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q697151",
+    "nameRu": "Arnos Grove tube station",
+    "nameEn": "Arnos Grove tube station",
+    "lat": 51.616111,
+    "lng": -0.133333,
+    "openedYear": 1932,
+    "annualRidership": 3290000,
+    "dailyRidership": 9014,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Arnos_Grove_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q895162",
+    "nameRu": "Bounds Green tube station",
+    "nameEn": "Bounds Green tube station",
+    "lat": 51.606944,
+    "lng": -0.124167,
+    "openedYear": 1932,
+    "annualRidership": 4320000,
+    "dailyRidership": 11836,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Bounds_Green_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1033599",
+    "nameRu": "Canons Park tube station",
+    "nameEn": "Canons Park tube station",
+    "lat": 51.607778,
+    "lng": -0.294722,
+    "openedYear": 1932,
+    "annualRidership": 2220000,
+    "dailyRidership": 6082,
+    "lines": [
+      "Jubilee line",
+      "Юбилейная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Canons_Park_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1157207",
+    "nameRu": "Dagenham Heathway tube station",
+    "nameEn": "Dagenham Heathway tube station",
+    "lat": 51.541669,
+    "lng": 0.146939,
+    "openedYear": 1932,
+    "annualRidership": 4920000,
+    "dailyRidership": 13479,
+    "lines": [
+      "District line",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Dagenham_Heathway_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1742147",
+    "nameRu": "Кингсберри",
+    "nameEn": "Kingsbury tube station",
+    "lat": 51.584722,
+    "lng": -0.278611,
+    "openedYear": 1932,
+    "annualRidership": 3950000,
+    "dailyRidership": 10822,
+    "lines": [
+      "Jubilee line",
+      "Юбилейная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kingsbury_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1549573",
+    "nameRu": "Manor House tube station",
+    "nameEn": "Manor House tube station",
+    "lat": 51.570833,
+    "lng": -0.096111,
+    "openedYear": 1932,
+    "annualRidership": 6000000,
+    "dailyRidership": 16438,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Manor_House_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1757110",
+    "nameRu": "Stanmore tube station",
+    "nameEn": "Stanmore tube station",
+    "lat": 51.619444,
+    "lng": -0.302778,
+    "openedYear": 1932,
+    "annualRidership": 3250000,
+    "dailyRidership": 8904,
+    "lines": [
+      "Jubilee line",
+      "Юбилейная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Stanmore_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1757107",
+    "nameRu": "Turnpike Lane tube station",
+    "nameEn": "Turnpike Lane tube station",
+    "lat": 51.59037,
+    "lng": -0.102776,
+    "openedYear": 1932,
+    "annualRidership": 8170000,
+    "dailyRidership": 22384,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Turnpike_Lane_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1761206",
+    "nameRu": "Апни",
+    "nameEn": "Upney tube station",
+    "lat": 51.538468,
+    "lng": 0.101562,
+    "openedYear": 1932,
+    "annualRidership": 2270000,
+    "dailyRidership": 6219,
+    "lines": [
+      "District line",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D0%BF%D0%BD%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Upney_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q945882",
+    "nameRu": "Вуд Грин",
+    "nameEn": "Wood Green tube station",
+    "lat": 51.597222,
+    "lng": -0.11,
+    "openedYear": 1932,
+    "annualRidership": 8990000,
+    "dailyRidership": 24630,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Wood_Green_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1105305",
+    "nameRu": "Cockfosters tube station",
+    "nameEn": "Cockfosters tube station",
+    "lat": 51.651667,
+    "lng": -0.148889,
+    "openedYear": 1933,
+    "annualRidership": 1470000,
+    "dailyRidership": 4027,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Cockfosters_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q2000556",
+    "nameRu": "Норсвуд Хиллз",
+    "nameEn": "Northwood Hills tube station",
+    "lat": 51.600556,
+    "lng": -0.409167,
+    "openedYear": 1933,
+    "annualRidership": 1400000,
+    "dailyRidership": 3836,
+    "lines": [
+      "Metropolitan line",
+      "линия Метрополитэн"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D1%80%D1%82%D0%B2%D1%83%D0%B4-%D0%A5%D0%B8%D0%BB%D1%81_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Northwood_Hills_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1857872",
+    "nameRu": "Oakwood tube station",
+    "nameEn": "Oakwood tube station",
+    "lat": 51.6475,
+    "lng": -0.131667,
+    "openedYear": 1933,
+    "annualRidership": 2310000,
+    "dailyRidership": 6329,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Oakwood_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q801454",
+    "nameRu": "South Kenton station",
+    "nameEn": "South Kenton station",
+    "lat": 51.57,
+    "lng": -0.308333,
+    "openedYear": 1933,
+    "annualRidership": 990000,
+    "dailyRidership": 2712,
+    "lines": [
+      "Bakerloo line",
+      "линия Бейкерлоо"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/South_Kenton_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q286666",
+    "nameRu": "Southgate tube station",
+    "nameEn": "Southgate tube station",
+    "lat": 51.6323,
+    "lng": -0.12783,
+    "openedYear": 1933,
+    "annualRidership": 4080000,
+    "dailyRidership": 11178,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Southgate_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q651554",
+    "nameRu": "Osterley tube station",
+    "nameEn": "Osterley tube station",
+    "lat": 51.481275,
+    "lng": -0.35218,
+    "openedYear": 1934,
+    "annualRidership": 1710000,
+    "dailyRidership": 4685,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Osterley_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1566247",
+    "nameRu": "Queensbury tube station",
+    "nameEn": "Queensbury tube station",
+    "lat": 51.594167,
+    "lng": -0.286111,
+    "openedYear": 1934,
+    "annualRidership": 3150000,
+    "dailyRidership": 8630,
+    "lines": [
+      "Jubilee line",
+      "Юбилейная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Queensbury_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1718915",
+    "nameRu": "Ruislip Gardens tube station",
+    "nameEn": "Ruislip Gardens tube station",
+    "lat": 51.560556,
+    "lng": -0.410833,
+    "openedYear": 1934,
+    "annualRidership": 860000,
+    "dailyRidership": 2356,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ruislip_Gardens_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1489665",
+    "nameRu": "Upminster Bridge tube station",
+    "nameEn": "Upminster Bridge tube station",
+    "lat": 51.558056,
+    "lng": 0.234167,
+    "openedYear": 1934,
+    "annualRidership": 740000,
+    "dailyRidership": 2027,
+    "lines": [
+      "District line",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Upminster_Bridge_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1332680",
+    "nameRu": "Elm Park tube station",
+    "nameEn": "Elm Park tube station",
+    "lat": 51.549719,
+    "lng": 0.197781,
+    "openedYear": 1935,
+    "annualRidership": 2640000,
+    "dailyRidership": 7233,
+    "lines": [
+      "District line",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Elm_Park_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q2161169",
+    "nameRu": "Родинг-Вэлли",
+    "nameEn": "Roding Valley station",
+    "lat": 51.616944,
+    "lng": 0.043889,
+    "openedYear": 1936,
+    "annualRidership": 170000,
+    "dailyRidership": 466,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Roding_Valley_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1549556",
+    "nameRu": "Сент-Джонс-Вуд",
+    "nameEn": "St. John's Wood tube station",
+    "lat": 51.534722,
+    "lng": -0.174167,
+    "openedYear": 1939,
+    "annualRidership": 6170000,
+    "dailyRidership": 16904,
+    "lines": [
+      "Jubilee line",
+      "Юбилейная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BD%D1%82-%D0%94%D0%B6%D0%BE%D0%BD%D1%81-%D0%92%D1%83%D0%B4_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/St_John%27s_Wood_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q962261",
+    "nameRu": "Суис-Котедж",
+    "nameEn": "Swiss Cottage tube station",
+    "lat": 51.543056,
+    "lng": -0.174722,
+    "openedYear": 1939,
+    "annualRidership": 5620000,
+    "dailyRidership": 15397,
+    "lines": [
+      "Jubilee line",
+      "Юбилейная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D0%B8%D1%81%D1%81-%D0%9A%D0%BE%D1%82%D1%82%D0%B5%D0%B4%D0%B6_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Swiss_Cottage_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1416721",
+    "nameRu": "Finchley Central tube station",
+    "nameEn": "Finchley Central tube station",
+    "lat": 51.601111,
+    "lng": -0.193333,
+    "openedYear": 1940,
+    "annualRidership": 5180000,
+    "dailyRidership": 14192,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Finchley_Central_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q671034",
+    "nameRu": "High Barnet tube station",
+    "nameEn": "High Barnet tube station",
+    "lat": 51.650556,
+    "lng": -0.194167,
+    "openedYear": 1940,
+    "annualRidership": 3710000,
+    "dailyRidership": 10164,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/High_Barnet_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q2028165",
+    "nameRu": "Totteridge and Whetstone tube station",
+    "nameEn": "Totteridge and Whetstone tube station",
+    "lat": 51.630556,
+    "lng": -0.180556,
+    "openedYear": 1940,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Totteridge_%26_Whetstone_tube_station"
+  },
+  {
+    "wikidataId": "Q175436",
+    "nameRu": "West Finchley tube station",
+    "nameEn": "West Finchley tube station",
+    "lat": 51.609444,
+    "lng": -0.188333,
+    "openedYear": 1940,
+    "annualRidership": 1370000,
+    "dailyRidership": 3753,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/West_Finchley_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1974772",
+    "nameRu": "Woodside Park tube station",
+    "nameEn": "Woodside Park tube station",
+    "lat": 51.618056,
+    "lng": -0.185556,
+    "openedYear": 1940,
+    "annualRidership": 3230000,
+    "dailyRidership": 8849,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Woodside_Park_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q579345",
+    "nameRu": "Balham tube station",
+    "nameEn": "Balham tube station",
+    "lat": 51.443418,
+    "lng": -0.153179,
+    "openedYear": 1941,
+    "annualRidership": 10240000,
+    "dailyRidership": 28055,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Balham_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q831397",
+    "nameRu": "Бетнал-Грин",
+    "nameEn": "Bethnal Green tube station",
+    "lat": 51.527222,
+    "lng": -0.055556,
+    "openedYear": 1946,
+    "annualRidership": 10120000,
+    "dailyRidership": 27726,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Bethnal_Green_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q3500092",
+    "nameRu": "Стратфорд",
+    "nameEn": "Stratford tube station",
+    "lat": 51.5422,
+    "lng": -0.0033,
+    "openedYear": 1946,
+    "annualRidership": 55720000,
+    "dailyRidership": 152658,
+    "lines": [
+      "Central line",
+      "Jubilee line",
+      "Центральная линия",
+      "Юбилейная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1493698",
+    "nameRu": "Gants Hill tube station",
+    "nameEn": "Gants Hill tube station",
+    "lat": 51.576667,
+    "lng": 0.066111,
+    "openedYear": 1947,
+    "annualRidership": 4880000,
+    "dailyRidership": 13370,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Gants_Hill_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1305890",
+    "nameRu": "Hanger Lane tube station",
+    "nameEn": "Hanger Lane tube station",
+    "lat": 51.53,
+    "lng": -0.292778,
+    "openedYear": 1947,
+    "annualRidership": 2890000,
+    "dailyRidership": 7918,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hanger_Lane_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1734740",
+    "nameRu": "Leyton tube station",
+    "nameEn": "Leyton tube station",
+    "lat": 51.556667,
+    "lng": -0.005278,
+    "openedYear": 1947,
+    "annualRidership": 8950000,
+    "dailyRidership": 24521,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Leyton_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1822454",
+    "nameRu": "Leytonstone tube station",
+    "nameEn": "Leytonstone tube station",
+    "lat": 51.568333,
+    "lng": 0.008333,
+    "openedYear": 1947,
+    "annualRidership": 7150000,
+    "dailyRidership": 19589,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Leytonstone_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1650871",
+    "nameRu": "Perivale tube station",
+    "nameEn": "Perivale tube station",
+    "lat": 51.536389,
+    "lng": -0.323611,
+    "openedYear": 1947,
+    "annualRidership": 1760000,
+    "dailyRidership": 4822,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Perivale_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1974732",
+    "nameRu": "Redbridge tube station",
+    "nameEn": "Redbridge tube station",
+    "lat": 51.576111,
+    "lng": 0.045278,
+    "openedYear": 1947,
+    "annualRidership": 2060000,
+    "dailyRidership": 5644,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Redbridge_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q2120057",
+    "nameRu": "Snaresbrook tube station",
+    "nameEn": "Snaresbrook tube station",
+    "lat": 51.580833,
+    "lng": 0.021667,
+    "openedYear": 1947,
+    "annualRidership": 1890000,
+    "dailyRidership": 5178,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Snaresbrook_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q2120068",
+    "nameRu": "South Woodford tube station",
+    "nameEn": "South Woodford tube station",
+    "lat": 51.591667,
+    "lng": 0.0275,
+    "openedYear": 1947,
+    "annualRidership": 4150000,
+    "dailyRidership": 11370,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/South_Woodford_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q663938",
+    "nameRu": "Уонстед",
+    "nameEn": "Wanstead tube station",
+    "lat": 51.575556,
+    "lng": 0.028889,
+    "openedYear": 1947,
+    "annualRidership": 1980000,
+    "dailyRidership": 5425,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Wanstead_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q2120048",
+    "nameRu": "White City tube station",
+    "nameEn": "White City tube station",
+    "lat": 51.511944,
+    "lng": -0.224167,
+    "openedYear": 1947,
+    "annualRidership": 8180000,
+    "dailyRidership": 22411,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/White_City_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q630409",
+    "nameRu": "Woodford tube station",
+    "nameEn": "Woodford tube station",
+    "lat": 51.606944,
+    "lng": 0.034167,
+    "openedYear": 1947,
+    "annualRidership": 4590000,
+    "dailyRidership": 12575,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Woodford_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q999705",
+    "nameRu": "Buckhurst Hill tube station",
+    "nameEn": "Buckhurst Hill tube station",
+    "lat": 51.626667,
+    "lng": 0.046944,
+    "openedYear": 1948,
+    "annualRidership": 2240000,
+    "dailyRidership": 6137,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Buckhurst_Hill_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q646052",
+    "nameRu": "Grange Hill tube station",
+    "nameEn": "Grange Hill tube station",
+    "lat": 51.613333,
+    "lng": 0.092222,
+    "openedYear": 1948,
+    "annualRidership": 350000,
+    "dailyRidership": 959,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Grange_Hill_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1291126",
+    "nameRu": "Loughton tube station",
+    "nameEn": "Loughton tube station",
+    "lat": 51.641389,
+    "lng": 0.055278,
+    "openedYear": 1948,
+    "annualRidership": 2790000,
+    "dailyRidership": 7644,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Loughton_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1317971",
+    "nameRu": "Northolt tube station",
+    "nameEn": "Northolt tube station",
+    "lat": 51.548056,
+    "lng": -0.368333,
+    "openedYear": 1948,
+    "annualRidership": 4280000,
+    "dailyRidership": 11726,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Northolt_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q801602",
+    "nameRu": "West Ruislip station",
+    "nameEn": "West Ruislip station",
+    "lat": 51.569444,
+    "lng": -0.437778,
+    "openedYear": 1948,
+    "annualRidership": 1480000,
+    "dailyRidership": 4055,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/West_Ruislip_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1181455",
+    "nameRu": "Debden tube station",
+    "nameEn": "Debden tube station",
+    "lat": 51.645278,
+    "lng": 0.083889,
+    "openedYear": 1949,
+    "annualRidership": 1980000,
+    "dailyRidership": 5425,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Debden_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1347650",
+    "nameRu": "Эппинг",
+    "nameEn": "Epping tube station",
+    "lat": 51.693611,
+    "lng": 0.113833,
+    "openedYear": 1949,
+    "annualRidership": 3400000,
+    "dailyRidership": 9315,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%AD%D0%BF%D0%BF%D0%B8%D0%BD%D0%B3_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Epping_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1434642",
+    "nameRu": "Theydon Bois tube station",
+    "nameEn": "Theydon Bois tube station",
+    "lat": 51.671667,
+    "lng": 0.103333,
+    "openedYear": 1949,
+    "annualRidership": 740000,
+    "dailyRidership": 2027,
+    "lines": [
+      "Central line",
+      "Центральная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Theydon_Bois_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1475207",
+    "nameRu": "Тауэр Хилл",
+    "nameEn": "Tower Hill tube station",
+    "lat": 51.51,
+    "lng": -0.076,
+    "openedYear": 1967,
+    "annualRidership": 16400000,
+    "dailyRidership": 44932,
+    "lines": [
+      "Circle line",
+      "District line",
+      "Кольцевая линия",
+      "линия Дистрикт"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D1%83%D1%8D%D1%80-%D0%A5%D0%B8%D0%BB%D0%BB_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Tower_Hill_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q800541",
+    "nameRu": "Blackhorse Road station",
+    "nameEn": "Blackhorse Road station",
+    "lat": 51.586944,
+    "lng": -0.041389,
+    "openedYear": 1968,
+    "annualRidership": 9470000,
+    "dailyRidership": 25945,
+    "lines": [
+      "Victoria line",
+      "линия Виктория"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Blackhorse_Road_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q104414171",
+    "nameRu": "Highbury & Islington tube station",
+    "nameEn": "Highbury & Islington tube station",
+    "lat": 51.5458,
+    "lng": -0.105,
+    "openedYear": 1968,
+    "annualRidership": 15050000,
+    "dailyRidership": 41233,
+    "lines": [
+      "Victoria line",
+      "линия Виктория"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q104409457",
+    "nameRu": "Tottenham Hale tube station",
+    "nameEn": "Tottenham Hale tube station",
+    "lat": 51.58812,
+    "lng": -0.05995,
+    "openedYear": 1968,
+    "annualRidership": 13850000,
+    "dailyRidership": 37945,
+    "lines": [
+      "Victoria line",
+      "линия Виктория"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q104376653",
+    "nameRu": "Walthamstow Central tube station",
+    "nameEn": "Walthamstow Central tube station",
+    "lat": 51.58287,
+    "lng": -0.01992,
+    "openedYear": 1968,
+    "annualRidership": 13440000,
+    "dailyRidership": 36822,
+    "lines": [
+      "Victoria line",
+      "линия Виктория"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q117586",
+    "nameRu": "Brixton tube station",
+    "nameEn": "Brixton tube station",
+    "lat": 51.462778,
+    "lng": -0.114444,
+    "openedYear": 1971,
+    "annualRidership": 21390000,
+    "dailyRidership": 58603,
+    "lines": [
+      "Victoria line",
+      "линия Виктория"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Brixton_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q664375",
+    "nameRu": "Vauxhall tube station",
+    "nameEn": "Vauxhall tube station",
+    "lat": 51.485833,
+    "lng": -0.123056,
+    "openedYear": 1971,
+    "annualRidership": 22140000,
+    "dailyRidership": 60658,
+    "lines": [
+      "Victoria line",
+      "линия Виктория"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Vauxhall_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1473963",
+    "nameRu": "Пимлико (станция метро)",
+    "nameEn": "Pimlico tube station",
+    "lat": 51.489167,
+    "lng": -0.133611,
+    "openedYear": 1972,
+    "annualRidership": 7660000,
+    "dailyRidership": 20986,
+    "lines": [
+      "Victoria line",
+      "линия Виктория"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BC%D0%BB%D0%B8%D0%BA%D0%BE_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Pimlico_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1197072",
+    "nameRu": "Hatton Cross tube station",
+    "nameEn": "Hatton Cross tube station",
+    "lat": 51.466944,
+    "lng": -0.423333,
+    "openedYear": 1975,
+    "annualRidership": 3270000,
+    "dailyRidership": 8959,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hatton_Cross_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q763293",
+    "nameRu": "Heathrow Terminals 2 & 3 tube station",
+    "nameEn": "Heathrow Terminals 2 & 3 tube station",
+    "lat": 51.471111,
+    "lng": -0.4525,
+    "openedYear": 1977,
+    "annualRidership": 6040000,
+    "dailyRidership": 16548,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Heathrow_Terminals_2_%26_3_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1592614",
+    "nameRu": "Heathrow Terminal 4 tube station",
+    "nameEn": "Heathrow Terminal 4 tube station",
+    "lat": 51.459444,
+    "lng": -0.446944,
+    "openedYear": 1986,
+    "annualRidership": 1720000,
+    "dailyRidership": 4712,
+    "lines": [
+      "Piccadilly line",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Heathrow_Terminal_4_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q822041",
+    "nameRu": "Бермондси (станция метро)",
+    "nameEn": "Bermondsey tube station",
+    "lat": 51.498056,
+    "lng": -0.063889,
+    "openedYear": 1999,
+    "annualRidership": 7320000,
+    "dailyRidership": 20055,
+    "lines": [
+      "Jubilee line",
+      "Юбилейная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D1%80%D0%BC%D0%BE%D0%BD%D0%B4%D1%81%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Bermondsey_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q800610",
+    "nameRu": "Канада-Уотер (станция метро)",
+    "nameEn": "Canada Water station",
+    "lat": 51.498333,
+    "lng": -0.05,
+    "openedYear": 1999,
+    "annualRidership": 10150000,
+    "dailyRidership": 27808,
+    "lines": [
+      "East London Line",
+      "Jubilee line",
+      "Линия Восточного Лондона",
+      "Юбилейная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BD%D0%B0%D0%B4%D0%B0-%D0%A3%D0%BE%D1%82%D0%B5%D1%80_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Canada_Water_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1032842",
+    "nameRu": "Кэнэри-Уорф",
+    "nameEn": "Canary Wharf",
+    "lat": 51.503611,
+    "lng": -0.018611,
+    "openedYear": 1999,
+    "annualRidership": 33180000,
+    "dailyRidership": 90904,
+    "lines": [
+      "Jubilee line",
+      "Юбилейная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BD%D1%8D%D1%80%D0%B8-%D0%A3%D0%BE%D1%80%D1%84_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Canary_Wharf_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1033431",
+    "nameRu": "Кеннинг Таун (станция)",
+    "nameEn": "Canning Town station",
+    "lat": 51.513917,
+    "lng": 0.008389,
+    "openedYear": 1999,
+    "annualRidership": 12620000,
+    "dailyRidership": 34575,
+    "lines": [
+      "Jubilee line",
+      "Юбилейная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B5%D0%BD%D0%BD%D0%B8%D0%BD%D0%B3_%D0%A2%D0%B0%D1%83%D0%BD_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Canning_Town_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q1757132",
+    "nameRu": "Северный Гринвич (станция метро)",
+    "nameEn": "North Greenwich tube station",
+    "lat": 51.500556,
+    "lng": 0.003611,
+    "openedYear": 1999,
+    "annualRidership": 23730000,
+    "dailyRidership": 65014,
+    "lines": [
+      "Jubilee line",
+      "Юбилейная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D1%8B%D0%B9_%D0%93%D1%80%D0%B8%D0%BD%D0%B2%D0%B8%D1%87_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/North_Greenwich_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q38909",
+    "nameRu": "Саутуарк",
+    "nameEn": "Southwark tube station",
+    "lat": 51.503889,
+    "lng": -0.105,
+    "openedYear": 1999,
+    "annualRidership": 9100000,
+    "dailyRidership": 24932,
+    "lines": [
+      "Jubilee line",
+      "Юбилейная линия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D1%83%D1%82%D1%83%D0%B0%D1%80%D0%BA_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Southwark_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q800907",
+    "nameRu": "Хитроу Терминал 5 (станция)",
+    "nameEn": "Heathrow Terminal 5 station",
+    "lat": 51.4723,
+    "lng": -0.488,
+    "openedYear": 2008,
+    "annualRidership": 4100000,
+    "dailyRidership": 11233,
+    "lines": [
+      "Crossrail",
+      "Elizabeth line",
+      "Heathrow Express",
+      "Piccadilly line",
+      "Хитроу Экспресс",
+      "линия Пикадилли"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B8%D1%82%D1%80%D0%BE%D1%83_%D0%A2%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB_5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Heathrow_Terminal_5_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q2211127",
+    "nameRu": "Вуд-лэйн",
+    "nameEn": "Wood Lane tube station",
+    "lat": 51.509797,
+    "lng": -0.224167,
+    "openedYear": 2008,
+    "annualRidership": 5200000,
+    "dailyRidership": 14247,
+    "lines": [
+      "Circle line",
+      "Hammersmith & City line",
+      "Кольцевая линия",
+      "линия Хаммерсмит-энд-Сити"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%92%D1%83%D0%B4-%D0%BB%D1%8D%D0%B9%D0%BD_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Wood_Lane_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q18619174",
+    "nameRu": "Battersea Power Station tube station",
+    "nameEn": "Battersea Power Station tube station",
+    "lat": 51.4795,
+    "lng": -0.142,
+    "openedYear": 2021,
+    "annualRidership": 9230000,
+    "dailyRidership": 25288,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Battersea_Power_Station_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q18619284",
+    "nameRu": "Nine Elms tube station",
+    "nameEn": "Nine Elms tube station",
+    "lat": 51.48,
+    "lng": -0.1285,
+    "openedYear": 2021,
+    "annualRidership": 4110000,
+    "dailyRidership": 11260,
+    "lines": [
+      "Northern line",
+      "Северная линия"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Nine_Elms_tube_station",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q21999891",
+    "nameRu": "Albert Hall tube station",
+    "nameEn": "Albert Hall tube station",
+    "lat": null,
+    "lng": null,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Albert_Hall_tube_station"
+  },
+  {
+    "wikidataId": "Q56064070",
+    "nameRu": "Beckton tube station",
+    "nameEn": "Beckton tube station",
+    "lat": null,
+    "lng": null,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Beckton_tube_station"
+  },
+  {
+    "wikidataId": "Q5001496",
+    "nameRu": "Bushey Heath tube station",
+    "nameEn": "Bushey Heath tube station",
+    "lat": 51.6418,
+    "lng": -0.31924,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Bushey_Heath_tube_station"
+  },
+  {
+    "wikidataId": "Q30625518",
+    "nameRu": "Cannon Hill tube station",
+    "nameEn": "Cannon Hill tube station",
+    "lat": 51.407297,
+    "lng": -0.21147,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Cannon_Hill_tube_station"
+  },
+  {
+    "wikidataId": "Q30625364",
+    "nameRu": "Collingwood Road tube station",
+    "nameEn": "Collingwood Road tube station",
+    "lat": 51.368554,
+    "lng": -0.200642,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Collingwood_Road_tube_station"
+  },
+  {
+    "wikidataId": "Q30625356",
+    "nameRu": "Elm Farm tube station",
+    "nameEn": "Elm Farm tube station",
+    "lat": 51.385038,
+    "lng": -0.200099,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Elm_Farm_tube_station"
+  },
+  {
+    "wikidataId": "Q30625281",
+    "nameRu": "Elm Grove tube station",
+    "nameEn": "Elm Grove tube station",
+    "lat": 51.416144,
+    "lng": -0.214094,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Elm_Grove_tube_station"
+  },
+  {
+    "wikidataId": "Q21585400",
+    "nameRu": "Emlyn Road tube station",
+    "nameEn": "Emlyn Road tube station",
+    "lat": 51.497434,
+    "lng": -0.248204,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Emlyn_Road_tube_station"
+  },
+  {
+    "wikidataId": "Q85765591",
+    "nameRu": "Hampstead railway station",
+    "nameEn": "Hampstead railway station",
+    "lat": 51.55781,
+    "lng": -0.174643,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hampstead_railway_station_(Metropolitan_%26_St_John%27s_Wood_Railway)"
+  },
+  {
+    "wikidataId": "Q21585402",
+    "nameRu": "Heathfield Terrace tube station",
+    "nameEn": "Heathfield Terrace tube station",
+    "lat": 51.492381,
+    "lng": -0.262532,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Heathfield_Terrace_tube_station"
+  },
+  {
+    "wikidataId": "Q56064064",
+    "nameRu": "Millwall tube station",
+    "nameEn": "Millwall tube station",
+    "lat": null,
+    "lng": null,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Millwall_tube_station"
+  },
+  {
+    "wikidataId": "Q30612010",
+    "nameRu": "Morden",
+    "nameEn": "Morden",
+    "lat": 51.39346,
+    "lng": -0.199563,
+    "openedYear": null,
+    "annualRidership": 8700000,
+    "dailyRidership": 23836,
+    "lines": [],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Morden_tube_station_(District_Railway)",
+    "ridershipYear": 2023,
+    "ridershipSource": "Transport for London (TfL) Annual Entry & Exit"
+  },
+  {
+    "wikidataId": "Q96396301",
+    "nameRu": "North Cheam tube station",
+    "nameEn": "North Cheam tube station",
+    "lat": null,
+    "lng": null,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/North_Cheam_tube_station"
+  },
+  {
+    "wikidataId": "Q2000638",
+    "nameRu": "North End tube station",
+    "nameEn": "North End tube station",
+    "lat": 51.569,
+    "lng": -0.18232,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/North_End_tube_station"
+  },
+  {
+    "wikidataId": "Q21585409",
+    "nameRu": "Paddenswick Road tube station",
+    "nameEn": "Paddenswick Road tube station",
+    "lat": 51.499903,
+    "lng": -0.237735,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Paddenswick_Road_tube_station"
+  },
+  {
+    "wikidataId": "Q21585410",
+    "nameRu": "Rylett Road tube station",
+    "nameEn": "Rylett Road tube station",
+    "lat": 51.498847,
+    "lng": -0.242936,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Rylett_Road_tube_station"
+  },
+  {
+    "wikidataId": "Q56064056",
+    "nameRu": "St Katharine Docks tube station",
+    "nameEn": "St Katharine Docks tube station",
+    "lat": null,
+    "lng": null,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/St_Katharine_Docks_tube_station"
+  },
+  {
+    "wikidataId": "Q133865196",
+    "nameRu": "Stopatum Station",
+    "nameEn": "Stopatum Station",
+    "lat": null,
+    "lng": null,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [],
+    "wikipediaRu": null,
+    "wikipediaEn": null
+  },
+  {
+    "wikidataId": "Q56064063",
+    "nameRu": "Surrey Docks North tube station",
+    "nameEn": "Surrey Docks North tube station",
+    "lat": null,
+    "lng": null,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Surrey_Docks_North_tube_station"
+  },
+  {
+    "wikidataId": "Q19545609",
+    "nameRu": "Wapping tube station",
+    "nameEn": "Wapping tube station",
+    "lat": 51.504363,
+    "lng": -0.055932,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [],
+    "wikipediaRu": null,
+    "wikipediaEn": null
+  },
+  {
+    "wikidataId": "Q7984325",
+    "nameRu": "West Ashfield tube station",
+    "nameEn": "West Ashfield tube station",
+    "lat": 51.4911,
+    "lng": -0.203889,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [],
+    "wikipediaRu": null,
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ashfield_House"
+  }
+]

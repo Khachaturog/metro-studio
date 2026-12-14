@@ -1,0 +1,232 @@
+[
+  {
+    "fromQid": "Q10276199",
+    "toQid": "Q12832415",
+    "fromName": "Туркистон",
+    "toName": "Юнусабад",
+    "lineQid": "Q4534678",
+    "lineName": "Юнусабадская линия",
+    "lineColor": "#009900",
+    "distanceMeters": 1252
+  },
+  {
+    "fromQid": "Q117865916",
+    "toQid": "Q97344259",
+    "fromName": "Матонат",
+    "toName": "Куйлюк",
+    "lineQid": "Q55663681",
+    "lineName": "Линия Тридцатилетия независимости Узбекистана",
+    "lineColor": "#FFD702",
+    "distanceMeters": 1780
+  },
+  {
+    "fromQid": "Q117865916",
+    "toQid": "Q117865934",
+    "fromName": "Матонат",
+    "toName": "Киёт",
+    "lineQid": "Q55663681",
+    "lineName": "Линия Тридцатилетия независимости Узбекистана",
+    "lineColor": "#FFD702",
+    "distanceMeters": 728
+  },
+  {
+    "fromQid": "Q117865934",
+    "toQid": "Q117868715",
+    "fromName": "Киёт",
+    "toName": "Толарик",
+    "lineQid": "Q55663681",
+    "lineName": "Линия Тридцатилетия независимости Узбекистана",
+    "lineColor": "#FFD702",
+    "distanceMeters": 1235
+  },
+  {
+    "fromQid": "Q117868715",
+    "toQid": "Q117868791",
+    "fromName": "Толарик",
+    "toName": "Хонобод",
+    "lineQid": "Q55663681",
+    "lineName": "Линия Тридцатилетия независимости Узбекистана",
+    "lineColor": "#FFD702",
+    "distanceMeters": 2013
+  },
+  {
+    "fromQid": "Q12832415",
+    "toQid": "Q4494388",
+    "fromName": "Юнусабад",
+    "toName": "Шахристан",
+    "lineQid": "Q4534678",
+    "lineName": "Юнусабадская линия",
+    "lineColor": "#009900",
+    "distanceMeters": 1461
+  },
+  {
+    "fromQid": "Q2001497",
+    "toQid": "Q4099275",
+    "fromName": "Пахтакор",
+    "toName": "Дружба Народов",
+    "lineQid": "Q4515924",
+    "lineName": "Чиланзарская линия",
+    "lineColor": "#FF0000",
+    "distanceMeters": 1319
+  },
+  {
+    "fromQid": "Q2001497",
+    "toQid": "Q4308514",
+    "fromName": "Пахтакор",
+    "toName": "Мустакиллик майдони",
+    "lineQid": "Q4515924",
+    "lineName": "Чиланзарская линия",
+    "lineColor": "#FF0000",
+    "distanceMeters": 1371
+  },
+  {
+    "fromQid": "Q2452951",
+    "toQid": "Q4134283",
+    "fromName": "Чорсу",
+    "toName": "Гафура Гуляма",
+    "lineQid": "Q2001449",
+    "lineName": "Узбекистанская линия",
+    "lineColor": "#000099",
+    "distanceMeters": 1279
+  },
+  {
+    "fromQid": "Q2452951",
+    "toQid": "Q4457872",
+    "fromName": "Чорсу",
+    "toName": "Тинчлик",
+    "lineQid": "Q2001449",
+    "lineName": "Узбекистанская линия",
+    "lineColor": "#000099",
+    "distanceMeters": 1253
+  },
+  {
+    "fromQid": "Q4054555",
+    "toQid": "Q4295164",
+    "fromName": "Абдулла Кодирий",
+    "toName": "Минор",
+    "lineQid": "Q4534678",
+    "lineName": "Юнусабадская линия",
+    "lineColor": "#009900",
+    "distanceMeters": 971
+  },
+  {
+    "fromQid": "Q4058725",
+    "toQid": "Q4120994",
+    "fromName": "Айбек",
+    "toName": "Ташкент",
+    "lineQid": "Q2001449",
+    "lineName": "Узбекистанская линия",
+    "lineColor": "#000099",
+    "distanceMeters": 1295
+  },
+  {
+    "fromQid": "Q4058725",
+    "toQid": "Q4235056",
+    "fromName": "Айбек",
+    "toName": "Космонавтлар",
+    "lineQid": "Q2001449",
+    "lineName": "Узбекистанская линия",
+    "lineColor": "#000099",
+    "distanceMeters": 970
+  },
+  {
+    "fromQid": "Q4062480",
+    "toQid": "Q4134283",
+    "fromName": "Алишера Навои",
+    "toName": "Гафура Гуляма",
+    "lineQid": "Q2001449",
+    "lineName": "Узбекистанская линия",
+    "lineColor": "#000099",
+    "distanceMeters": 986
+  },
+  {
+    "fromQid": "Q4074926",
+    "toQid": "Q4295164",
+    "fromName": "Бадамзар",
+    "toName": "Минор",
+    "lineQid": "Q4534678",
+    "lineName": "Юнусабадская линия",
+    "lineColor": "#009900",
+    "distanceMeters": 2022
+  },
+  {
+    "fromQid": "Q4074926",
+    "toQid": "Q4494388",
+    "fromName": "Бадамзар",
+    "toName": "Шахристан",
+    "lineQid": "Q4534678",
+    "lineName": "Юнусабадская линия",
+    "lineColor": "#009900",
+    "distanceMeters": 870
+  },
+  {
+    "fromQid": "Q4085250",
+    "toQid": "Q4457872",
+    "fromName": "Беруни",
+    "toName": "Тинчлик",
+    "lineQid": "Q2001449",
+    "lineName": "Узбекистанская линия",
+    "lineColor": "#000099",
+    "distanceMeters": 1866
+  },
+  {
+    "fromQid": "Q4099275",
+    "toQid": "Q4293549",
+    "fromName": "Дружба Народов",
+    "toName": "Миллий бог",
+    "lineQid": "Q4515924",
+    "lineName": "Чиланзарская линия",
+    "lineColor": "#FF0000",
+    "distanceMeters": 982
+  },
+  {
+    "fromQid": "Q4100729",
+    "toQid": "Q4384777",
+    "fromName": "Буюк Ипак Йули",
+    "toName": "Пушкинская",
+    "lineQid": "Q4515924",
+    "lineName": "Чиланзарская линия",
+    "lineColor": "#FF0000",
+    "distanceMeters": 1473
+  },
+  {
+    "fromQid": "Q4295611",
+    "toQid": "Q4515926",
+    "fromName": "Мирзо Улугбек",
+    "toName": "Чиланзар",
+    "lineQid": "Q4515924",
+    "lineName": "Чиланзарская линия",
+    "lineColor": "#FF0000",
+    "distanceMeters": 1057
+  },
+  {
+    "fromQid": "Q65160455",
+    "toQid": "Q97344269",
+    "fromName": "Олмос",
+    "toName": "Рохат",
+    "lineQid": "Q55663681",
+    "lineName": "Линия Тридцатилетия независимости Узбекистана",
+    "lineColor": "#FFD702",
+    "distanceMeters": 1869
+  },
+  {
+    "fromQid": "Q97344259",
+    "toQid": "Q97344283",
+    "fromName": "Куйлюк",
+    "toName": "Янгиобод",
+    "lineQid": "Q55663681",
+    "lineName": "Линия Тридцатилетия независимости Узбекистана",
+    "lineColor": "#FFD702",
+    "distanceMeters": 3255
+  },
+  {
+    "fromQid": "Q97344269",
+    "toQid": "Q97344283",
+    "fromName": "Рохат",
+    "toName": "Янгиобод",
+    "lineQid": "Q55663681",
+    "lineName": "Линия Тридцатилетия независимости Узбекистана",
+    "lineColor": "#FFD702",
+    "distanceMeters": 1257
+  }
+]

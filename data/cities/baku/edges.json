@@ -1,0 +1,332 @@
+[
+  {
+    "fromQid": "Q1109176",
+    "toQid": "Q1125310",
+    "fromName": "Улдуз",
+    "toName": "Нариман Нариманов",
+    "lineQid": "Q3832654",
+    "lineName": "Красная линия",
+    "lineColor": "#EE1D23",
+    "distanceMeters": 2265
+  },
+  {
+    "fromQid": "Q1109176",
+    "toQid": "Q1125310",
+    "fromName": "Улдуз",
+    "toName": "Нариман Нариманов",
+    "lineQid": "Q3832656",
+    "lineName": "Зелёная линия",
+    "lineColor": "#00AB5B",
+    "distanceMeters": 2265
+  },
+  {
+    "fromQid": "Q1109176",
+    "toQid": "Q3024716",
+    "fromName": "Улдуз",
+    "toName": "Кероглу",
+    "lineQid": "Q3832654",
+    "lineName": "Красная линия",
+    "lineColor": "#EE1D23",
+    "distanceMeters": 2306
+  },
+  {
+    "fromQid": "Q1109176",
+    "toQid": "Q3024716",
+    "fromName": "Улдуз",
+    "toName": "Кероглу",
+    "lineQid": "Q3832656",
+    "lineName": "Зелёная линия",
+    "lineColor": "#00AB5B",
+    "distanceMeters": 2306
+  },
+  {
+    "fromQid": "Q1125310",
+    "toQid": "Q616786",
+    "fromName": "Нариман Нариманов",
+    "toName": "Гянджлик",
+    "lineQid": "Q3832656",
+    "lineName": "Зелёная линия",
+    "lineColor": "#00AB5B",
+    "distanceMeters": 1676
+  },
+  {
+    "fromQid": "Q1125310",
+    "toQid": "Q3025343",
+    "fromName": "Нариман Нариманов",
+    "toName": "Бакмил",
+    "lineQid": "Q3832654",
+    "lineName": "Красная линия",
+    "lineColor": "#EE1D23",
+    "distanceMeters": 1414
+  },
+  {
+    "fromQid": "Q1125310",
+    "toQid": "Q3025343",
+    "fromName": "Нариман Нариманов",
+    "toName": "Бакмил",
+    "lineQid": "Q3832656",
+    "lineName": "Зелёная линия",
+    "lineColor": "#00AB5B",
+    "distanceMeters": 1414
+  },
+  {
+    "fromQid": "Q1125310",
+    "toQid": "Q616786",
+    "fromName": "Нариман Нариманов",
+    "toName": "Гянджлик",
+    "lineQid": "Q3832654",
+    "lineName": "Красная линия",
+    "lineColor": "#EE1D23",
+    "distanceMeters": 1676
+  },
+  {
+    "fromQid": "Q114472656",
+    "toQid": "Q12836192",
+    "fromName": "Ходжасан",
+    "toName": "Автовокзал",
+    "lineQid": "Q25547220",
+    "lineName": "Фиолетовая линия Бакинского метрополитена",
+    "lineColor": "#8E177C",
+    "distanceMeters": 1326
+  },
+  {
+    "fromQid": "Q2008806",
+    "toQid": "Q3024561",
+    "fromName": "Нефтчиляр",
+    "toName": "Халглар достлугу",
+    "lineQid": "Q3832656",
+    "lineName": "Зелёная линия",
+    "lineColor": "#00AB5B",
+    "distanceMeters": 1799
+  },
+  {
+    "fromQid": "Q2008806",
+    "toQid": "Q3024561",
+    "fromName": "Нефтчиляр",
+    "toName": "Халглар достлугу",
+    "lineQid": "Q3832654",
+    "lineName": "Красная линия",
+    "lineColor": "#EE1D23",
+    "distanceMeters": 1799
+  },
+  {
+    "fromQid": "Q2008806",
+    "toQid": "Q3024692",
+    "fromName": "Нефтчиляр",
+    "toName": "Кара Караев",
+    "lineQid": "Q3832654",
+    "lineName": "Красная линия",
+    "lineColor": "#EE1D23",
+    "distanceMeters": 1032
+  },
+  {
+    "fromQid": "Q2008806",
+    "toQid": "Q3024692",
+    "fromName": "Нефтчиляр",
+    "toName": "Кара Караев",
+    "lineQid": "Q3832656",
+    "lineName": "Зелёная линия",
+    "lineColor": "#00AB5B",
+    "distanceMeters": 1032
+  },
+  {
+    "fromQid": "Q2020145",
+    "toQid": "Q3024552",
+    "fromName": "Ази Асланов",
+    "toName": "Ахмедли",
+    "lineQid": "Q3832656",
+    "lineName": "Зелёная линия",
+    "lineColor": "#00AB5B",
+    "distanceMeters": 1338
+  },
+  {
+    "fromQid": "Q2020145",
+    "toQid": "Q3024552",
+    "fromName": "Ази Асланов",
+    "toName": "Ахмедли",
+    "lineQid": "Q3832654",
+    "lineName": "Красная линия",
+    "lineColor": "#EE1D23",
+    "distanceMeters": 1338
+  },
+  {
+    "fromQid": "Q2427287",
+    "toQid": "Q3025366",
+    "fromName": "Ичери-Шехер",
+    "toName": "Сахил",
+    "lineQid": "Q3832654",
+    "lineName": "Красная линия",
+    "lineColor": "#EE1D23",
+    "distanceMeters": 1261
+  },
+  {
+    "fromQid": "Q3024552",
+    "toQid": "Q3024561",
+    "fromName": "Ахмедли",
+    "toName": "Халглар достлугу",
+    "lineQid": "Q3832656",
+    "lineName": "Зелёная линия",
+    "lineColor": "#00AB5B",
+    "distanceMeters": 1257
+  },
+  {
+    "fromQid": "Q3024552",
+    "toQid": "Q3024561",
+    "fromName": "Ахмедли",
+    "toName": "Халглар достлугу",
+    "lineQid": "Q3832654",
+    "lineName": "Красная линия",
+    "lineColor": "#EE1D23",
+    "distanceMeters": 1257
+  },
+  {
+    "fromQid": "Q3024692",
+    "toQid": "Q3024716",
+    "fromName": "Кара Караев",
+    "toName": "Кероглу",
+    "lineQid": "Q3832654",
+    "lineName": "Красная линия",
+    "lineColor": "#EE1D23",
+    "distanceMeters": 1399
+  },
+  {
+    "fromQid": "Q3024692",
+    "toQid": "Q3024716",
+    "fromName": "Кара Караев",
+    "toName": "Кероглу",
+    "lineQid": "Q3832656",
+    "lineName": "Зелёная линия",
+    "lineColor": "#00AB5B",
+    "distanceMeters": 1399
+  },
+  {
+    "fromQid": "Q3025366",
+    "toQid": "Q3025367",
+    "fromName": "Сахил",
+    "toName": "28 Май",
+    "lineQid": "Q3832654",
+    "lineName": "Красная линия",
+    "lineColor": "#EE1D23",
+    "distanceMeters": 991
+  },
+  {
+    "fromQid": "Q3025367",
+    "toQid": "Q616786",
+    "fromName": "28 Май",
+    "toName": "Гянджлик",
+    "lineQid": "Q3832656",
+    "lineName": "Зелёная линия",
+    "lineColor": "#00AB5B",
+    "distanceMeters": 2212
+  },
+  {
+    "fromQid": "Q3025367",
+    "toQid": "Q3025411",
+    "fromName": "28 Май",
+    "toName": "Низами Гянджеви",
+    "lineQid": "Q3832656",
+    "lineName": "Зелёная линия",
+    "lineColor": "#00AB5B",
+    "distanceMeters": 1631
+  },
+  {
+    "fromQid": "Q3025367",
+    "toQid": "Q616786",
+    "fromName": "28 Май",
+    "toName": "Гянджлик",
+    "lineQid": "Q3832654",
+    "lineName": "Красная линия",
+    "lineColor": "#EE1D23",
+    "distanceMeters": 2212
+  },
+  {
+    "fromQid": "Q3025411",
+    "toQid": "Q3025421",
+    "fromName": "Низами Гянджеви",
+    "toName": "Элмляр Академиясы",
+    "lineQid": "Q3832656",
+    "lineName": "Зелёная линия",
+    "lineColor": "#00AB5B",
+    "distanceMeters": 1320
+  },
+  {
+    "fromQid": "Q3025411",
+    "toQid": "Q3025580",
+    "fromName": "Низами Гянджеви",
+    "toName": "Джафар Джаббарлы",
+    "lineQid": "Q3832656",
+    "lineName": "Зелёная линия",
+    "lineColor": "#00AB5B",
+    "distanceMeters": 1624
+  },
+  {
+    "fromQid": "Q3025421",
+    "toQid": "Q3025436",
+    "fromName": "Элмляр Академиясы",
+    "toName": "Иншаатчылар",
+    "lineQid": "Q3832656",
+    "lineName": "Зелёная линия",
+    "lineColor": "#00AB5B",
+    "distanceMeters": 1886
+  },
+  {
+    "fromQid": "Q3025436",
+    "toQid": "Q3025472",
+    "fromName": "Иншаатчылар",
+    "toName": "20 Января",
+    "lineQid": "Q3832656",
+    "lineName": "Зелёная линия",
+    "lineColor": "#00AB5B",
+    "distanceMeters": 1743
+  },
+  {
+    "fromQid": "Q3025472",
+    "toQid": "Q3025490",
+    "fromName": "20 Января",
+    "toName": "Мемар Аджеми",
+    "lineQid": "Q3832656",
+    "lineName": "Зелёная линия",
+    "lineColor": "#00AB5B",
+    "distanceMeters": 911
+  },
+  {
+    "fromQid": "Q3025490",
+    "toQid": "Q3025513",
+    "fromName": "Мемар Аджеми",
+    "toName": "Насими",
+    "lineQid": "Q3832656",
+    "lineName": "Зелёная линия",
+    "lineColor": "#00AB5B",
+    "distanceMeters": 1789
+  },
+  {
+    "fromQid": "Q3025513",
+    "toQid": "Q3025522",
+    "fromName": "Насими",
+    "toName": "Азадлыг проспекти",
+    "lineQid": "Q3832656",
+    "lineName": "Зелёная линия",
+    "lineColor": "#00AB5B",
+    "distanceMeters": 1584
+  },
+  {
+    "fromQid": "Q3025522",
+    "toQid": "Q3025554",
+    "fromName": "Азадлыг проспекти",
+    "toName": "Дарнагюль",
+    "lineQid": "Q3832656",
+    "lineName": "Зелёная линия",
+    "lineColor": "#00AB5B",
+    "distanceMeters": 1493
+  },
+  {
+    "fromQid": "Q3025580",
+    "toQid": "Q3025592",
+    "fromName": "Джафар Джаббарлы",
+    "toName": "Шах Исмаил Хатаи",
+    "lineQid": "Q3832656",
+    "lineName": "Зелёная линия",
+    "lineColor": "#00AB5B",
+    "distanceMeters": 1988
+  }
+]

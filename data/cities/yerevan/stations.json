@@ -1,0 +1,189 @@
+[
+  {
+    "wikidataId": "Q2061891",
+    "nameRu": "Барекамуцюн",
+    "nameEn": "Barekamutyun",
+    "lat": 40.197889,
+    "lng": 44.494233,
+    "openedYear": 1981,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 1 (Yerevan Metro)",
+      "линия 1 (ереванский метрополитен)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%94%D1%80%D1%83%D0%B6%D0%B1%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE,_%D0%95%D1%80%D0%B5%D0%B2%D0%B0%D0%BD)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Barekamutyun_(Yerevan_Metro)",
+    "nameLocal": "Բարեկամություն"
+  },
+  {
+    "wikidataId": "Q3473832",
+    "nameRu": "Сасунци Давид",
+    "nameEn": "David of Sasun",
+    "lat": 40.155175,
+    "lng": 44.507236,
+    "openedYear": 1981,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 1 (Yerevan Metro)",
+      "линия 1 (ереванский метрополитен)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%94%D0%B0%D0%B2%D0%B8%D0%B4_%D0%A1%D0%B0%D1%81%D1%83%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/David_of_Sasun_(Yerevan_Metro)",
+    "nameLocal": "Սասունցի Դավիթ"
+  },
+  {
+    "wikidataId": "Q3289683",
+    "nameRu": "Маршал Баграмян",
+    "nameEn": "Marshal Baghramyan",
+    "lat": 40.191694,
+    "lng": 44.505944,
+    "openedYear": 1981,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 1 (Yerevan Metro)",
+      "линия 1 (ереванский метрополитен)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BB_%D0%91%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D1%8F%D0%BD_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Marshal_Baghramyan_(Yerevan_Metro)",
+    "nameLocal": "Մարշալ Բաղրամյան"
+  },
+  {
+    "wikidataId": "Q3390443",
+    "nameRu": "Площадь Республики",
+    "nameEn": "Republic Square",
+    "lat": 40.178515,
+    "lng": 44.515628,
+    "openedYear": 1981,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 1 (Yerevan Metro)",
+      "линия 1 (ереванский метрополитен)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Republic_Square_(Yerevan_Metro)",
+    "nameLocal": "Հանրապետության հրապարակ"
+  },
+  {
+    "wikidataId": "Q3572188",
+    "nameRu": "Еритасардакан",
+    "nameEn": "Yeritasardakan",
+    "lat": 40.186944,
+    "lng": 44.521111,
+    "openedYear": 1981,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 1 (Yerevan Metro)",
+      "линия 1 (ереванский метрополитен)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%95%D1%80%D0%B8%D1%82%D0%B0%D1%81%D0%B0%D1%80%D0%B4%D0%B0%D0%BA%D0%B0%D0%BD_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Yeritasardakan_(Yerevan_Metro)",
+    "nameLocal": "Երիտասարդական"
+  },
+  {
+    "wikidataId": "Q4145969",
+    "nameRu": "Горцаранаин",
+    "nameEn": "Gortsaranain",
+    "lat": 40.1405,
+    "lng": 44.4981,
+    "openedYear": 1983,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 1 (Yerevan Metro)",
+      "линия 1 (ереванский метрополитен)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D1%86%D0%B0%D1%80%D0%B0%D0%BD%D0%B0%D0%B8%D0%BD_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Gortsaranayin_(Yerevan_Metro)",
+    "nameLocal": "Գործարանային"
+  },
+  {
+    "wikidataId": "Q2498675",
+    "nameRu": "Площадь Гарегина Нжде",
+    "nameEn": "Garegin Nzhdeh Square",
+    "lat": 40.151,
+    "lng": 44.4835,
+    "openedYear": 1987,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 1 (Yerevan Metro)",
+      "линия 1 (ереванский метрополитен)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_%D0%93%D0%B0%D1%80%D0%B5%D0%B3%D0%B8%D0%BD%D0%B0_%D0%9D%D0%B6%D0%B4%D0%B5_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Garegin_Nzhdeh_Square_(Yerevan_Metro)",
+    "nameLocal": "Գարեգին Նժդեհի հրապարակ"
+  },
+  {
+    "wikidataId": "Q3576098",
+    "nameRu": "Зоравар Андраник",
+    "nameEn": "General Andranik",
+    "lat": 40.1717,
+    "lng": 44.5133,
+    "openedYear": 1989,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 1 (Yerevan Metro)",
+      "линия 1 (ереванский метрополитен)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%97%D0%BE%D1%80%D0%B0%D0%B2%D0%B0%D1%80_%D0%90%D0%BD%D0%B4%D1%80%D0%B0%D0%BD%D0%B8%D0%BA_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/General_Andranik_(Yerevan_Metro)",
+    "nameLocal": "Զորավար Անդրանիկ"
+  },
+  {
+    "wikidataId": "Q3918517",
+    "nameRu": "Чарбах",
+    "nameEn": "Charbakh",
+    "lat": 40.140657,
+    "lng": 44.470748,
+    "openedYear": 1996,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Charbakh Branch",
+      "Ветка Чарбах"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A7%D0%B0%D1%80%D0%B1%D0%B0%D1%85_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Charbakh_(Yerevan_Metro)",
+    "nameLocal": "Չարբախ"
+  },
+  {
+    "wikidataId": "Q2828847",
+    "nameRu": "Ачапняк",
+    "nameEn": "Achapnyak",
+    "lat": 40.199917,
+    "lng": 44.479833,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 1 (Yerevan Metro)",
+      "линия 1 (ереванский метрополитен)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D1%87%D0%B0%D0%BF%D0%BD%D1%8F%D0%BA_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE)",
+    "wikipediaEn": null,
+    "nameLocal": "Աջափնյակ"
+  },
+  {
+    "wikidataId": "Q2629954",
+    "nameRu": "Шенгавит",
+    "nameEn": "Shengavit",
+    "nameLocal": "Տիմսկի շրջան",
+    "lat": 40.1536,
+    "lng": 44.4875,
+    "openedYear": 1985,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Line 1 (Yerevan Metro)",
+      "линия 1 (ереванский метрополитен)",
+      "Charbakh Branch",
+      "Ветка Чарбах"
+    ]
+  }
+]

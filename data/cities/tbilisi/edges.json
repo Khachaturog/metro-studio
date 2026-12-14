@@ -1,0 +1,242 @@
+[
+  {
+    "fromQid": "Q1184311",
+    "toQid": "Q1346764",
+    "fromName": "Делиси",
+    "toName": "Важа-Пшавела",
+    "lineQid": "Q2210273",
+    "lineName": "Сабурталинская линия",
+    "lineColor": "#77B821",
+    "distanceMeters": 1294
+  },
+  {
+    "fromQid": "Q1184311",
+    "toQid": "Q1375904",
+    "fromName": "Делиси",
+    "toName": "Медицинский университет",
+    "lineQid": "Q2210273",
+    "lineName": "Сабурталинская линия",
+    "lineColor": "#77B821",
+    "distanceMeters": 1475
+  },
+  {
+    "fromQid": "Q1210655",
+    "toQid": "Q2029321",
+    "fromName": "Дидубе",
+    "toName": "Грмагеле",
+    "lineQid": "Q340562",
+    "lineName": "Ахметели-Варкетилская линия",
+    "lineColor": "#FF0000",
+    "distanceMeters": 1924
+  },
+  {
+    "fromQid": "Q1210655",
+    "toQid": "Q653494",
+    "fromName": "Дидубе",
+    "toName": "Гоциридзе",
+    "lineQid": "Q340562",
+    "lineName": "Ахметели-Варкетилская линия",
+    "lineColor": "#FF0000",
+    "distanceMeters": 899
+  },
+  {
+    "fromQid": "Q1346764",
+    "toQid": "Q4146738",
+    "fromName": "Важа-Пшавела",
+    "toName": "Государственный университет",
+    "lineQid": "Q2210273",
+    "lineName": "Сабурталинская линия",
+    "lineColor": "#77B821",
+    "distanceMeters": 1120
+  },
+  {
+    "fromQid": "Q1375904",
+    "toQid": "Q1638726",
+    "fromName": "Медицинский университет",
+    "toName": "Текникури университети",
+    "lineQid": "Q2210273",
+    "lineName": "Сабурталинская линия",
+    "lineColor": "#77B821",
+    "distanceMeters": 1314
+  },
+  {
+    "fromQid": "Q1631672",
+    "toQid": "Q2028202",
+    "fromName": "Руставели",
+    "toName": "Тависуплебис моедани",
+    "lineQid": "Q340562",
+    "lineName": "Ахметели-Варкетилская линия",
+    "lineColor": "#FF0000",
+    "distanceMeters": 1276
+  },
+  {
+    "fromQid": "Q1631672",
+    "toQid": "Q1891659",
+    "fromName": "Руставели",
+    "toName": "Марджанишвили",
+    "lineQid": "Q340562",
+    "lineName": "Ахметели-Варкетилская линия",
+    "lineColor": "#FF0000",
+    "distanceMeters": 941
+  },
+  {
+    "fromQid": "Q1632208",
+    "toQid": "Q1750859",
+    "fromName": "Вокзальная площадь-1",
+    "toName": "Надзаладеви",
+    "lineQid": "Q340562",
+    "lineName": "Ахметели-Варкетилская линия",
+    "lineColor": "#FF0000",
+    "distanceMeters": 1161
+  },
+  {
+    "fromQid": "Q1632208",
+    "toQid": "Q1891659",
+    "fromName": "Вокзальная площадь-1",
+    "toName": "Марджанишвили",
+    "lineQid": "Q340562",
+    "lineName": "Ахметели-Варкетилская линия",
+    "lineColor": "#FF0000",
+    "distanceMeters": 1378
+  },
+  {
+    "fromQid": "Q1638726",
+    "toQid": "Q191599",
+    "fromName": "Текникури университети",
+    "toName": "Церетели",
+    "lineQid": "Q2210273",
+    "lineName": "Сабурталинская линия",
+    "lineColor": "#77B821",
+    "distanceMeters": 1195
+  },
+  {
+    "fromQid": "Q1750859",
+    "toQid": "Q653494",
+    "fromName": "Надзаладеви",
+    "toName": "Гоциридзе",
+    "lineQid": "Q340562",
+    "lineName": "Ахметели-Варкетилская линия",
+    "lineColor": "#FF0000",
+    "distanceMeters": 1522
+  },
+  {
+    "fromQid": "Q191599",
+    "toQid": "Q2211128",
+    "fromName": "Церетели",
+    "toName": "Вокзальная площадь",
+    "lineQid": "Q2210273",
+    "lineName": "Сабурталинская линия",
+    "lineColor": "#77B821",
+    "distanceMeters": 842
+  },
+  {
+    "fromQid": "Q2028202",
+    "toQid": "Q2470476",
+    "fromName": "Тависуплебис моедани",
+    "toName": "Авлабари",
+    "lineQid": "Q340562",
+    "lineName": "Ахметели-Варкетилская линия",
+    "lineColor": "#FF0000",
+    "distanceMeters": 1304
+  },
+  {
+    "fromQid": "Q2029301",
+    "toQid": "Q2029309",
+    "fromName": "Сараджишвили",
+    "toName": "Гурамишвили",
+    "lineQid": "Q340562",
+    "lineName": "Ахметели-Варкетилская линия",
+    "lineColor": "#FF0000",
+    "distanceMeters": 894
+  },
+  {
+    "fromQid": "Q2029301",
+    "toQid": "Q2469715",
+    "fromName": "Сараджишвили",
+    "toName": "Театр Ахметели",
+    "lineQid": "Q340562",
+    "lineName": "Ахметели-Варкетилская линия",
+    "lineColor": "#FF0000",
+    "distanceMeters": 1694
+  },
+  {
+    "fromQid": "Q2029309",
+    "toQid": "Q2029321",
+    "fromName": "Гурамишвили",
+    "toName": "Грмагеле",
+    "lineQid": "Q340562",
+    "lineName": "Ахметели-Варкетилская линия",
+    "lineColor": "#FF0000",
+    "distanceMeters": 1207
+  },
+  {
+    "fromQid": "Q2066652",
+    "toQid": "Q2470476",
+    "fromName": "300 Арагвели",
+    "toName": "Авлабари",
+    "lineQid": "Q340562",
+    "lineName": "Ахметели-Варкетилская линия",
+    "lineColor": "#FF0000",
+    "distanceMeters": 1120
+  },
+  {
+    "fromQid": "Q2066652",
+    "toQid": "Q3545116",
+    "fromName": "300 Арагвели",
+    "toName": "Исани",
+    "lineQid": "Q340562",
+    "lineName": "Ахметели-Варкетилская линия",
+    "lineColor": "#FF0000",
+    "distanceMeters": 1152
+  },
+  {
+    "fromQid": "Q1891659",
+    "toQid": "Q26235060",
+    "fromName": "Марджанишвили",
+    "toName": "Вокзальная площадь",
+    "lineQid": "Q340562",
+    "lineName": "Ахметели-Варкетилская линия",
+    "lineColor": "#FF0000",
+    "distanceMeters": 1498
+  },
+  {
+    "fromQid": "Q191599",
+    "toQid": "Q26235060",
+    "fromName": "Церетели",
+    "toName": "Вокзальная площадь",
+    "lineQid": "Q2210273",
+    "lineName": "Сабурталинская линия",
+    "lineColor": "#77B821",
+    "distanceMeters": 798
+  },
+  {
+    "fromQid": "Q1750859",
+    "toQid": "Q26235060",
+    "fromName": "Надзаладеви",
+    "toName": "Вокзальная площадь",
+    "lineQid": "Q340562",
+    "lineName": "Ахметели-Варкетилская линия",
+    "lineColor": "#FF0000",
+    "distanceMeters": 1054
+  },
+  {
+    "fromQid": "Q3545105",
+    "toQid": "Q3545116",
+    "fromName": "Самгори",
+    "toName": "Исани",
+    "lineQid": "Q340562",
+    "lineName": "Ахметели-Варкетилская линия",
+    "lineColor": "#FF0000",
+    "distanceMeters": 1130
+  },
+  {
+    "fromQid": "Q3545105",
+    "toQid": "Q3648856",
+    "fromName": "Самгори",
+    "toName": "Варкетили",
+    "lineQid": "Q340562",
+    "lineName": "Ахметели-Варкетилская линия",
+    "lineColor": "#FF0000",
+    "distanceMeters": 1428
+  }
+]

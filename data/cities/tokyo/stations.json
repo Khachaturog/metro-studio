@@ -1,0 +1,2151 @@
+[
+  {
+    "wikidataId": "Q801234",
+    "nameRu": "Накано",
+    "nameEn": "Nakano Station",
+    "lat": 35.705833,
+    "lng": 139.665556,
+    "openedYear": 1889,
+    "annualRidership": 53696245,
+    "dailyRidership": 147113,
+    "lines": [
+      "Chūō Main Line",
+      "Tōzai Line",
+      "Линия Тодзай",
+      "Линия Тюо"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D0%BA%D0%B0%D0%BD%D0%BE_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F,_%D0%A2%D0%BE%D0%BA%D0%B8%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Nakano_Station_(Tokyo)",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "中野駅"
+  },
+  {
+    "wikidataId": "Q801017",
+    "nameRu": "Кинситё (станция)",
+    "nameEn": "Kinshichō Station",
+    "lat": 35.696,
+    "lng": 139.814,
+    "openedYear": 1894,
+    "annualRidership": 39572935,
+    "dailyRidership": 108419,
+    "lines": [
+      "Hanzōmon Line",
+      "Sōbu Main Line",
+      "Линия Собу",
+      "Линия Хандзомон"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B8%D0%BD%D1%81%D0%B8%D1%82%D1%91_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kinshich%C5%8D_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "錦糸町駅"
+  },
+  {
+    "wikidataId": "Q801654",
+    "nameRu": "Ёцуя (станция)",
+    "nameEn": "Yotsuya Station",
+    "lat": 35.686111,
+    "lng": 139.730556,
+    "openedYear": 1894,
+    "annualRidership": 44698265,
+    "dailyRidership": 122461,
+    "lines": [
+      "Chūō Main Line",
+      "Marunouchi Line",
+      "Namboku Line",
+      "Линия Маруноути",
+      "Линия Намбоку",
+      "Линия Тюо"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%81%D1%86%D1%83%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Yotsuya_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "四ツ谷駅"
+  },
+  {
+    "wikidataId": "Q80570",
+    "nameRu": "Минами-Сэндзю",
+    "nameEn": "Minami-Senju Station",
+    "lat": 35.7332,
+    "lng": 139.7993,
+    "openedYear": 1896,
+    "annualRidership": 12258525,
+    "dailyRidership": 33585,
+    "lines": [
+      "Hibiya Line",
+      "Jōban Line",
+      "Tsukuba Express",
+      "Линия Дзёбан",
+      "Линия Хибия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BD%D0%B0%D0%BC%D0%B8-%D0%A1%D1%8D%D0%BD%D0%B4%D0%B7%D1%8E_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Minami-Senju_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "南千住駅"
+  },
+  {
+    "wikidataId": "Q801389",
+    "nameRu": "Рёгоку (станция)",
+    "nameEn": "Ryōgoku Station",
+    "lat": 35.695739,
+    "lng": 139.793956,
+    "openedYear": 1904,
+    "annualRidership": 12526070,
+    "dailyRidership": 34318,
+    "lines": [
+      "Sōbu Main Line",
+      "Toei Ōedo Line",
+      "Линия Оэдо (Toei)",
+      "Линия Собу"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A0%D1%91%D0%B3%D0%BE%D0%BA%D1%83_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ry%C5%8Dgoku_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "両国駅"
+  },
+  {
+    "wikidataId": "Q801496",
+    "nameRu": "Суйдобаси (станция)",
+    "nameEn": "Suidōbashi Station",
+    "lat": 35.702,
+    "lng": 139.754,
+    "openedYear": 1906,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Chūō Main Line",
+      "Mita Line",
+      "Линия Мита",
+      "Линия Тюо"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D0%B9%D0%B4%D0%BE%D0%B1%D0%B0%D1%81%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Suid%C5%8Dbashi_Station",
+    "nameLocal": "水道橋駅"
+  },
+  {
+    "wikidataId": "Q80545",
+    "nameRu": "Осиагэ",
+    "nameEn": "Oshiage Station",
+    "lat": 35.71075,
+    "lng": 139.812889,
+    "openedYear": 1912,
+    "annualRidership": 152279460,
+    "dailyRidership": 417204,
+    "lines": [
+      "Asakusa Line",
+      "Hanzōmon Line",
+      "Keisei Oshiage Line",
+      "Tōbu Isesaki Line",
+      "Линия Асакуса (Toei)",
+      "Линия Осиагэ"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9E%D1%81%D0%B8%D0%B0%D0%B3%D1%8D_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Oshiage_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro (FY2025) + Toei Subway (FY2024)",
+    "nameLocal": "押上駅"
+  },
+  {
+    "wikidataId": "Q800405",
+    "nameRu": "Асакуса",
+    "nameEn": "Asakusa Station",
+    "lat": 35.711944,
+    "lng": 139.798333,
+    "openedYear": 1927,
+    "annualRidership": 39783905,
+    "dailyRidership": 108997,
+    "lines": [
+      "Asakusa Line",
+      "Ginza Line",
+      "Tōbu Isesaki Line",
+      "Линия Асакуса (Toei)",
+      "Линия Гиндза"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D1%81%D0%B0%D0%BA%D1%83%D1%81%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Asakusa_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "浅草駅"
+  },
+  {
+    "wikidataId": "Q1132605",
+    "nameRu": "Нака-Мэгуро",
+    "nameEn": "Naka-Meguro Station",
+    "lat": 35.644306,
+    "lng": 139.699186,
+    "openedYear": 1927,
+    "annualRidership": 77100410,
+    "dailyRidership": 211234,
+    "lines": [
+      "Hibiya Line",
+      "Tōkyū Tōyoko Line",
+      "Линия Тоёко",
+      "Линия Хибия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D0%BA%D0%B0-%D0%9C%D1%8D%D0%B3%D1%83%D1%80%D0%BE_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Naka-Meguro_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "中目黒駅"
+  },
+  {
+    "wikidataId": "Q1040875",
+    "nameRu": "Наканобу",
+    "nameEn": "Nakanobu Station",
+    "lat": 35.605833,
+    "lng": 139.712778,
+    "openedYear": 1927,
+    "annualRidership": 10184595,
+    "dailyRidership": 27903,
+    "lines": [
+      "Asakusa Line",
+      "Tōkyū Ōimachi Line",
+      "Линия Асакуса (Toei)",
+      "Линия Оимати (Токю)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D0%BA%D0%B0%D0%BD%D0%BE%D0%B1%D1%83_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Nakanobu_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "中延駅"
+  },
+  {
+    "wikidataId": "Q1131825",
+    "nameRu": "Ёёги-Уэхара",
+    "nameEn": "Yoyogi-Uehara Station",
+    "lat": 35.669028,
+    "lng": 139.679722,
+    "openedYear": 1927,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Chiyoda Line",
+      "Odakyū Odawara Line",
+      "Линия Одавара",
+      "Линия Тиёда (Tokyo Metro)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%81%D1%91%D0%B3%D0%B8-%D0%A3%D1%8D%D1%85%D0%B0%D1%80%D0%B0",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Yoyogi-Uehara_Station",
+    "nameLocal": "代々木上原駅"
+  },
+  {
+    "wikidataId": "Q800404",
+    "nameRu": "Асакусабаси (станция)",
+    "nameEn": "Asakusabashi Station",
+    "lat": 35.697,
+    "lng": 139.786,
+    "openedYear": 1932,
+    "annualRidership": 21909125,
+    "dailyRidership": 60025,
+    "lines": [
+      "Asakusa Line",
+      "Sōbu Main Line",
+      "Линия Асакуса (Toei)",
+      "Линия Собу"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D1%81%D0%B0%D0%BA%D1%83%D1%81%D0%B0%D0%B1%D0%B0%D1%81%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Asakusabashi_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "浅草橋駅"
+  },
+  {
+    "wikidataId": "Q124291116",
+    "nameRu": "Tokyu Railways and Tokyo Metro Shibuya Station",
+    "nameEn": "Tokyu Railways and Tokyo Metro Shibuya Station",
+    "lat": 35.659055,
+    "lng": 139.703529,
+    "openedYear": 1938,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Fukutoshin Line",
+      "Ginza Line",
+      "Hanzōmon Line",
+      "Tōkyū Den'en-Toshi Line",
+      "Tōkyū Tōyoko Line",
+      "Линия Гиндза"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "東急電鉄・東京メトロ渋谷駅"
+  },
+  {
+    "wikidataId": "Q390691",
+    "nameRu": "Аясэ",
+    "nameEn": "Ayase Station",
+    "lat": 35.762222,
+    "lng": 139.825,
+    "openedYear": 1943,
+    "annualRidership": 143431860,
+    "dailyRidership": 392964,
+    "lines": [
+      "Chiyoda Line",
+      "Jōban Line",
+      "Линия Дзёбан",
+      "Линия Тиёда (Tokyo Metro)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D1%8F%D1%81%D1%8D_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ayase_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "綾瀬駅"
+  },
+  {
+    "wikidataId": "Q1156432",
+    "nameRu": "Коракуэн",
+    "nameEn": "Kōrakuen Station",
+    "lat": 35.707339,
+    "lng": 139.751303,
+    "openedYear": 1954,
+    "annualRidership": 39275460,
+    "dailyRidership": 107604,
+    "lines": [
+      "Marunouchi Line",
+      "Namboku Line",
+      "Линия Маруноути",
+      "Линия Намбоку"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%80%D0%B0%D0%BA%D1%83%D1%8D%D0%BD_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/K%C5%8Drakuen_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "後楽園駅"
+  },
+  {
+    "wikidataId": "Q1078367",
+    "nameRu": "Мёгадани",
+    "nameEn": "Myōgadani Station",
+    "lat": 35.717275,
+    "lng": 139.736906,
+    "openedYear": 1954,
+    "annualRidership": 29181020,
+    "dailyRidership": 79948,
+    "lines": [
+      "Marunouchi Line",
+      "Линия Маруноути"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D1%91%D0%B3%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/My%C5%8Dgadani_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "茗荷谷駅"
+  },
+  {
+    "wikidataId": "Q910813",
+    "nameRu": "Хондзё-Адзумабаси",
+    "nameEn": "Honjo-azumabashi Station",
+    "lat": 35.7086,
+    "lng": 139.804653,
+    "openedYear": 1960,
+    "annualRidership": 7840930,
+    "dailyRidership": 21482,
+    "lines": [
+      "Asakusa Line",
+      "Линия Асакуса (Toei)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A5%D0%BE%D0%BD%D0%B4%D0%B7%D1%91-%D0%90%D0%B4%D0%B7%D1%83%D0%BC%D0%B0%D0%B1%D0%B0%D1%81%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Honjo-azumabashi_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "本所吾妻橋駅"
+  },
+  {
+    "wikidataId": "Q112348",
+    "nameRu": "Курамаэ",
+    "nameEn": "Kuramae Station",
+    "lat": 35.703,
+    "lng": 139.7911,
+    "openedYear": 1960,
+    "annualRidership": 29313515,
+    "dailyRidership": 80311,
+    "lines": [
+      "Asakusa Line",
+      "Toei Ōedo Line",
+      "Линия Асакуса (Toei)",
+      "Линия Оэдо (Toei)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D1%80%D0%B0%D0%BC%D0%B0%D1%8D_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kuramae_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "蔵前駅"
+  },
+  {
+    "wikidataId": "Q906172",
+    "nameRu": "Хигаси-Нихонбаси",
+    "nameEn": "Higashi-Nihonbashi Station",
+    "lat": 35.692,
+    "lng": 139.7847,
+    "openedYear": 1962,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Asakusa Line",
+      "Линия Асакуса (Toei)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B8%D0%B3%D0%B0%D1%81%D0%B8-%D0%9D%D0%B8%D1%85%D0%BE%D0%BC%D0%B1%D0%B0%D1%81%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Higashi-nihombashi_Station",
+    "nameLocal": "東日本橋駅"
+  },
+  {
+    "wikidataId": "Q1073008",
+    "nameRu": "Хаттёбори",
+    "nameEn": "Hatchōbori Station",
+    "lat": 35.674583,
+    "lng": 139.777778,
+    "openedYear": 1963,
+    "annualRidership": 38110015,
+    "dailyRidership": 104411,
+    "lines": [
+      "Hibiya Line",
+      "Keiyō Line",
+      "Линия Кэйё",
+      "Линия Хибия"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D1%82%D1%82%D1%91%D0%B1%D0%BE%D1%80%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F,_%D0%A2%D0%BE%D0%BA%D0%B8%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hatch%C5%8Dbori_Station_(Tokyo)",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "八丁堀駅"
+  },
+  {
+    "wikidataId": "Q1040938",
+    "nameRu": "Такаратё",
+    "nameEn": "Takarachō Station",
+    "lat": 35.675453,
+    "lng": 139.7719,
+    "openedYear": 1963,
+    "annualRidership": 11323030,
+    "dailyRidership": 31022,
+    "lines": [
+      "Asakusa Line",
+      "Линия Асакуса (Toei)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D0%BA%D0%B0%D1%80%D0%B0%D1%82%D1%91_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Takarach%C5%8D_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "宝町駅"
+  },
+  {
+    "wikidataId": "Q1038786",
+    "nameRu": "Хасунэ",
+    "nameEn": "Hasune Station",
+    "lat": 35.784167,
+    "lng": 139.679028,
+    "openedYear": 1968,
+    "annualRidership": 7067495,
+    "dailyRidership": 19363,
+    "lines": [
+      "Mita Line",
+      "Линия Мита"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D1%81%D1%83%D0%BD%D1%8D_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hasune_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "蓮根駅"
+  },
+  {
+    "wikidataId": "Q1073933",
+    "nameRu": "Итабаси-Хонтё",
+    "nameEn": "Itabashi-honchō Station",
+    "lat": 35.761333,
+    "lng": 139.705556,
+    "openedYear": 1968,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Mita Line",
+      "Линия Мита"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%98%D1%82%D0%B0%D0%B1%D0%B0%D1%81%D0%B8-%D0%A5%D0%BE%D0%BD%D1%82%D1%91_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Itabashihoncho_Station",
+    "nameLocal": "板橋本町駅"
+  },
+  {
+    "wikidataId": "Q1039760",
+    "nameRu": "Итабаси-Куякусёмаэ",
+    "nameEn": "Itabashi-kuyakushomae Station",
+    "lat": 35.751389,
+    "lng": 139.710083,
+    "openedYear": 1968,
+    "annualRidership": 12962610,
+    "dailyRidership": 35514,
+    "lines": [
+      "Mita Line",
+      "Линия Мита"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%98%D1%82%D0%B0%D0%B1%D0%B0%D1%81%D0%B8-%D0%9A%D1%83%D1%8F%D0%BA%D1%83%D1%81%D1%91%D0%BC%D0%B0%D1%8D_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Itabashikuyakushomae_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "板橋区役所前駅"
+  },
+  {
+    "wikidataId": "Q1040904",
+    "nameRu": "Магомэ",
+    "nameEn": "Magome Station",
+    "lat": 35.5963,
+    "lng": 139.7119,
+    "openedYear": 1968,
+    "annualRidership": 9616290,
+    "dailyRidership": 26346,
+    "lines": [
+      "Asakusa Line",
+      "Линия Асакуса (Toei)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%B3%D0%BE%D0%BC%D1%8D_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Magome_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "馬込駅"
+  },
+  {
+    "wikidataId": "Q905732",
+    "nameRu": "Мита",
+    "nameEn": "Mita Station",
+    "lat": 35.648172,
+    "lng": 139.748806,
+    "openedYear": 1968,
+    "annualRidership": 77617980,
+    "dailyRidership": 212652,
+    "lines": [
+      "Asakusa Line",
+      "Mita Line",
+      "Линия Асакуса (Toei)",
+      "Линия Мита"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D1%82%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Mita_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "三田駅"
+  },
+  {
+    "wikidataId": "Q1039257",
+    "nameRu": "Мотохасунума",
+    "nameEn": "Motohasunuma Station",
+    "lat": 35.76875,
+    "lng": 139.702278,
+    "openedYear": 1968,
+    "annualRidership": 9194350,
+    "dailyRidership": 25190,
+    "lines": [
+      "Mita Line",
+      "Линия Мита"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%82%D0%BE%D1%85%D0%B0%D1%81%D1%83%D0%BD%D1%83%D0%BC%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Motohasunuma_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "本蓮沼駅"
+  },
+  {
+    "wikidataId": "Q1039887",
+    "nameRu": "Ниси-Сугамо",
+    "nameEn": "Nishi-Sugamo Station",
+    "lat": 35.7435,
+    "lng": 139.729,
+    "openedYear": 1968,
+    "annualRidership": 32159420,
+    "dailyRidership": 88108,
+    "lines": [
+      "Mita Line",
+      "Линия Мита"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D1%81%D0%B8-%D0%A1%D1%83%D0%B3%D0%B0%D0%BC%D0%BE_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Nishi-sugamo_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "西巣鴨駅"
+  },
+  {
+    "wikidataId": "Q1038919",
+    "nameRu": "Ниси-Магомэ",
+    "nameEn": "Nishi-magome Station",
+    "lat": 35.586861,
+    "lng": 139.705944,
+    "openedYear": 1968,
+    "annualRidership": 15927140,
+    "dailyRidership": 43636,
+    "lines": [
+      "Asakusa Line",
+      "Линия Асакуса (Toei)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D1%81%D0%B8-%D0%9C%D0%B0%D0%B3%D0%BE%D0%BC%D1%8D_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Nishi-magome_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "西馬込駅"
+  },
+  {
+    "wikidataId": "Q1039896",
+    "nameRu": "Нисидай",
+    "nameEn": "Nishidai Station",
+    "lat": 35.786944,
+    "lng": 139.673972,
+    "openedYear": 1968,
+    "annualRidership": 9345825,
+    "dailyRidership": 25605,
+    "lines": [
+      "Mita Line",
+      "Линия Мита"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D1%81%D0%B8%D0%B4%D0%B0%D0%B9_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Nishidai_Station_(Tokyo)",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "西台駅"
+  },
+  {
+    "wikidataId": "Q1039780",
+    "nameRu": "Симура-Сакауэ",
+    "nameEn": "Shimura-sakaue Station",
+    "lat": 35.775778,
+    "lng": 139.695417,
+    "openedYear": 1968,
+    "annualRidership": 11004750,
+    "dailyRidership": 30150,
+    "lines": [
+      "Mita Line",
+      "Линия Мита"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BC%D1%83%D1%80%D0%B0-%D0%A1%D0%B0%D0%BA%D0%B0%D1%83%D1%8D_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Shimura-sakaue_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "志村坂上駅"
+  },
+  {
+    "wikidataId": "Q1039149",
+    "nameRu": "Симура-Сантёмэ",
+    "nameEn": "Shimura-sanchōme Station",
+    "lat": 35.7775,
+    "lng": 139.685889,
+    "openedYear": 1968,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Mita Line",
+      "Линия Мита"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BC%D1%83%D1%80%D0%B0-%D0%A1%D0%B0%D0%BD%D1%82%D1%91%D0%BC%D1%8D_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Shimura-sanchome_Station",
+    "nameLocal": "志村三丁目駅"
+  },
+  {
+    "wikidataId": "Q1039904",
+    "nameRu": "Син-Итабаси",
+    "nameEn": "Shin-Itabashi Station",
+    "lat": 35.748778,
+    "lng": 139.719611,
+    "openedYear": 1968,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Mita Line",
+      "Линия Мита"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD-%D0%98%D1%82%D0%B0%D0%B1%D0%B0%D1%81%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Shin-itabashi_Station",
+    "nameLocal": "新板橋駅"
+  },
+  {
+    "wikidataId": "Q1040769",
+    "nameRu": "Таканавадай",
+    "nameEn": "Takanawadai Station",
+    "lat": 35.6318,
+    "lng": 139.7303,
+    "openedYear": 1968,
+    "annualRidership": 5098685,
+    "dailyRidership": 13969,
+    "lines": [
+      "Asakusa Line",
+      "Линия Асакуса (Toei)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D0%BA%D0%B0%D0%BD%D0%B0%D0%B2%D0%B0%D0%B4%D0%B0%D0%B9_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Takanawadai_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "高輪台駅"
+  },
+  {
+    "wikidataId": "Q1038971",
+    "nameRu": "Такасимадайра",
+    "nameEn": "Takashimadaira Station",
+    "lat": 35.788611,
+    "lng": 139.661167,
+    "openedYear": 1968,
+    "annualRidership": 10142985,
+    "dailyRidership": 27789,
+    "lines": [
+      "Mita Line",
+      "Линия Мита"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D0%BA%D0%B0%D1%81%D0%B8%D0%BC%D0%B0%D0%B4%D0%B0%D0%B9%D1%80%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Takashimadaira_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "高島平駅"
+  },
+  {
+    "wikidataId": "Q1040884",
+    "nameRu": "Тогоси",
+    "nameEn": "Togoshi Station",
+    "lat": 35.614722,
+    "lng": 139.716417,
+    "openedYear": 1968,
+    "annualRidership": 7774135,
+    "dailyRidership": 21299,
+    "lines": [
+      "Asakusa Line",
+      "Линия Асакуса (Toei)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D0%B3%D0%BE%D1%81%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Togoshi_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "戸越駅"
+  },
+  {
+    "wikidataId": "Q126762",
+    "nameRu": "Касай",
+    "nameEn": "Kasai Station",
+    "lat": 35.663611,
+    "lng": 139.872694,
+    "openedYear": 1969,
+    "annualRidership": 36852590,
+    "dailyRidership": 100966,
+    "lines": [
+      "Tōzai Line",
+      "Линия Тодзай"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%81%D0%B0%D0%B9_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kasai_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "葛西駅"
+  },
+  {
+    "wikidataId": "Q390694",
+    "nameRu": "Юсима",
+    "nameEn": "Yushima Station",
+    "lat": 35.708,
+    "lng": 139.77,
+    "openedYear": 1969,
+    "annualRidership": 14491960,
+    "dailyRidership": 39704,
+    "lines": [
+      "Chiyoda Line",
+      "Линия Тиёда (Tokyo Metro)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%AE%D1%81%D0%B8%D0%BC%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F,_%D0%A2%D0%BE%D0%BA%D0%B8%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Yushima_Station_(Tokyo)",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "湯島駅"
+  },
+  {
+    "wikidataId": "Q390676",
+    "nameRu": "Нидзюбаси-маэ",
+    "nameEn": "Nijūbashimae Station",
+    "lat": 35.680322,
+    "lng": 139.761714,
+    "openedYear": 1971,
+    "annualRidership": 13893725,
+    "dailyRidership": 38065,
+    "lines": [
+      "Chiyoda Line",
+      "Линия Тиёда (Tokyo Metro)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D0%B4%D0%B7%D1%8E%D0%B1%D0%B0%D1%81%D0%B8-%D0%BC%D0%B0%D1%8D_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Nij%C5%ABbashimae_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "二重橋前駅"
+  },
+  {
+    "wikidataId": "Q1042002",
+    "nameRu": "Акасака",
+    "nameEn": "Akasaka Station",
+    "lat": 35.672363,
+    "lng": 139.736534,
+    "openedYear": 1972,
+    "annualRidership": 29365345,
+    "dailyRidership": 80453,
+    "lines": [
+      "Chiyoda Line",
+      "Линия Тиёда (Tokyo Metro)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D0%BA%D0%B0%D1%81%D0%B0%D0%BA%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F,_%D0%A2%D0%BE%D0%BA%D0%B8%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Akasaka_Station_(Tokyo)",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "赤坂駅"
+  },
+  {
+    "wikidataId": "Q1039879",
+    "nameRu": "Хакусан",
+    "nameEn": "Hakusan Station",
+    "lat": 35.72133,
+    "lng": 139.752078,
+    "openedYear": 1972,
+    "annualRidership": 17661620,
+    "dailyRidership": 48388,
+    "lines": [
+      "Mita Line",
+      "Линия Мита"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D0%BA%D1%83%D1%81%D0%B0%D0%BD_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F,_%D0%A2%D0%BE%D0%BA%D0%B8%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hakusan_Station_(Tokyo)",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "白山駅"
+  },
+  {
+    "wikidataId": "Q347791",
+    "nameRu": "Ногидзака",
+    "nameEn": "Nogizaka Station",
+    "lat": 35.666536,
+    "lng": 139.726186,
+    "openedYear": 1972,
+    "annualRidership": 14255805,
+    "dailyRidership": 39057,
+    "lines": [
+      "Chiyoda Line",
+      "Линия Тиёда (Tokyo Metro)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D0%B3%D0%B8%D0%B4%D0%B7%D0%B0%D0%BA%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Nogizaka_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "乃木坂駅"
+  },
+  {
+    "wikidataId": "Q1039142",
+    "nameRu": "Сэнгоку",
+    "nameEn": "Sengoku Station",
+    "lat": 35.7281,
+    "lng": 139.745,
+    "openedYear": 1972,
+    "annualRidership": 11425960,
+    "dailyRidership": 31304,
+    "lines": [
+      "Mita Line",
+      "Линия Мита"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D1%8D%D0%BD%D0%B3%D0%BE%D0%BA%D1%83_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Sengoku_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "千石駅"
+  },
+  {
+    "wikidataId": "Q347796",
+    "nameRu": "Ёёги-Коэн",
+    "nameEn": "Yoyogi-Kōen Station",
+    "lat": 35.668944,
+    "lng": 139.691328,
+    "openedYear": 1972,
+    "annualRidership": 10763120,
+    "dailyRidership": 29488,
+    "lines": [
+      "Chiyoda Line",
+      "Линия Тиёда (Tokyo Metro)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%81%D1%91%D0%B3%D0%B8-%D0%9A%D0%BE%D1%8D%D0%BD_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Yoyogi-koen_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "代々木公園駅"
+  },
+  {
+    "wikidataId": "Q1039085",
+    "nameRu": "Онаримон",
+    "nameEn": "Onarimon Station",
+    "lat": 35.6614,
+    "lng": 139.7515,
+    "openedYear": 1973,
+    "annualRidership": 15778950,
+    "dailyRidership": 43230,
+    "lines": [
+      "Mita Line",
+      "Линия Мита"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BD%D0%B0%D1%80%D0%B8%D0%BC%D0%BE%D0%BD_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Onarimon_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "御成門駅"
+  },
+  {
+    "wikidataId": "Q905609",
+    "nameRu": "Сиба-Коэн",
+    "nameEn": "Shibakōen Station",
+    "lat": 35.6543,
+    "lng": 139.7499,
+    "openedYear": 1973,
+    "annualRidership": 10228395,
+    "dailyRidership": 28023,
+    "lines": [
+      "Mita Line",
+      "Линия Мита"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%B1%D0%B0-%D0%9A%D0%BE%D1%8D%D0%BD_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Shibakoen_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "芝公園駅"
+  },
+  {
+    "wikidataId": "Q1038948",
+    "nameRu": "Утисайваитё",
+    "nameEn": "Uchisaiwaichō Station",
+    "lat": 35.6696,
+    "lng": 139.756,
+    "openedYear": 1973,
+    "annualRidership": 13879125,
+    "dailyRidership": 38025,
+    "lines": [
+      "Mita Line",
+      "Линия Мита"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A3%D1%82%D0%B8%D1%81%D0%B0%D0%B9%D0%B2%D0%B0%D0%B8%D1%82%D1%91_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Uchisaiwaicho_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "内幸町駅"
+  },
+  {
+    "wikidataId": "Q331929",
+    "nameRu": "Эдогавабаси",
+    "nameEn": "Edogawabashi Station",
+    "lat": 35.709481,
+    "lng": 139.733539,
+    "openedYear": 1974,
+    "annualRidership": 18346360,
+    "dailyRidership": 50264,
+    "lines": [
+      "Yūrakuchō Line",
+      "Линия Юракутё"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%AD%D0%B4%D0%BE%D0%B3%D0%B0%D0%B2%D0%B0%D0%B1%D0%B0%D1%81%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Edogawabashi_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "江戸川橋駅"
+  },
+  {
+    "wikidataId": "Q331185",
+    "nameRu": "Гиндза-Иттёмэ",
+    "nameEn": "Ginza-itchōme Station",
+    "lat": 35.674346,
+    "lng": 139.767047,
+    "openedYear": 1974,
+    "annualRidership": 12667325,
+    "dailyRidership": 34705,
+    "lines": [
+      "Yūrakuchō Line",
+      "Линия Юракутё"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%BD%D0%B4%D0%B7%D0%B0-%D0%98%D1%82%D1%82%D1%91%D0%BC%D1%8D_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ginza-itch%C5%8Dme_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "銀座一丁目駅"
+  },
+  {
+    "wikidataId": "Q331941",
+    "nameRu": "Гококудзи",
+    "nameEn": "Gokokuji Station",
+    "lat": 35.718992,
+    "lng": 139.727572,
+    "openedYear": 1974,
+    "annualRidership": 14993105,
+    "dailyRidership": 41077,
+    "lines": [
+      "Yūrakuchō Line",
+      "Линия Юракутё"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%BA%D0%BE%D0%BA%D1%83%D0%B4%D0%B7%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Gokokuji_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "護国寺駅"
+  },
+  {
+    "wikidataId": "Q331193",
+    "nameRu": "Хигаси-Икэбукуро",
+    "nameEn": "Higashi-Ikebukuro Station",
+    "lat": 35.725228,
+    "lng": 139.720194,
+    "openedYear": 1974,
+    "annualRidership": 17010825,
+    "dailyRidership": 46605,
+    "lines": [
+      "Yūrakuchō Line",
+      "Линия Юракутё"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B8%D0%B3%D0%B0%D1%81%D0%B8-%D0%98%D0%BA%D1%8D%D0%B1%D1%83%D0%BA%D1%83%D1%80%D0%BE_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Higashi-ikebukuro_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "東池袋駅"
+  },
+  {
+    "wikidataId": "Q109577534",
+    "nameRu": "Ichigaya Station",
+    "nameEn": "Ichigaya Station",
+    "lat": 35.691389,
+    "lng": 139.73625,
+    "openedYear": 1974,
+    "annualRidership": 83276575,
+    "dailyRidership": 228155,
+    "lines": [
+      "Yūrakuchō Line",
+      "Линия Юракутё"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro (FY2025) + Toei Subway (FY2024)",
+    "nameLocal": "東京メトロ有楽町線市ケ谷駅"
+  },
+  {
+    "wikidataId": "Q331948",
+    "nameRu": "Кодзимати",
+    "nameEn": "Kōjimachi Station",
+    "lat": 35.683933,
+    "lng": 139.737683,
+    "openedYear": 1974,
+    "annualRidership": 21301035,
+    "dailyRidership": 58359,
+    "lines": [
+      "Yūrakuchō Line",
+      "Линия Юракутё"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%B4%D0%B7%D0%B8%D0%BC%D0%B0%D1%82%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/K%C5%8Djimachi_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "麹町駅"
+  },
+  {
+    "wikidataId": "Q277196",
+    "nameRu": "Сакурадамон",
+    "nameEn": "Sakuradamon Station",
+    "lat": 35.677353,
+    "lng": 139.751775,
+    "openedYear": 1974,
+    "annualRidership": 4803400,
+    "dailyRidership": 13160,
+    "lines": [
+      "Yūrakuchō Line",
+      "Линия Юракутё"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BA%D1%83%D1%80%D0%B0%D0%B4%D0%B0%D0%BC%D0%BE%D0%BD_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Sakuradamon_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "桜田門駅"
+  },
+  {
+    "wikidataId": "Q1039288",
+    "nameRu": "Ниси-Такасимадайра",
+    "nameEn": "Nishi-Takashimadaira Station",
+    "lat": 35.791667,
+    "lng": 139.645833,
+    "openedYear": 1976,
+    "annualRidership": 4734050,
+    "dailyRidership": 12970,
+    "lines": [
+      "Mita Line",
+      "Линия Мита"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D1%81%D0%B8-%D0%A2%D0%B0%D0%BA%D0%B0%D1%81%D0%B8%D0%BC%D0%B0%D0%B4%D0%B0%D0%B9%D1%80%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Nishi-takashimadaira_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "西高島平駅"
+  },
+  {
+    "wikidataId": "Q1039572",
+    "nameRu": "Син-Такасимадайра",
+    "nameEn": "Shin-Takashimadaira Station",
+    "lat": 35.790278,
+    "lng": 139.65425,
+    "openedYear": 1976,
+    "annualRidership": 10142985,
+    "dailyRidership": 27789,
+    "lines": [
+      "Mita Line",
+      "Линия Мита"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD-%D0%A2%D0%B0%D0%BA%D0%B0%D1%81%D0%B8%D0%BC%D0%B0%D0%B4%D0%B0%D0%B9%D1%80%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Shin-takashimadaira_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "新高島平駅"
+  },
+  {
+    "wikidataId": "Q908010",
+    "nameRu": "Хигаси-Одзима",
+    "nameEn": "Higashi-ōjima Station",
+    "lat": 35.689722,
+    "lng": 139.847806,
+    "openedYear": 1978,
+    "annualRidership": 11104760,
+    "dailyRidership": 30424,
+    "lines": [
+      "Shinjuku Line",
+      "Линия Синдзюку"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B8%D0%B3%D0%B0%D1%81%D0%B8-%D0%9E%D0%B4%D0%B7%D0%B8%D0%BC%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Higashi-ojima_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "東大島駅"
+  },
+  {
+    "wikidataId": "Q1040951",
+    "nameRu": "Кита-Аясэ",
+    "nameEn": "Kita-Ayase Station",
+    "lat": 35.776944,
+    "lng": 139.832083,
+    "openedYear": 1979,
+    "annualRidership": 17052070,
+    "dailyRidership": 46718,
+    "lines": [
+      "Chiyoda Line",
+      "Линия Тиёда (Tokyo Metro)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B8%D1%82%D0%B0-%D0%90%D1%8F%D1%81%D1%8D_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kita-Ayase_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "北綾瀬駅"
+  },
+  {
+    "wikidataId": "Q126768",
+    "nameRu": "Ниси-Касай",
+    "nameEn": "Nishi-Kasai Station",
+    "lat": 35.664583,
+    "lng": 139.859361,
+    "openedYear": 1979,
+    "annualRidership": 36852590,
+    "dailyRidership": 100966,
+    "lines": [
+      "Tōzai Line",
+      "Линия Тодзай"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D1%81%D0%B8-%D0%9A%D0%B0%D1%81%D0%B0%D0%B9_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Nishi-Kasai_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "西葛西駅"
+  },
+  {
+    "wikidataId": "Q332002",
+    "nameRu": "Синтомитё",
+    "nameEn": "Shintomichō Station",
+    "lat": 35.670458,
+    "lng": 139.773723,
+    "openedYear": 1980,
+    "annualRidership": 13507190,
+    "dailyRidership": 37006,
+    "lines": [
+      "Yūrakuchō Line",
+      "Линия Юракутё"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD%D1%82%D0%BE%D0%BC%D0%B8%D1%82%D1%91_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F,_%D0%A2%D0%BE%D0%BA%D0%B8%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Shintomich%C5%8D_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "新富町駅"
+  },
+  {
+    "wikidataId": "Q80551",
+    "nameRu": "Хандзомон",
+    "nameEn": "Hanzōmon Station",
+    "lat": 35.685692,
+    "lng": 139.741657,
+    "openedYear": 1982,
+    "annualRidership": 27794020,
+    "dailyRidership": 76148,
+    "lines": [
+      "Hanzōmon Line",
+      "Линия Хандзомон"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B0%D0%BD%D0%B4%D0%B7%D0%BE%D0%BC%D0%BE%D0%BD_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hanz%C5%8Dmon_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "半蔵門駅"
+  },
+  {
+    "wikidataId": "Q80412",
+    "nameRu": "Тикатэцу-Акацука",
+    "nameEn": "Chikatetsu-Akatsuka Station",
+    "lat": 35.769944,
+    "lng": 139.644053,
+    "openedYear": 1983,
+    "annualRidership": 14978870,
+    "dailyRidership": 41038,
+    "lines": [
+      "Yūrakuchō Line",
+      "Линия Юракутё"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B8%D0%BA%D0%B0%D1%82%D1%8D%D1%86%D1%83-%D0%90%D0%BA%D0%B0%D1%86%D1%83%D0%BA%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Chikatetsu-akatsuka_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "地下鉄赤塚駅"
+  },
+  {
+    "wikidataId": "Q80506",
+    "nameRu": "Тикатэцу-Наримасу",
+    "nameEn": "Chikatetsu-Narimasu Station",
+    "lat": 35.776528,
+    "lng": 139.631528,
+    "openedYear": 1983,
+    "annualRidership": 19221265,
+    "dailyRidership": 52661,
+    "lines": [
+      "Yūrakuchō Line",
+      "Линия Юракутё"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B8%D0%BA%D0%B0%D1%82%D1%8D%D1%86%D1%83-%D0%9D%D0%B0%D1%80%D0%B8%D0%BC%D0%B0%D1%81%D1%83_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Chikatetsu-narimasu_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "地下鉄成増駅"
+  },
+  {
+    "wikidataId": "Q1041252",
+    "nameRu": "Фунабори",
+    "nameEn": "Funabori Station",
+    "lat": 35.683806,
+    "lng": 139.864306,
+    "openedYear": 1983,
+    "annualRidership": 21319285,
+    "dailyRidership": 58409,
+    "lines": [
+      "Shinjuku Line",
+      "Линия Синдзюку"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A4%D1%83%D0%BD%D0%B0%D0%B1%D0%BE%D1%80%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Funabori_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "船堀駅"
+  },
+  {
+    "wikidataId": "Q80427",
+    "nameRu": "Хэйвадай",
+    "nameEn": "Heiwadai Station",
+    "lat": 35.757861,
+    "lng": 139.653778,
+    "openedYear": 1983,
+    "annualRidership": 15870930,
+    "dailyRidership": 43482,
+    "lines": [
+      "Yūrakuchō Line",
+      "Линия Юракутё"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A5%D1%8D%D0%B9%D0%B2%D0%B0%D0%B4%D0%B0%D0%B9_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F,_%D0%A2%D0%BE%D0%BA%D0%B8%D0%BE)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Heiwadai_Station_(Tokyo)",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "平和台駅"
+  },
+  {
+    "wikidataId": "Q93680",
+    "nameRu": "Хикавадай",
+    "nameEn": "Hikawadai Station",
+    "lat": 35.749806,
+    "lng": 139.665,
+    "openedYear": 1983,
+    "annualRidership": 14134625,
+    "dailyRidership": 38725,
+    "lines": [
+      "Yūrakuchō Line",
+      "Линия Юракутё"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B8%D0%BA%D0%B0%D0%B2%D0%B0%D0%B4%D0%B0%D0%B9_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hikawadai_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "氷川台駅"
+  },
+  {
+    "wikidataId": "Q128296",
+    "nameRu": "Канамэтё",
+    "nameEn": "Kanamechō Station",
+    "lat": 35.733222,
+    "lng": 139.698722,
+    "openedYear": 1983,
+    "annualRidership": 15226705,
+    "dailyRidership": 41717,
+    "lines": [
+      "Yūrakuchō Line",
+      "Линия Юракутё"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BD%D0%B0%D0%BC%D1%8D%D1%82%D1%91_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kanamech%C5%8D_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "要町駅"
+  },
+  {
+    "wikidataId": "Q93684",
+    "nameRu": "Котакэ-Мукаихара",
+    "nameEn": "Kotake-mukaihara Station",
+    "lat": 35.74333,
+    "lng": 139.67949,
+    "openedYear": 1983,
+    "annualRidership": 67468060,
+    "dailyRidership": 184844,
+    "lines": [
+      "Fukutoshin Line",
+      "Seibu Yurakucho Line",
+      "Yūrakuchō Line",
+      "Линия Фукутосин",
+      "Линия Юракутё"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%82%D0%B0%D0%BA%D1%8D-%D0%9C%D1%83%D0%BA%D0%B0%D0%B8%D1%85%D0%B0%D1%80%D0%B0",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kotake-mukaihara_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "小竹向原駅"
+  },
+  {
+    "wikidataId": "Q128304",
+    "nameRu": "Сэнкава",
+    "nameEn": "Senkawa Station",
+    "lat": 35.738417,
+    "lng": 139.689167,
+    "openedYear": 1983,
+    "annualRidership": 14704390,
+    "dailyRidership": 40286,
+    "lines": [
+      "Yūrakuchō Line",
+      "Линия Юракутё"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D1%8D%D0%BD%D0%BA%D0%B0%D0%B2%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Senkawa_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "千川駅"
+  },
+  {
+    "wikidataId": "Q131836850",
+    "nameRu": "Komagome",
+    "nameEn": "Komagome",
+    "lat": 35.735992,
+    "lng": 139.746775,
+    "openedYear": 1987,
+    "annualRidership": 14119660,
+    "dailyRidership": 38684,
+    "lines": [
+      "Namboku Line",
+      "Линия Намбоку"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "駒込駅 (東京メトロ)"
+  },
+  {
+    "wikidataId": "Q1376066",
+    "nameRu": "Син-Киба",
+    "nameEn": "Shin-Kiba Station",
+    "lat": 35.646111,
+    "lng": 139.827361,
+    "openedYear": 1988,
+    "annualRidership": 35499170,
+    "dailyRidership": 97258,
+    "lines": [
+      "Keiyō Line",
+      "Rinkai Line",
+      "Yūrakuchō Line",
+      "Линия Кэйё",
+      "Линия Юракутё"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD-%D0%9A%D0%B8%D0%B1%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Shin-Kiba_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "新木場駅"
+  },
+  {
+    "wikidataId": "Q331177",
+    "nameRu": "Тацуми",
+    "nameEn": "Tatsumi Station",
+    "lat": 35.645556,
+    "lng": 139.810556,
+    "openedYear": 1988,
+    "annualRidership": 10322200,
+    "dailyRidership": 28280,
+    "lines": [
+      "Yūrakuchō Line",
+      "Линия Юракутё"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B0%D1%86%D1%83%D0%BC%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Tatsumi_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "辰巳駅"
+  },
+  {
+    "wikidataId": "Q1141968",
+    "nameRu": "Тоёсу",
+    "nameEn": "Toyosu Station",
+    "lat": 35.654994,
+    "lng": 139.796078,
+    "openedYear": 1988,
+    "annualRidership": 78629395,
+    "dailyRidership": 215423,
+    "lines": [
+      "Yurikamome",
+      "Yūrakuchō Line",
+      "Линия Юракутё",
+      "Линия Юрикамомэ"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D1%91%D1%81%D1%83_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Toyosu_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "豊洲駅"
+  },
+  {
+    "wikidataId": "Q112337",
+    "nameRu": "Цукисима",
+    "nameEn": "Tsukishima Station",
+    "lat": 35.664353,
+    "lng": 139.784862,
+    "openedYear": 1988,
+    "annualRidership": 51352215,
+    "dailyRidership": 140691,
+    "lines": [
+      "Toei Ōedo Line",
+      "Yūrakuchō Line",
+      "Линия Оэдо (Toei)",
+      "Линия Юракутё"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A6%D1%83%D0%BA%D0%B8%D1%81%D0%B8%D0%BC%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Tsukishima_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro (FY2025) + Toei Subway (FY2024)",
+    "nameLocal": "月島駅"
+  },
+  {
+    "wikidataId": "Q80546",
+    "nameRu": "Суйтэнгумаэ",
+    "nameEn": "Suitengūmae Station",
+    "lat": 35.6826,
+    "lng": 139.7852,
+    "openedYear": 1990,
+    "annualRidership": 23902755,
+    "dailyRidership": 65487,
+    "lines": [
+      "Hanzōmon Line",
+      "Линия Хандзомон"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D0%B9%D1%82%D1%8D%D0%BD%D0%B3%D1%83%D0%BC%D0%B0%D1%8D_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Suiteng%C5%ABmae_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "水天宮前駅"
+  },
+  {
+    "wikidataId": "Q1132210",
+    "nameRu": "Хикаригаока",
+    "nameEn": "Hikarigaoka Station",
+    "lat": 35.758555,
+    "lng": 139.628722,
+    "openedYear": 1991,
+    "annualRidership": 20745870,
+    "dailyRidership": 56838,
+    "lines": [
+      "Toei Ōedo Line",
+      "Линия Оэдо (Toei)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B8%D0%BA%D0%B0%D1%80%D0%B8%D0%B3%D0%B0%D0%BE%D0%BA%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hikarigaoka_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "光が丘駅"
+  },
+  {
+    "wikidataId": "Q131627715",
+    "nameRu": "Nerima Station",
+    "nameEn": "Nerima Station",
+    "lat": 35.737342,
+    "lng": 139.654478,
+    "openedYear": 1991,
+    "annualRidership": 28587895,
+    "dailyRidership": 78323,
+    "lines": [
+      "Toei Ōedo Line",
+      "Линия Оэдо (Toei)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "都営練馬駅"
+  },
+  {
+    "wikidataId": "Q275521",
+    "nameRu": "Нэрима-Касугатё",
+    "nameEn": "Nerima-kasugachō Station",
+    "lat": 35.7517,
+    "lng": 139.64,
+    "openedYear": 1991,
+    "annualRidership": 28587895,
+    "dailyRidership": 78323,
+    "lines": [
+      "Toei Ōedo Line",
+      "Линия Оэдо (Toei)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9D%D1%8D%D1%80%D0%B8%D0%BC%D0%B0-%D0%9A%D0%B0%D1%81%D1%83%D0%B3%D0%B0%D1%82%D1%91_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Nerima-kasugach%C5%8D_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "練馬春日町駅"
+  },
+  {
+    "wikidataId": "Q151561",
+    "nameRu": "Нисигахара",
+    "nameEn": "Nishigahara Station",
+    "lat": 35.745833,
+    "lng": 139.742222,
+    "openedYear": 1991,
+    "annualRidership": 3290110,
+    "dailyRidership": 9014,
+    "lines": [
+      "Namboku Line",
+      "Линия Намбоку"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D1%81%D0%B8%D0%B3%D0%B0%D1%85%D0%B0%D1%80%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Nishigahara_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "西ケ原駅"
+  },
+  {
+    "wikidataId": "Q151416",
+    "nameRu": "Симо",
+    "nameEn": "Shimo Station",
+    "lat": 35.777917,
+    "lng": 139.732583,
+    "openedYear": 1991,
+    "annualRidership": 5889640,
+    "dailyRidership": 16136,
+    "lines": [
+      "Namboku Line",
+      "Линия Намбоку"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BC%D0%BE_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Shimo_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "志茂駅"
+  },
+  {
+    "wikidataId": "Q110471043",
+    "nameRu": "Toshimaen Station",
+    "nameEn": "Toshimaen Station",
+    "lat": 35.74217,
+    "lng": 139.64911,
+    "openedYear": 1991,
+    "annualRidership": 5217310,
+    "dailyRidership": 14294,
+    "lines": [
+      "Toei Ōedo Line",
+      "Линия Оэдо (Toei)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "豊島園駅"
+  },
+  {
+    "wikidataId": "Q151406",
+    "nameRu": "Одзи-Камия",
+    "nameEn": "Ōji-Kamiya Station",
+    "lat": 35.765111,
+    "lng": 139.735778,
+    "openedYear": 1991,
+    "annualRidership": 13725095,
+    "dailyRidership": 37603,
+    "lines": [
+      "Namboku Line",
+      "Линия Намбоку"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9E%D0%B4%D0%B7%D0%B8-%D0%9A%D0%B0%D0%BC%D0%B8%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Oji-kamiya_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "王子神谷駅"
+  },
+  {
+    "wikidataId": "Q151419",
+    "nameRu": "Хон-Комагомэ",
+    "nameEn": "Hon-komagome Station",
+    "lat": 35.724539,
+    "lng": 139.753764,
+    "openedYear": 1996,
+    "annualRidership": 7916850,
+    "dailyRidership": 21690,
+    "lines": [
+      "Namboku Line",
+      "Линия Намбоку"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A5%D0%BE%D0%BD-%D0%9A%D0%BE%D0%BC%D0%B0%D0%B3%D0%BE%D0%BC%D1%8D_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Hon-komagome_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "本駒込駅"
+  },
+  {
+    "wikidataId": "Q121986442",
+    "nameRu": "Ichigaya Station",
+    "nameEn": "Ichigaya Station",
+    "lat": 35.693203,
+    "lng": 139.736656,
+    "openedYear": 1996,
+    "annualRidership": 83276575,
+    "dailyRidership": 228155,
+    "lines": [
+      "Namboku Line",
+      "Линия Намбоку"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro (FY2025) + Toei Subway (FY2024)",
+    "nameLocal": "東京メトロ南北線市ケ谷駅"
+  },
+  {
+    "wikidataId": "Q1073411",
+    "nameRu": "Тодаймаэ",
+    "nameEn": "Tōdaimae Station",
+    "lat": 35.717578,
+    "lng": 139.758056,
+    "openedYear": 1996,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Namboku Line",
+      "Линия Намбоку"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D0%B4%D0%B0%D0%B9%D0%BC%D0%B0%D1%8D_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/T%C5%8Ddaimae_Station",
+    "nameLocal": "東大前駅"
+  },
+  {
+    "wikidataId": "Q275541",
+    "nameRu": "Ниси-Синдзюку-Готёмэ",
+    "nameEn": "Nishi-Shinjuku-gochōme Station",
+    "lat": 35.6897,
+    "lng": 139.6844,
+    "openedYear": 1997,
+    "annualRidership": 152694100,
+    "dailyRidership": 418340,
+    "lines": [
+      "Toei Ōedo Line",
+      "Линия Оэдо (Toei)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D1%81%D0%B8-%D0%A1%D0%B8%D0%BD%D0%B4%D0%B7%D1%8E%D0%BA%D1%83-%D0%93%D0%BE%D1%82%D1%91%D0%BC%D1%8D_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Nishi-shinjuku-gochome_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "西新宿五丁目駅"
+  },
+  {
+    "wikidataId": "Q275510",
+    "nameRu": "Отиай-Минами-Нагасаки",
+    "nameEn": "Ochiai-minami-nagasaki Station",
+    "lat": 35.723469,
+    "lng": 139.683436,
+    "openedYear": 1997,
+    "annualRidership": 9898070,
+    "dailyRidership": 27118,
+    "lines": [
+      "Toei Ōedo Line",
+      "Линия Оэдо (Toei)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9E%D1%82%D0%B8%D0%B0%D0%B9-%D0%9C%D0%B8%D0%BD%D0%B0%D0%BC%D0%B8-%D0%9D%D0%B0%D0%B3%D0%B0%D1%81%D0%B0%D0%BA%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ochiai-minami-nagasaki_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "落合南長崎駅"
+  },
+  {
+    "wikidataId": "Q275527",
+    "nameRu": "Син-Эгота",
+    "nameEn": "Shin-egota Station",
+    "lat": 35.7323,
+    "lng": 139.6708,
+    "openedYear": 1997,
+    "annualRidership": 10549960,
+    "dailyRidership": 28904,
+    "lines": [
+      "Toei Ōedo Line",
+      "Линия Оэдо (Toei)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD-%D0%AD%D0%B3%D0%BE%D1%82%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Shin-egota_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "新江古田駅"
+  },
+  {
+    "wikidataId": "Q246186",
+    "nameRu": "Тотёмаэ",
+    "nameEn": "Tochōmae Station",
+    "lat": 35.6907,
+    "lng": 139.6926,
+    "openedYear": 1997,
+    "annualRidership": 18169335,
+    "dailyRidership": 49779,
+    "lines": [
+      "Toei Ōedo Line",
+      "Линия Оэдо (Toei)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D1%82%D1%91%D0%BC%D0%B0%D1%8D_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Toch%C5%8Dmae_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "都庁前駅"
+  },
+  {
+    "wikidataId": "Q246176",
+    "nameRu": "Акабанэбаси",
+    "nameEn": "Akabanebashi Station",
+    "lat": 35.655003,
+    "lng": 139.743617,
+    "openedYear": 2000,
+    "annualRidership": 13674725,
+    "dailyRidership": 37465,
+    "lines": [
+      "Toei Ōedo Line",
+      "Линия Оэдо (Toei)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D0%BA%D0%B0%D0%B1%D0%B0%D0%BD%D1%8D%D0%B1%D0%B0%D1%81%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Akabanebashi_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "赤羽橋駅"
+  },
+  {
+    "wikidataId": "Q112382",
+    "nameRu": "Адзабу-Дзюбан",
+    "nameEn": "Azabu-Jūban Station",
+    "lat": 35.654742,
+    "lng": 139.737011,
+    "openedYear": 2000,
+    "annualRidership": 15981525,
+    "dailyRidership": 43785,
+    "lines": [
+      "Namboku Line",
+      "Toei Ōedo Line",
+      "Линия Намбоку",
+      "Линия Оэдо (Toei)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%90%D0%B4%D0%B7%D0%B0%D0%B1%D1%83-%D0%94%D0%B7%D1%8E%D0%B1%D0%B0%D0%BD_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Azabu-juban_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "麻布十番駅"
+  },
+  {
+    "wikidataId": "Q112503",
+    "nameRu": "Хигаси-Синдзюку",
+    "nameEn": "Higashi-Shinjuku Station",
+    "lat": 35.6979,
+    "lng": 139.708,
+    "openedYear": 2000,
+    "annualRidership": 15027050,
+    "dailyRidership": 41170,
+    "lines": [
+      "Fukutoshin Line",
+      "Toei Ōedo Line",
+      "Линия Оэдо (Toei)",
+      "Линия Фукутосин"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A5%D0%B8%D0%B3%D0%B0%D1%81%D0%B8-%D0%A1%D0%B8%D0%BD%D0%B4%D0%B7%D1%8E%D0%BA%D1%83_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Higashi-shinjuku_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "東新宿駅"
+  },
+  {
+    "wikidataId": "Q246191",
+    "nameRu": "Катидоки",
+    "nameEn": "Kachidoki Station",
+    "lat": 35.6587,
+    "lng": 139.7765,
+    "openedYear": 2000,
+    "annualRidership": 33283985,
+    "dailyRidership": 91189,
+    "lines": [
+      "Toei Ōedo Line",
+      "Линия Оэдо (Toei)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B8%D0%B4%D0%BE%D0%BA%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kachidoki_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "勝どき駅"
+  },
+  {
+    "wikidataId": "Q80542",
+    "nameRu": "Киёсуми-Сиракава",
+    "nameEn": "Kiyosumi-shirakawa Station",
+    "lat": 35.6823,
+    "lng": 139.7987,
+    "openedYear": 2000,
+    "annualRidership": 21882480,
+    "dailyRidership": 59952,
+    "lines": [
+      "Hanzōmon Line",
+      "Toei Ōedo Line",
+      "Линия Оэдо (Toei)",
+      "Линия Хандзомон"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B8%D1%91%D1%81%D1%83%D0%BC%D0%B8-%D0%A1%D0%B8%D1%80%D0%B0%D0%BA%D0%B0%D0%B2%D0%B0",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kiyosumi-shirakawa_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "清澄白河駅"
+  },
+  {
+    "wikidataId": "Q275113",
+    "nameRu": "Кокурицу-Кёгидзё",
+    "nameEn": "Kokuritsu-Kyōgijō Station",
+    "lat": 35.68005,
+    "lng": 139.7141,
+    "openedYear": 2000,
+    "annualRidership": 5004515,
+    "dailyRidership": 13711,
+    "lines": [
+      "Toei Ōedo Line",
+      "Линия Оэдо (Toei)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BA%D1%83%D1%80%D0%B8%D1%86%D1%83-%D0%9A%D1%91%D0%B3%D0%B8%D0%B4%D0%B7%D1%91_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kokuritsu-Ky%C5%8Dgij%C5%8D_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "国立競技場駅"
+  },
+  {
+    "wikidataId": "Q1073717",
+    "nameRu": "Роппонги-Иттёмэ",
+    "nameEn": "Roppongi-itchōme Station",
+    "lat": 35.664903,
+    "lng": 139.738883,
+    "openedYear": 2000,
+    "annualRidership": 28929535,
+    "dailyRidership": 79259,
+    "lines": [
+      "Namboku Line",
+      "Линия Намбоку"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D0%BF%D0%BF%D0%BE%D0%BD%D0%B3%D0%B8-%D0%98%D1%82%D1%82%D1%91%D0%BC%D1%8D_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Roppongi-itch%C5%8Dme_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "六本木一丁目駅"
+  },
+  {
+    "wikidataId": "Q80540",
+    "nameRu": "Син-Окатимати",
+    "nameEn": "Shin-Okachimachi Station",
+    "lat": 35.7072,
+    "lng": 139.7818,
+    "openedYear": 2000,
+    "annualRidership": 21403235,
+    "dailyRidership": 58639,
+    "lines": [
+      "Toei Ōedo Line",
+      "Tsukuba Express",
+      "Линия Оэдо (Toei)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD-%D0%9E%D0%BA%D0%B0%D1%82%D0%B8%D0%BC%D0%B0%D1%82%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Shin-okachimachi_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "新御徒町駅"
+  },
+  {
+    "wikidataId": "Q246198",
+    "nameRu": "Синдзюку-Нисигути",
+    "nameEn": "Shinjuku-Nishiguchi Station",
+    "lat": 35.6934,
+    "lng": 139.699,
+    "openedYear": 2000,
+    "annualRidership": 19579695,
+    "dailyRidership": 53643,
+    "lines": [
+      "Toei Ōedo Line",
+      "Линия Оэдо (Toei)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BD%D0%B4%D0%B7%D1%8E%D0%BA%D1%83-%D0%9D%D0%B8%D1%81%D0%B8%D0%B3%D1%83%D1%82%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Shinjuku-nishiguchi_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "新宿西口駅"
+  },
+  {
+    "wikidataId": "Q1063299",
+    "nameRu": "Сиодомэ",
+    "nameEn": "Shiodome Station",
+    "lat": 35.662794,
+    "lng": 139.759839,
+    "openedYear": 2000,
+    "annualRidership": 14355815,
+    "dailyRidership": 39331,
+    "lines": [
+      "Toei Ōedo Line",
+      "Yurikamome",
+      "Линия Оэдо (Toei)",
+      "Линия Юрикамомэ"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BE%D0%B4%D0%BE%D0%BC%D1%8D_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Shiodome_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "汐留駅"
+  },
+  {
+    "wikidataId": "Q112323",
+    "nameRu": "Сироканэ-Таканава",
+    "nameEn": "Shirokane-takanawa Station",
+    "lat": 35.643183,
+    "lng": 139.734128,
+    "openedYear": 2000,
+    "annualRidership": 9051270,
+    "dailyRidership": 24798,
+    "lines": [
+      "Mita Line",
+      "Namboku Line",
+      "Линия Мита",
+      "Линия Намбоку"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D1%80%D0%BE%D0%BA%D0%B0%D0%BD%D1%8D-%D0%A2%D0%B0%D0%BA%D0%B0%D0%BD%D0%B0%D0%B2%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Shirokane-takanawa_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "白金高輪駅"
+  },
+  {
+    "wikidataId": "Q112357",
+    "nameRu": "Сироканэдай",
+    "nameEn": "Shirokanedai Station",
+    "lat": 35.638003,
+    "lng": 139.726322,
+    "openedYear": 2000,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Mita Line",
+      "Namboku Line",
+      "Линия Мита",
+      "Линия Намбоку"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D1%80%D0%BE%D0%BA%D0%B0%D0%BD%D1%8D%D0%B4%D0%B0%D0%B9_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Shirokanedai_Station",
+    "nameLocal": "白金台駅"
+  },
+  {
+    "wikidataId": "Q246180",
+    "nameRu": "Цукидзисидзё",
+    "nameEn": "Tsukijishijō Station",
+    "lat": 35.6649,
+    "lng": 139.7671,
+    "openedYear": 2000,
+    "annualRidership": 8497565,
+    "dailyRidership": 23281,
+    "lines": [
+      "Toei Ōedo Line",
+      "Линия Оэдо (Toei)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A6%D1%83%D0%BA%D0%B8%D0%B4%D0%B7%D0%B8%D1%81%D0%B8%D0%B4%D0%B7%D1%91_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Tsukijishij%C5%8D_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "築地市場駅"
+  },
+  {
+    "wikidataId": "Q80555",
+    "nameRu": "Уэно-Окатимати",
+    "nameEn": "Ueno-okachimachi Station",
+    "lat": 35.7079,
+    "lng": 139.774,
+    "openedYear": 2000,
+    "annualRidership": 70008460,
+    "dailyRidership": 191804,
+    "lines": [
+      "Toei Ōedo Line",
+      "Линия Оэдо (Toei)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A3%D1%8D%D0%BD%D0%BE-%D0%9E%D0%BA%D0%B0%D1%82%D0%B8%D0%BC%D0%B0%D1%82%D0%B8_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ueno-okachimachi_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "上野御徒町駅"
+  },
+  {
+    "wikidataId": "Q246195",
+    "nameRu": "Усигомэ-Кагурадзака",
+    "nameEn": "Ushigome-kagurazaka Station",
+    "lat": 35.700861,
+    "lng": 139.735778,
+    "openedYear": 2000,
+    "annualRidership": 14991280,
+    "dailyRidership": 41072,
+    "lines": [
+      "Toei Ōedo Line",
+      "Линия Оэдо (Toei)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A3%D1%81%D0%B8%D0%B3%D0%BE%D0%BC%D1%8D-%D0%9A%D0%B0%D0%B3%D1%83%D1%80%D0%B0%D0%B4%D0%B7%D0%B0%D0%BA%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ushigome-kagurazaka_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "牛込神楽坂駅"
+  },
+  {
+    "wikidataId": "Q247099",
+    "nameRu": "Усигомэ-Янагитё",
+    "nameEn": "Ushigome-yanagichō Station",
+    "lat": 35.699517,
+    "lng": 139.725028,
+    "openedYear": 2000,
+    "annualRidership": 7283210,
+    "dailyRidership": 19954,
+    "lines": [
+      "Toei Ōedo Line",
+      "Линия Оэдо (Toei)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%A3%D1%81%D0%B8%D0%B3%D0%BE%D0%BC%D1%8D-%D0%AF%D0%BD%D0%B0%D0%B3%D0%B8%D1%82%D1%91_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Ushigome-yanagich%C5%8D_Station",
+    "ridershipYear": 2024,
+    "ridershipSource": "Toei Subway Official Daily Ridership (FY2024)",
+    "nameLocal": "牛込柳町駅"
+  },
+  {
+    "wikidataId": "Q246173",
+    "nameRu": "Вакамацу-Кавада",
+    "nameEn": "Wakamatsu-kawada Station",
+    "lat": 35.69925,
+    "lng": 139.718194,
+    "openedYear": 2000,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Toei Ōedo Line",
+      "Линия Оэдо (Toei)"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D0%BA%D0%B0%D0%BC%D0%B0%D1%86%D1%83-%D0%9A%D0%B0%D0%B2%D0%B0%D0%B4%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Wakamatsu-kawada_Station",
+    "nameLocal": "若松河田駅"
+  },
+  {
+    "wikidataId": "Q131632447",
+    "nameRu": "Yoyogi",
+    "nameEn": "Yoyogi",
+    "lat": 35.683547,
+    "lng": 139.701612,
+    "openedYear": 2000,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Toei Ōedo Line",
+      "Линия Оэдо (Toei)"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "代々木駅 (都営地下鉄)"
+  },
+  {
+    "wikidataId": "Q128322",
+    "nameRu": "Китасандо",
+    "nameEn": "Kitasandō Station",
+    "lat": 35.678611,
+    "lng": 139.705278,
+    "openedYear": 2008,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Fukutoshin Line",
+      "Линия Фукутосин"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B8%D1%82%D0%B0%D1%81%D0%B0%D0%BD%D0%B4%D0%BE_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Kita-sando_Station",
+    "nameLocal": "北参道駅"
+  },
+  {
+    "wikidataId": "Q128305",
+    "nameRu": "Ниси-Васэда",
+    "nameEn": "Nishi-Waseda Station",
+    "lat": 35.707222,
+    "lng": 139.709167,
+    "openedYear": 2008,
+    "annualRidership": 14034615,
+    "dailyRidership": 38451,
+    "lines": [
+      "Fukutoshin Line",
+      "Линия Фукутосин"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D1%81%D0%B8-%D0%92%D0%B0%D1%81%D1%8D%D0%B4%D0%B0_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Nishi-waseda_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "西早稲田駅"
+  },
+  {
+    "wikidataId": "Q128312",
+    "nameRu": "Дзосигая",
+    "nameEn": "Zoshigaya Station",
+    "lat": 35.720572,
+    "lng": 139.715139,
+    "openedYear": 2008,
+    "annualRidership": 7229555,
+    "dailyRidership": 19807,
+    "lines": [
+      "Fukutoshin Line",
+      "Линия Фукутосин"
+    ],
+    "wikipediaRu": "https://ru.wikipedia.org/wiki/%D0%94%D0%B7%D0%BE%D1%81%D0%B8%D0%B3%D0%B0%D1%8F_(%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F)",
+    "wikipediaEn": "https://en.wikipedia.org/wiki/Zoshigaya_Station",
+    "ridershipYear": 2025,
+    "ridershipSource": "Tokyo Metro Official Daily Ridership (FY2025)",
+    "nameLocal": "雑司が谷駅"
+  },
+  {
+    "wikidataId": "Q117461488",
+    "nameRu": "Harumi",
+    "nameEn": "Harumi",
+    "lat": 35.654344,
+    "lng": 139.78068,
+    "openedYear": null,
+    "annualRidership": null,
+    "dailyRidership": null,
+    "lines": [
+      "Tokyo Rinkai Subway Line"
+    ],
+    "wikipediaRu": null,
+    "wikipediaEn": null,
+    "nameLocal": "晴海駅"
+  }
+]
