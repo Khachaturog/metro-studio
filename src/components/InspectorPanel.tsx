@@ -738,58 +738,167 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
           )}
 
           {(station.dailyRidership !== undefined || station.openedYear !== undefined) && (
-            <div
-              style={{
-                marginTop: 18,
-                padding: '10px 12px',
-                borderRadius: 8,
-                background: '#F8FAFC',
-                border: '1px solid #E2E8F0',
-                fontSize: 12,
-                color: '#334155',
-                display: 'flex',
-                flexDirection: 'column',
-                gap: 4,
-              }}
-            >
-              <strong style={{ fontSize: 12, textTransform: 'uppercase', letterSpacing: 0.4, color: '#64748B' }}>
-                {t.officialData}
-              </strong>
-              {station.openedYear && (
-                <div>
-                  {t.openedYear}: <strong>{station.openedYear}</strong>
-                </div>
-              )}
-              {station.dailyRidership !== undefined && (
-                <div>
-                  {t.ridership}:{' '}
-                  <strong>
-                    {station.dailyRidership.toLocaleString(uiLang === 'ru' ? 'ru-RU' : 'en-US')}{' '}
-                    {uiLang === 'ru' ? 'чел./сут.' : '/ day'}
-                  </strong>
-                  {station.ridershipYear ? ` (${station.ridershipYear})` : ''}
-                </div>
-              )}
-              {station.dailyIncoming !== undefined && station.dailyOutgoing !== undefined && (
-                <div style={{ color: '#475569' }}>
-                  {uiLang === 'en' ? 'In:' : 'Вход:'}{' '}
-                  {station.dailyIncoming.toLocaleString(uiLang === 'en' ? 'en-US' : 'ru-RU')} ·{' '}
-                  {uiLang === 'en' ? 'Out:' : 'Выход:'}{' '}
-                  {station.dailyOutgoing.toLocaleString(uiLang === 'en' ? 'en-US' : 'ru-RU')}{' '}
-                  {uiLang === 'en' ? '/ day' : '/ сут.'}
-                </div>
-              )}
-              {station.annualRidership !== undefined && (
-                <div style={{ color: '#475569' }}>
-                  {uiLang === 'en' ? 'Annual:' : 'За год:'}{' '}
-                  {(station.annualRidership / 1_000_000).toFixed(2)} {uiLang === 'en' ? 'M pax' : 'млн чел.'}
-                </div>
-              )}
-              {station.ridershipSource && (
-                <div style={{ fontSize: 12, color: '#64748B', marginTop: 2 }}>
-                  {uiLang === 'en' ? 'Source:' : 'Источник:'} {station.ridershipSource}
-                </div>
-              )}
+            <div className="inspector-group" style={{ marginTop: 18 }}>
+              <div className="panel-heading">
+                {uiLang === 'ru' ? 'Статистика' : 'Statistics'}
+              </div>
+              <div style={{ display: 'flex', flexDirection: 'column' }}>
+                {station.openedYear && (
+                  <div
+                    style={{
+                      display: 'flex',
+                      alignItems: 'baseline',
+                      justifyContent: 'space-between',
+                      gap: 12,
+                      padding: '6px 0',
+                      borderBottom: '1px solid #F1F5F9',
+                      fontSize: 12,
+                    }}
+                  >
+                    <span style={{ color: '#64748B' }}>{t.openedYear}</span>
+                    <span
+                      style={{
+                        color: '#0F172A',
+                        fontWeight: 600,
+                        fontVariantNumeric: 'tabular-nums',
+                        textAlign: 'right',
+                      }}
+                    >
+                      {station.openedYear}
+                    </span>
+                  </div>
+                )}
+                {station.dailyRidership !== undefined && (
+                  <div
+                    style={{
+                      display: 'flex',
+                      alignItems: 'baseline',
+                      justifyContent: 'space-between',
+                      gap: 12,
+                      padding: '6px 0',
+                      borderBottom: '1px solid #F1F5F9',
+                      fontSize: 12,
+                    }}
+                  >
+                    <span style={{ color: '#64748B' }}>
+                      {t.ridership}
+                      {station.ridershipYear ? ` (${station.ridershipYear})` : ''}
+                    </span>
+                    <span
+                      style={{
+                        color: '#0F172A',
+                        fontWeight: 600,
+                        fontVariantNumeric: 'tabular-nums',
+                        textAlign: 'right',
+                        whiteSpace: 'nowrap',
+                      }}
+                    >
+                      {station.dailyRidership.toLocaleString(uiLang === 'ru' ? 'ru-RU' : 'en-US')}{' '}
+                      {uiLang === 'ru' ? '/ сут.' : '/ day'}
+                    </span>
+                  </div>
+                )}
+                {station.dailyIncoming !== undefined && (
+                  <div
+                    style={{
+                      display: 'flex',
+                      alignItems: 'baseline',
+                      justifyContent: 'space-between',
+                      gap: 12,
+                      padding: '6px 0',
+                      borderBottom: '1px solid #F1F5F9',
+                      fontSize: 12,
+                    }}
+                  >
+                    <span style={{ color: '#64748B' }}>{uiLang === 'en' ? 'Incoming' : 'Вход'}</span>
+                    <span
+                      style={{
+                        color: '#0F172A',
+                        fontWeight: 600,
+                        fontVariantNumeric: 'tabular-nums',
+                        textAlign: 'right',
+                        whiteSpace: 'nowrap',
+                      }}
+                    >
+                      {station.dailyIncoming.toLocaleString(uiLang === 'en' ? 'en-US' : 'ru-RU')}{' '}
+                      {uiLang === 'en' ? '/ day' : '/ сут.'}
+                    </span>
+                  </div>
+                )}
+                {station.dailyOutgoing !== undefined && (
+                  <div
+                    style={{
+                      display: 'flex',
+                      alignItems: 'baseline',
+                      justifyContent: 'space-between',
+                      gap: 12,
+                      padding: '6px 0',
+                      borderBottom: '1px solid #F1F5F9',
+                      fontSize: 12,
+                    }}
+                  >
+                    <span style={{ color: '#64748B' }}>{uiLang === 'en' ? 'Outgoing' : 'Выход'}</span>
+                    <span
+                      style={{
+                        color: '#0F172A',
+                        fontWeight: 600,
+                        fontVariantNumeric: 'tabular-nums',
+                        textAlign: 'right',
+                        whiteSpace: 'nowrap',
+                      }}
+                    >
+                      {station.dailyOutgoing.toLocaleString(uiLang === 'en' ? 'en-US' : 'ru-RU')}{' '}
+                      {uiLang === 'en' ? '/ day' : '/ сут.'}
+                    </span>
+                  </div>
+                )}
+                {station.annualRidership !== undefined && (
+                  <div
+                    style={{
+                      display: 'flex',
+                      alignItems: 'baseline',
+                      justifyContent: 'space-between',
+                      gap: 12,
+                      padding: '6px 0',
+                      borderBottom: station.ridershipSource ? '1px solid #F1F5F9' : undefined,
+                      fontSize: 12,
+                    }}
+                  >
+                    <span style={{ color: '#64748B' }}>{uiLang === 'en' ? 'Annual' : 'За год'}</span>
+                    <span
+                      style={{
+                        color: '#0F172A',
+                        fontWeight: 600,
+                        fontVariantNumeric: 'tabular-nums',
+                        textAlign: 'right',
+                        whiteSpace: 'nowrap',
+                      }}
+                    >
+                      {(station.annualRidership / 1_000_000).toFixed(2)}{' '}
+                      {uiLang === 'en' ? 'M' : 'млн'}
+                    </span>
+                  </div>
+                )}
+                {station.ridershipSource && (
+                  <div
+                    style={{
+                      display: 'flex',
+                      alignItems: 'baseline',
+                      justifyContent: 'space-between',
+                      gap: 12,
+                      padding: '6px 0',
+                      fontSize: 12,
+                    }}
+                  >
+                    <span style={{ color: '#64748B', flexShrink: 0 }}>
+                      {uiLang === 'en' ? 'Source' : 'Источник'}
+                    </span>
+                    <span style={{ color: '#475569', textAlign: 'right' }}>
+                      {station.ridershipSource}
+                    </span>
+                  </div>
+                )}
+              </div>
             </div>
           )}
         </div>
