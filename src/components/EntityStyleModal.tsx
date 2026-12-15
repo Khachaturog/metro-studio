@@ -231,7 +231,27 @@ export const EntityStyleModal: React.FC<EntityStyleModalProps> = ({
       ? isRu ? 'Редактировать статус' : 'Edit Status'
       : isRu ? 'Новый статус' : 'New Status';
 
+  const isUnchangedNativePreset = (() => {
+    if (request.editingId) return false;
+    const curNorm = normCode(code);
+    if (request.mode === 'line-type') {
+      return NATIVE_LINE_TYPE_PRESETS.some(
+        (pr) => normCode(pr.makeCss(request.previewColor, request.lineWidth)) === curNorm
+      );
+    }
+    if (request.mode === 'badge') {
+      return NATIVE_BADGE_PRESETS.some(
+        (pr) => normCode(pr.makeSvg(request.previewColor)) === curNorm
+      );
+    }
+    if (request.mode === 'marker') {
+      return NATIVE_MARKER_PRESETS.some((pr) => normCode(pr.makeCss()) === curNorm);
+    }
+    return NATIVE_STATUS_PRESETS.some((pr) => normCode(pr.makeCss()) === curNorm);
+  })();
+
   const handleSave = () => {
+    if (isUnchangedNativePreset) return;
     if (request.mode === 'line-type') {
       onSaveLineType?.({
         id: request.editingId || `clt-${Date.now()}`,
@@ -795,6 +815,13 @@ export const EntityStyleModal: React.FC<EntityStyleModalProps> = ({
               value={code}
               onChange={(e) => setCode(e.target.value)}
             />
+            {isUnchangedNativePreset && (
+              <div style={{ fontSize: 12, color: '#64748B', marginTop: 6 }}>
+                {isRu
+                  ? 'Код совпадает со встроенным пресетом — измените код, чтобы создать свою сущность.'
+                  : 'Code matches a built-in preset — edit the code to create a custom item.'}
+              </div>
+            )}
           </div>
         </div>
 
@@ -850,7 +877,12 @@ export const EntityStyleModal: React.FC<EntityStyleModalProps> = ({
             <button type="button" className="btn" onClick={onClose}>
               {isRu ? 'Отмена' : 'Cancel'}
             </button>
-            <button type="button" className="btn btn-primary" onClick={handleSave}>
+            <button
+              type="button"
+              className="btn btn-primary"
+              disabled={isUnchangedNativePreset}
+              onClick={handleSave}
+            >
               {isRu ? 'Сохранить' : 'Save'}
             </button>
           </div>

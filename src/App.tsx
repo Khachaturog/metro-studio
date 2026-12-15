@@ -1028,32 +1028,33 @@ export function App() {
     }));
 
     // If active theme is a user's custom style, sync changes back into its palette swatch too
+    // IMPORTANT: use functional updater so we never overwrite customBadges/customLineTypes added in the same tick!
     if (isStyleEdit && sharedCode && userEmail) {
-      const currentCustom = customThemes.find((ct) => ct.id === map.themeId);
-      if (currentCustom) {
+      setCustomThemes((prevThemes) => {
+        const currentCustom = prevThemes.find((ct) => ct.id === map.themeId);
+        if (!currentCustom) return prevThemes;
         const hasSwatch = currentCustom.palette.some(
           (sw) => sw.code.trim().toLowerCase() === sharedCode
         );
-        if (hasSwatch) {
-          const nextPalette = currentCustom.palette.map((sw) => {
-            if (sw.code.trim().toLowerCase() !== sharedCode) return sw;
-            return {
-              ...sw,
-              color: stylePatch.color ?? sw.color,
-              textColor: stylePatch.textColor ?? sw.textColor,
-              lineType: stylePatch.lineType ?? sw.lineType,
-              badgeStyle: stylePatch.badgeStyle ?? sw.badgeStyle,
-              customLineTypeId:
-                'customLineTypeId' in stylePatch ? stylePatch.customLineTypeId : sw.customLineTypeId,
-              customBadgeId:
-                'customBadgeId' in stylePatch ? stylePatch.customBadgeId : sw.customBadgeId,
-              badgeSvg: 'badgeSvg' in stylePatch ? stylePatch.badgeSvg : sw.badgeSvg,
-              lineCss: 'customCss' in stylePatch ? stylePatch.customCss : sw.lineCss,
-            };
-          });
-          setCustomThemes(saveUserCustomTheme(userEmail, { ...currentCustom, palette: nextPalette }));
-        }
-      }
+        if (!hasSwatch) return prevThemes;
+        const nextPalette = currentCustom.palette.map((sw) => {
+          if (sw.code.trim().toLowerCase() !== sharedCode) return sw;
+          return {
+            ...sw,
+            color: stylePatch.color ?? sw.color,
+            textColor: stylePatch.textColor ?? sw.textColor,
+            lineType: stylePatch.lineType ?? sw.lineType,
+            badgeStyle: stylePatch.badgeStyle ?? sw.badgeStyle,
+            customLineTypeId:
+              'customLineTypeId' in stylePatch ? stylePatch.customLineTypeId : sw.customLineTypeId,
+            customBadgeId:
+              'customBadgeId' in stylePatch ? stylePatch.customBadgeId : sw.customBadgeId,
+            badgeSvg: 'badgeSvg' in stylePatch ? stylePatch.badgeSvg : sw.badgeSvg,
+            lineCss: 'customCss' in stylePatch ? stylePatch.customCss : sw.lineCss,
+          };
+        });
+        return saveUserCustomTheme(userEmail, { ...currentCustom, palette: nextPalette });
+      });
     }
   };
 
@@ -1456,14 +1457,15 @@ export function App() {
 
   const handleUpsertCustomLineType = (def: CustomLineTypeDef) => {
     if (!userEmail) return;
-    const current = customThemes.find((ct) => ct.id === map.themeId);
-    if (!current) return;
-    const list = current.customLineTypes || [];
-    const nextList = list.some((x) => x.id === def.id)
-      ? list.map((x) => (x.id === def.id ? def : x))
-      : [...list, def];
-    const nextTheme: MetroTheme = { ...current, customLineTypes: nextList };
-    setCustomThemes(saveUserCustomTheme(userEmail, nextTheme));
+    setCustomThemes((prevThemes) => {
+      const current = prevThemes.find((ct) => ct.id === map.themeId);
+      if (!current) return prevThemes;
+      const list = current.customLineTypes || [];
+      const nextList = list.some((x) => x.id === def.id)
+        ? list.map((x) => (x.id === def.id ? def : x))
+        : [...list, def];
+      return saveUserCustomTheme(userEmail, { ...current, customLineTypes: nextList });
+    });
   };
 
   const handleDeleteCustomLineType = (id: string) => {
@@ -1487,14 +1489,15 @@ export function App() {
 
   const handleUpsertCustomBadge = (def: CustomBadgeDef) => {
     if (!userEmail) return;
-    const current = customThemes.find((ct) => ct.id === map.themeId);
-    if (!current) return;
-    const list = current.customBadges || [];
-    const nextList = list.some((x) => x.id === def.id)
-      ? list.map((x) => (x.id === def.id ? def : x))
-      : [...list, def];
-    const nextTheme: MetroTheme = { ...current, customBadges: nextList };
-    setCustomThemes(saveUserCustomTheme(userEmail, nextTheme));
+    setCustomThemes((prevThemes) => {
+      const current = prevThemes.find((ct) => ct.id === map.themeId);
+      if (!current) return prevThemes;
+      const list = current.customBadges || [];
+      const nextList = list.some((x) => x.id === def.id)
+        ? list.map((x) => (x.id === def.id ? def : x))
+        : [...list, def];
+      return saveUserCustomTheme(userEmail, { ...current, customBadges: nextList });
+    });
   };
 
   const handleDeleteCustomBadge = (id: string) => {
@@ -1518,13 +1521,15 @@ export function App() {
 
   const handleUpsertCustomMarker = (def: CustomMarkerDef) => {
     if (!userEmail) return;
-    const current = customThemes.find((ct) => ct.id === map.themeId);
-    if (!current) return;
-    const list = current.customMarkers || [];
-    const nextList = list.some((x) => x.id === def.id)
-      ? list.map((x) => (x.id === def.id ? def : x))
-      : [...list, def];
-    setCustomThemes(saveUserCustomTheme(userEmail, { ...current, customMarkers: nextList }));
+    setCustomThemes((prevThemes) => {
+      const current = prevThemes.find((ct) => ct.id === map.themeId);
+      if (!current) return prevThemes;
+      const list = current.customMarkers || [];
+      const nextList = list.some((x) => x.id === def.id)
+        ? list.map((x) => (x.id === def.id ? def : x))
+        : [...list, def];
+      return saveUserCustomTheme(userEmail, { ...current, customMarkers: nextList });
+    });
   };
 
   const handleDeleteCustomMarker = (id: string) => {
@@ -1550,13 +1555,15 @@ export function App() {
 
   const handleUpsertCustomStatus = (def: CustomStationStatusDef) => {
     if (!userEmail) return;
-    const current = customThemes.find((ct) => ct.id === map.themeId);
-    if (!current) return;
-    const list = current.customStationStatuses || [];
-    const nextList = list.some((x) => x.id === def.id)
-      ? list.map((x) => (x.id === def.id ? def : x))
-      : [...list, def];
-    setCustomThemes(saveUserCustomTheme(userEmail, { ...current, customStationStatuses: nextList }));
+    setCustomThemes((prevThemes) => {
+      const current = prevThemes.find((ct) => ct.id === map.themeId);
+      if (!current) return prevThemes;
+      const list = current.customStationStatuses || [];
+      const nextList = list.some((x) => x.id === def.id)
+        ? list.map((x) => (x.id === def.id ? def : x))
+        : [...list, def];
+      return saveUserCustomTheme(userEmail, { ...current, customStationStatuses: nextList });
+    });
   };
 
   const handleDeleteCustomStatus = (id: string) => {

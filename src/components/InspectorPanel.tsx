@@ -689,12 +689,59 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
               })}
             </div>
           </div>
+          </fieldset>
+        </div>
+
+        <div className="panel-section-scroll">
+          <div className="panel-heading">
+            {t.lines} ({connectedLines.length})
+          </div>
+          {connectedLines.map((line) => (
+            <div
+              key={line.id}
+              className="station-mini-row"
+              onClick={() => onSelect({ type: 'line', id: line.id })}
+            >
+              <LineBadge
+                code={line.code}
+                color={line.color}
+                textColor={line.textColor}
+                badgeStyle={line.badgeStyle}
+                size={20}
+              />
+              <span style={{ flex: 1 }}>{line.name}</span>
+            </div>
+          ))}
+
+          {connectedTransfers.length > 0 && (
+            <>
+              <div className="panel-heading" style={{ marginTop: 14 }}>
+                {t.transfers} ({connectedTransfers.length})
+              </div>
+              {connectedTransfers.map((tr) => (
+                <div key={tr.id} className="station-mini-row">
+                  <span style={{ flex: 1 }}>
+                    {tr.stationIds
+                      .map((id) => map.stations[id]?.name || id)
+                      .join(' ↔ ')}
+                  </span>
+                  <button
+                    className="icon-mini-btn"
+                    data-tooltip={uiLang === 'en' ? 'Delete transfer' : 'Удалить пересадку'}
+                    onClick={() => onDeleteTransfer(tr.id)}
+                  >
+                    <Unlink size={13} />
+                  </button>
+                </div>
+              ))}
+            </>
+          )}
 
           {(station.dailyRidership !== undefined || station.openedYear !== undefined) && (
             <div
               style={{
-                marginTop: 12,
-                padding: '9px 10px',
+                marginTop: 18,
+                padding: '10px 12px',
                 borderRadius: 8,
                 background: '#F8FAFC',
                 border: '1px solid #E2E8F0',
@@ -744,53 +791,6 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
                 </div>
               )}
             </div>
-          )}
-          </fieldset>
-        </div>
-
-        <div className="panel-section-scroll">
-          <div className="panel-heading">
-            {t.lines} ({connectedLines.length})
-          </div>
-          {connectedLines.map((line) => (
-            <div
-              key={line.id}
-              className="station-mini-row"
-              onClick={() => onSelect({ type: 'line', id: line.id })}
-            >
-              <LineBadge
-                code={line.code}
-                color={line.color}
-                textColor={line.textColor}
-                badgeStyle={line.badgeStyle}
-                size={20}
-              />
-              <span style={{ flex: 1 }}>{line.name}</span>
-            </div>
-          ))}
-
-          {connectedTransfers.length > 0 && (
-            <>
-              <div className="panel-heading" style={{ marginTop: 14 }}>
-                {t.transfers} ({connectedTransfers.length})
-              </div>
-              {connectedTransfers.map((tr) => (
-                <div key={tr.id} className="station-mini-row">
-                  <span style={{ flex: 1 }}>
-                    {tr.stationIds
-                      .map((id) => map.stations[id]?.name || id)
-                      .join(' ↔ ')}
-                  </span>
-                  <button
-                    className="icon-mini-btn"
-                    title={uiLang === 'en' ? 'Delete transfer' : 'Удалить пересадку'}
-                    onClick={() => onDeleteTransfer(tr.id)}
-                  >
-                    <Unlink size={13} />
-                  </button>
-                </div>
-              ))}
-            </>
           )}
         </div>
       </aside>
@@ -1929,7 +1929,7 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
                   <span style={{ flex: 1 }}>{st.name}</span>
                   <button
                     className="icon-mini-btn"
-                    title="Убрать с линии"
+                    data-tooltip={uiLang === 'en' ? 'Remove from line' : 'Убрать с линии'}
                     onClick={(e) => {
                       e.stopPropagation();
                       onRemoveStationFromLine(line.id, sid);
