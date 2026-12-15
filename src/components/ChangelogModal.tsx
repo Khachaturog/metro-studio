@@ -160,35 +160,47 @@ export const ChangelogModal: React.FC<ChangelogModalProps> = ({ open, uiLang, on
               <History size={15} />
             </div>
             <div>
-              <div style={{ fontSize: 15, fontWeight: 700, color: '#0F172A' }}>
-                {isRu ? 'История изменений (Changelog)' : 'Changelog'}
-              </div>
-              <div style={{ fontSize: 12, color: '#64748B' }}>
-                Metro Studio · v{APP_VERSION}
+              <div style={{ fontSize: 16, fontWeight: 700, color: '#0F172A' }}>
+                {isRu ? 'История изменений' : 'Changelog'}
               </div>
             </div>
           </div>
-          <button className="btn btn-icon" onClick={onClose} title={isRu ? 'Закрыть' : 'Close'}>
-            <X size={15} />
+          <button
+            className="btn btn-icon"
+            style={{ width: 36, height: 36 }}
+            onClick={onClose}
+            title={isRu ? 'Закрыть' : 'Close'}
+          >
+            <X size={16} />
           </button>
         </div>
 
-        <div style={{ padding: '18px 22px', overflowY: 'auto', display: 'flex', flexDirection: 'column', gap: 18 }}>
+        <div style={{ padding: '20px 24px', overflowY: 'auto', display: 'flex', flexDirection: 'column', gap: 20 }}>
           {CHANGELOG.map((entry, idx) => (
             <div
               key={entry.version}
               style={{
-                paddingBottom: idx < CHANGELOG.length - 1 ? 16 : 0,
+                paddingBottom: idx < CHANGELOG.length - 1 ? 20 : 0,
                 borderBottom: idx < CHANGELOG.length - 1 ? '1px solid #F1F5F9' : undefined,
+                display: 'flex',
+                flexDirection: 'column',
+                gap: 8,
               }}
             >
-              <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 6 }}>
+              <div
+                style={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'space-between',
+                  gap: 8,
+                }}
+              >
                 <span
                   style={{
                     fontSize: 12,
                     fontWeight: 700,
                     fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace',
-                    padding: '2px 8px',
+                    padding: '2px 9px',
                     borderRadius: 999,
                     background: idx === 0 ? '#FEF2F2' : '#F1F5F9',
                     color: idx === 0 ? '#E42313' : '#334155',
@@ -198,13 +210,42 @@ export const ChangelogModal: React.FC<ChangelogModalProps> = ({ open, uiLang, on
                 </span>
                 <span style={{ fontSize: 12, color: '#94A3B8' }}>{entry.date}</span>
               </div>
-              <div style={{ fontSize: 14, fontWeight: 700, color: '#0F172A', marginBottom: 6 }}>
+              <div style={{ fontSize: 14, fontWeight: 700, color: '#0F172A' }}>
                 {isRu ? entry.titleRu : entry.titleEn}
               </div>
-              <ul style={{ margin: 0, paddingLeft: 18, display: 'flex', flexDirection: 'column', gap: 4 }}>
+              <ul
+                style={{
+                  margin: 0,
+                  padding: 0,
+                  listStyle: 'none',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: 6,
+                }}
+              >
                 {(isRu ? entry.itemsRu : entry.itemsEn).map((line, li) => (
-                  <li key={li} style={{ fontSize: 12.5, lineHeight: 1.5, color: '#475569' }}>
-                    {line}
+                  <li
+                    key={li}
+                    style={{
+                      display: 'flex',
+                      alignItems: 'flex-start',
+                      gap: 8,
+                      fontSize: 12,
+                      lineHeight: 1.5,
+                      color: '#475569',
+                    }}
+                  >
+                    <span
+                      style={{
+                        width: 4,
+                        height: 4,
+                        borderRadius: 999,
+                        background: '#94A3B8',
+                        flexShrink: 0,
+                        marginTop: 7,
+                      }}
+                    />
+                    <span>{line}</span>
                   </li>
                 ))}
               </ul>

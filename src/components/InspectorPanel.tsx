@@ -2736,15 +2736,15 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
 
       <div className="panel-section-scroll">
         {/* 5 Layout Modes (Classic original + 4 algorithmic) */}
-        <div className="panel-heading">{t.layoutHeading}</div>
-        <div
-          style={{
-            display: 'grid',
-            gridTemplateColumns: '1fr 1fr',
-            gap: 5,
-            marginBottom: 14,
-          }}
-        >
+        <div className="inspector-group">
+          <div className="panel-heading">{t.layoutHeading}</div>
+          <div
+            style={{
+              display: 'grid',
+              gridTemplateColumns: '1fr 1fr',
+              gap: 5,
+            }}
+          >
           {(
             [
               ['classic', t.layoutClassic, 'Original preset layout', true],
@@ -2775,19 +2775,22 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
           })}
         </div>
 
-        {/* Canvas Size with icon-only Resize to Fit & compact +25% / -20% inline */}
-        <div className="panel-heading">
-          <span>{t.canvasSize}</span>
-          <button
-            className="btn btn-icon"
-            style={{ width: 24, height: 24, padding: 0 }}
-            title={t.resizeToFit}
-            onClick={() => onResizeArtboardToFit?.()}
-          >
-            <Shrink size={13} />
-          </button>
         </div>
-        <div style={{ display: 'flex', alignItems: 'center', gap: 4, marginBottom: 14 }}>
+
+        {/* Canvas Size with icon-only Resize to Fit & compact +25% / -20% inline */}
+        <div className="inspector-group">
+          <div className="panel-heading">
+            <span>{t.canvasSize}</span>
+            <button
+              className="btn btn-icon"
+              style={{ width: 24, height: 24, padding: 0 }}
+              title={t.resizeToFit}
+              onClick={() => onResizeArtboardToFit?.()}
+            >
+              <Shrink size={13} />
+            </button>
+          </div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 4 }}>
           <input
             type="number"
             min={600}
@@ -2853,8 +2856,10 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
           </button>
         </div>
 
+        </div>
+
         {/* Station Labels & Drag-and-Drop Language Order */}
-        <div style={{ marginBottom: 18 }}>
+        <div className="inspector-group">
           <div className="panel-heading">{t.stationNames}</div>
           <label className="toggle-row">
             <span>{t.showNames}</span>
@@ -2906,23 +2911,47 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
                   <div
                     key={item.lang}
                     draggable
-                    onDragStart={() => setDragLangIdx(idx)}
-                    onDragOver={(e) => e.preventDefault()}
-                    onDrop={() => {
-                      if (dragLangIdx !== null) moveLang(dragLangIdx, idx);
+                    onDragStart={(e) => {
+                      setDragLangIdx(idx);
+                      e.dataTransfer.effectAllowed = 'move';
+                    }}
+                    onDragOver={(e) => {
+                      e.preventDefault();
+                      if (dragLangIdx !== null && dragLangIdx !== idx) {
+                        moveLang(dragLangIdx, idx);
+                        setDragLangIdx(idx);
+                      }
+                    }}
+                    onDrop={(e) => {
+                      e.preventDefault();
                       setDragLangIdx(null);
                     }}
+                    onDragEnd={() => setDragLangIdx(null)}
                     style={{
                       display: 'flex',
                       alignItems: 'center',
                       gap: 6,
-                      padding: '5px 7px',
-                      borderRadius: 6,
-                      border: '1px solid var(--ui-border)',
-                      background: item.enabled ? 'var(--ui-panel)' : 'var(--ui-panel-subtle)',
+                      padding: '6px 8px',
+                      borderRadius: 7,
+                      border:
+                        dragLangIdx === idx
+                          ? '1px solid #E42313'
+                          : '1px solid var(--ui-border)',
+                      background:
+                        dragLangIdx === idx
+                          ? '#FEF2F2'
+                          : item.enabled
+                          ? 'var(--ui-panel)'
+                          : 'var(--ui-panel-subtle)',
                       fontSize: 12,
-                      cursor: 'grab',
-                      opacity: dragLangIdx === idx ? 0.5 : 1,
+                      cursor: dragLangIdx === idx ? 'grabbing' : 'grab',
+                      boxShadow:
+                        dragLangIdx === idx
+                          ? '0 6px 16px rgba(15, 23, 42, 0.14)'
+                          : 'none',
+                      transform: dragLangIdx === idx ? 'scale(1.02)' : 'scale(1)',
+                      transition:
+                        'transform 160ms ease, box-shadow 160ms ease, background 140ms ease, border-color 140ms ease',
                     }}
                   >
                     <GripVertical size={12} style={{ opacity: 0.45, flexShrink: 0 }} />
@@ -2982,7 +3011,8 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
         )}
         </div>
 
-        <div className="panel-heading">{t.display}</div>
+        <div className="inspector-group">
+          <div className="panel-heading">{t.display}</div>
 
         <label className="toggle-row">
           <span>{t.showGrid}</span>
@@ -3085,10 +3115,12 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
           />
         </div>
 
+        </div>
+
         {/* Reference Map Preview & Underlay */}
         <div
+          className="inspector-group"
           style={{
-            marginTop: 14,
             padding: 10,
             borderRadius: 8,
             border: '1px solid var(--ui-border)',

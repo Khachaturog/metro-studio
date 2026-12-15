@@ -164,7 +164,9 @@ export const DropdownSelect: React.FC<DropdownSelectProps> = ({
   const renderItem = (opt: DropdownOption, _dense: boolean) => {
     const isSelected = opt.value === value;
     const isHovered = hoveredVal === opt.value;
-    const hasActions = Boolean(opt.onEdit || opt.onDelete);
+    const showEdit = Boolean(opt.onEdit);
+    const showDelete = Boolean(opt.onDelete && isHovered);
+    const hasVisibleActions = showEdit || showDelete;
     return (
       <div
         key={opt.value}
@@ -175,15 +177,16 @@ export const DropdownSelect: React.FC<DropdownSelectProps> = ({
           gap: 8,
           width: '100%',
           minHeight: 36,
-          padding: hasActions ? '5px 5px 5px 10px' : '6px 10px',
+          padding: hasVisibleActions ? '5px 5px 5px 10px' : '6px 10px',
           borderRadius: 8,
-          background: isSelected ? '#FEF2F2' : isHovered ? '#F8FAFC' : 'transparent',
+          background: isSelected ? '#FEF2F2' : isHovered ? '#EEF2F6' : 'transparent',
           color: isSelected ? '#E42313' : '#0F172A',
           fontSize: 12.5,
           fontWeight: isSelected ? 600 : 400,
           cursor: 'pointer',
           whiteSpace: noTruncate ? 'normal' : 'nowrap',
           boxSizing: 'border-box',
+          transition: 'background 0.1s ease',
         }}
         onMouseEnter={() => setHoveredVal(opt.value)}
         onMouseLeave={() => setHoveredVal((v) => (v === opt.value ? null : v))}
@@ -208,73 +211,72 @@ export const DropdownSelect: React.FC<DropdownSelectProps> = ({
             {opt.label}
           </span>
         </span>
-        <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4, flexShrink: 0 }}>
-          {opt.badges && opt.badges.length > 0 && (
-            <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
-              {opt.badges.map((b, bi) => (
-                <span
-                  key={bi}
-                  style={{
-                    fontSize: 12,
-                    fontWeight: 600,
-                    color: '#64748B',
-                    background: '#F1F5F9',
-                    border: '1px solid #E2E8F0',
-                    borderRadius: 5,
-                    padding: '1px 6px',
-                    lineHeight: 1.35,
-                  }}
-                >
-                  {b}
-                </span>
-              ))}
-            </span>
-          )}
-          {opt.onEdit && (
-            <button
-              type="button"
-              className="icon-mini-btn"
-              style={{
-                width: 26,
-                height: 26,
-                borderRadius: 6,
-                opacity: isHovered || isSelected ? 1 : 0.4,
-                transition: 'opacity 0.12s ease',
-              }}
-              title="Редактировать"
-              onClick={(e) => {
-                e.stopPropagation();
-                setOpen(false);
-                opt.onEdit?.();
-              }}
-            >
-              <Pencil size={12} />
-            </button>
-          )}
-          {opt.onDelete && (
-            <button
-              type="button"
-              className="icon-mini-btn"
-              style={{
-                width: 26,
-                height: 26,
-                borderRadius: 6,
-                color: '#DC2626',
-                opacity: isHovered ? 1 : 0,
-                pointerEvents: isHovered ? 'auto' : 'none',
-                transition: 'opacity 0.12s ease',
-              }}
-              title="Удалить"
-              onClick={(e) => {
-                e.stopPropagation();
-                setOpen(false);
-                opt.onDelete?.();
-              }}
-            >
-              <Trash2 size={12} />
-            </button>
-          )}
-        </span>
+        {(opt.badges?.length || showEdit || showDelete) ? (
+          <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4, flexShrink: 0 }}>
+            {opt.badges && opt.badges.length > 0 && (
+              <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
+                {opt.badges.map((b, bi) => (
+                  <span
+                    key={bi}
+                    style={{
+                      fontSize: 12,
+                      fontWeight: 600,
+                      color: '#64748B',
+                      background: '#F1F5F9',
+                      border: '1px solid #E2E8F0',
+                      borderRadius: 5,
+                      padding: '1px 6px',
+                      lineHeight: 1.35,
+                    }}
+                  >
+                    {b}
+                  </span>
+                ))}
+              </span>
+            )}
+            {showEdit && (
+              <button
+                type="button"
+                className="icon-mini-btn"
+                style={{
+                  width: 26,
+                  height: 26,
+                  borderRadius: 6,
+                  opacity: isHovered || isSelected ? 1 : 0.45,
+                  transition: 'opacity 0.12s ease',
+                }}
+                title="Редактировать"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setOpen(false);
+                  opt.onEdit?.();
+                }}
+              >
+                <Pencil size={12} />
+              </button>
+            )}
+            {showDelete && (
+              <button
+                type="button"
+                className="icon-mini-btn"
+                style={{
+                  width: 26,
+                  height: 26,
+                  borderRadius: 6,
+                  color: '#DC2626',
+                }}
+                title="Удалить"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setOpen(false);
+                  opt.onDelete?.();
+                }}
+              >
+                <Trash2 size={12} />
+              </button>
+            )}
+          </span>
+        ) : null}
       </div>
     );
   };

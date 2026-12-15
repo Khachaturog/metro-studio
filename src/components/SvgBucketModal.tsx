@@ -203,25 +203,25 @@ export const SvgBucketModal: React.FC<SvgBucketModalProps> = ({
             {userEmail ? (
               <button
                 className="btn btn-primary"
-                style={{ height: 30, fontSize: 12 }}
+                style={{ height: 36, fontSize: 12, padding: '0 14px' }}
                 onClick={() => setDrawerOpen((v) => !v)}
               >
-                <Plus size={13} /> {isRu ? 'Добавить' : 'Add'}
+                <Plus size={14} /> {isRu ? 'Добавить' : 'Add'}
               </button>
             ) : (
               <button
                 className="btn btn-primary"
-                style={{ height: 30, fontSize: 12 }}
+                style={{ height: 36, fontSize: 12, padding: '0 14px' }}
                 onClick={() => {
                   onClose();
                   onRequestAuth();
                 }}
               >
-                <Lock size={13} /> {isRu ? 'Войти, чтобы добавить' : 'Sign in to add'}
+                <Lock size={14} /> {isRu ? 'Войти, чтобы добавить' : 'Sign in to add'}
               </button>
             )}
-            <button className="btn btn-icon" onClick={onClose}>
-              <X size={15} />
+            <button className="btn btn-icon" style={{ width: 36, height: 36 }} onClick={onClose}>
+              <X size={16} />
             </button>
           </div>
         </div>
@@ -657,24 +657,27 @@ export const SvgBucketModal: React.FC<SvgBucketModalProps> = ({
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'space-between',
-                padding: '12px 16px',
+                padding: '14px 20px',
                 borderBottom: '1px solid #E2E8F0',
               }}
             >
-              <div>
-                <div style={{ fontSize: 14, fontWeight: 700, color: '#0F172A' }}>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 3 }}>
+                <div style={{ fontSize: 15, fontWeight: 700, color: '#0F172A' }}>
                   {previewAsset.name}
                 </div>
                 <div style={{ fontSize: 12, color: '#64748B' }}>
-                  {isRu ? 'Автор' : 'Author'}:{' '}
                   {previewAsset.authorName || (previewAsset.builtin ? 'Metro Studio' : 'User')}
                   {previewAsset.city || previewAsset.category
                     ? ` · ${previewAsset.city || previewAsset.category}`
                     : ''}
                 </div>
               </div>
-              <button className="btn btn-icon" onClick={() => setPreviewAsset(null)}>
-                <X size={15} />
+              <button
+                className="btn btn-icon"
+                style={{ width: 36, height: 36 }}
+                onClick={() => setPreviewAsset(null)}
+              >
+                <X size={16} />
               </button>
             </div>
 
@@ -743,32 +746,32 @@ export const SvgBucketModal: React.FC<SvgBucketModalProps> = ({
 
             <div
               style={{
-                padding: '10px 16px',
+                padding: '12px 20px',
                 borderTop: '1px solid #E2E8F0',
                 background: '#FFFFFF',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'space-between',
-                gap: 10,
+                gap: 12,
               }}
             >
-              <div style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
+              <div style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}>
                 <button
                   type="button"
                   className="btn btn-icon"
-                  style={{ width: 28, height: 28 }}
+                  style={{ width: 36, height: 36 }}
                   onClick={() => {
                     const steps = [0.5, 0.75, 1, 1.5, 2, 3, 5, 8, 12, 16, 20];
                     const prev = [...steps].reverse().find((s) => s < previewZoom - 0.01);
                     setPreviewZoom(prev ?? 0.5);
                   }}
                 >
-                  <Minus size={13} />
+                  <Minus size={15} />
                 </button>
                 <button
                   type="button"
                   className="btn"
-                  style={{ height: 28, fontSize: 12, minWidth: 68, justifyContent: 'center' }}
+                  style={{ height: 36, fontSize: 12.5, minWidth: 74, justifyContent: 'center' }}
                   onClick={() => {
                     setPreviewZoom(1);
                     setPreviewPan({ x: 0, y: 0 });
@@ -779,27 +782,27 @@ export const SvgBucketModal: React.FC<SvgBucketModalProps> = ({
                 <button
                   type="button"
                   className="btn btn-icon"
-                  style={{ width: 28, height: 28 }}
+                  style={{ width: 36, height: 36 }}
                   onClick={() => {
                     const steps = [0.5, 0.75, 1, 1.5, 2, 3, 5, 8, 12, 16, 20];
                     const next = steps.find((s) => s > previewZoom + 0.01);
                     setPreviewZoom(next ?? 20);
                   }}
                 >
-                  <Plus size={13} />
+                  <Plus size={15} />
                 </button>
               </div>
               <button
                 type="button"
                 className="btn btn-primary"
-                style={{ height: 30, fontSize: 12 }}
+                style={{ height: 36, fontSize: 12.5, padding: '0 16px' }}
                 onClick={() => {
                   onInsertToMap(previewAsset);
                   setPreviewAsset(null);
                   onClose();
                 }}
               >
-                <Plus size={13} /> {isRu ? 'Добавить на карту' : 'Add to map'}
+                <Plus size={14} /> {isRu ? 'Добавить на карту' : 'Add to map'}
               </button>
             </div>
           </div>

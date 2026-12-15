@@ -1631,6 +1631,13 @@ export function App() {
           : l
       ),
     }));
+    setTimeout(() => {
+      const input = document.querySelector<HTMLInputElement>('input[data-line-name-input="true"]');
+      if (input) {
+        input.focus();
+        input.select();
+      }
+    }, 40);
   };
 
   const handleUpdateShape = (shapeId: string, patch: Partial<MapPolygonShape>) => {
@@ -2613,13 +2620,15 @@ export function App() {
                   )}
                 </button>
 
+                <div style={{ height: 1, background: '#E2E8F0', margin: '4px 4px' }} />
+
                 <button
                   className="btn"
                   style={{
                     border: 'none',
                     justifyContent: 'space-between',
-                    height: 32,
-                    fontSize: 12,
+                    height: 34,
+                    fontSize: 12.5,
                     fontWeight: 500,
                     width: '100%',
                     padding: '0 8px',
@@ -2638,9 +2647,7 @@ export function App() {
                       display: 'flex',
                       flexDirection: 'column',
                       gap: 2,
-                      paddingLeft: 14,
-                      marginLeft: 10,
-                      borderLeft: '1px solid #E2E8F0',
+                      paddingLeft: 12,
                     }}
                   >
                     <a
@@ -2757,7 +2764,7 @@ export function App() {
                 >
                   <span>{t.version}</span>
                   <span style={{ fontFamily: 'monospace', fontWeight: 600, color: '#0F172A' }}>
-                    {APP_VERSION} →
+                    {APP_VERSION}
                   </span>
                 </button>
               </div>
@@ -3558,7 +3565,7 @@ export function App() {
                   fontWeight: 600,
                 }}
               >
-                {t.version} {APP_VERSION} →
+                {t.version} {APP_VERSION}
               </button>
             </div>
           </div>

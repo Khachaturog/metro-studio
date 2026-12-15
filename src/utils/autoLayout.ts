@@ -776,7 +776,8 @@ export function autoLayoutSingleLine(map: MetroMapData, lineId: string): MetroMa
     }
   }
 
-  // Evenly distribute all intermediate stations strictly along each straightened segment (zero wobble!)
+  // Orthogonally project each intermediate station onto the exact straight line (a -> b)
+  // WITHOUT changing the user's spacing/distances along the line!
   for (let k = 0; k < keys.length - 1; k++) {
     const iA = keys[k];
     const iB = keys[k + 1];
@@ -784,14 +785,26 @@ export function autoLayoutSingleLine(map: MetroMapData, lineId: string): MetroMa
     if (span <= 1) continue;
     const a = nextStations[validIds[iA]];
     const b = nextStations[validIds[iB]];
+    const vx = b.x - a.x;
+    const vy = b.y - a.y;
+    const lenSq = vx * vx + vy * vy;
+    if (lenSq < 1) continue;
+
+    // Preserve monotonic order along the segment while keeping each station's original projection
+    let prevT = 0;
     for (let idx = iA + 1; idx < iB; idx++) {
       const sid = validIds[idx];
       if (transferAnchors.has(idx)) continue;
-      const t = (idx - iA) / span;
+      const cur = nextStations[sid];
+      const rawT = ((cur.x - a.x) * vx + (cur.y - a.y) * vy) / lenSq;
+      const minT = prevT + 0.02;
+      const maxT = 1 - (iB - idx) * 0.02;
+      const t = Math.max(minT, Math.min(maxT, rawT));
+      prevT = t;
       nextStations[sid] = {
-        ...nextStations[sid],
-        x: Math.round(a.x + (b.x - a.x) * t),
-        y: Math.round(a.y + (b.y - a.y) * t),
+        ...cur,
+        x: Math.round(a.x + vx * t),
+        y: Math.round(a.y + vy * t),
       };
     }
   }
