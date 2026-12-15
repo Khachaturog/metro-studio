@@ -74,6 +74,7 @@ import { AccountModal } from './components/AccountModal';
 import { CustomStyleModal } from './components/CustomStyleModal';
 import { SvgBucketModal } from './components/SvgBucketModal';
 import { ConfirmDialog } from './components/ConfirmDialog';
+import { APP_VERSION, ChangelogModal } from './components/ChangelogModal';
 import defaultMosmetroSvgAssets from './data/mosmetroSvgAssets.json';
 import {
   autosaveCurrentProjectVersion,
@@ -296,7 +297,22 @@ export function App() {
   const [profileMenuOpen, setProfileMenuOpen] = useState(false);
   const [aboutSubmenuOpen, setAboutSubmenuOpen] = useState(true);
   const [authorModalOpen, setAuthorModalOpen] = useState(false);
+  const [changelogOpen, setChangelogOpen] = useState(false);
+  const [resetToken, setResetToken] = useState<string | null>(null);
   const profileMenuRef = useRef<HTMLDivElement>(null);
+  const linesListRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const rt = params.get('reset_token');
+    if (rt) {
+      setResetToken(rt);
+      setAccountModalOpen(true);
+    }
+    if (params.has('changelog')) {
+      setChangelogOpen(true);
+    }
+  }, []);
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
@@ -660,21 +676,31 @@ export function App() {
 
   const handleAddLine = () => {
     const usedColors = new Set(map.lines.map((l) => l.color.toLowerCase()));
-    const swatch =
-      theme.palette.find((p) => !usedColors.has(p.color.toLowerCase())) ||
-      theme.palette[map.lines.length % theme.palette.length];
+    const unusedSwatch = theme.palette.find((p) => !usedColors.has(p.color.toLowerCase()));
+    const fallbackColors = [
+      '#E42313', '#2DBE2C', '#0078BE', '#00BFFF', '#8D5B2D', '#ED9121',
+      '#800080', '#FFCD1C', '#A1A2A3', '#99CC00', '#82C0C0', '#A1B3D4',
+      '#DE64A1', '#03795F', '#D81B60', '#3949AB', '#00897B', '#F4511E',
+    ];
+    const nextColor =
+      unusedSwatch?.color ||
+      fallbackColors.find((c) => !usedColors.has(c.toLowerCase())) ||
+      fallbackColors[map.lines.length % fallbackColors.length];
+
+    const usedCodes = new Set(map.lines.map((l) => l.code.trim().toLowerCase()));
+    let num = map.lines.length + 1;
+    while (usedCodes.has(String(num))) num += 1;
+    const nextCode = String(num);
 
     const newLine: MetroLine = {
       id: `line-${Date.now()}`,
-      code: swatch ? swatch.code : String(map.lines.length + 1),
-      name: swatch ? swatch.name : `Линия ${map.lines.length + 1}`,
-      nameEn: swatch ? swatch.nameEn : `Line ${map.lines.length + 1}`,
-      color: swatch ? swatch.color : '#E42313',
-      textColor: swatch ? swatch.textColor : '#FFFFFF',
-      lineType: swatch ? swatch.lineType : 'metro',
-      badgeStyle: swatch ? swatch.badgeStyle : 'circle',
-      customCss: swatch?.lineCss,
-      badgeSvg: swatch?.badgeSvg,
+      code: nextCode,
+      name: uiLang === 'ru' ? `Новая линия ${nextCode}` : `New Line ${nextCode}`,
+      nameEn: `New Line ${nextCode}`,
+      color: nextColor,
+      textColor: '#FFFFFF',
+      lineType: 'metro',
+      badgeStyle: 'circle',
       status: 'active',
       visible: true,
       stationIds: [],
@@ -687,6 +713,22 @@ export function App() {
     setActiveLineId(newLine.id);
     setSelection({ type: 'line', id: newLine.id });
     setTool('draw');
+
+    requestAnimationFrame(() => {
+      if (linesListRef.current) {
+        linesListRef.current.scrollTo({
+          top: linesListRef.current.scrollHeight,
+          behavior: 'smooth',
+        });
+      }
+      setTimeout(() => {
+        const input = document.querySelector<HTMLInputElement>('input[data-line-name-input="true"]');
+        if (input) {
+          input.focus();
+          input.select();
+        }
+      }, 40);
+    });
   };
 
   const handleMoveStation = (stationId: string, x: number, y: number, commit = false) => {
@@ -2144,6 +2186,7 @@ export function App() {
                 handleThemeChange(val);
               }}
               minWidth={170}
+              noTruncate
             />
           </div>
 
@@ -2166,6 +2209,7 @@ export function App() {
             }}
             minWidth={165}
             menuMinWidth={280}
+            noTruncate
           />
 
           <div className="divider-v" />
@@ -2196,7 +2240,7 @@ export function App() {
                   const forkedTheme: MetroTheme = {
                     ...baseTheme,
                     id: newThemeId,
-                    name: `${map.city} (${uiLang === 'ru' ? 'Мой стиль' : 'My Style'})`,
+                    name: map.city || baseTheme.name,
                     cityLabel: map.city,
                   };
                   setCustomThemes(saveUserCustomTheme(userEmail, forkedTheme));
@@ -2617,7 +2661,7 @@ export function App() {
                       onClick={() => setProfileMenuOpen(false)}
                     >
                       <span style={{ display: 'inline-flex', alignItems: 'center', gap: 7 }}>
-                        <Send size={13} /> {t.telegramChannel}
+                        <Send size={13} /> Telegram
                       </span>
                       <ExternalLink size={12} style={{ opacity: 0.45 }} />
                     </a>
@@ -2644,7 +2688,7 @@ export function App() {
                       onClick={() => setProfileMenuOpen(false)}
                     >
                       <span style={{ display: 'inline-flex', alignItems: 'center', gap: 7 }}>
-                        <BookOpen size={13} /> {t.storybook}
+                        <BookOpen size={13} /> Storybook
                       </span>
                       <ExternalLink size={12} style={{ opacity: 0.45 }} />
                     </a>
@@ -2686,25 +2730,36 @@ export function App() {
                         setAuthorModalOpen(true);
                       }}
                     >
-                      <MessageCircle size={13} /> {t.fromAuthor}
+                      <MessageCircle size={13} /> {t.aboutProject}
                     </button>
                   </div>
                 )}
 
                 <div style={{ height: 1, background: '#E2E8F0', margin: '4px 4px' }} />
-                <div
+                <button
+                  type="button"
+                  className="btn"
                   style={{
-                    padding: '4px 8px 3px',
+                    border: 'none',
+                    height: 30,
+                    padding: '0 8px',
                     fontSize: 12,
-                    color: '#94A3B8',
+                    color: '#64748B',
+                    width: '100%',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'space-between',
                   }}
+                  onClick={() => {
+                    setProfileMenuOpen(false);
+                    setChangelogOpen(true);
+                  }}
                 >
                   <span>{t.version}</span>
-                  <span style={{ fontFamily: 'monospace', fontWeight: 600 }}>0.1.0</span>
-                </div>
+                  <span style={{ fontFamily: 'monospace', fontWeight: 600, color: '#0F172A' }}>
+                    {APP_VERSION} →
+                  </span>
+                </button>
               </div>
             )}
           </div>
@@ -2777,7 +2832,7 @@ export function App() {
             </div>
           </div>
 
-          <div className="panel-section-scroll">
+          <div ref={linesListRef} className="panel-section-scroll">
             <div className="panel-heading" style={{ gap: 6 }}>
               <span>
                 {t.lines} ({map.lines.length})
@@ -3306,6 +3361,13 @@ export function App() {
         themeNameById={Object.fromEntries(
           Object.entries(allThemesMap).map(([id, th]) => [id, th.name])
         )}
+        initialResetToken={resetToken}
+        onResetTokenConsumed={() => {
+          setResetToken(null);
+          const u = new URL(window.location.href);
+          u.searchParams.delete('reset_token');
+          window.history.replaceState({}, '', u.toString());
+        }}
         onClose={() => setAccountModalOpen(false)}
         onAuthSuccess={(email) => {
           handleSignInEmail(email);
@@ -3406,7 +3468,7 @@ export function App() {
                   <MessageCircle size={15} />
                 </div>
                 <div style={{ fontSize: 15, fontWeight: 700, color: '#0F172A' }}>
-                  {t.fromAuthor}
+                  {t.aboutProject}
                 </div>
               </div>
               <button
@@ -3440,7 +3502,7 @@ export function App() {
                   className="btn btn-primary"
                   style={{ textDecoration: 'none' }}
                 >
-                  <Send size={13} /> {t.telegramChannel}
+                  <Send size={13} /> Telegram
                 </a>
                 <a
                   href={
@@ -3454,7 +3516,7 @@ export function App() {
                   className="btn"
                   style={{ textDecoration: 'none' }}
                 >
-                  <BookOpen size={13} /> {t.storybook}
+                  <BookOpen size={13} /> Storybook
                 </a>
                 <a
                   href="https://github.com/Khachaturog/metro-studio"
@@ -3480,13 +3542,34 @@ export function App() {
               }}
             >
               <span>Metro Studio</span>
-              <span>
-                {t.version} <strong>0.1.0</strong>
-              </span>
+              <button
+                type="button"
+                onClick={() => {
+                  setAuthorModalOpen(false);
+                  setChangelogOpen(true);
+                }}
+                style={{
+                  background: 'none',
+                  border: 'none',
+                  padding: 0,
+                  fontSize: 12,
+                  color: '#E42313',
+                  cursor: 'pointer',
+                  fontWeight: 600,
+                }}
+              >
+                {t.version} {APP_VERSION} →
+              </button>
             </div>
           </div>
         </div>
       )}
+
+      <ChangelogModal
+        open={changelogOpen}
+        uiLang={uiLang}
+        onClose={() => setChangelogOpen(false)}
+      />
 
       <ConfirmDialog
         open={Boolean(confirmDialog)}

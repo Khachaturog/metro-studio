@@ -39,6 +39,7 @@ export interface UserProfile {
 
 const AUTH_KEY = 'metro-studio-auth-email-v1';
 const ACCOUNTS_KEY = 'metro-studio-accounts-v1';
+const RESET_TOKEN_KEY = 'metro-studio-reset-token-v1';
 const projectsKeyFor = (email: string) =>
   `metro-studio-projects-v1:${email.trim().toLowerCase()}`;
 const profileKeyFor = (email: string) =>
@@ -191,6 +192,76 @@ export async function resetAccountPassword(
     // ignore
   }
   return { ok: true, email: norm };
+}
+
+export function createPasswordResetLink(
+  email: string
+):
+  | { ok: true; email: string; token: string; resetUrl: string }
+  | { ok: false; error: 'invalid_email' | 'not_found' } {
+  const norm = email.trim().toLowerCase();
+  if (!isValidEmail(norm)) return { ok: false, error: 'invalid_email' };
+  const accounts = loadAccounts();
+  if (!accounts[norm]) return { ok: false, error: 'not_found' };
+
+  const bytes = new Uint8Array(12);
+  if (typeof crypto !== 'undefined' && crypto.getRandomValues) {
+    crypto.getRandomValues(bytes);
+  } else {
+    for (let i = 0; i < bytes.length; i++) bytes[i] = Math.floor(Math.random() * 256);
+  }
+  const token = Array.from(bytes, (b) => b.toString(16).padStart(2, '0')).join('');
+  const record = { email: norm, token, expiresAt: Date.now() + 15 * 60 * 1000 };
+  try {
+    localStorage.setItem(RESET_TOKEN_KEY, JSON.stringify(record));
+  } catch {
+    // ignore
+  }
+  const baseUrl =
+    typeof window !== 'undefined'
+      ? `${window.location.origin}${window.location.pathname}`
+      : 'https://khachatur.ru/metro/';
+  return {
+    ok: true,
+    email: norm,
+    token,
+    resetUrl: `${baseUrl}?reset_token=${encodeURIComponent(token)}`,
+  };
+}
+
+export function validatePasswordResetToken(
+  token: string
+): { ok: true; email: string } | { ok: false } {
+  try {
+    const raw = localStorage.getItem(RESET_TOKEN_KEY);
+    if (!raw) return { ok: false };
+    const rec = JSON.parse(raw) as { email?: string; token?: string; expiresAt?: number };
+    if (!rec.token || !rec.email || rec.token !== token) return { ok: false };
+    if (rec.expiresAt && Date.now() > rec.expiresAt) return { ok: false };
+    return { ok: true, email: rec.email };
+  } catch {
+    return { ok: false };
+  }
+}
+
+export async function completePasswordResetByToken(
+  token: string,
+  newPassword: string
+): Promise<
+  | { ok: true; email: string }
+  | { ok: false; error: 'invalid_token' | 'short_password' }
+> {
+  const valid = validatePasswordResetToken(token);
+  if (!valid.ok) return { ok: false, error: 'invalid_token' };
+  if (newPassword.length < 4) return { ok: false, error: 'short_password' };
+  const res = await resetAccountPassword(valid.email, newPassword);
+  if (!res.ok) return { ok: false, error: 'invalid_token' };
+  try {
+    localStorage.removeItem(RESET_TOKEN_KEY);
+  } catch {
+    // ignore
+  }
+  return { ok: true, email: valid.email };
 }
 
 export function signOutAccount(): void {

@@ -29,6 +29,7 @@ interface DropdownSelectProps {
   menuMinWidth?: number;
   alignRight?: boolean;
   fullWidth?: boolean;
+  noTruncate?: boolean;
 }
 
 /**
@@ -49,6 +50,7 @@ export const DropdownSelect: React.FC<DropdownSelectProps> = ({
   menuMinWidth,
   alignRight = false,
   fullWidth = false,
+  noTruncate = false,
 }) => {
   const [open, setOpen] = useState(false);
   const [hoveredVal, setHoveredVal] = useState<string | null>(null);
@@ -159,9 +161,10 @@ export const DropdownSelect: React.FC<DropdownSelectProps> = ({
   const activeOption = allOptions.find((o) => o.value === value);
   const shownText = displayLabel ?? activeOption?.label ?? value;
 
-  const renderItem = (opt: DropdownOption, dense: boolean) => {
+  const renderItem = (opt: DropdownOption, _dense: boolean) => {
     const isSelected = opt.value === value;
     const isHovered = hoveredVal === opt.value;
+    const hasActions = Boolean(opt.onEdit || opt.onDelete);
     return (
       <div
         key={opt.value}
@@ -169,16 +172,18 @@ export const DropdownSelect: React.FC<DropdownSelectProps> = ({
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'space-between',
-          gap: 6,
+          gap: 8,
           width: '100%',
-          padding: dense ? '5px 8px' : '6px 9px',
-          borderRadius: 6,
+          minHeight: 36,
+          padding: hasActions ? '5px 5px 5px 10px' : '6px 10px',
+          borderRadius: 8,
           background: isSelected ? '#FEF2F2' : isHovered ? '#F8FAFC' : 'transparent',
           color: isSelected ? '#E42313' : '#0F172A',
-          fontSize: 12,
+          fontSize: 12.5,
           fontWeight: isSelected ? 600 : 400,
           cursor: 'pointer',
-          whiteSpace: 'nowrap',
+          whiteSpace: noTruncate ? 'normal' : 'nowrap',
+          boxSizing: 'border-box',
         }}
         onMouseEnter={() => setHoveredVal(opt.value)}
         onMouseLeave={() => setHoveredVal((v) => (v === opt.value ? null : v))}
@@ -187,19 +192,25 @@ export const DropdownSelect: React.FC<DropdownSelectProps> = ({
           setOpen(false);
         }}
       >
-        <span style={{ display: 'inline-flex', alignItems: 'center', gap: 7, minWidth: 0, flex: 1 }}>
+        <span style={{ display: 'inline-flex', alignItems: 'center', gap: 8, minWidth: 0, flex: 1 }}>
           {opt.preview && (
             <span style={{ display: 'inline-flex', alignItems: 'center', flexShrink: 0 }}>
               {opt.preview}
             </span>
           )}
-          <span style={{ overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+          <span
+            style={
+              noTruncate
+                ? { lineHeight: 1.3 }
+                : { overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }
+            }
+          >
             {opt.label}
           </span>
         </span>
         <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4, flexShrink: 0 }}>
           {opt.badges && opt.badges.length > 0 && (
-            <span style={{ display: 'inline-flex', alignItems: 'center', gap: 3 }}>
+            <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
               {opt.badges.map((b, bi) => (
                 <span
                   key={bi}
@@ -209,9 +220,9 @@ export const DropdownSelect: React.FC<DropdownSelectProps> = ({
                     color: '#64748B',
                     background: '#F1F5F9',
                     border: '1px solid #E2E8F0',
-                    borderRadius: 4,
-                    padding: '1px 5px',
-                    lineHeight: 1.3,
+                    borderRadius: 5,
+                    padding: '1px 6px',
+                    lineHeight: 1.35,
                   }}
                 >
                   {b}
@@ -224,8 +235,9 @@ export const DropdownSelect: React.FC<DropdownSelectProps> = ({
               type="button"
               className="icon-mini-btn"
               style={{
-                width: 22,
-                height: 22,
+                width: 26,
+                height: 26,
+                borderRadius: 6,
                 opacity: isHovered || isSelected ? 1 : 0.4,
                 transition: 'opacity 0.12s ease',
               }}
@@ -236,7 +248,7 @@ export const DropdownSelect: React.FC<DropdownSelectProps> = ({
                 opt.onEdit?.();
               }}
             >
-              <Pencil size={11} />
+              <Pencil size={12} />
             </button>
           )}
           {opt.onDelete && (
@@ -244,10 +256,12 @@ export const DropdownSelect: React.FC<DropdownSelectProps> = ({
               type="button"
               className="icon-mini-btn"
               style={{
-                width: 22,
-                height: 22,
+                width: 26,
+                height: 26,
+                borderRadius: 6,
                 color: '#DC2626',
-                opacity: isHovered ? 1 : 0.35,
+                opacity: isHovered ? 1 : 0,
+                pointerEvents: isHovered ? 'auto' : 'none',
                 transition: 'opacity 0.12s ease',
               }}
               title="Удалить"
@@ -257,7 +271,7 @@ export const DropdownSelect: React.FC<DropdownSelectProps> = ({
                 opt.onDelete?.();
               }}
             >
-              <Trash2 size={11} />
+              <Trash2 size={12} />
             </button>
           )}
         </span>
@@ -341,16 +355,18 @@ export const DropdownSelect: React.FC<DropdownSelectProps> = ({
               top: menuPos.top,
               left: menuPos.left,
               minWidth: menuPos.minWidth,
-              maxWidth: 'min(300px, calc(100vw - 24px))',
+              maxWidth: noTruncate
+                ? 'min(420px, calc(100vw - 24px))'
+                : 'min(320px, calc(100vw - 24px))',
               width: 'max-content',
               boxSizing: 'border-box',
               maxHeight: menuPos.maxHeight,
               overflowY: 'auto',
               background: '#FFFFFF',
               border: '1px solid var(--ui-border)',
-              borderRadius: 10,
+              borderRadius: 12,
               boxShadow: '0 12px 32px rgba(15, 23, 42, 0.16)',
-              padding: 5,
+              padding: 6,
               zIndex: 9999,
               textTransform: 'none',
               letterSpacing: 0,

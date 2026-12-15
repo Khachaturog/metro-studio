@@ -16,13 +16,15 @@ import {
 } from 'lucide-react';
 import { MetroMapData } from '../types/metro';
 import {
+  completePasswordResetByToken,
+  createPasswordResetLink,
   loginWithEmailPassword,
   MAX_PROJECT_VERSIONS,
   ProjectVersion,
   registerWithEmailPassword,
-  resetAccountPassword,
   UserProfile,
   UserProject,
+  validatePasswordResetToken,
 } from '../utils/accountStore';
 import { UiLang } from '../utils/i18n';
 
@@ -36,6 +38,8 @@ interface AccountModalProps {
   currentMap: MetroMapData;
   themeNameById: Record<string, string>;
   onClose: () => void;
+  initialResetToken?: string | null;
+  onResetTokenConsumed?: () => void;
   onAuthSuccess: (email: string) => void;
   onSignOut: () => void;
   onUpdateProfile?: (profile: UserProfile) => void;
@@ -58,6 +62,8 @@ export const AccountModal: React.FC<AccountModalProps> = ({
   currentMap,
   themeNameById,
   onClose,
+  initialResetToken,
+  onResetTokenConsumed,
   onAuthSuccess,
   onSignOut,
   onUpdateProfile,
@@ -70,11 +76,36 @@ export const AccountModal: React.FC<AccountModalProps> = ({
   onImportProjectFile,
 }) => {
   const isRu = uiLang === 'ru';
-  const [authTab, setAuthTab] = useState<'login' | 'register' | 'reset'>('login');
+  const [authTab, setAuthTab] = useState<'login' | 'register' | 'reset' | 'reset-confirm'>('login');
   const [emailInput, setEmailInput] = useState('');
   const [passwordInput, setPasswordInput] = useState('');
+  const [confirmPasswordInput, setConfirmPasswordInput] = useState('');
+  const [resetSentInfo, setResetSentInfo] = useState<{ email: string; resetUrl: string; token: string } | null>(null);
+  const [activeResetToken, setActiveResetToken] = useState<string | null>(null);
+  const [resetTargetEmail, setResetTargetEmail] = useState<string | null>(null);
   const [authError, setAuthError] = useState<string | null>(null);
   const [submitting, setSubmitting] = useState(false);
+
+  useEffect(() => {
+    if (!open || !initialResetToken) return;
+    const valid = validatePasswordResetToken(initialResetToken);
+    if (valid.ok) {
+      setActiveResetToken(initialResetToken);
+      setResetTargetEmail(valid.email);
+      setAuthTab('reset-confirm');
+      setPasswordInput('');
+      setConfirmPasswordInput('');
+      setAuthError(null);
+    } else {
+      setAuthTab('login');
+      setAuthError(
+        isRu
+          ? 'Ссылка для сброса пароля недействительна или устарела'
+          : 'Password reset link is invalid or expired'
+      );
+      onResetTokenConsumed?.();
+    }
+  }, [open, initialResetToken, isRu]);
   const [profileName, setProfileName] = useState(userProfile?.displayName || '');
   const [profileNick, setProfileNick] = useState(userProfile?.nickname || '');
   const [profileSaved, setProfileSaved] = useState(false);
@@ -99,6 +130,10 @@ export const AccountModal: React.FC<AccountModalProps> = ({
     setAuthError(null);
     try {
       if (authTab === 'register') {
+        if (passwordInput !== confirmPasswordInput) {
+          setAuthError(isRu ? 'Пароли не совпадают' : 'Passwords do not match');
+          return;
+        }
         const res = await registerWithEmailPassword(emailInput, passwordInput);
         if (!res.ok) {
           setAuthError(
@@ -112,17 +147,35 @@ export const AccountModal: React.FC<AccountModalProps> = ({
         }
         onAuthSuccess(res.email);
       } else if (authTab === 'reset') {
-        const res = await resetAccountPassword(emailInput, passwordInput);
+        const res = createPasswordResetLink(emailInput);
         if (!res.ok) {
           setAuthError(
             res.error === 'invalid_email'
               ? isRu ? 'Введите корректный email' : 'Enter a valid email address'
-              : res.error === 'short_password'
-              ? isRu ? 'Пароль должен быть не короче 4 символов' : 'Password must be at least 4 characters'
               : isRu ? 'Аккаунт с этим email не найден' : 'Account with this email not found'
           );
           return;
         }
+        setResetSentInfo({ email: res.email, resetUrl: res.resetUrl, token: res.token });
+        return;
+      } else if (authTab === 'reset-confirm') {
+        if (passwordInput !== confirmPasswordInput) {
+          setAuthError(isRu ? 'Пароли не совпадают' : 'Passwords do not match');
+          return;
+        }
+        const res = await completePasswordResetByToken(activeResetToken || '', passwordInput);
+        if (!res.ok) {
+          setAuthError(
+            res.error === 'short_password'
+              ? isRu ? 'Пароль должен быть не короче 4 символов' : 'Password must be at least 4 characters'
+              : isRu ? 'Ссылка сброса устарела — запросите новую' : 'Reset link expired — request a new one'
+          );
+          return;
+        }
+        setActiveResetToken(null);
+        setResetTargetEmail(null);
+        setResetSentInfo(null);
+        onResetTokenConsumed?.();
         onAuthSuccess(res.email);
       } else {
         const res = await loginWithEmailPassword(emailInput, passwordInput);
@@ -140,6 +193,7 @@ export const AccountModal: React.FC<AccountModalProps> = ({
       }
       setEmailInput('');
       setPasswordInput('');
+      setConfirmPasswordInput('');
     } finally {
       setSubmitting(false);
     }
@@ -226,6 +280,10 @@ export const AccountModal: React.FC<AccountModalProps> = ({
                   ? isRu
                     ? 'Сброс пароля'
                     : 'Reset password'
+                  : authTab === 'reset-confirm'
+                  ? isRu
+                    ? 'Новый пароль'
+                    : 'Create new password'
                   : isRu
                   ? 'Регистрация'
                   : 'Create account'}
@@ -251,93 +309,203 @@ export const AccountModal: React.FC<AccountModalProps> = ({
         {/* Body */}
         {!userEmail ? (
           <form onSubmit={handleAuthSubmit} style={{ padding: 20, display: 'flex', flexDirection: 'column', gap: 12 }}>
-            <div style={{ display: 'flex', gap: 6 }}>
-              <button
-                type="button"
-                className={`chip ${authTab === 'login' ? 'active' : ''}`}
-                style={{ flex: 1, textAlign: 'center', padding: '6px 10px' }}
-                onClick={() => {
-                  setAuthTab('login');
-                  setAuthError(null);
-                }}
-              >
-                {isRu ? 'Вход' : 'Sign in'}
-              </button>
-              <button
-                type="button"
-                className={`chip ${authTab === 'register' ? 'active' : ''}`}
-                style={{ flex: 1, textAlign: 'center', padding: '6px 10px' }}
-                onClick={() => {
-                  setAuthTab('register');
-                  setAuthError(null);
-                }}
-              >
-                {isRu ? 'Регистрация' : 'Sign up'}
-              </button>
-            </div>
+            {(authTab === 'login' || authTab === 'register') && (
+              <div style={{ display: 'flex', gap: 6 }}>
+                <button
+                  type="button"
+                  className={`chip ${authTab === 'login' ? 'active' : ''}`}
+                  style={{ flex: 1, textAlign: 'center', padding: '6px 10px' }}
+                  onClick={() => {
+                    setAuthTab('login');
+                    setAuthError(null);
+                    setResetSentInfo(null);
+                  }}
+                >
+                  {isRu ? 'Вход' : 'Sign in'}
+                </button>
+                <button
+                  type="button"
+                  className={`chip ${authTab === 'register' ? 'active' : ''}`}
+                  style={{ flex: 1, textAlign: 'center', padding: '6px 10px' }}
+                  onClick={() => {
+                    setAuthTab('register');
+                    setAuthError(null);
+                    setResetSentInfo(null);
+                  }}
+                >
+                  {isRu ? 'Регистрация' : 'Sign up'}
+                </button>
+              </div>
+            )}
 
-            <div>
-              <label className="field-label">Email</label>
-              <input
-                type="email"
-                autoFocus
-                required
-                className="text-input full-width"
-                placeholder="name@example.com"
-                value={emailInput}
-                onChange={(e) => {
-                  setEmailInput(e.target.value);
-                  if (authError) setAuthError(null);
-                }}
-              />
-            </div>
-
-            <div>
-              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 4 }}>
-                <label className="field-label" style={{ marginBottom: 0 }}>
-                  {authTab === 'reset'
-                    ? isRu
-                      ? 'Новый пароль'
-                      : 'New password'
-                    : isRu
-                    ? 'Пароль'
-                    : 'Password'}
-                </label>
-                {authTab === 'login' && (
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setAuthTab('reset');
-                      setPasswordInput('');
-                      setAuthError(null);
+            {authTab === 'reset-confirm' ? (
+              <>
+                <div style={{ fontSize: 12, color: '#475569', background: '#F8FAFC', border: '1px solid #E2E8F0', borderRadius: 8, padding: '8px 10px' }}>
+                  {isRu ? 'Создание нового пароля для' : 'Creating new password for'}{' '}
+                  <strong style={{ color: '#0F172A' }}>{resetTargetEmail}</strong>
+                </div>
+                <div>
+                  <label className="field-label">{isRu ? 'Новый пароль' : 'New password'}</label>
+                  <input
+                    type="password"
+                    autoFocus
+                    required
+                    minLength={4}
+                    className="text-input full-width"
+                    placeholder={isRu ? 'Минимум 4 символа' : 'At least 4 characters'}
+                    value={passwordInput}
+                    onChange={(e) => {
+                      setPasswordInput(e.target.value);
+                      if (authError) setAuthError(null);
                     }}
+                  />
+                </div>
+                <div>
+                  <label className="field-label">{isRu ? 'Подтвердите пароль' : 'Confirm password'}</label>
+                  <input
+                    type="password"
+                    required
+                    minLength={4}
+                    className="text-input full-width"
+                    placeholder={isRu ? 'Повторите пароль' : 'Repeat password'}
+                    value={confirmPasswordInput}
+                    onChange={(e) => {
+                      setConfirmPasswordInput(e.target.value);
+                      if (authError) setAuthError(null);
+                    }}
+                  />
+                </div>
+              </>
+            ) : (
+              <>
+                <div>
+                  <label className="field-label">Email</label>
+                  <input
+                    type="email"
+                    autoFocus
+                    required
+                    className="text-input full-width"
+                    placeholder="name@example.com"
+                    value={emailInput}
+                    onChange={(e) => {
+                      setEmailInput(e.target.value);
+                      if (authError) setAuthError(null);
+                      if (resetSentInfo) setResetSentInfo(null);
+                    }}
+                  />
+                </div>
+
+                {authTab !== 'reset' && (
+                  <div>
+                    <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 4 }}>
+                      <label className="field-label" style={{ marginBottom: 0 }}>
+                        {isRu ? 'Пароль' : 'Password'}
+                      </label>
+                      {authTab === 'login' && (
+                        <button
+                          type="button"
+                          onClick={() => {
+                            setAuthTab('reset');
+                            setPasswordInput('');
+                            setConfirmPasswordInput('');
+                            setResetSentInfo(null);
+                            setAuthError(null);
+                          }}
+                          style={{
+                            background: 'none',
+                            border: 'none',
+                            padding: 0,
+                            fontSize: 12,
+                            color: '#E42313',
+                            cursor: 'pointer',
+                            fontWeight: 500,
+                          }}
+                        >
+                          {isRu ? 'Сбросить пароль' : 'Reset password'}
+                        </button>
+                      )}
+                    </div>
+                    <input
+                      type="password"
+                      required
+                      minLength={4}
+                      className="text-input full-width"
+                      placeholder={isRu ? 'Минимум 4 символа' : 'At least 4 characters'}
+                      value={passwordInput}
+                      onChange={(e) => {
+                        setPasswordInput(e.target.value);
+                        if (authError) setAuthError(null);
+                      }}
+                    />
+                  </div>
+                )}
+
+                {authTab === 'register' && (
+                  <div>
+                    <label className="field-label">{isRu ? 'Подтвердите пароль' : 'Confirm password'}</label>
+                    <input
+                      type="password"
+                      required
+                      minLength={4}
+                      className="text-input full-width"
+                      placeholder={isRu ? 'Повторите пароль' : 'Repeat password'}
+                      value={confirmPasswordInput}
+                      onChange={(e) => {
+                        setConfirmPasswordInput(e.target.value);
+                        if (authError) setAuthError(null);
+                      }}
+                    />
+                  </div>
+                )}
+
+                {authTab === 'reset' && resetSentInfo && (
+                  <div
                     style={{
-                      background: 'none',
-                      border: 'none',
-                      padding: 0,
+                      padding: '10px 12px',
+                      borderRadius: 10,
+                      background: '#F0FDF4',
+                      border: '1px solid #BBF7D0',
                       fontSize: 12,
-                      color: '#E42313',
-                      cursor: 'pointer',
-                      fontWeight: 500,
+                      color: '#166534',
+                      display: 'flex',
+                      flexDirection: 'column',
+                      gap: 8,
                     }}
                   >
-                    {isRu ? 'Сбросить пароль' : 'Reset password'}
-                  </button>
+                    <div>
+                      {isRu
+                        ? `Ссылка для сброса пароля подготовлена для ${resetSentInfo.email}. Перейдите по ней, чтобы задать новый пароль:`
+                        : `Password reset link is ready for ${resetSentInfo.email}. Follow it to set a new password:`}
+                    </div>
+                    <a
+                      href={resetSentInfo.resetUrl}
+                      onClick={(e) => {
+                        e.preventDefault();
+                        setActiveResetToken(resetSentInfo.token);
+                        setResetTargetEmail(resetSentInfo.email);
+                        setAuthTab('reset-confirm');
+                        setPasswordInput('');
+                        setConfirmPasswordInput('');
+                        setAuthError(null);
+                      }}
+                      style={{
+                        display: 'inline-flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        padding: '7px 10px',
+                        borderRadius: 8,
+                        background: '#16A34A',
+                        color: '#FFFFFF',
+                        fontWeight: 600,
+                        textDecoration: 'none',
+                      }}
+                    >
+                      {isRu ? 'Открыть ссылку сброса пароля →' : 'Open password reset link →'}
+                    </a>
+                  </div>
                 )}
-              </div>
-              <input
-                type="password"
-                required
-                minLength={4}
-                className="text-input full-width"
-                placeholder={isRu ? 'Минимум 4 символа' : 'At least 4 characters'}
-                value={passwordInput}
-                onChange={(e) => {
-                  setPasswordInput(e.target.value);
-                  if (authError) setAuthError(null);
-                }}
-              />
-            </div>
+              </>
+            )}
 
             {authError && (
               <div style={{ fontSize: 12, color: '#DC2626' }}>{authError}</div>
@@ -356,20 +524,25 @@ export const AccountModal: React.FC<AccountModalProps> = ({
                   : 'Sign in'
                 : authTab === 'reset'
                 ? isRu
-                  ? 'Сбросить пароль и войти'
-                  : 'Reset password & sign in'
+                  ? 'Отправить ссылку на почту'
+                  : 'Send reset link'
+                : authTab === 'reset-confirm'
+                ? isRu
+                  ? 'Сохранить пароль и войти'
+                  : 'Save password & sign in'
                 : isRu
                 ? 'Создать аккаунт'
                 : 'Create account'}
             </button>
 
-            {authTab === 'reset' && (
+            {(authTab === 'reset' || authTab === 'reset-confirm') && (
               <button
                 type="button"
                 className="btn"
                 style={{ height: 32, justifyContent: 'center', fontSize: 12 }}
                 onClick={() => {
                   setAuthTab('login');
+                  setResetSentInfo(null);
                   setAuthError(null);
                 }}
               >

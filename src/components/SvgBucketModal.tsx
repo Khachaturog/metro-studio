@@ -154,8 +154,8 @@ export const SvgBucketModal: React.FC<SvgBucketModalProps> = ({
         style={{
           background: '#FFFFFF',
           borderRadius: 14,
-          width: 'min(980px, 94vw)',
-          height: 'min(700px, 88vh)',
+          width: 'min(1080px, 94vw)',
+          height: 'min(760px, 90vh)',
           display: 'flex',
           flexDirection: 'column',
           overflow: 'hidden',
@@ -644,8 +644,8 @@ export const SvgBucketModal: React.FC<SvgBucketModalProps> = ({
             style={{
               background: '#FFFFFF',
               borderRadius: 14,
-              width: 'min(660px, 92vw)',
-              height: 'min(580px, 86vh)',
+              width: 'min(1080px, 94vw)',
+              height: 'min(760px, 90vh)',
               display: 'flex',
               flexDirection: 'column',
               overflow: 'hidden',

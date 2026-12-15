@@ -838,16 +838,6 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
               </button>
               <span>{t.lineSettings}</span>
             </span>
-            {!readOnly && (
-              <button
-                className="btn btn-danger btn-icon"
-                style={{ width: 26, height: 26 }}
-                title={t.delete}
-                onClick={() => onDeleteLine(line.id)}
-              >
-                <Trash2 size={13} />
-              </button>
-            )}
           </div>
           <fieldset
             disabled={readOnly}
@@ -917,8 +907,8 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
             </div>
           </div>
 
-          <div className="field-row" style={{ marginBottom: 12 }}>
-            <div style={{ width: 68, flexShrink: 0 }}>
+          <div className="field-row" style={{ marginBottom: 12, alignItems: 'flex-end' }}>
+            <div style={{ width: 64, flexShrink: 0 }}>
               <label className="field-label">{t.code}</label>
               <input
                 className="text-input full-width"
@@ -929,11 +919,35 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
             <div style={{ flex: 1, minWidth: 0 }}>
               <label className="field-label">{t.name}</label>
               <input
+                data-line-name-input="true"
                 className="text-input full-width"
                 value={line.name}
                 onChange={(e) => onUpdateLine(line.id, { name: e.target.value })}
               />
             </div>
+            {!readOnly && (
+              <button
+                type="button"
+                className="btn btn-danger btn-icon"
+                style={{ width: 32, height: 32, flexShrink: 0 }}
+                title={t.delete}
+                onClick={() =>
+                  setConfirmDialog({
+                    title: uiLang === 'en' ? 'Delete line?' : 'Удалить линию?',
+                    message:
+                      uiLang === 'en'
+                        ? `Line "${line.name}" will be moved to deleted lines.`
+                        : `Линия «${line.name}» будет перенесена в удалённые.`,
+                    onConfirm: () => {
+                      setConfirmDialog(null);
+                      onDeleteLine(line.id);
+                    },
+                  })
+                }
+              >
+                <Trash2 size={14} />
+              </button>
+            )}
           </div>
 
           <div className="field">
@@ -1512,7 +1526,8 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
             <label className="field-label">CSS</label>
             <textarea
               className="code-textarea"
-              style={{ minHeight: line.lineType === 'mck' || line.lineType === 'mcd' ? 104 : 74 }}
+              rows={5}
+              style={{ minHeight: 112, resize: 'vertical' }}
               value={
                 line.customCss !== undefined
                   ? line.customCss
@@ -2839,44 +2854,45 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
         </div>
 
         {/* Station Labels & Drag-and-Drop Language Order */}
-        <div className="panel-heading">{t.stationNames}</div>
-        <label className="toggle-row">
-          <span>{t.showNames}</span>
-          <input
-            type="checkbox"
-            checked={map.settings.showStationLabels !== false}
-            onChange={(e) => onUpdateSettings({ showStationLabels: e.target.checked })}
-          />
-        </label>
+        <div style={{ marginBottom: 18 }}>
+          <div className="panel-heading">{t.stationNames}</div>
+          <label className="toggle-row">
+            <span>{t.showNames}</span>
+            <input
+              type="checkbox"
+              checked={map.settings.showStationLabels !== false}
+              onChange={(e) => onUpdateSettings({ showStationLabels: e.target.checked })}
+            />
+          </label>
 
-        {theme.id === 'moscow-2026' && map.settings.showStationLabels !== false && (
-          <div className="field" style={{ marginTop: 6, marginBottom: 8 }}>
-            <label className="field-label">
-              {uiLang === 'ru' ? 'Шрифт схемы (Moscow)' : 'Moscow font style'}
-            </label>
-            <div className="chip-group">
-              {(
-                [
-                  ['moscow-sans', 'Moscow Sans'],
-                  ['moscow-light', 'Moscow Sans Light'],
-                ] as const
-              ).map(([preset, label]) => (
-                <button
-                  key={preset}
-                  className={`chip ${(map.settings.moscowFontPreset || 'moscow-sans') === preset ? 'active' : ''}`}
-                  style={{ fontSize: 12, padding: '4px 8px' }}
-                  onClick={() => onUpdateSettings({ moscowFontPreset: preset })}
-                >
-                  {label}
-                </button>
-              ))}
+          {theme.id === 'moscow-2026' && map.settings.showStationLabels !== false && (
+            <div className="field" style={{ marginTop: 8, marginBottom: 8 }}>
+              <label className="field-label">
+                {uiLang === 'ru' ? 'Шрифт схемы (Moscow)' : 'Moscow font style'}
+              </label>
+              <div className="chip-group">
+                {(
+                  [
+                    ['moscow-sans', 'Moscow Sans'],
+                    ['moscow-light', 'Moscow Sans Light'],
+                  ] as const
+                ).map(([preset, label]) => (
+                  <button
+                    key={preset}
+                    className={`chip ${(map.settings.moscowFontPreset || 'moscow-sans') === preset ? 'active' : ''}`}
+                    style={{ fontSize: 12, padding: '4px 8px' }}
+                    onClick={() => onUpdateSettings({ moscowFontPreset: preset })}
+                  >
+                    {label}
+                  </button>
+                ))}
+              </div>
             </div>
-          </div>
-        )}
+          )}
 
-        {map.settings.showStationLabels !== false && (
-          <div style={{ marginTop: 6, marginBottom: 14 }}>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
+          {map.settings.showStationLabels !== false && (
+            <div style={{ marginTop: 8 }}>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
               {labelLanguages.map((item, idx) => {
                 const code =
                   item.lang === 'ru'
@@ -2964,6 +2980,7 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
             </div>
           </div>
         )}
+        </div>
 
         <div className="panel-heading">{t.display}</div>
 

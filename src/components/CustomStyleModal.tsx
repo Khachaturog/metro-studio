@@ -233,7 +233,6 @@ export const CustomStyleModal: React.FC<CustomStyleModalProps> = ({
     message?: string;
     onConfirm: () => void;
   } | null>(null);
-  const [confirmDelete, setConfirmDelete] = useState(false);
 
   // Right-side entity creator / editor drawer (+ Новый стиль линии / + Новый значок / ✎ Edit)
   const [creator, setCreator] = useState<
@@ -271,7 +270,6 @@ export const CustomStyleModal: React.FC<CustomStyleModalProps> = ({
     setActiveCustomMarkerId(initialTheme?.activeCustomMarkerId);
     setMarkerModalReq(null);
     setCreator(null);
-    setConfirmDelete(false);
   }, [open, initialTheme, isRu]);
 
   if (!open) return null;
@@ -385,40 +383,6 @@ export const CustomStyleModal: React.FC<CustomStyleModalProps> = ({
             </div>
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-            {initialTheme && onDeleteTheme && (
-              confirmDelete ? (
-                <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-                  <span style={{ fontSize: 12, color: '#DC2626', fontWeight: 600 }}>
-                    {isRu ? 'Удалить стиль?' : 'Delete style?'}
-                  </span>
-                  <button
-                    className="btn btn-primary"
-                    style={{ height: 28, fontSize: 12, padding: '0 10px' }}
-                    onClick={() => {
-                      onDeleteTheme(initialTheme.id);
-                      onClose();
-                    }}
-                  >
-                    {isRu ? 'Да, удалить' : 'Yes, delete'}
-                  </button>
-                  <button
-                    className="btn"
-                    style={{ height: 28, fontSize: 12, padding: '0 8px' }}
-                    onClick={() => setConfirmDelete(false)}
-                  >
-                    {isRu ? 'Отмена' : 'Cancel'}
-                  </button>
-                </div>
-              ) : (
-                <button
-                  className="btn btn-danger"
-                  style={{ height: 28, fontSize: 12 }}
-                  onClick={() => setConfirmDelete(true)}
-                >
-                  <Trash2 size={13} /> {isRu ? 'Удалить' : 'Delete'}
-                </button>
-              )
-            )}
             <button className="btn btn-icon" onClick={onClose}>
               <X size={15} />
             </button>
@@ -437,16 +401,37 @@ export const CustomStyleModal: React.FC<CustomStyleModalProps> = ({
               gap: 14,
             }}
           >
+            {/* Row 1: Style Name full width */}
+            <div className="field" style={{ marginBottom: 0 }}>
+              <label className="field-label">{isRu ? 'Название стиля' : 'Style name'}</label>
+              <input
+                className="text-input full-width"
+                value={name}
+                onChange={(e) => setName(e.target.value)}
+              />
+            </div>
+
+            {/* Row 2: Background, Text Color, Line Width */}
             <div className="field-row">
-              <div className="field" style={{ flex: 2 }}>
-                <label className="field-label">{isRu ? 'Название стиля' : 'Style name'}</label>
-                <input
-                  className="text-input full-width"
-                  value={name}
-                  onChange={(e) => setName(e.target.value)}
-                />
+              <div className="field" style={{ flex: 1, marginBottom: 0 }}>
+                <label className="field-label">{isRu ? 'Фон схемы' : 'Background'}</label>
+                <div className="color-input-row">
+                  <div className="color-picker-swatch" style={{ background }}>
+                    <input type="color" value={background} onChange={(e) => setBackground(e.target.value)} />
+                  </div>
+                  <input className="text-input full-width" value={background} onChange={(e) => setBackground(e.target.value)} />
+                </div>
               </div>
-              <div className="field" style={{ flex: 1 }}>
+              <div className="field" style={{ flex: 1, marginBottom: 0 }}>
+                <label className="field-label">{isRu ? 'Цвет текста' : 'Text color'}</label>
+                <div className="color-input-row">
+                  <div className="color-picker-swatch" style={{ background: labelColor }}>
+                    <input type="color" value={labelColor} onChange={(e) => setLabelColor(e.target.value)} />
+                  </div>
+                  <input className="text-input full-width" value={labelColor} onChange={(e) => setLabelColor(e.target.value)} />
+                </div>
+              </div>
+              <div className="field" style={{ flex: 1, marginBottom: 0 }}>
                 <label className="field-label">
                   {isRu ? 'Толщина линий' : 'Line width'} ({Math.round((lineWidth / 7) * 100)}%)
                 </label>
@@ -458,28 +443,8 @@ export const CustomStyleModal: React.FC<CustomStyleModalProps> = ({
                   value={Math.round((lineWidth / 7) * 100)}
                   onChange={(e) => setLineWidth(+(7 * (Number(e.target.value) / 100)).toFixed(2))}
                   className="full-width"
+                  style={{ marginTop: 6 }}
                 />
-              </div>
-            </div>
-
-            <div className="field-row">
-              <div className="field" style={{ flex: 1 }}>
-                <label className="field-label">{isRu ? 'Фон схемы' : 'Background'}</label>
-                <div className="color-input-row">
-                  <div className="color-picker-swatch" style={{ background }}>
-                    <input type="color" value={background} onChange={(e) => setBackground(e.target.value)} />
-                  </div>
-                  <input className="text-input full-width" value={background} onChange={(e) => setBackground(e.target.value)} />
-                </div>
-              </div>
-              <div className="field" style={{ flex: 1 }}>
-                <label className="field-label">{isRu ? 'Цвет текста' : 'Text color'}</label>
-                <div className="color-input-row">
-                  <div className="color-picker-swatch" style={{ background: labelColor }}>
-                    <input type="color" value={labelColor} onChange={(e) => setLabelColor(e.target.value)} />
-                  </div>
-                  <input className="text-input full-width" value={labelColor} onChange={(e) => setLabelColor(e.target.value)} />
-                </div>
               </div>
             </div>
 
@@ -1653,17 +1618,43 @@ export const CustomStyleModal: React.FC<CustomStyleModalProps> = ({
             padding: '12px 20px',
             borderTop: '1px solid #E2E8F0',
             display: 'flex',
-            justifyContent: 'flex-end',
+            alignItems: 'center',
+            justifyContent: 'space-between',
             gap: 8,
             background: '#F8FAFC',
           }}
         >
-          <button className="btn" onClick={onClose}>
-            {isRu ? 'Отмена' : 'Cancel'}
-          </button>
-          <button className="btn btn-primary" onClick={handleSave}>
-            {isRu ? 'Сохранить стиль' : 'Save Style'}
-          </button>
+          <div>
+            {initialTheme && onDeleteTheme && (
+              <button
+                type="button"
+                className="btn btn-danger"
+                onClick={() =>
+                  setConfirmDialog({
+                    title: isRu ? 'Удалить стиль?' : 'Delete style?',
+                    message: isRu
+                      ? `Стиль «${initialTheme.name}» будет удалён без возможности восстановления.`
+                      : `Style "${initialTheme.name}" will be permanently deleted.`,
+                    onConfirm: () => {
+                      setConfirmDialog(null);
+                      onDeleteTheme(initialTheme.id);
+                      onClose();
+                    },
+                  })
+                }
+              >
+                <Trash2 size={13} /> {isRu ? 'Удалить' : 'Delete'}
+              </button>
+            )}
+          </div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+            <button className="btn" onClick={onClose}>
+              {isRu ? 'Отмена' : 'Cancel'}
+            </button>
+            <button className="btn btn-primary" onClick={handleSave}>
+              {isRu ? 'Сохранить стиль' : 'Save Style'}
+            </button>
+          </div>
         </div>
       </div>
 

@@ -715,10 +715,11 @@ export function autoLayoutSingleLine(map: MetroMapData, lineId: string): MetroMa
   }
 
   const pts = validIds.map((sid) => ({ x: map.stations[sid].x, y: map.stations[sid].y }));
-  const anchors = new Set<number>([0, validIds.length - 1]);
+  const transferAnchors = new Set<number>();
   validIds.forEach((sid, idx) => {
-    if (transferIds.has(sid) || otherLineIds.has(sid)) anchors.add(idx);
+    if (transferIds.has(sid) || otherLineIds.has(sid)) transferAnchors.add(idx);
   });
+  const anchors = new Set<number>([0, validIds.length - 1, ...transferAnchors]);
 
   const diag = Math.hypot(
     Math.max(...pts.map((p) => p.x)) - Math.min(...pts.map((p) => p.x)),
@@ -728,28 +729,54 @@ export function autoLayoutSingleLine(map: MetroMapData, lineId: string): MetroMa
 
   const nextStations = { ...map.stations };
 
-  // Snap non-anchor key bends to 45°/90° relative to previous key
-  for (let k = 1; k < keys.length; k++) {
-    const prevIdx = keys[k - 1];
-    const currIdx = keys[k];
-    if (anchors.has(currIdx)) continue;
-    const prev = nextStations[validIds[prevIdx]];
-    const curr = nextStations[validIds[currIdx]];
-    const dx = curr.x - prev.x;
-    const dy = curr.y - prev.y;
+  // Straighten every segment between consecutive bends (horizontal / vertical / exact 45°)
+  for (let k = 0; k < keys.length - 1; k++) {
+    const iA = keys[k];
+    const iB = keys[k + 1];
+    const a = nextStations[validIds[iA]];
+    const b = nextStations[validIds[iB]];
+    const dx = b.x - a.x;
+    const dy = b.y - a.y;
     const dist = Math.hypot(dx, dy);
     if (dist < 1) continue;
-    const snapped = snapAngle45(dx, dy);
-    let nx = prev.x + Math.cos(snapped) * dist;
-    let ny = prev.y + Math.sin(snapped) * dist;
-    if (map.settings.snapToGrid) {
-      nx = Math.round(nx / grid) * grid;
-      ny = Math.round(ny / grid) * grid;
+
+    const aLocked = transferAnchors.has(iA);
+    const bLocked = transferAnchors.has(iB);
+
+    // Nearly horizontal straight run -> align both ends (if free) to average Y!
+    if (Math.abs(dy) <= Math.abs(dx) * 0.35) {
+      let targetY = aLocked && !bLocked ? a.y : !aLocked && bLocked ? b.y : (a.y + b.y) / 2;
+      if (map.settings.snapToGrid && !aLocked && !bLocked) {
+        targetY = Math.round(targetY / grid) * grid;
+      } else {
+        targetY = Math.round(targetY);
+      }
+      if (!aLocked) nextStations[validIds[iA]] = { ...nextStations[validIds[iA]], y: targetY };
+      if (!bLocked) nextStations[validIds[iB]] = { ...nextStations[validIds[iB]], y: targetY };
+    } else if (Math.abs(dx) <= Math.abs(dy) * 0.35) {
+      // Nearly vertical straight run -> align both ends (if free) to average X!
+      let targetX = aLocked && !bLocked ? a.x : !aLocked && bLocked ? b.x : (a.x + b.x) / 2;
+      if (map.settings.snapToGrid && !aLocked && !bLocked) {
+        targetX = Math.round(targetX / grid) * grid;
+      } else {
+        targetX = Math.round(targetX);
+      }
+      if (!aLocked) nextStations[validIds[iA]] = { ...nextStations[validIds[iA]], x: targetX };
+      if (!bLocked) nextStations[validIds[iB]] = { ...nextStations[validIds[iB]], x: targetX };
+    } else if (!bLocked) {
+      // Diagonal bend -> snap to exact 45° relative to start of segment
+      const snapped = snapAngle45(dx, dy);
+      let nx = a.x + Math.cos(snapped) * dist;
+      let ny = a.y + Math.sin(snapped) * dist;
+      if (map.settings.snapToGrid) {
+        nx = Math.round(nx / grid) * grid;
+        ny = Math.round(ny / grid) * grid;
+      }
+      nextStations[validIds[iB]] = { ...b, x: Math.round(nx), y: Math.round(ny) };
     }
-    nextStations[validIds[currIdx]] = { ...curr, x: Math.round(nx), y: Math.round(ny) };
   }
 
-  // Linearly distribute all intermediate stations between key points (zero waves!)
+  // Evenly distribute all intermediate stations strictly along each straightened segment (zero wobble!)
   for (let k = 0; k < keys.length - 1; k++) {
     const iA = keys[k];
     const iB = keys[k + 1];
@@ -759,7 +786,7 @@ export function autoLayoutSingleLine(map: MetroMapData, lineId: string): MetroMa
     const b = nextStations[validIds[iB]];
     for (let idx = iA + 1; idx < iB; idx++) {
       const sid = validIds[idx];
-      if (anchors.has(idx)) continue;
+      if (transferAnchors.has(idx)) continue;
       const t = (idx - iA) / span;
       nextStations[sid] = {
         ...nextStations[sid],
