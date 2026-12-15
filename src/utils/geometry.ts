@@ -421,36 +421,96 @@ export function buildLinePath(
     return buildSmoothRiverPath(pts);
   }
 
-  // If the line defines explicit invisible bend waypoints (classic schematic 90°/45° corners),
-  // build a clean rounded polyline passing strictly through every station and rounding each bend.
+  // Hybrid path when a line has explicit bend waypoints on specific segments:
+  // - Untouched station-to-station segments keep the EXACT smooth tension spline curves!
+  // - Segments with explicit bend waypoints draw crisp rounded Q-corners at each bend point,
+  //   so editing one bend NEVER flattens or resets rounding on the rest of the line.
   if (
     curveMode === 'octolinear' &&
     line.segmentWaypoints &&
     Object.keys(line.segmentWaypoints).length > 0
   ) {
     const validIds = line.stationIds.filter((id) => Boolean(stations[id]));
-    const waypoints: Waypoint[] = [];
-    const count = line.isLoop ? validIds.length : validIds.length - 1;
-    for (let i = 0; i < count; i++) {
+    const n = validIds.length;
+    if (n < 2) return '';
+    const isLoop = Boolean(line.isLoop);
+    const segCount = isLoop ? n : n - 1;
+    const tension = cornerRadius > 0.5 ? Math.min(0.35, (cornerRadius / 24) * 0.16) : 0;
+    const bendRadius = cornerRadius > 0 ? Math.max(cornerRadius * 1.5, 28) : 0;
+
+    const first = stations[validIds[0]];
+    const cmds: string[] = [`M ${first.x.toFixed(1)} ${first.y.toFixed(1)}`];
+
+    for (let i = 0; i < segCount; i++) {
       const aId = validIds[i];
-      const bId = validIds[(i + 1) % validIds.length];
+      const bId = validIds[(i + 1) % n];
       const a = stations[aId];
       const b = stations[bId];
-      if (i === 0) {
-        waypoints.push({ x: a.x, y: a.y, isStation: true });
-      }
       const bends = line.segmentWaypoints[`${aId}->${bId}`];
+
       if (bends && bends.length > 0) {
-        for (const bp of bends) {
-          waypoints.push({ x: bp.x, y: bp.y, isStation: false });
+        const subPts: Point[] = [{ x: a.x, y: a.y }, ...bends, { x: b.x, y: b.y }];
+        for (let k = 1; k < subPts.length - 1; k++) {
+          const prev = subPts[k - 1];
+          const curr = subPts[k];
+          const next = subPts[k + 1];
+          const v1x = prev.x - curr.x;
+          const v1y = prev.y - curr.y;
+          const v2x = next.x - curr.x;
+          const v2y = next.y - curr.y;
+          const len1 = Math.hypot(v1x, v1y);
+          const len2 = Math.hypot(v2x, v2y);
+          if (bendRadius <= 0.5 || len1 < 0.5 || len2 < 0.5) {
+            cmds.push(`L ${curr.x.toFixed(1)} ${curr.y.toFixed(1)}`);
+          } else {
+            const r = Math.min(bendRadius, len1 * 0.45, len2 * 0.45);
+            const sx = curr.x + (v1x / len1) * r;
+            const sy = curr.y + (v1y / len1) * r;
+            const ex = curr.x + (v2x / len2) * r;
+            const ey = curr.y + (v2y / len2) * r;
+            cmds.push(`L ${sx.toFixed(1)} ${sy.toFixed(1)}`);
+            cmds.push(`Q ${curr.x.toFixed(1)} ${curr.y.toFixed(1)} ${ex.toFixed(1)} ${ey.toFixed(1)}`);
+          }
         }
-      }
-      if (!line.isLoop || i < count - 1) {
-        waypoints.push({ x: b.x, y: b.y, isStation: true });
+        cmds.push(`L ${b.x.toFixed(1)} ${b.y.toFixed(1)}`);
+      } else if (tension <= 0) {
+        cmds.push(`L ${b.x.toFixed(1)} ${b.y.toFixed(1)}`);
+      } else {
+        // Same clamped tension spline as buildTensionSplinePath
+        const p0Id = isLoop ? validIds[(i - 1 + n) % n] : validIds[Math.max(0, i - 1)];
+        const p3Id = isLoop ? validIds[(i + 2) % n] : validIds[Math.min(n - 1, i + 2)];
+        const prevBends = line.segmentWaypoints[`${p0Id}->${aId}`];
+        const nextBends = line.segmentWaypoints[`${bId}->${p3Id}`];
+        const p0 = prevBends && prevBends.length > 0 ? prevBends[prevBends.length - 1] : stations[p0Id];
+        const p3 = nextBends && nextBends.length > 0 ? nextBends[0] : stations[p3Id];
+
+        const segLen = Math.hypot(b.x - a.x, b.y - a.y);
+        if (segLen < 0.5) {
+          cmds.push(`L ${b.x.toFixed(1)} ${b.y.toFixed(1)}`);
+          continue;
+        }
+        const maxHandle = segLen * 0.38;
+        let h1x = (b.x - p0.x) * tension;
+        let h1y = (b.y - p0.y) * tension;
+        const h1Len = Math.hypot(h1x, h1y);
+        if (h1Len > maxHandle && h1Len > 1e-4) {
+          h1x = (h1x / h1Len) * maxHandle;
+          h1y = (h1y / h1Len) * maxHandle;
+        }
+        let h2x = (p3.x - a.x) * tension;
+        let h2y = (p3.y - a.y) * tension;
+        const h2Len = Math.hypot(h2x, h2y);
+        if (h2Len > maxHandle && h2Len > 1e-4) {
+          h2x = (h2x / h2Len) * maxHandle;
+          h2y = (h2y / h2Len) * maxHandle;
+        }
+        cmds.push(
+          `C ${(a.x + h1x).toFixed(1)} ${(a.y + h1y).toFixed(1)}, ${(b.x - h2x).toFixed(1)} ${(b.y - h2y).toFixed(1)}, ${b.x.toFixed(1)} ${b.y.toFixed(1)}`
+        );
       }
     }
-    const bendRadius = cornerRadius > 0 ? Math.max(cornerRadius * 1.5, 28) : 0;
-    return polylineToRoundedSvgPath(waypoints, bendRadius, Boolean(line.isLoop));
+    if (isLoop) cmds.push('Z');
+    return cmds.join(' ');
   }
 
   return buildTensionSplinePath(pts, cornerRadius, Boolean(line.isLoop));
