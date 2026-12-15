@@ -20,6 +20,7 @@ import {
   MAX_PROJECT_VERSIONS,
   ProjectVersion,
   registerWithEmailPassword,
+  resetAccountPassword,
   UserProfile,
   UserProject,
 } from '../utils/accountStore';
@@ -69,7 +70,7 @@ export const AccountModal: React.FC<AccountModalProps> = ({
   onImportProjectFile,
 }) => {
   const isRu = uiLang === 'ru';
-  const [authTab, setAuthTab] = useState<'login' | 'register'>('login');
+  const [authTab, setAuthTab] = useState<'login' | 'register' | 'reset'>('login');
   const [emailInput, setEmailInput] = useState('');
   const [passwordInput, setPasswordInput] = useState('');
   const [authError, setAuthError] = useState<string | null>(null);
@@ -106,6 +107,19 @@ export const AccountModal: React.FC<AccountModalProps> = ({
               : res.error === 'short_password'
               ? isRu ? 'Пароль должен быть не короче 4 символов' : 'Password must be at least 4 characters'
               : isRu ? 'Этот email уже зарегистрирован — переключитесь на «Вход»' : 'Email already registered — switch to Sign in'
+          );
+          return;
+        }
+        onAuthSuccess(res.email);
+      } else if (authTab === 'reset') {
+        const res = await resetAccountPassword(emailInput, passwordInput);
+        if (!res.ok) {
+          setAuthError(
+            res.error === 'invalid_email'
+              ? isRu ? 'Введите корректный email' : 'Enter a valid email address'
+              : res.error === 'short_password'
+              ? isRu ? 'Пароль должен быть не короче 4 символов' : 'Password must be at least 4 characters'
+              : isRu ? 'Аккаунт с этим email не найден' : 'Account with this email not found'
           );
           return;
         }
@@ -208,6 +222,10 @@ export const AccountModal: React.FC<AccountModalProps> = ({
                   ? isRu
                     ? 'Вход в аккаунт'
                     : 'Sign in'
+                  : authTab === 'reset'
+                  ? isRu
+                    ? 'Сброс пароля'
+                    : 'Reset password'
                   : isRu
                   ? 'Регистрация'
                   : 'Create account'}
@@ -275,7 +293,38 @@ export const AccountModal: React.FC<AccountModalProps> = ({
             </div>
 
             <div>
-              <label className="field-label">{isRu ? 'Пароль' : 'Password'}</label>
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 4 }}>
+                <label className="field-label" style={{ marginBottom: 0 }}>
+                  {authTab === 'reset'
+                    ? isRu
+                      ? 'Новый пароль'
+                      : 'New password'
+                    : isRu
+                    ? 'Пароль'
+                    : 'Password'}
+                </label>
+                {authTab === 'login' && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setAuthTab('reset');
+                      setPasswordInput('');
+                      setAuthError(null);
+                    }}
+                    style={{
+                      background: 'none',
+                      border: 'none',
+                      padding: 0,
+                      fontSize: 12,
+                      color: '#E42313',
+                      cursor: 'pointer',
+                      fontWeight: 500,
+                    }}
+                  >
+                    {isRu ? 'Сбросить пароль' : 'Reset password'}
+                  </button>
+                )}
+              </div>
               <input
                 type="password"
                 required
@@ -305,10 +354,28 @@ export const AccountModal: React.FC<AccountModalProps> = ({
                 ? isRu
                   ? 'Войти'
                   : 'Sign in'
+                : authTab === 'reset'
+                ? isRu
+                  ? 'Сбросить пароль и войти'
+                  : 'Reset password & sign in'
                 : isRu
                 ? 'Создать аккаунт'
                 : 'Create account'}
             </button>
+
+            {authTab === 'reset' && (
+              <button
+                type="button"
+                className="btn"
+                style={{ height: 32, justifyContent: 'center', fontSize: 12 }}
+                onClick={() => {
+                  setAuthTab('login');
+                  setAuthError(null);
+                }}
+              >
+                {isRu ? '← Вернуться ко входу' : '← Back to sign in'}
+              </button>
+            )}
           </form>
         ) : (
           <div style={{ display: 'flex', flexDirection: 'column', flex: 1, minHeight: 0 }}>

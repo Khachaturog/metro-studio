@@ -166,6 +166,33 @@ export async function loginWithEmailPassword(
   return { ok: true, email: norm };
 }
 
+export async function resetAccountPassword(
+  email: string,
+  newPassword: string
+): Promise<
+  | { ok: true; email: string }
+  | { ok: false; error: 'invalid_email' | 'short_password' | 'not_found' }
+> {
+  const norm = email.trim().toLowerCase();
+  if (!isValidEmail(norm)) return { ok: false, error: 'invalid_email' };
+  if (newPassword.length < 4) return { ok: false, error: 'short_password' };
+
+  const accounts = loadAccounts();
+  if (!accounts[norm]) return { ok: false, error: 'not_found' };
+
+  accounts[norm] = {
+    ...accounts[norm],
+    passwordHash: await hashPassword(newPassword),
+  };
+  saveAccounts(accounts);
+  try {
+    localStorage.setItem(AUTH_KEY, norm);
+  } catch {
+    // ignore
+  }
+  return { ok: true, email: norm };
+}
+
 export function signOutAccount(): void {
   try {
     localStorage.removeItem(AUTH_KEY);

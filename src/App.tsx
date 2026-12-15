@@ -2487,12 +2487,10 @@ export function App() {
                 fontWeight: 600,
               }}
               onClick={() => setProfileMenuOpen((v) => !v)}
-              title={userEmail || t.profile}
+              title={t.profile}
             >
               <User size={13} />
-              <span style={{ maxWidth: 130, overflow: 'hidden', textOverflow: 'ellipsis' }}>
-                {userEmail ? userEmail : t.profile}
-              </span>
+              <span>{t.profile}</span>
               {userEmail && userProjects.length > 0 && (
                 <span
                   style={{
@@ -2796,8 +2794,6 @@ export function App() {
                     { value: 'year', label: t.sortYear },
                   ]}
                   onChange={(val) => setLineSort(val as LineSortMode)}
-                  minWidth={86}
-                  menuMinWidth={132}
                 />
                 <button
                   className="btn btn-icon"
