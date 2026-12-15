@@ -313,7 +313,7 @@ export const EntityStyleModal: React.FC<EntityStyleModalProps> = ({
       <div
         onClick={(e) => e.stopPropagation()}
         style={{
-          background: '#FFFFFF',
+          background: 'var(--ui-panel)',
           borderRadius: 14,
           width: 'min(520px, 94vw)',
           maxHeight: '88vh',
@@ -330,7 +330,7 @@ export const EntityStyleModal: React.FC<EntityStyleModalProps> = ({
             alignItems: 'center',
             justifyContent: 'space-between',
             padding: '14px 18px',
-            borderBottom: '1px solid #E2E8F0',
+            borderBottom: '1px solid var(--ui-border)',
           }}
         >
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
@@ -348,7 +348,7 @@ export const EntityStyleModal: React.FC<EntityStyleModalProps> = ({
             >
               <Palette size={14} />
             </div>
-            <strong style={{ fontSize: 14, color: '#0F172A' }}>{title}</strong>
+            <strong style={{ fontSize: 14, color: 'var(--ui-text)' }}>{title}</strong>
           </div>
           <button className="btn btn-icon" onClick={onClose}>
             <X size={15} />
@@ -362,8 +362,8 @@ export const EntityStyleModal: React.FC<EntityStyleModalProps> = ({
             style={{
               height: 82,
               borderRadius: 10,
-              background: '#F8FAFC',
-              border: '1px solid #E2E8F0',
+              background: 'var(--ui-panel-subtle)',
+              border: '1px solid var(--ui-border)',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
@@ -381,10 +381,10 @@ export const EntityStyleModal: React.FC<EntityStyleModalProps> = ({
                   alignItems: 'center',
                   gap: 5,
                   fontSize: 12,
-                  color: '#64748B',
+                  color: 'var(--ui-text-muted)',
                   cursor: 'pointer',
-                  background: '#FFFFFF',
-                  border: '1px solid #E2E8F0',
+                  background: 'var(--ui-panel)',
+                  border: '1px solid var(--ui-border)',
                   borderRadius: 6,
                   padding: '2px 6px',
                 }}
@@ -546,7 +546,7 @@ export const EntityStyleModal: React.FC<EntityStyleModalProps> = ({
             })()}
           </div>
 
-          <div style={{ fontSize: 12, color: '#64748B', lineHeight: 1.4 }}>
+          <div style={{ fontSize: 12, color: 'var(--ui-text-muted)', lineHeight: 1.4 }}>
             {isRu
               ? 'Цвет всегда берётся от линии из палитры — здесь настраивается только форма и образ.'
               : 'Color is always inherited from the line palette — define shape/style only.'}
@@ -816,7 +816,7 @@ export const EntityStyleModal: React.FC<EntityStyleModalProps> = ({
               onChange={(e) => setCode(e.target.value)}
             />
             {isUnchangedNativePreset && (
-              <div style={{ fontSize: 12, color: '#64748B', marginTop: 6 }}>
+              <div style={{ fontSize: 12, color: 'var(--ui-text-muted)', marginTop: 6 }}>
                 {isRu
                   ? 'Код совпадает со встроенным пресетом — измените код, чтобы создать свою сущность.'
                   : 'Code matches a built-in preset — edit the code to create a custom item.'}
@@ -829,8 +829,8 @@ export const EntityStyleModal: React.FC<EntityStyleModalProps> = ({
         <div
           style={{
             padding: '12px 18px',
-            borderTop: '1px solid #E2E8F0',
-            background: '#F8FAFC',
+            borderTop: '1px solid var(--ui-border)',
+            background: 'var(--ui-panel-subtle)',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'space-between',

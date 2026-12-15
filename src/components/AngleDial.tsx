@@ -70,8 +70,8 @@ export const AngleDial: React.FC<AngleDialProps> = ({ angle, onChange }) => {
           cx={cx}
           cy={cy}
           r={r}
-          fill="#F8F9FB"
-          stroke="#DCE1E9"
+          fill="var(--ui-panel-subtle)"
+          stroke="var(--ui-border)"
           strokeWidth={2}
         />
 
@@ -106,7 +106,7 @@ export const AngleDial: React.FC<AngleDialProps> = ({ angle, onChange }) => {
         />
 
         {/* Center station dot */}
-        <circle cx={cx} cy={cy} r={4} fill="#14181F" />
+        <circle cx={cx} cy={cy} r={4} fill="var(--ui-text)" />
 
         {/* Draggable knob */}
         <circle
@@ -125,7 +125,7 @@ export const AngleDial: React.FC<AngleDialProps> = ({ angle, onChange }) => {
           textAnchor="middle"
           fontSize={10}
           fontWeight={700}
-          fill="#647082"
+          fill="var(--ui-text-muted)"
           fontFamily="inherit"
         >
           {normalized}°
@@ -141,7 +141,7 @@ export const AngleDial: React.FC<AngleDialProps> = ({ angle, onChange }) => {
             padding: '0 8px',
             borderRadius: 8,
             border: '1px solid var(--ui-border)',
-            background: '#FFFFFF',
+            background: 'var(--ui-panel-subtle)',
             gap: 4,
             alignSelf: 'flex-start',
           }}

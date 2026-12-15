@@ -230,7 +230,7 @@ export const AccountModal: React.FC<AccountModalProps> = ({
       <div
         onClick={(e) => e.stopPropagation()}
         style={{
-          background: '#FFFFFF',
+          background: 'var(--ui-panel)',
           borderRadius: 14,
           width: userEmail ? 'min(780px, 94vw)' : 'min(420px, 92vw)',
           height: userEmail ? 'min(640px, 86vh)' : undefined,
@@ -248,7 +248,7 @@ export const AccountModal: React.FC<AccountModalProps> = ({
             alignItems: 'center',
             justifyContent: 'space-between',
             padding: '14px 18px',
-            borderBottom: '1px solid #E2E8F0',
+            borderBottom: '1px solid var(--ui-border)',
           }}
         >
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
@@ -267,7 +267,7 @@ export const AccountModal: React.FC<AccountModalProps> = ({
               {userEmail ? <Mail size={15} /> : <Lock size={15} />}
             </div>
             <div>
-              <div style={{ fontSize: 14, fontWeight: 700, color: '#0F172A' }}>
+              <div style={{ fontSize: 14, fontWeight: 700, color: 'var(--ui-text)' }}>
                 {userEmail
                   ? isRu
                     ? 'Личный кабинет'
@@ -289,7 +289,7 @@ export const AccountModal: React.FC<AccountModalProps> = ({
                   : 'Create account'}
               </div>
               {userEmail && (
-                <div style={{ fontSize: 12, color: '#64748B' }}>{userEmail}</div>
+                <div style={{ fontSize: 12, color: 'var(--ui-text-muted)' }}>{userEmail}</div>
               )}
             </div>
           </div>
@@ -340,9 +340,9 @@ export const AccountModal: React.FC<AccountModalProps> = ({
 
             {authTab === 'reset-confirm' ? (
               <>
-                <div style={{ fontSize: 12, color: '#475569', background: '#F8FAFC', border: '1px solid #E2E8F0', borderRadius: 8, padding: '8px 10px' }}>
+                <div style={{ fontSize: 12, color: 'var(--ui-text-muted)', background: 'var(--ui-panel-subtle)', border: '1px solid var(--ui-border)', borderRadius: 8, padding: '8px 10px' }}>
                   {isRu ? 'Создание нового пароля для' : 'Creating new password for'}{' '}
-                  <strong style={{ color: '#0F172A' }}>{resetTargetEmail}</strong>
+                  <strong style={{ color: 'var(--ui-text)' }}>{resetTargetEmail}</strong>
                 </div>
                 <div>
                   <label className="field-label">{isRu ? 'Новый пароль' : 'New password'}</label>
@@ -556,8 +556,8 @@ export const AccountModal: React.FC<AccountModalProps> = ({
             <div
               style={{
                 padding: '10px 18px',
-                background: '#FFFFFF',
-                borderBottom: '1px solid #E2E8F0',
+                background: 'var(--ui-panel)',
+                borderBottom: '1px solid var(--ui-border)',
                 display: 'flex',
                 alignItems: 'center',
                 gap: 8,
@@ -571,7 +571,7 @@ export const AccountModal: React.FC<AccountModalProps> = ({
                   gap: 5,
                   fontSize: 12,
                   fontWeight: 600,
-                  color: '#64748B',
+                  color: 'var(--ui-text-muted)',
                 }}
               >
                 <UserIcon size={13} /> {isRu ? 'Профиль:' : 'Profile:'}
@@ -627,8 +627,8 @@ export const AccountModal: React.FC<AccountModalProps> = ({
             <div
               style={{
                 padding: '12px 18px',
-                background: '#F8FAFC',
-                borderBottom: '1px solid #E2E8F0',
+                background: 'var(--ui-panel-subtle)',
+                borderBottom: '1px solid var(--ui-border)',
                 display: 'flex',
                 flexWrap: 'wrap',
                 alignItems: 'center',
@@ -703,7 +703,7 @@ export const AccountModal: React.FC<AccountModalProps> = ({
                   style={{
                     padding: '32px 16px',
                     textAlign: 'center',
-                    color: '#64748B',
+                    color: 'var(--ui-text-muted)',
                     fontSize: 12.5,
                     border: '1px dashed #CBD5E1',
                     borderRadius: 10,
@@ -723,7 +723,7 @@ export const AccountModal: React.FC<AccountModalProps> = ({
                       style={{
                         border: isActive ? '1.5px solid #E42313' : '1px solid #E2E8F0',
                         borderRadius: 10,
-                        background: '#FFFFFF',
+                        background: 'var(--ui-panel)',
                         overflow: 'hidden',
                       }}
                     >
@@ -739,7 +739,7 @@ export const AccountModal: React.FC<AccountModalProps> = ({
                       >
                         <div style={{ minWidth: 0, flex: '1 1 200px' }}>
                           <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-                            <span style={{ fontSize: 13.5, fontWeight: 700, color: '#0F172A' }}>
+                            <span style={{ fontSize: 13.5, fontWeight: 700, color: 'var(--ui-text)' }}>
                               {proj.name}
                             </span>
                             {isActive && (
@@ -757,7 +757,7 @@ export const AccountModal: React.FC<AccountModalProps> = ({
                               </span>
                             )}
                           </div>
-                          <div style={{ fontSize: 12, color: '#64748B', marginTop: 2, display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 6 }}>
+                          <div style={{ fontSize: 12, color: 'var(--ui-text-muted)', marginTop: 2, display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 6 }}>
                             <span>
                               {proj.city} · {proj.linesCount} {isRu ? 'лин' : 'ln'} ·{' '}
                               {proj.stationsCount} {isRu ? 'ст' : 'st'} · {fmtDate(proj.updatedAt)}
@@ -768,9 +768,9 @@ export const AccountModal: React.FC<AccountModalProps> = ({
                                 fontWeight: 600,
                                 padding: '1px 6px',
                                 borderRadius: 6,
-                                background: '#F1F5F9',
-                                color: '#334155',
-                                border: '1px solid #E2E8F0',
+                                background: 'var(--ui-panel-subtle)',
+                                color: 'var(--ui-text)',
+                                border: '1px solid var(--ui-border)',
                               }}
                             >
                               {isRu ? 'Стиль:' : 'Style:'} {themeNameById[proj.themeId] || proj.themeId}
@@ -852,7 +852,7 @@ export const AccountModal: React.FC<AccountModalProps> = ({
                         <div
                           style={{
                             borderTop: '1px solid #F1F5F9',
-                            background: '#F8FAFC',
+                            background: 'var(--ui-panel-subtle)',
                             padding: '8px 12px',
                             display: 'flex',
                             flexDirection: 'column',
@@ -865,7 +865,7 @@ export const AccountModal: React.FC<AccountModalProps> = ({
                               fontWeight: 700,
                               textTransform: 'uppercase',
                               letterSpacing: 0.5,
-                              color: '#64748B',
+                              color: 'var(--ui-text-muted)',
                               display: 'flex',
                               alignItems: 'center',
                               gap: 5,
@@ -886,8 +886,8 @@ export const AccountModal: React.FC<AccountModalProps> = ({
                                 gap: 8,
                                 padding: '5px 8px',
                                 borderRadius: 6,
-                                background: '#FFFFFF',
-                                border: '1px solid #E2E8F0',
+                                background: 'var(--ui-panel)',
+                                border: '1px solid var(--ui-border)',
                                 fontSize: 12,
                               }}
                             >
@@ -900,7 +900,7 @@ export const AccountModal: React.FC<AccountModalProps> = ({
                                 >
                                   {ver.note}
                                 </span>
-                                <span style={{ color: '#64748B' }}>{fmtDate(ver.savedAt)}</span>
+                                <span style={{ color: 'var(--ui-text-muted)' }}>{fmtDate(ver.savedAt)}</span>
                                 <span style={{ color: '#94A3B8', fontSize: 12 }}>
                                   {ver.linesCount} {isRu ? 'лин' : 'ln'} · {ver.stationsCount}{' '}
                                   {isRu ? 'ст' : 'st'}

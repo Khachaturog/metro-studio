@@ -421,6 +421,38 @@ export function buildLinePath(
     return buildSmoothRiverPath(pts);
   }
 
+  // If the line defines explicit invisible bend waypoints (classic schematic 90°/45° corners),
+  // build a clean rounded polyline passing strictly through every station and rounding each bend.
+  if (
+    curveMode === 'octolinear' &&
+    line.segmentWaypoints &&
+    Object.keys(line.segmentWaypoints).length > 0
+  ) {
+    const validIds = line.stationIds.filter((id) => Boolean(stations[id]));
+    const waypoints: Waypoint[] = [];
+    const count = line.isLoop ? validIds.length : validIds.length - 1;
+    for (let i = 0; i < count; i++) {
+      const aId = validIds[i];
+      const bId = validIds[(i + 1) % validIds.length];
+      const a = stations[aId];
+      const b = stations[bId];
+      if (i === 0) {
+        waypoints.push({ x: a.x, y: a.y, isStation: true });
+      }
+      const bends = line.segmentWaypoints[`${aId}->${bId}`];
+      if (bends && bends.length > 0) {
+        for (const bp of bends) {
+          waypoints.push({ x: bp.x, y: bp.y, isStation: false });
+        }
+      }
+      if (!line.isLoop || i < count - 1) {
+        waypoints.push({ x: b.x, y: b.y, isStation: true });
+      }
+    }
+    const bendRadius = cornerRadius > 0 ? Math.max(cornerRadius * 1.5, 28) : 0;
+    return polylineToRoundedSvgPath(waypoints, bendRadius, Boolean(line.isLoop));
+  }
+
   return buildTensionSplinePath(pts, cornerRadius, Boolean(line.isLoop));
 }
 

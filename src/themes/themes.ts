@@ -16,7 +16,7 @@ export interface CustomBadgeDef {
 export interface CustomMarkerDef {
   id: string;
   name: string;
-  baseStyle: 'moscow-tick' | 'london-tick' | 'tokyo-pill' | 'minimal-dot';
+  baseStyle: 'moscow-tick' | 'london-tick' | 'tokyo-pill' | 'minimal-dot' | 'spb-glossy';
   css: string;
 }
 
@@ -43,7 +43,7 @@ export interface PaletteSwatch {
   customLineTypeId?: string;
   customBadgeId?: string;
   /** Optional per-line station marker override */
-  markerStyle?: 'moscow-tick' | 'london-tick' | 'tokyo-pill' | 'minimal-dot';
+  markerStyle?: 'moscow-tick' | 'london-tick' | 'tokyo-pill' | 'minimal-dot' | 'spb-glossy';
   customMarkerId?: string;
 }
 
@@ -67,8 +67,8 @@ export interface MetroTheme {
   labelEnSize: number;
   lineWidth: number;
   cornerRadius: number;
-  stationMarkerStyle: 'moscow-tick' | 'london-tick' | 'tokyo-pill' | 'minimal-dot';
-  transferStyle: 'moscow-rings' | 'moscow-2026' | 'london-roundel' | 'tokyo-capsule' | 'minimal-capsule';
+  stationMarkerStyle: 'moscow-tick' | 'london-tick' | 'tokyo-pill' | 'minimal-dot' | 'spb-glossy';
+  transferStyle: 'moscow-rings' | 'moscow-2026' | 'london-roundel' | 'tokyo-capsule' | 'minimal-capsule' | 'spb-split';
   legendBg: string;
   legendBorder: string;
   palette: PaletteSwatch[];
@@ -239,9 +239,9 @@ export const METRO_THEMES: Record<string, MetroTheme> = {
   },
   spb: {
     id: 'spb',
-    name: 'Saint Petersburg',
+    name: 'Санкт-Петербург (2026)',
     cityLabel: 'Петербургский метрополитен',
-    description: 'Фирменный стиль Петербурга: плотные 45° линии, круги с белым центром, синяя палитра Невы',
+    description: 'Фирменный стиль Петербурга: глянцевые круглые точки, секторные круги пересадок, заглавные подписи и палитра Невы',
     isDark: false,
     background: '#FFFFFF',
     canvasSurface: '#F5F7FA',
@@ -250,15 +250,15 @@ export const METRO_THEMES: Record<string, MetroTheme> = {
     riverColor: '#B8DCF2',
     riverWidth: 28,
     fontFamily: '-apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif',
-    labelColor: '#0F2537',
-    labelEnColor: '#5B7083',
+    labelColor: '#14181F',
+    labelEnColor: '#4B5563',
     closedLabelColor: '#94A3B8',
-    labelSize: 12,
-    labelEnSize: 8.5,
-    lineWidth: 8,
-    cornerRadius: 18,
-    stationMarkerStyle: 'tokyo-pill',
-    transferStyle: 'moscow-rings',
+    labelSize: 11,
+    labelEnSize: 8,
+    lineWidth: 9,
+    cornerRadius: 22,
+    stationMarkerStyle: 'spb-glossy',
+    transferStyle: 'spb-split',
     legendBg: 'rgba(255, 255, 255, 0.95)',
     legendBorder: '#D8E1EC',
     palette: [

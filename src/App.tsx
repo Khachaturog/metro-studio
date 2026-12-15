@@ -13,6 +13,8 @@ import {
   Image as ImageIcon,
   Layers,
   MessageCircle,
+  Monitor,
+  Moon,
   MousePointer2,
   PenTool,
   Plus,
@@ -22,6 +24,7 @@ import {
   Send,
   Share2,
   Spline,
+  Sun,
   Trash2,
   Undo2,
   Upload,
@@ -92,7 +95,7 @@ import {
   UserProject,
 } from './utils/accountStore';
 import { exportMapJson, exportMapPng, exportMapSvg } from './utils/export';
-import { UI_LANG_OPTIONS, UI_TEXT, UiLang } from './utils/i18n';
+import { getThemeName, UI_LANG_OPTIONS, UI_TEXT, UiLang } from './utils/i18n';
 import {
   applyAutoLayout,
   applyClassicLayout,
@@ -104,7 +107,7 @@ import {
   resizeArtboardToFit,
 } from './utils/autoLayout';
 
-const STORAGE_KEY = 'metro-studio-state-v4';
+const STORAGE_KEY = 'metro-studio-state-v5';
 const SAVED_VERSIONS_KEY = 'metro-studio-saved-versions-v1';
 
 const FLAG_BY_SLUG: Record<string, string> = {
@@ -432,8 +435,35 @@ export function App() {
   });
   const [deletedLines, setDeletedLines] = useState<MetroLine[]>([]);
   const [deletedStations, setDeletedStations] = useState<DeletedStationItem[]>([]);
+  const [uiColorMode, setUiColorMode] = useState<'dark' | 'light' | 'system'>(() => {
+    try {
+      const saved = localStorage.getItem('metro-studio-ui-theme-v1');
+      if (saved === 'light' || saved === 'dark' || saved === 'system') return saved;
+    } catch {
+      // ignore
+    }
+    return 'dark';
+  });
 
   const t = UI_TEXT[uiLang];
+
+  useEffect(() => {
+    try {
+      localStorage.setItem('metro-studio-ui-theme-v1', uiColorMode);
+    } catch {
+      // ignore
+    }
+    const mq = window.matchMedia('(prefers-color-scheme: dark)');
+    const apply = () => {
+      const resolved = uiColorMode === 'system' ? (mq.matches ? 'dark' : 'light') : uiColorMode;
+      document.documentElement.dataset.uiTheme = resolved;
+    };
+    apply();
+    if (uiColorMode === 'system') {
+      mq.addEventListener('change', apply);
+      return () => mq.removeEventListener('change', apply);
+    }
+  }, [uiColorMode]);
 
   useEffect(() => {
     try {
@@ -455,7 +485,7 @@ export function App() {
 
   // Load 20-city catalog index
   useEffect(() => {
-    fetch(assetUrl('/presets/index.json')!)
+    fetch(assetUrl('/presets/index.json')!, { cache: 'no-store' })
       .then((r) => (r.ok ? r.json() : null))
       .then((data) => {
         if (data?.cities) setCityCatalog(data.cities);
@@ -727,6 +757,24 @@ export function App() {
         }
       }, 40);
     });
+  };
+
+  const handleUpdateLineWaypoints = (
+    lineId: string,
+    segmentWaypoints: Record<string, Point[]>,
+    commit = false
+  ) => {
+    const updater = (prev: MetroMapData): MetroMapData => ({
+      ...prev,
+      lines: prev.lines.map((ln) =>
+        ln.id === lineId ? { ...ln, segmentWaypoints } : ln
+      ),
+    });
+    if (commit) {
+      commitChange(updater);
+    } else {
+      setMap(updater);
+    }
   };
 
   const handleMoveStation = (stationId: string, x: number, y: number, commit = false) => {
@@ -1235,7 +1283,7 @@ export function App() {
     // Load any of the 20 real-world city presets from /presets/<slug>.json
     try {
       setLoadingPreset(true);
-      const res = await fetch(assetUrl(`/presets/${presetKey}.json`)!);
+      const res = await fetch(assetUrl(`/presets/${presetKey}.json`)!, { cache: 'no-store' });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const loaded = (await res.json()) as MetroMapData;
       const next: MetroMapData = {
@@ -2084,7 +2132,7 @@ export function App() {
         .map((c) => ({
           value: c.slug,
           label: `${getCityFlag(c.slug)} ${uiLang === 'en' ? c.nameEn : c.nameRu}`,
-          badges: [`${c.linesCount} ${lnUnit}`, `${c.stationsCount} ${stUnit}`],
+          badges: [uiLang === 'ru' ? 'бета' : 'beta'],
         })),
     },
     {
@@ -2094,7 +2142,7 @@ export function App() {
         .map((c) => ({
           value: c.slug,
           label: `${getCityFlag(c.slug)} ${uiLang === 'en' ? c.nameEn : c.nameRu}`,
-          badges: [`${c.linesCount} ${lnUnit}`, `${c.stationsCount} ${stUnit}`],
+          badges: [uiLang === 'ru' ? 'бета' : 'beta'],
         })),
     },
     {
@@ -2139,7 +2187,7 @@ export function App() {
             <DropdownSelect
               title={t.style}
               value={theme.id}
-              displayLabel={theme.name}
+              displayLabel={getThemeName(theme.id, theme.name, uiLang)}
               groups={[
                 {
                   label: t.groupMy,
@@ -2160,7 +2208,10 @@ export function App() {
                 },
                 {
                   label: t.groupPresets,
-                  options: THEME_LIST.map((th) => ({ value: th.id, label: th.name })),
+                  options: THEME_LIST.map((th) => ({
+                    value: th.id,
+                    label: getThemeName(th.id, th.name, uiLang),
+                  })),
                 },
               ]}
               onChange={(val) => {
@@ -2404,7 +2455,7 @@ export function App() {
                   minWidth: '100%',
                   width: 'max-content',
                   boxSizing: 'border-box',
-                  background: '#FFFFFF',
+                  background: 'var(--ui-panel)',
                   border: '1px solid var(--ui-border)',
                   borderRadius: 10,
                   boxShadow: '0 10px 28px rgba(15, 23, 42, 0.14)',
@@ -2438,7 +2489,7 @@ export function App() {
                 >
                   <Upload size={13} /> JSON
                 </button>
-                <div style={{ height: 1, background: '#E2E8F0', margin: '4px 4px' }} />
+                <div style={{ height: 1, background: 'var(--ui-border)', margin: '4px 4px' }} />
                 <div
                   style={{
                     padding: '3px 8px 2px',
@@ -2488,7 +2539,7 @@ export function App() {
                 >
                   <ImageIcon size={13} /> PNG 2×
                 </button>
-                <div style={{ height: 1, background: '#E2E8F0', margin: '4px 4px' }} />
+                <div style={{ height: 1, background: 'var(--ui-border)', margin: '4px 4px' }} />
                 <button
                   className="btn"
                   style={{
@@ -2505,12 +2556,7 @@ export function App() {
                     handleShareLink();
                   }}
                 >
-                  <Share2 size={13} />{' '}
-                  {uiLang === 'ru'
-                    ? 'Поделиться ссылкой'
-                    : uiLang === 'fr'
-                    ? 'Partager le lien'
-                    : 'Share link'}
+                  <Share2 size={13} /> {t.importExport}
                 </button>
               </div>
             )}
@@ -2564,7 +2610,7 @@ export function App() {
                   right: 0,
                   minWidth: 224,
                   boxSizing: 'border-box',
-                  background: '#FFFFFF',
+                  background: 'var(--ui-panel)',
                   border: '1px solid var(--ui-border)',
                   borderRadius: 12,
                   boxShadow: '0 14px 36px rgba(15, 23, 42, 0.16)',
@@ -2610,7 +2656,7 @@ export function App() {
                   )}
                 </button>
 
-                <div style={{ height: 1, background: '#E2E8F0', margin: '4px 4px' }} />
+                <div style={{ height: 1, background: 'var(--ui-border)', margin: '4px 4px' }} />
 
                 <a
                   href="https://t.me/productorial"
@@ -2623,7 +2669,7 @@ export function App() {
                     height: 32,
                     fontSize: 12.5,
                     textDecoration: 'none',
-                    color: '#0F172A',
+                    color: 'var(--ui-text)',
                     width: '100%',
                     padding: '0 8px',
                   }}
@@ -2650,7 +2696,7 @@ export function App() {
                     height: 32,
                     fontSize: 12.5,
                     textDecoration: 'none',
-                    color: '#0F172A',
+                    color: 'var(--ui-text)',
                     width: '100%',
                     padding: '0 8px',
                   }}
@@ -2672,7 +2718,7 @@ export function App() {
                     height: 32,
                     fontSize: 12.5,
                     textDecoration: 'none',
-                    color: '#0F172A',
+                    color: 'var(--ui-text)',
                     width: '100%',
                     padding: '0 8px',
                   }}
@@ -2702,7 +2748,57 @@ export function App() {
                   <MessageCircle size={13} /> {t.aboutProject}
                 </button>
 
-                <div style={{ height: 1, background: '#E2E8F0', margin: '4px 4px' }} />
+                <div style={{ height: 1, background: 'var(--ui-border)', margin: '4px 4px' }} />
+
+                <div style={{ padding: '4px 6px 6px' }}>
+                  <div
+                    style={{
+                      fontSize: 11,
+                      fontWeight: 600,
+                      color: 'var(--ui-text-muted)',
+                      marginBottom: 6,
+                      padding: '0 2px',
+                    }}
+                  >
+                    {uiLang === 'ru' ? 'Тема интерфейса' : 'Interface theme'}
+                  </div>
+                  <div
+                    className="ui-theme-switcher"
+                    role="group"
+                    aria-label={uiLang === 'ru' ? 'Тема интерфейса' : 'Interface theme'}
+                    style={{ width: '100%', display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)' }}
+                  >
+                    <button
+                      type="button"
+                      className={`ui-theme-btn ${uiColorMode === 'light' ? 'active' : ''}`}
+                      style={{ width: '100%', gap: 4, fontSize: 11, fontWeight: 500 }}
+                      onClick={() => setUiColorMode('light')}
+                    >
+                      <Sun size={13} />
+                      <span>{uiLang === 'ru' ? 'День' : 'Light'}</span>
+                    </button>
+                    <button
+                      type="button"
+                      className={`ui-theme-btn ${uiColorMode === 'dark' ? 'active' : ''}`}
+                      style={{ width: '100%', gap: 4, fontSize: 11, fontWeight: 500 }}
+                      onClick={() => setUiColorMode('dark')}
+                    >
+                      <Moon size={13} />
+                      <span>{uiLang === 'ru' ? 'Ночь' : 'Dark'}</span>
+                    </button>
+                    <button
+                      type="button"
+                      className={`ui-theme-btn ${uiColorMode === 'system' ? 'active' : ''}`}
+                      style={{ width: '100%', gap: 4, fontSize: 11, fontWeight: 500 }}
+                      onClick={() => setUiColorMode('system')}
+                    >
+                      <Monitor size={13} />
+                      <span>{uiLang === 'ru' ? 'Авто' : 'Auto'}</span>
+                    </button>
+                  </div>
+                </div>
+
+                <div style={{ height: 1, background: 'var(--ui-border)', margin: '4px 4px' }} />
                 <button
                   type="button"
                   className="btn"
@@ -2711,7 +2807,7 @@ export function App() {
                     height: 30,
                     padding: '0 8px',
                     fontSize: 12,
-                    color: '#64748B',
+                    color: 'var(--ui-text-muted)',
                     width: '100%',
                     display: 'flex',
                     alignItems: 'center',
@@ -2723,7 +2819,7 @@ export function App() {
                   }}
                 >
                   <span>{t.version}</span>
-                  <span style={{ fontFamily: 'monospace', fontWeight: 600, color: '#0F172A' }}>
+                  <span style={{ fontFamily: 'monospace', fontWeight: 600, color: 'var(--ui-text)' }}>
                     {APP_VERSION}
                   </span>
                 </button>
@@ -2964,6 +3060,7 @@ export function App() {
           onMultiSelect={setMultiSelection}
           onMoveMulti={handleMoveMulti}
           onMoveStation={handleMoveStation}
+          onUpdateLineWaypoints={handleUpdateLineWaypoints}
           onCanvasDrawClick={handleCanvasDrawClick}
           onStationClick={handleStationClick}
           onLineClick={handleLineClick}
@@ -3072,7 +3169,7 @@ export function App() {
           <div
             onClick={(e) => e.stopPropagation()}
             style={{
-              background: '#FFFFFF',
+              background: 'var(--ui-panel)',
               borderRadius: 14,
               width: 'min(760px, 92vw)',
               maxHeight: '85vh',
@@ -3088,7 +3185,7 @@ export function App() {
                 alignItems: 'center',
                 justifyContent: 'space-between',
                 padding: '12px 18px',
-                borderBottom: '1px solid #E2E8F0',
+                borderBottom: '1px solid var(--ui-border)',
               }}
             >
               <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
@@ -3100,10 +3197,10 @@ export function App() {
                   />
                 )}
                 <div>
-                  <div style={{ fontSize: 15, fontWeight: 700, color: '#0F172A' }}>
+                  <div style={{ fontSize: 15, fontWeight: 700, color: 'var(--ui-text)' }}>
                     {t.sources} · {activeCitySources.city}
                   </div>
-                  <div style={{ fontSize: 12, color: '#64748B' }}>
+                  <div style={{ fontSize: 12, color: 'var(--ui-text-muted)' }}>
                     {activeCitySources.country} · {activeCitySources.links.length}
                   </div>
                 </div>
@@ -3120,7 +3217,7 @@ export function App() {
                 display: 'grid',
                 gridTemplateColumns: 'repeat(auto-fill, minmax(210px, 1fr))',
                 gap: 12,
-                background: '#F8FAFC',
+                background: 'var(--ui-panel-subtle)',
               }}
             >
               {activeCitySources.links.map((src) => {
@@ -3168,10 +3265,10 @@ export function App() {
                       flexDirection: 'column',
                       borderRadius: 10,
                       overflow: 'hidden',
-                      border: '1px solid #E2E8F0',
-                      background: '#FFFFFF',
+                      border: '1px solid var(--ui-border)',
+                      background: 'var(--ui-panel)',
                       textDecoration: 'none',
-                      color: '#0F172A',
+                      color: 'var(--ui-text)',
                       transition: 'transform 0.14s ease, box-shadow 0.14s ease',
                     }}
                     onMouseEnter={(e) => {
@@ -3193,7 +3290,7 @@ export function App() {
                         alignItems: 'center',
                         justifyContent: 'center',
                         overflow: 'hidden',
-                        borderBottom: '1px solid #E2E8F0',
+                        borderBottom: '1px solid var(--ui-border)',
                       }}
                     >
                       {src.kind === 'map' && map.referenceImage ? (
@@ -3248,7 +3345,7 @@ export function App() {
                           alignItems: 'center',
                           justifyContent: 'center',
                           background: 'rgba(255,255,255,0.92)',
-                          color: '#334155',
+                          color: 'var(--ui-text)',
                         }}
                       >
                         <ExternalLink size={11} />
@@ -3263,7 +3360,7 @@ export function App() {
                       <div
                         style={{
                           fontSize: 12,
-                          color: '#64748B',
+                          color: 'var(--ui-text-muted)',
                           overflow: 'hidden',
                           textOverflow: 'ellipsis',
                           whiteSpace: 'nowrap',
@@ -3299,7 +3396,7 @@ export function App() {
           <div
             onClick={(e) => e.stopPropagation()}
             style={{
-              background: '#FFFFFF',
+              background: 'var(--ui-panel)',
               borderRadius: 12,
               maxWidth: '90vw',
               maxHeight: '90vh',
@@ -3325,7 +3422,7 @@ export function App() {
                 {t.close}
               </button>
             </div>
-            <div style={{ overflow: 'auto', padding: 16, background: '#F8F9FB' }}>
+            <div style={{ overflow: 'auto', padding: 16, background: 'var(--ui-panel-subtle)' }}>
               <img
                 src={assetUrl(map.referenceImage)}
                 alt={`Референс ${map.city}`}
@@ -3421,9 +3518,9 @@ export function App() {
             style={{
               width: '100%',
               maxWidth: 440,
-              background: '#FFFFFF',
+              background: 'var(--ui-panel)',
               borderRadius: 16,
-              border: '1px solid #E2E8F0',
+              border: '1px solid var(--ui-border)',
               boxShadow: '0 24px 60px rgba(15, 23, 42, 0.22)',
               overflow: 'hidden',
               display: 'flex',
@@ -3436,7 +3533,7 @@ export function App() {
                 alignItems: 'center',
                 justifyContent: 'space-between',
                 padding: '14px 18px',
-                borderBottom: '1px solid #E2E8F0',
+                borderBottom: '1px solid var(--ui-border)',
               }}
             >
               <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
@@ -3454,7 +3551,7 @@ export function App() {
                 >
                   <MessageCircle size={15} />
                 </div>
-                <div style={{ fontSize: 15, fontWeight: 700, color: '#0F172A' }}>
+                <div style={{ fontSize: 15, fontWeight: 700, color: 'var(--ui-text)' }}>
                   {t.aboutProject}
                 </div>
               </div>
@@ -3466,7 +3563,7 @@ export function App() {
                 <X size={15} />
               </button>
             </div>
-            <div style={{ padding: '18px 20px', fontSize: 13, lineHeight: 1.6, color: '#334155' }}>
+            <div style={{ padding: '18px 20px', fontSize: 13, lineHeight: 1.6, color: 'var(--ui-text)' }}>
               <p style={{ margin: '0 0 12px' }}>
                 {uiLang === 'ru'
                   ? 'Metro Studio — конструктор и векторный редактор схем метрополитенов мира на базе реальных официальных данных.'
@@ -3474,7 +3571,7 @@ export function App() {
                   ? 'Metro Studio est un éditeur vectoriel de plans de métro basé sur des données officielles réelles.'
                   : 'Metro Studio is a vector transit map constructor built on real official transit data.'}
               </p>
-              <p style={{ margin: '0 0 16px', color: '#64748B', fontSize: 12 }}>
+              <p style={{ margin: '0 0 16px', color: 'var(--ui-text-muted)', fontSize: 12 }}>
                 {uiLang === 'ru'
                   ? 'Создавайте собственные дизайн-системы, рисуйте схемы с кривыми Безье, экспортируйте в SVG/PNG и следите за обновлениями в нашем Telegram-канале.'
                   : uiLang === 'fr'
@@ -3520,12 +3617,12 @@ export function App() {
               style={{
                 padding: '10px 20px',
                 borderTop: '1px solid #F1F5F9',
-                background: '#F8FAFC',
+                background: 'var(--ui-panel-subtle)',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'space-between',
                 fontSize: 12,
-                color: '#64748B',
+                color: 'var(--ui-text-muted)',
               }}
             >
               <span>Metro Studio</span>

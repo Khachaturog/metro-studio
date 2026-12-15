@@ -72,7 +72,7 @@ import {
   Unlink,
   Upload,
 } from 'lucide-react';
-import { UI_TEXT, UiLang } from '../utils/i18n';
+import { getThemeDescription, getThemeName, UI_TEXT, UiLang } from '../utils/i18n';
 
 export interface DeletedStationItem {
   station: MetroStation;
@@ -751,14 +751,14 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
                       justifyContent: 'space-between',
                       gap: 12,
                       padding: '6px 0',
-                      borderBottom: '1px solid #F1F5F9',
+                      borderBottom: '1px solid var(--ui-border)',
                       fontSize: 12,
                     }}
                   >
-                    <span style={{ color: '#64748B' }}>{t.openedYear}</span>
+                    <span style={{ color: 'var(--ui-text-muted)' }}>{t.openedYear}</span>
                     <span
                       style={{
-                        color: '#0F172A',
+                        color: 'var(--ui-text)',
                         fontWeight: 600,
                         fontVariantNumeric: 'tabular-nums',
                         textAlign: 'right',
@@ -776,17 +776,17 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
                       justifyContent: 'space-between',
                       gap: 12,
                       padding: '6px 0',
-                      borderBottom: '1px solid #F1F5F9',
+                      borderBottom: '1px solid var(--ui-border)',
                       fontSize: 12,
                     }}
                   >
-                    <span style={{ color: '#64748B' }}>
+                    <span style={{ color: 'var(--ui-text-muted)' }}>
                       {t.ridership}
                       {station.ridershipYear ? ` (${station.ridershipYear})` : ''}
                     </span>
                     <span
                       style={{
-                        color: '#0F172A',
+                        color: 'var(--ui-text)',
                         fontWeight: 600,
                         fontVariantNumeric: 'tabular-nums',
                         textAlign: 'right',
@@ -806,14 +806,14 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
                       justifyContent: 'space-between',
                       gap: 12,
                       padding: '6px 0',
-                      borderBottom: '1px solid #F1F5F9',
+                      borderBottom: '1px solid var(--ui-border)',
                       fontSize: 12,
                     }}
                   >
-                    <span style={{ color: '#64748B' }}>{uiLang === 'en' ? 'Incoming' : 'Вход'}</span>
+                    <span style={{ color: 'var(--ui-text-muted)' }}>{uiLang === 'en' ? 'Incoming' : 'Вход'}</span>
                     <span
                       style={{
-                        color: '#0F172A',
+                        color: 'var(--ui-text)',
                         fontWeight: 600,
                         fontVariantNumeric: 'tabular-nums',
                         textAlign: 'right',
@@ -833,14 +833,14 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
                       justifyContent: 'space-between',
                       gap: 12,
                       padding: '6px 0',
-                      borderBottom: '1px solid #F1F5F9',
+                      borderBottom: '1px solid var(--ui-border)',
                       fontSize: 12,
                     }}
                   >
-                    <span style={{ color: '#64748B' }}>{uiLang === 'en' ? 'Outgoing' : 'Выход'}</span>
+                    <span style={{ color: 'var(--ui-text-muted)' }}>{uiLang === 'en' ? 'Outgoing' : 'Выход'}</span>
                     <span
                       style={{
-                        color: '#0F172A',
+                        color: 'var(--ui-text)',
                         fontWeight: 600,
                         fontVariantNumeric: 'tabular-nums',
                         textAlign: 'right',
@@ -860,14 +860,14 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
                       justifyContent: 'space-between',
                       gap: 12,
                       padding: '6px 0',
-                      borderBottom: station.ridershipSource ? '1px solid #F1F5F9' : undefined,
+                      borderBottom: station.ridershipSource ? '1px solid var(--ui-border)' : undefined,
                       fontSize: 12,
                     }}
                   >
-                    <span style={{ color: '#64748B' }}>{uiLang === 'en' ? 'Annual' : 'За год'}</span>
+                    <span style={{ color: 'var(--ui-text-muted)' }}>{uiLang === 'en' ? 'Annual' : 'За год'}</span>
                     <span
                       style={{
-                        color: '#0F172A',
+                        color: 'var(--ui-text)',
                         fontWeight: 600,
                         fontVariantNumeric: 'tabular-nums',
                         textAlign: 'right',
@@ -890,7 +890,7 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
                       fontSize: 12,
                     }}
                   >
-                    <span style={{ color: '#64748B', flexShrink: 0 }}>
+                    <span style={{ color: 'var(--ui-text-muted)', flexShrink: 0 }}>
                       {uiLang === 'en' ? 'Source' : 'Источник'}
                     </span>
                     <span style={{ color: '#475569', textAlign: 'right' }}>
@@ -1007,9 +1007,9 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
                   type="button"
                   className="swatch-btn"
                   style={{
-                    background: '#F8FAFC',
-                    color: '#475569',
-                    border: '1.5px dashed #CBD5E1',
+                    background: 'var(--ui-panel-subtle)',
+                    color: 'var(--ui-text-muted)',
+                    border: '1.5px dashed var(--ui-border)',
                   }}
                   title={uiLang === 'en' ? 'Add new line style to palette' : 'Добавить новый стиль линии в палитру'}
                   onClick={() => onAddPaletteSwatch(line.id)}
@@ -1102,9 +1102,8 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
             </div>
           </div>
 
-          {(isMoscowCity || isCustomTheme) && (
-            <>
-              <div className="field-row" style={{ marginBottom: 12 }}>
+          <div className="field-row" style={{ marginBottom: 12 }}>
+            {(isMoscowCity || isCustomTheme) && (
                 <div style={{ flex: 1, minWidth: 0 }}>
                   <label className="field-label">{uiLang === 'en' ? 'Type' : 'Тип'}</label>
                   <DropdownSelect
@@ -1263,6 +1262,7 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
                     menuMinWidth={200}
                   />
                 </div>
+            )}
                 <div style={{ flex: 1, minWidth: 0 }}>
                   <label className="field-label">{t.badge}</label>
                   <DropdownSelect
@@ -1272,7 +1272,8 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
                     value={badgeToDropdownValue(
                       line.badgeStyle,
                       line.customBadgeId,
-                      theme.customBadges
+                      theme.customBadges,
+                      theme.transferStyle === 'spb-split' ? 'badge-spb' : undefined
                     )}
                     groups={[
                       ...(isCustomTheme || (theme.customBadges && theme.customBadges.length > 0)
@@ -1414,11 +1415,10 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
                     menuMinWidth={200}
                   />
                 </div>
-              </div>
+          </div>
 
-              {/* Custom Station Marker dropdown for Custom Themes */}
-              {isCustomTheme && (
-                <div className="field" style={{ marginBottom: 12 }}>
+          {/* Station Marker dropdown (available on all themes; "+ Add" only on custom themes) */}
+          <div className="field" style={{ marginBottom: 12 }}>
                   <label className="field-label">
                     {uiLang === "en" ? "Marker" : "Маркер"}
                   </label>
@@ -1432,7 +1432,9 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
                           theme.customMarkers?.some((m) => m.id === line.customMarkerId)
                         ? `custom:${line.customMarkerId}`
                         : `preset:${
-                            theme.stationMarkerStyle === 'tokyo-pill'
+                            theme.stationMarkerStyle === 'spb-glossy'
+                              ? 'marker-spb-glossy'
+                              : theme.stationMarkerStyle === 'tokyo-pill'
                               ? 'marker-pill'
                               : theme.stationMarkerStyle === 'moscow-tick'
                               ? 'marker-moscow-tick'
@@ -1442,54 +1444,66 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
                           }`
                     }
                     groups={[
-                      {
-                        label: uiLang === "en" ? "My" : "Мои",
-                        options: [
-                          ...(theme.customMarkers || []).map((m) => ({
-                            value: `custom:${m.id}`,
-                            label: m.name,
-                            preview: (
-                              <MarkerCssPreview
-                                kind={m.baseStyle}
-                                color={line.color}
-                                customCss={m.css}
-                              />
-                            ),
-                            onEdit: () =>
-                              setEntityModal({
-                                lineId: line.id,
-                                req: {
-                                  mode: "marker",
-                                  editingId: m.id,
-                                  name: m.name,
-                                  baseStyle: m.baseStyle,
-                                  css: m.css,
-                                  previewColor: line.color,
-                                },
-                              }),
-                            onDelete: () => {
-                              setConfirmDialog({
-                                title: uiLang === 'en' ? 'Delete marker?' : 'Удалить маркер?',
-                                message:
-                                  uiLang === 'en'
-                                    ? `Marker "${m.name}" will be removed from this style.`
-                                    : `Маркер «${m.name}» будет удалён из этого стиля.`,
-                                onConfirm: () => {
-                                  onDeleteCustomMarker?.(m.id);
-                                  if (line.customMarkerId === m.id) {
-                                    onUpdateLine(line.id, { customMarkerId: undefined });
-                                  }
-                                  setConfirmDialog(null);
-                                },
-                              });
+                      ...(isCustomTheme || (theme.customMarkers && theme.customMarkers.length > 0)
+                        ? [
+                            {
+                              label: uiLang === "en" ? "My" : "Мои",
+                              options: [
+                                ...(theme.customMarkers || []).map((m) => ({
+                                  value: `custom:${m.id}`,
+                                  label: m.name,
+                                  preview: (
+                                    <MarkerCssPreview
+                                      kind={m.baseStyle}
+                                      color={line.color}
+                                      customCss={m.css}
+                                    />
+                                  ),
+                                  onEdit: isCustomTheme
+                                    ? () =>
+                                        setEntityModal({
+                                          lineId: line.id,
+                                          req: {
+                                            mode: "marker",
+                                            editingId: m.id,
+                                            name: m.name,
+                                            baseStyle: m.baseStyle,
+                                            css: m.css,
+                                            previewColor: line.color,
+                                          },
+                                        })
+                                    : undefined,
+                                  onDelete: isCustomTheme
+                                    ? () => {
+                                        setConfirmDialog({
+                                          title: uiLang === 'en' ? 'Delete marker?' : 'Удалить маркер?',
+                                          message:
+                                            uiLang === 'en'
+                                              ? `Marker "${m.name}" will be removed from this style.`
+                                              : `Маркер «${m.name}» будет удалён из этого стиля.`,
+                                          onConfirm: () => {
+                                            onDeleteCustomMarker?.(m.id);
+                                            if (line.customMarkerId === m.id) {
+                                              onUpdateLine(line.id, { customMarkerId: undefined });
+                                            }
+                                            setConfirmDialog(null);
+                                          },
+                                        });
+                                      }
+                                    : undefined,
+                                })),
+                                ...(isCustomTheme
+                                  ? [
+                                      {
+                                        value: "__new_marker__",
+                                        label: uiLang === "en" ? "＋ Add" : "＋ Добавить",
+                                      },
+                                    ]
+                                  : []),
+                              ],
                             },
-                          })),
-                          {
-                            value: "__new_marker__",
-                            label: uiLang === "en" ? "＋ Add" : "＋ Добавить",
-                          },
-                        ],
-                      },
+                          ]
+                        : []),
                       ...allCustomThemes
                         .filter((ct) => ct.id !== theme.id && (ct.customMarkers?.length || 0) > 0)
                         .map((ct) => ({
@@ -1555,7 +1569,6 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
                     }}
                   />
                 </div>
-              )}
 
               <EntityStyleModal
                 request={entityModal?.lineId ? entityModal.req : null}
@@ -1632,8 +1645,6 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
                 onConfirm={() => confirmDialog?.onConfirm()}
                 onCancel={() => setConfirmDialog(null)}
               />
-            </>
-          )}
 
           <div className="field">
             <label className="field-label">CSS</label>
@@ -2131,7 +2142,7 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
               style={{
                 height: 76,
                 borderRadius: 8,
-                background: '#F8FAFC',
+                background: 'var(--ui-panel-subtle)',
                 border: '1px solid var(--ui-border)',
                 display: 'flex',
                 alignItems: 'center',
@@ -2428,7 +2439,7 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
                 style={{
                   padding: '8px 9px',
                   borderRadius: 8,
-                  background: '#F8FAFC',
+                  background: 'var(--ui-panel-subtle)',
                   border: '1px solid var(--ui-border)',
                   marginBottom: 10,
                 }}
@@ -2646,7 +2657,7 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
                     padding: '0 8px',
                     borderRadius: 8,
                     border: '1px solid var(--ui-border)',
-                    background: '#FFFFFF',
+                    background: 'var(--ui-panel-subtle)',
                     gap: 4,
                   }}
                 >
@@ -3090,8 +3101,8 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
                         fontSize: 12,
                         fontWeight: 700,
                         letterSpacing: 0.4,
-                        background: item.enabled ? '#E2E8F0' : '#F1F5F9',
-                        color: '#334155',
+                        background: item.enabled ? 'var(--ui-hover)' : 'var(--ui-panel-subtle)',
+                        color: 'var(--ui-text)',
                         flexShrink: 0,
                       }}
                     >
@@ -3349,9 +3360,9 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
           }}
         >
           <strong style={{ color: 'var(--ui-text)' }}>
-            {t.theme}: {theme.name}
+            {t.theme}: {getThemeName(theme.id, theme.name, uiLang)}
           </strong>
-          <div style={{ marginTop: 4 }}>{theme.description}</div>
+          <div style={{ marginTop: 4 }}>{getThemeDescription(theme.id, theme.description, uiLang)}</div>
         </div>
 
         {citySources && !isUserSavedMap && (

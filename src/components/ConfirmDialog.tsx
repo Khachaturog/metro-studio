@@ -43,7 +43,7 @@ export const ConfirmDialog: React.FC<ConfirmDialogProps> = ({
       <div
         onClick={(e) => e.stopPropagation()}
         style={{
-          background: '#FFFFFF',
+          background: 'var(--ui-panel)',
           borderRadius: 14,
           width: 'min(400px, 92vw)',
           overflow: 'hidden',
@@ -56,7 +56,7 @@ export const ConfirmDialog: React.FC<ConfirmDialogProps> = ({
             alignItems: 'center',
             justifyContent: 'space-between',
             padding: '14px 16px',
-            borderBottom: '1px solid #E2E8F0',
+            borderBottom: '1px solid var(--ui-border)',
           }}
         >
           <div style={{ display: 'flex', alignItems: 'center', gap: 9 }}>
@@ -74,7 +74,7 @@ export const ConfirmDialog: React.FC<ConfirmDialogProps> = ({
             >
               <AlertTriangle size={15} />
             </div>
-            <strong style={{ fontSize: 14, color: '#0F172A' }}>{title}</strong>
+            <strong style={{ fontSize: 14, color: 'var(--ui-text)' }}>{title}</strong>
           </div>
           <button type="button" className="btn btn-icon" onClick={onCancel}>
             <X size={15} />
@@ -82,7 +82,7 @@ export const ConfirmDialog: React.FC<ConfirmDialogProps> = ({
         </div>
 
         {message && (
-          <div style={{ padding: '14px 16px', fontSize: 13, color: '#475569', lineHeight: 1.5 }}>
+          <div style={{ padding: '14px 16px', fontSize: 13, color: 'var(--ui-text-muted)', lineHeight: 1.5 }}>
             {message}
           </div>
         )}
@@ -90,8 +90,8 @@ export const ConfirmDialog: React.FC<ConfirmDialogProps> = ({
         <div
           style={{
             padding: '12px 16px',
-            background: '#F8FAFC',
-            borderTop: '1px solid #E2E8F0',
+            background: 'var(--ui-panel-subtle)',
+            borderTop: '1px solid var(--ui-border)',
             display: 'flex',
             justifyContent: 'flex-end',
             gap: 8,

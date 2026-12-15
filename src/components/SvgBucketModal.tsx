@@ -152,7 +152,7 @@ export const SvgBucketModal: React.FC<SvgBucketModalProps> = ({
       <div
         onClick={(e) => e.stopPropagation()}
         style={{
-          background: '#FFFFFF',
+          background: 'var(--ui-panel)',
           borderRadius: 14,
           width: 'min(1080px, 94vw)',
           height: 'min(760px, 90vh)',
@@ -169,7 +169,7 @@ export const SvgBucketModal: React.FC<SvgBucketModalProps> = ({
             alignItems: 'center',
             justifyContent: 'space-between',
             padding: '14px 20px',
-            borderBottom: '1px solid #E2E8F0',
+            borderBottom: '1px solid var(--ui-border)',
           }}
         >
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
@@ -188,10 +188,10 @@ export const SvgBucketModal: React.FC<SvgBucketModalProps> = ({
               <Layers size={15} />
             </div>
             <div>
-              <div style={{ fontSize: 15, fontWeight: 700, color: '#0F172A' }}>
+              <div style={{ fontSize: 15, fontWeight: 700, color: 'var(--ui-text)' }}>
                 {isRu ? 'Библиотека SVG' : 'SVG Library'}
               </div>
-              <div style={{ fontSize: 12, color: '#64748B' }}>
+              <div style={{ fontSize: 12, color: 'var(--ui-text-muted)' }}>
                 {isRu
                   ? 'Объекты комьюнити и ваши сохранённые SVG'
                   : 'Community landmarks & your personal SVG library'}
@@ -230,11 +230,11 @@ export const SvgBucketModal: React.FC<SvgBucketModalProps> = ({
         <div
           style={{
             padding: '10px 20px',
-            borderBottom: '1px solid #E2E8F0',
+            borderBottom: '1px solid var(--ui-border)',
             display: 'flex',
             flexDirection: 'column',
             gap: 8,
-            background: '#F8FAFC',
+            background: 'var(--ui-panel-subtle)',
           }}
         >
           <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
@@ -283,7 +283,7 @@ export const SvgBucketModal: React.FC<SvgBucketModalProps> = ({
         <div style={{ display: 'flex', flex: 1, minHeight: 0, overflow: 'hidden' }}>
           <div style={{ flex: 1, padding: 18, overflowY: 'auto' }}>
             {tab === 'mine' && !userEmail ? (
-              <div style={{ textAlign: 'center', padding: '56px 20px', color: '#64748B', fontSize: 13 }}>
+              <div style={{ textAlign: 'center', padding: '56px 20px', color: 'var(--ui-text-muted)', fontSize: 13 }}>
                 <p style={{ marginBottom: 12 }}>
                   {isRu
                     ? 'Войдите в личный кабинет, чтобы загружать и хранить свои SVG.'
@@ -300,7 +300,7 @@ export const SvgBucketModal: React.FC<SvgBucketModalProps> = ({
                 </button>
               </div>
             ) : shownList.length === 0 ? (
-              <div style={{ textAlign: 'center', padding: '56px 20px', color: '#64748B', fontSize: 13 }}>
+              <div style={{ textAlign: 'center', padding: '56px 20px', color: 'var(--ui-text-muted)', fontSize: 13 }}>
                 {isRu ? 'Пока нет сохранённых SVG' : 'No SVGs yet'}
               </div>
             ) : (
@@ -318,13 +318,13 @@ export const SvgBucketModal: React.FC<SvgBucketModalProps> = ({
                     <div
                       key={asset.id}
                       style={{
-                        border: '1px solid #E2E8F0',
+                        border: '1px solid var(--ui-border)',
                         borderRadius: 10,
                         padding: 10,
                         display: 'flex',
                         flexDirection: 'column',
                         gap: 6,
-                        background: '#FFFFFF',
+                        background: 'var(--ui-panel)',
                       }}
                       onMouseEnter={() => setHoveredCardId(asset.id)}
                       onMouseLeave={() => setHoveredCardId((id) => (id === asset.id ? null : id))}
@@ -333,7 +333,7 @@ export const SvgBucketModal: React.FC<SvgBucketModalProps> = ({
                         style={{
                           height: 84,
                           borderRadius: 8,
-                          background: '#F8FAFC',
+                          background: 'var(--ui-panel-subtle)',
                           display: 'flex',
                           alignItems: 'center',
                           justifyContent: 'center',
@@ -370,8 +370,8 @@ export const SvgBucketModal: React.FC<SvgBucketModalProps> = ({
                                 width: 32,
                                 height: 32,
                                 borderRadius: 999,
-                                background: 'rgba(255,255,255,0.95)',
-                                color: '#0F172A',
+                                background: 'var(--ui-panel)',
+                                color: 'var(--ui-text)',
                                 display: 'inline-flex',
                                 alignItems: 'center',
                                 justifyContent: 'center',
@@ -390,7 +390,7 @@ export const SvgBucketModal: React.FC<SvgBucketModalProps> = ({
                               position: 'absolute',
                               top: 4,
                               right: 4,
-                              background: 'rgba(255,255,255,0.92)',
+                              background: 'var(--ui-panel)',
                               color: '#DC2626',
                               zIndex: 2,
                             }}
@@ -408,7 +408,7 @@ export const SvgBucketModal: React.FC<SvgBucketModalProps> = ({
                         style={{
                           fontSize: 12,
                           fontWeight: 600,
-                          color: '#0F172A',
+                          color: 'var(--ui-text)',
                           overflow: 'hidden',
                           textOverflow: 'ellipsis',
                           whiteSpace: 'nowrap',
@@ -421,14 +421,14 @@ export const SvgBucketModal: React.FC<SvgBucketModalProps> = ({
                       <div
                         style={{
                           fontSize: 12,
-                          color: '#64748B',
+                          color: 'var(--ui-text-muted)',
                           overflow: 'hidden',
                           textOverflow: 'ellipsis',
                           whiteSpace: 'nowrap',
                         }}
                       >
                         {isRu ? 'Автор' : 'Author'}:{' '}
-                        <strong style={{ color: '#334155', fontWeight: 600 }}>
+                        <strong style={{ color: 'var(--ui-text)', fontWeight: 600 }}>
                           {asset.authorName || (asset.builtin ? 'Metro Studio' : asset.ownerEmail?.split('@')[0] || 'User')}
                         </strong>
                       </div>
@@ -438,8 +438,8 @@ export const SvgBucketModal: React.FC<SvgBucketModalProps> = ({
                           <span
                             style={{
                               display: 'inline-block',
-                              background: '#F1F5F9',
-                              color: '#475569',
+                              background: 'var(--ui-panel-subtle)',
+                              color: 'var(--ui-text-muted)',
                               borderRadius: 5,
                               padding: '2px 7px',
                               fontSize: 12,
@@ -473,8 +473,8 @@ export const SvgBucketModal: React.FC<SvgBucketModalProps> = ({
             <div
               style={{
                 width: 330,
-                borderLeft: '1px solid #E2E8F0',
-                background: '#F8FAFC',
+                borderLeft: '1px solid var(--ui-border)',
+                background: 'var(--ui-panel-subtle)',
                 padding: 18,
                 display: 'flex',
                 flexDirection: 'column',
@@ -484,7 +484,7 @@ export const SvgBucketModal: React.FC<SvgBucketModalProps> = ({
               }}
             >
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-                <strong style={{ fontSize: 13, color: '#0F172A' }}>
+                <strong style={{ fontSize: 13, color: 'var(--ui-text)' }}>
                   {isRu ? 'Добавить SVG' : 'Add SVG'}
                 </strong>
                 <button className="icon-mini-btn" onClick={() => setDrawerOpen(false)}>
@@ -496,8 +496,8 @@ export const SvgBucketModal: React.FC<SvgBucketModalProps> = ({
                 style={{
                   height: 84,
                   borderRadius: 8,
-                  background: '#FFFFFF',
-                  border: '1px solid #E2E8F0',
+                  background: 'var(--ui-panel)',
+                  border: '1px solid var(--ui-border)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
@@ -570,7 +570,7 @@ export const SvgBucketModal: React.FC<SvgBucketModalProps> = ({
                   alignItems: 'center',
                   gap: 7,
                   fontSize: 12,
-                  color: '#1E293B',
+                  color: 'var(--ui-text)',
                   cursor: 'pointer',
                 }}
               >
@@ -642,7 +642,7 @@ export const SvgBucketModal: React.FC<SvgBucketModalProps> = ({
           <div
             onClick={(e) => e.stopPropagation()}
             style={{
-              background: '#FFFFFF',
+              background: 'var(--ui-panel)',
               borderRadius: 14,
               width: 'min(1080px, 94vw)',
               height: 'min(760px, 90vh)',
@@ -658,14 +658,14 @@ export const SvgBucketModal: React.FC<SvgBucketModalProps> = ({
                 alignItems: 'center',
                 justifyContent: 'space-between',
                 padding: '14px 20px',
-                borderBottom: '1px solid #E2E8F0',
+                borderBottom: '1px solid var(--ui-border)',
               }}
             >
               <div style={{ display: 'flex', flexDirection: 'column', gap: 3 }}>
-                <div style={{ fontSize: 15, fontWeight: 700, color: '#0F172A' }}>
+                <div style={{ fontSize: 15, fontWeight: 700, color: 'var(--ui-text)' }}>
                   {previewAsset.name}
                 </div>
-                <div style={{ fontSize: 12, color: '#64748B' }}>
+                <div style={{ fontSize: 12, color: 'var(--ui-text-muted)' }}>
                   {previewAsset.authorName || (previewAsset.builtin ? 'Metro Studio' : 'User')}
                   {previewAsset.city || previewAsset.category
                     ? ` · ${previewAsset.city || previewAsset.category}`
@@ -747,8 +747,8 @@ export const SvgBucketModal: React.FC<SvgBucketModalProps> = ({
             <div
               style={{
                 padding: '12px 20px',
-                borderTop: '1px solid #E2E8F0',
-                background: '#FFFFFF',
+                borderTop: '1px solid var(--ui-border)',
+                background: 'var(--ui-panel)',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'space-between',

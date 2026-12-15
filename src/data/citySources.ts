@@ -30,7 +30,9 @@ export const CITY_SOURCES: Record<string, CitySourceCatalog> = {
     city: 'Санкт-Петербург',
     country: 'Россия',
     links: [
-      { label: 'Официальный сайт (metro.spb.ru)', url: 'https://www.metro.spb.ru/', kind: 'map' },
+      { label: 'Интерактивная схема с координатами (metro.spb.ru/map1)', url: 'https://metro.spb.ru/map1/route.html', kind: 'data' },
+      { label: 'Официальная вагонная схема 2025/2026 (metro.spb.ru)', url: 'https://metro.spb.ru/uploads/metromap_12.2025.jpg', kind: 'map' },
+      { label: 'Официальный сайт — раздел «Схема метро» (metro.spb.ru)', url: 'https://metro.spb.ru/map.html', kind: 'map' },
       { label: 'Список станций (Википедия)', url: 'https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D0%B9_%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B5%D0%BD%D0%B0', kind: 'wiki' },
       { label: 'Пассажиропоток станций (Википедия)', url: 'https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%81%D1%81%D0%B0%D0%B6%D0%B8%D1%80%D0%BE%D0%BF%D0%BE%D1%82%D0%BE%D0%BA_%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B5%D0%BD%D0%B0', kind: 'data' },
     ],
@@ -40,7 +42,8 @@ export const CITY_SOURCES: Record<string, CitySourceCatalog> = {
     city: 'Новосибирск',
     country: 'Россия',
     links: [
-      { label: 'Официальный сайт (nsk-metro.ru)', url: 'https://www.nsk-metro.ru/', kind: 'map' },
+      { label: 'Официальная вагонная схема (nsk-metro.ru)', url: 'https://nsk-metro.ru/media/nsk_metro_map.jpg', kind: 'map' },
+      { label: 'Официальная страница схемы (nsk-metro.ru/map)', url: 'https://nsk-metro.ru/map', kind: 'map' },
       { label: 'Список станций (Википедия)', url: 'https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D0%B9_%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B5%D0%BD%D0%B0', kind: 'wiki' },
     ],
   },
@@ -49,7 +52,8 @@ export const CITY_SOURCES: Record<string, CitySourceCatalog> = {
     city: 'Екатеринбург',
     country: 'Россия',
     links: [
-      { label: 'Официальный сайт (metro-ektb.ru)', url: 'https://metro-ektb.ru/', kind: 'map' },
+      { label: 'Официальная схема линий (metro-ektb.ru)', url: 'https://metro-ektb.ru/uploadedFiles/images/SKhEMA_dlya_sayta_.jpg', kind: 'map' },
+      { label: 'Раздел «Схема линий» (metro-ektb.ru)', url: 'https://metro-ektb.ru/shema_liniy/', kind: 'map' },
       { label: 'Екатеринбургский метрополитен (Википедия)', url: 'https://ru.wikipedia.org/wiki/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B5%D0%BD', kind: 'wiki' },
     ],
   },
@@ -59,6 +63,7 @@ export const CITY_SOURCES: Record<string, CitySourceCatalog> = {
     country: 'Россия',
     links: [
       { label: 'Официальный сайт (metronn.ru)', url: 'https://metronn.ru/', kind: 'map' },
+      { label: 'Классическая схема линий (Wikimedia Commons)', url: 'https://commons.wikimedia.org/wiki/File:Nizhny_Novgorod_Metro_map_ru.svg', kind: 'map' },
       { label: 'Список станций (Википедия)', url: 'https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D0%B9_%D0%9D%D0%B8%D0%B6%D0%B5%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B5%D0%BD%D0%B0', kind: 'wiki' },
     ],
   },
@@ -67,7 +72,8 @@ export const CITY_SOURCES: Record<string, CitySourceCatalog> = {
     city: 'Казань',
     country: 'Россия',
     links: [
-      { label: 'Официальный сайт (kazanmetro.ru)', url: 'https://kazanmetro.ru/', kind: 'map' },
+      { label: 'Официальная вагонная схема А3 (kazanmetro.ru)', url: 'https://kazanmetro.ru/wp-content/uploads/2023/08/%D1%81%D1%85%D0%B5%D0%BC%D0%B0-%D0%BC%D0%B5%D1%82%D1%80%D0%BE-%D0%B03-scaled.jpg', kind: 'map' },
+      { label: 'Раздел «Схемы движения» (kazanmetro.ru)', url: 'https://kazanmetro.ru/shemy/', kind: 'map' },
       { label: 'Список станций (Википедия)', url: 'https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D0%B9_%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B5%D0%BD%D0%B0', kind: 'wiki' },
     ],
   },
@@ -76,7 +82,8 @@ export const CITY_SOURCES: Record<string, CitySourceCatalog> = {
     city: 'Самара',
     country: 'Россия',
     links: [
-      { label: 'Официальный сайт (metrosamara.ru)', url: 'https://metrosamara.ru/', kind: 'map' },
+      { label: 'Официальная вагонная схема PDF (metrosamara.ru)', url: 'https://metrosamara.ru/files/shemy/shemy_metropoliten_15.pdf', kind: 'map' },
+      { label: 'Раздел «Схемы» (metrosamara.ru)', url: 'https://metrosamara.ru/about/scheme/shemes/', kind: 'map' },
       { label: 'Список станций (Википедия)', url: 'https://ru.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D0%B9_%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B5%D0%BD%D0%B0', kind: 'wiki' },
     ],
   },

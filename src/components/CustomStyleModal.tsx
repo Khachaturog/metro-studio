@@ -341,7 +341,7 @@ export const CustomStyleModal: React.FC<CustomStyleModalProps> = ({
       <div
         onClick={(e) => e.stopPropagation()}
         style={{
-          background: '#FFFFFF',
+          background: 'var(--ui-panel)',
           borderRadius: 14,
           width: 'min(1080px, 95vw)',
           height: 'min(780px, 90vh)',
@@ -358,7 +358,7 @@ export const CustomStyleModal: React.FC<CustomStyleModalProps> = ({
             alignItems: 'center',
             justifyContent: 'space-between',
             padding: '14px 20px',
-            borderBottom: '1px solid #E2E8F0',
+            borderBottom: '1px solid var(--ui-border)',
           }}
         >
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
@@ -376,7 +376,7 @@ export const CustomStyleModal: React.FC<CustomStyleModalProps> = ({
             >
               <Palette size={15} />
             </div>
-            <div style={{ fontSize: 15, fontWeight: 700, color: '#0F172A' }}>
+            <div style={{ fontSize: 15, fontWeight: 700, color: 'var(--ui-text)' }}>
               {initialTheme
                 ? isRu ? 'Редактировать свой стиль' : 'Edit Custom Style'
                 : isRu ? 'Создать свой стиль' : 'Create Custom Style'}
@@ -671,7 +671,7 @@ export const CustomStyleModal: React.FC<CustomStyleModalProps> = ({
                   paddingBottom: 4,
                   fontSize: 12,
                   fontWeight: 600,
-                  color: '#64748B',
+                  color: 'var(--ui-text-muted)',
                 }}
               >
                 <span style={{ textAlign: 'center' }}>{isRu ? 'Цв.' : 'Clr'}</span>
@@ -1154,8 +1154,8 @@ export const CustomStyleModal: React.FC<CustomStyleModalProps> = ({
           <div
             style={{
               width: 360,
-              borderLeft: '1px solid #E2E8F0',
-              background: '#F8FAFC',
+              borderLeft: '1px solid var(--ui-border)',
+              background: 'var(--ui-panel-subtle)',
               padding: 18,
               display: 'flex',
               flexDirection: 'column',
@@ -1174,11 +1174,11 @@ export const CustomStyleModal: React.FC<CustomStyleModalProps> = ({
                   alignItems: 'center',
                   textAlign: 'center',
                   gap: 12,
-                  color: '#64748B',
+                  color: 'var(--ui-text-muted)',
                   padding: '0 12px',
                 }}
               >
-                <div style={{ fontSize: 13, fontWeight: 700, color: '#0F172A' }}>
+                <div style={{ fontSize: 13, fontWeight: 700, color: 'var(--ui-text)' }}>
                   {isRu ? 'Библиотека типов и значков' : 'Line Types & Badges Library'}
                 </div>
                 <div style={{ fontSize: 12, lineHeight: 1.5 }}>
@@ -1219,7 +1219,7 @@ export const CustomStyleModal: React.FC<CustomStyleModalProps> = ({
             ) : creator.mode === 'line-type' ? (
               <>
                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-                  <strong style={{ fontSize: 13, color: '#0F172A' }}>
+                  <strong style={{ fontSize: 13, color: 'var(--ui-text)' }}>
                     {creator.editingId
                       ? isRu ? 'Редактировать тип линии' : 'Edit Line Type'
                       : isRu ? 'Новый тип линии (CSS)' : 'New Line Type (CSS)'}
@@ -1241,8 +1241,8 @@ export const CustomStyleModal: React.FC<CustomStyleModalProps> = ({
                       style={{
                         height: 58,
                         borderRadius: 8,
-                        background: '#FFFFFF',
-                        border: '1px solid #E2E8F0',
+                        background: 'var(--ui-panel)',
+                        border: '1px solid var(--ui-border)',
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'center',
@@ -1431,7 +1431,7 @@ export const CustomStyleModal: React.FC<CustomStyleModalProps> = ({
             ) : (
               <>
                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-                  <strong style={{ fontSize: 13, color: '#0F172A' }}>
+                  <strong style={{ fontSize: 13, color: 'var(--ui-text)' }}>
                     {creator.editingId
                       ? isRu ? 'Редактировать значок' : 'Edit Badge'
                       : isRu ? 'Новый значок (SVG)' : 'New Badge (SVG)'}
@@ -1445,8 +1445,8 @@ export const CustomStyleModal: React.FC<CustomStyleModalProps> = ({
                   style={{
                     height: 68,
                     borderRadius: 8,
-                    background: '#FFFFFF',
-                    border: '1px solid #E2E8F0',
+                    background: 'var(--ui-panel)',
+                    border: '1px solid var(--ui-border)',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
@@ -1616,12 +1616,12 @@ export const CustomStyleModal: React.FC<CustomStyleModalProps> = ({
         <div
           style={{
             padding: '12px 20px',
-            borderTop: '1px solid #E2E8F0',
+            borderTop: '1px solid var(--ui-border)',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'space-between',
             gap: 8,
-            background: '#F8FAFC',
+            background: 'var(--ui-panel-subtle)',
           }}
         >
           <div>

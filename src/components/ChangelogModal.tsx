@@ -126,9 +126,9 @@ export const ChangelogModal: React.FC<ChangelogModalProps> = ({ open, uiLang, on
         style={{
           width: 'min(640px, 94vw)',
           maxHeight: '84vh',
-          background: '#FFFFFF',
+          background: 'var(--ui-panel)',
           borderRadius: 16,
-          border: '1px solid #E2E8F0',
+          border: '1px solid var(--ui-border)',
           boxShadow: '0 24px 64px rgba(15, 23, 42, 0.24)',
           display: 'flex',
           flexDirection: 'column',
@@ -141,7 +141,7 @@ export const ChangelogModal: React.FC<ChangelogModalProps> = ({ open, uiLang, on
             alignItems: 'center',
             justifyContent: 'space-between',
             padding: '14px 20px',
-            borderBottom: '1px solid #E2E8F0',
+            borderBottom: '1px solid var(--ui-border)',
           }}
         >
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
@@ -160,7 +160,7 @@ export const ChangelogModal: React.FC<ChangelogModalProps> = ({ open, uiLang, on
               <History size={15} />
             </div>
             <div>
-              <div style={{ fontSize: 16, fontWeight: 700, color: '#0F172A' }}>
+              <div style={{ fontSize: 16, fontWeight: 700, color: 'var(--ui-text)' }}>
                 {isRu ? 'История изменений' : 'Changelog'}
               </div>
             </div>
@@ -202,7 +202,7 @@ export const ChangelogModal: React.FC<ChangelogModalProps> = ({ open, uiLang, on
                     fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace',
                     padding: '2px 9px',
                     borderRadius: 999,
-                    background: idx === 0 ? '#FEF2F2' : '#F1F5F9',
+                    background: idx === 0 ? 'var(--ui-accent-soft)' : 'var(--ui-panel-subtle)',
                     color: idx === 0 ? '#E42313' : '#334155',
                   }}
                 >
@@ -210,7 +210,7 @@ export const ChangelogModal: React.FC<ChangelogModalProps> = ({ open, uiLang, on
                 </span>
                 <span style={{ fontSize: 12, color: '#94A3B8' }}>{entry.date}</span>
               </div>
-              <div style={{ fontSize: 14, fontWeight: 700, color: '#0F172A' }}>
+              <div style={{ fontSize: 14, fontWeight: 700, color: 'var(--ui-text)' }}>
                 {isRu ? entry.titleRu : entry.titleEn}
               </div>
               <ul
@@ -232,7 +232,7 @@ export const ChangelogModal: React.FC<ChangelogModalProps> = ({ open, uiLang, on
                       gap: 8,
                       fontSize: 12,
                       lineHeight: 1.5,
-                      color: '#475569',
+                      color: 'var(--ui-text-muted)',
                     }}
                   >
                     <span

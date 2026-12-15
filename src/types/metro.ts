@@ -99,6 +99,9 @@ export interface MetroLine {
   customBadgeId?: string;
   /** Optional reference to a CustomMarkerDef inside the active custom theme */
   customMarkerId?: string;
+  /** Optional invisible bend waypoints between consecutive stations (keyed by "fromId->toId")
+   *  Used in classic schematic layout to draw exact 90°/45° designer bends without fake stations. */
+  segmentWaypoints?: Record<string, Point[]>;
 }
 
 export interface TransferHub {

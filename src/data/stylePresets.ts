@@ -16,7 +16,7 @@ export interface NativeBadgePreset {
 export interface NativeMarkerPreset {
   id: string;
   name: string;
-  baseStyle: 'moscow-tick' | 'london-tick' | 'tokyo-pill' | 'minimal-dot';
+  baseStyle: 'moscow-tick' | 'london-tick' | 'tokyo-pill' | 'minimal-dot' | 'spb-glossy';
   makeCss: (color?: string) => string;
 }
 
@@ -66,6 +66,12 @@ export const NATIVE_MARKER_PRESETS: NativeMarkerPreset[] = [
     name: 'Точка (Minimal)',
     baseStyle: 'minimal-dot',
     makeCss: () => `stroke-width: 2.6px;`,
+  },
+  {
+    id: 'marker-spb-glossy',
+    name: 'Глянцевая точка (СПб)',
+    baseStyle: 'spb-glossy',
+    makeCss: () => `stroke-width: 1.8px;`,
   },
   {
     id: 'marker-solid-dot',
@@ -165,6 +171,12 @@ export const NATIVE_BADGE_PRESETS: NativeBadgePreset[] = [
       `<svg viewBox="0 0 32 24" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="3" width="28" height="18" rx="9" fill="currentColor"/></svg>`,
   },
   {
+    id: 'badge-spb',
+    name: 'СПб (М)',
+    makeSvg: () =>
+      `<svg viewBox="0 0 36 22" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="36" height="22" rx="2.5" fill="currentColor"/><path d="M5.4 16.8 C3.0 12.4 3.8 6.4 8.6 4.6 L12.0 14.8 L15.4 4.6 C20.2 6.4 21.0 12.4 18.6 16.8 L16.2 16.8 C18.2 13.2 17.9 9.0 14.8 7.4 L12.7 16.8 L11.3 16.8 L9.2 7.4 C6.1 9.0 5.8 13.2 7.8 16.8 Z" fill="#FFFFFF"/></svg>`,
+  },
+  {
     id: 'badge-square',
     name: 'Квадрат',
     makeSvg: () =>
@@ -222,12 +234,14 @@ export function lineTypeToDropdownValue(
 export function badgeToDropdownValue(
   badgeStyle: 'circle' | 'ring' | 'parallelogram' | 'rounded',
   customBadgeId: string | undefined,
-  customBadges?: { id: string }[]
+  customBadges?: { id: string }[],
+  defaultPresetId?: string
 ): string {
   if (customBadgeId?.startsWith('preset:')) return customBadgeId;
   if (customBadgeId && customBadges?.some((x) => x.id === customBadgeId)) {
     return `custom:${customBadgeId}`;
   }
+  if (defaultPresetId) return `preset:${defaultPresetId}`;
   if (badgeStyle === 'ring') return 'preset:badge-ring';
   if (badgeStyle === 'parallelogram') return 'preset:badge-diamond';
   if (badgeStyle === 'rounded') return 'preset:badge-pill';

@@ -54,6 +54,11 @@ interface MetroCanvasProps {
   onCanvasDrawClick: (x: number, y: number) => void;
   onStationClick: (stationId: string) => void;
   onLineClick: (lineId: string) => void;
+  onUpdateLineWaypoints?: (
+    lineId: string,
+    segmentWaypoints: Record<string, Point[]>,
+    commit?: boolean
+  ) => void;
   onToggleTransferLock?: (transferId: string) => void;
   onResizeLegend?: (scale: number) => void;
   onMoveSvgOverlay?: (overlayId: string, x: number, y: number, commit?: boolean) => void;
@@ -94,6 +99,7 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
   onCanvasDrawClick,
   onStationClick,
   onLineClick,
+  onUpdateLineWaypoints,
   onToggleTransferLock,
   onResizeLegend,
   onMoveSvgOverlay,
@@ -123,6 +129,13 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
   );
   const [draggingMulti, setDraggingMulti] = useState<{ lastX: number; lastY: number } | null>(null);
   const [draggingStationId, setDraggingStationId] = useState<string | null>(null);
+  const [draggingBend, setDraggingBend] = useState<{
+    lineId: string;
+    segKey: string;
+    idx: number;
+    anchorA: Point;
+    anchorB: Point;
+  } | null>(null);
   const [hoveredStationId, setHoveredStationId] = useState<string | null>(null);
   const [hoverPoint, setHoverPoint] = useState<Point | null>(null);
   const [hoveredLegend, setHoveredLegend] = useState(false);
@@ -386,6 +399,23 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
       stationIds: string[];
     }> = [];
     const renderStations: Record<string, MetroStation> = { ...map.stations };
+
+    if (theme.transferStyle === 'spb-split') {
+      // Snap every transfer hub's stations to their shared centroid so both lines intersect DEAD CENTER inside the split circle!
+      for (const tr of map.transfers) {
+        if (tr.type === 'walking') continue;
+        const pts = tr.stationIds
+          .map((id) => map.stations[id])
+          .filter((s): s is MetroStation => Boolean(s));
+        if (pts.length < 2) continue;
+        const cx = Math.round(pts.reduce((acc, s) => acc + s.x, 0) / pts.length);
+        const cy = Math.round(pts.reduce((acc, s) => acc + s.y, 0) / pts.length);
+        for (const st of pts) {
+          renderStations[st.id] = { ...st, x: cx, y: cy };
+        }
+      }
+      return { mergedStationIds, mergedRings, renderStations };
+    }
 
     if (theme.transferStyle !== 'moscow-2026') {
       return { mergedStationIds, mergedRings, renderStations };
@@ -734,6 +764,27 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
     const sx = map.settings.snapToGrid ? snapToGrid(pt.x, map.gridSize) : Math.round(pt.x);
     const sy = map.settings.snapToGrid ? snapToGrid(pt.y, map.gridSize) : Math.round(pt.y);
 
+    if (draggingBend && onUpdateLineWaypoints) {
+      const ln = map.lines.find((l) => l.id === draggingBend.lineId);
+      if (ln) {
+        let bx = sx;
+        let by = sy;
+        // Snap cleanly to either endpoint's X or Y for effortless exact 90° elbows when close or holding Shift
+        const snapTol = e.shiftKey ? 28 : 10;
+        if (Math.abs(bx - draggingBend.anchorA.x) <= snapTol) bx = draggingBend.anchorA.x;
+        else if (Math.abs(bx - draggingBend.anchorB.x) <= snapTol) bx = draggingBend.anchorB.x;
+        if (Math.abs(by - draggingBend.anchorA.y) <= snapTol) by = draggingBend.anchorA.y;
+        else if (Math.abs(by - draggingBend.anchorB.y) <= snapTol) by = draggingBend.anchorB.y;
+
+        const curMap = { ...(ln.segmentWaypoints || {}) };
+        const arr = [...(curMap[draggingBend.segKey] || [])];
+        arr[draggingBend.idx] = { x: bx, y: by };
+        curMap[draggingBend.segKey] = arr;
+        onUpdateLineWaypoints(ln.id, curMap, false);
+      }
+      return;
+    }
+
     if (draggingStationId) {
       onMoveStation(draggingStationId, sx, sy, false);
       return;
@@ -882,6 +933,14 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
       return;
     }
     if (isPanning) setIsPanning(false);
+    if (draggingBend && onUpdateLineWaypoints) {
+      const ln = map.lines.find((l) => l.id === draggingBend.lineId);
+      if (ln && ln.segmentWaypoints) {
+        onUpdateLineWaypoints(ln.id, ln.segmentWaypoints, true);
+      }
+      setDraggingBend(null);
+      return;
+    }
     if (draggingStationId) {
       const st = map.stations[draggingStationId];
       if (st) onMoveStation(draggingStationId, st.x, st.y, true);
@@ -935,6 +994,57 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
         : undefined;
     const resolvedBadgeSvg =
       customBadgeDef?.svg || (presetBadgeDef ? presetBadgeDef.makeSvg() : undefined) || line.badgeSvg;
+
+    const isSpbBadge =
+      line.customBadgeId === 'preset:badge-spb' ||
+      (!line.customBadgeId && !line.badgeSvg && theme.transferStyle === 'spb-split');
+
+    if (isSpbBadge) {
+      const codeStr = line.code;
+      const bw = codeStr.length > 1 ? 42 : 36;
+      const bh = 22;
+      return (
+        <g key={key} transform={`translate(${x}, ${y})`}>
+          <rect x={-bw / 2} y={-bh / 2} width={bw} height={bh} rx={2.5} fill={line.color} />
+          <path
+            d="M -12.6 5.8 C -15.0 1.4 -14.2 -4.6 -9.4 -6.4 L -6.0 3.8 L -2.6 -6.4 C 2.2 -4.6 3.0 1.4 0.6 5.8 L -1.8 5.8 C 0.2 2.2 -0.1 -2.0 -3.2 -3.6 L -5.3 5.8 L -6.7 5.8 L -8.8 -3.6 C -11.9 -2.0 -12.2 2.2 -10.2 5.8 Z"
+            transform={`translate(${codeStr.length > 1 ? -3 : -1}, 0.2)`}
+            fill={line.textColor || '#FFFFFF'}
+          />
+          <text
+            x={codeStr.length > 1 ? 10 : 9.5}
+            y={5.3}
+            textAnchor="middle"
+            fontFamily={theme.fontFamily}
+            fontSize={codeStr.length > 1 ? 12 : 14.5}
+            fontWeight={800}
+            fill={line.textColor || '#FFFFFF'}
+          >
+            {codeStr}
+          </text>
+        </g>
+      );
+    }
+
+    if (line.customBadgeId === 'preset:badge-pill') {
+      const bw = Math.max(28, line.code.length * 8 + 14);
+      const bh = 20;
+      return (
+        <g key={key} transform={`translate(${x}, ${y})`}>
+          <rect x={-bw / 2} y={-bh / 2} width={bw} height={bh} rx={bh / 2} fill={line.color} />
+          <text
+            y={fontSize * 0.35}
+            textAnchor="middle"
+            fontFamily={theme.fontFamily}
+            fontSize={fontSize}
+            fontWeight={700}
+            fill={line.textColor || '#FFFFFF'}
+          >
+            {line.code}
+          </text>
+        </g>
+      );
+    }
 
     if (resolvedBadgeSvg && resolvedBadgeSvg.trim().includes('<svg')) {
       const tintedBadgeSvg = resolvedBadgeSvg.replace(/currentColor/gi, line.color);
@@ -1184,6 +1294,28 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
                 strokeWidth="1"
               />
             </pattern>
+            {/* Saint Petersburg glossy radial gradients per line + closed state */}
+            {map.lines.map((ln) => (
+              <radialGradient
+                key={`spb-grad-${ln.id}`}
+                id={`spb-dot-${ln.id}`}
+                cx="42%"
+                cy="38%"
+                r="60%"
+                fx="40%"
+                fy="36%"
+              >
+                <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.96" />
+                <stop offset="34%" stopColor="#FFFFFF" stopOpacity="0.62" />
+                <stop offset="76%" stopColor={ln.color} stopOpacity="0.98" />
+                <stop offset="100%" stopColor={ln.color} stopOpacity="1" />
+              </radialGradient>
+            ))}
+            <radialGradient id="spb-dot-closed" cx="42%" cy="38%" r="60%">
+              <stop offset="0%" stopColor="#FFFFFF" />
+              <stop offset="55%" stopColor="#E2E8F0" />
+              <stop offset="100%" stopColor="#94A3B8" />
+            </radialGradient>
           </defs>
 
           {/* Background rect (double-click exits vertex edit mode) */}
@@ -2176,6 +2308,95 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
               }
               const isMoscowClassic = theme.transferStyle === 'moscow-rings';
               const isMoscow2026 = theme.transferStyle === 'moscow-2026';
+              const isSpbSplit = theme.transferStyle === 'spb-split';
+
+              if (isSpbSplit) {
+                // Saint Petersburg signature split-sector interchange circle:
+                // Centered on the exact snapped intersection, with ONE unified central radial glow
+                // (gradientUnits="userSpaceOnUse") across all wedges — matching official SPb metro maps 1:1.
+                const renderPts = pts.map((p) => moscow2026Data.renderStations[p.id] || p);
+                const cx = renderPts.reduce((acc, p) => acc + p.x, 0) / renderPts.length;
+                const cy = renderPts.reduce((acc, p) => acc + p.y, 0) / renderPts.length;
+                const R = Math.max(12.5, lineWidth * 1.45);
+                const ordered = [...pts].sort((a, b) => {
+                  const ca = stationLinesMap[a.id]?.[0]?.code || '';
+                  const cb = stationLinesMap[b.id]?.[0]?.code || '';
+                  return ca.localeCompare(cb);
+                });
+                const n = ordered.length;
+                // 2-line: vertical white divider (-90° -> +90°); 3-line: SPb Y-split (180° -> 300° -> 60°)
+                const startBase = n === 2 ? Math.PI / 2 : Math.PI;
+                const step = (Math.PI * 2) / n;
+
+                return (
+                  <g
+                    key={tr.id}
+                    style={{ cursor: 'pointer' }}
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      onSelect({ type: 'transfer', id: tr.id });
+                    }}
+                  >
+                    <defs>
+                      {ordered.map((stPt, wi) => {
+                        const ln = stationLinesMap[stPt.id]?.[0];
+                        const col = ln?.color || '#64748B';
+                        return (
+                          <radialGradient
+                            key={`spb-tr-g-${tr.id}-${wi}`}
+                            id={`spb-tr-g-${tr.id}-${wi}`}
+                            gradientUnits="userSpaceOnUse"
+                            cx={cx}
+                            cy={cy}
+                            r={R * 1.05}
+                          >
+                            <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.82" />
+                            <stop offset="28%" stopColor={col} stopOpacity="0.58" />
+                            <stop offset="72%" stopColor={col} stopOpacity="0.96" />
+                            <stop offset="100%" stopColor={col} stopOpacity="1" />
+                          </radialGradient>
+                        );
+                      })}
+                    </defs>
+                    <circle
+                      cx={cx}
+                      cy={cy}
+                      r={R + 2.2}
+                      fill="#FFFFFF"
+                      stroke={selection?.type === 'transfer' && selection.id === tr.id ? '#2563EB' : 'none'}
+                      strokeWidth={2}
+                    />
+                    {ordered.map((stPt, wi) => {
+                      const a0 = startBase + wi * step;
+                      const a1 = a0 + step;
+                      const x0 = cx + Math.cos(a0) * R;
+                      const y0 = cy + Math.sin(a0) * R;
+                      const x1 = cx + Math.cos(a1) * R;
+                      const y1 = cy + Math.sin(a1) * R;
+                      const largeArc = step > Math.PI ? 1 : 0;
+                      const d = `M ${cx.toFixed(2)} ${cy.toFixed(2)} L ${x0.toFixed(2)} ${y0.toFixed(2)} A ${R.toFixed(2)} ${R.toFixed(2)} 0 ${largeArc} 1 ${x1.toFixed(2)} ${y1.toFixed(2)} Z`;
+                      return (
+                        <path
+                          key={`wedge-${stPt.id}`}
+                          d={d}
+                          fill={`url(#spb-tr-g-${tr.id}-${wi})`}
+                          stroke="#FFFFFF"
+                          strokeWidth={1.8}
+                          strokeLinejoin="round"
+                        />
+                      );
+                    })}
+                    <circle
+                      cx={cx}
+                      cy={cy}
+                      r={R}
+                      fill="none"
+                      stroke="#FFFFFF"
+                      strokeWidth={1.6}
+                    />
+                  </g>
+                );
+              }
 
               if (isMoscow2026) {
                 // Universal mosmetro.ru 2026 transfer rules:
@@ -2529,7 +2750,7 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
                   }}
                 >
                   {/* Station Marker Geometry */}
-                  {isMerged2026Ring ? (
+                  {isMerged2026Ring || (isMultiLine && theme.transferStyle === 'spb-split') ? (
                     <circle
                       data-export-ignore="true"
                       cx={rs.x}
@@ -2588,6 +2809,25 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
                           cy={rs.y}
                           r={10}
                           fill="transparent"
+                        />
+                      );
+                    }
+                    if (effMarkerStyle === 'spb-glossy') {
+                      const dotR = Math.max(6.8, lineWidth * 0.8);
+                      return (
+                        <circle
+                          cx={rs.x}
+                          cy={rs.y}
+                          r={dotR}
+                          fill={
+                            station.status === 'closed'
+                              ? 'url(#spb-dot-closed)'
+                              : `url(#spb-dot-${primaryLine.id})`
+                          }
+                          stroke="#FFFFFF"
+                          strokeWidth={1.8}
+                          strokeDasharray={isDashed ? '3 2' : undefined}
+                          style={{ color: primaryLine.color, ...customMarkerCss }}
                         />
                       );
                     }
@@ -2757,13 +2997,28 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
                               : 400
                             : 400;
                         const picList = isPrimary && station.badges ? station.badges : [];
-                        const approxW = lineText.length * theme.labelSize * 0.54;
+                        const isSpbTheme = theme.transferStyle === 'spb-split';
+                        const approxW = lineText.length * theme.labelSize * (isSpbTheme ? 0.68 : 0.54);
                         const picStartX =
                           textAnchor === 'start'
-                            ? approxW + 4
+                            ? approxW + 6
                             : textAnchor === 'end'
-                            ? 4
-                            : approxW / 2 + 4;
+                            ? 6
+                            : approxW / 2 + 6;
+                        const renderedText = isSpbTheme ? lineText.toUpperCase() : lineText;
+                        const spbFill = isSpbTheme
+                          ? station.status === 'closed'
+                            ? theme.closedLabelColor
+                            : isMultiLine
+                            ? primaryLine.color
+                            : isPrimary
+                            ? textColor
+                            : theme.labelEnColor
+                          : isPrimary
+                          ? textColor
+                          : station.status === 'closed'
+                          ? theme.closedLabelColor
+                          : theme.labelEnColor;
                         return (
                           <g key={lineIdx}>
                             <text
@@ -2771,20 +3026,14 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
                               textAnchor={textAnchor}
                               fontFamily={labelFontFamily}
                               fontSize={isPrimary ? theme.labelSize : theme.labelEnSize}
-                              fontWeight={labelFontWeight}
-                              fill={
-                                isPrimary
-                                  ? textColor
-                                  : station.status === 'closed'
-                                  ? theme.closedLabelColor
-                                  : theme.labelEnColor
-                              }
+                              fontWeight={isSpbTheme ? (isPrimary ? 700 : 500) : labelFontWeight}
+                              fill={spbFill}
                               stroke={theme.background}
                               strokeWidth={isPrimary ? 3.5 : 2.8}
                               paintOrder="stroke"
                               strokeLinejoin="round"
                             >
-                              {lineText}
+                              {renderedText}
                             </text>
                             {picList.map((badgeKey, bIdx) => {
                               const svgStr = STATION_PICTOGRAMS[badgeKey];
@@ -2810,6 +3059,112 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
               );
             })}
           </g>
+
+          {/* Selected Line Interactive Bend Handles (drag '+' to add a 90°/45° bend, double-click handle to delete) */}
+          {!readOnly &&
+            tool === 'select' &&
+            selection?.type === 'line' &&
+            onUpdateLineWaypoints &&
+            (() => {
+              const selLine = map.lines.find((l) => l.id === selection.id);
+              if (!selLine || !selLine.visible || selLine.stationIds.length < 2) return null;
+              const validIds = selLine.stationIds.filter((id) => Boolean(map.stations[id]));
+              const segCount = selLine.isLoop ? validIds.length : validIds.length - 1;
+              const wpMap = selLine.segmentWaypoints || {};
+
+              return (
+                <g data-export-ignore="true">
+                  {Array.from({ length: segCount }).map((_, si) => {
+                    const aId = validIds[si];
+                    const bId = validIds[(si + 1) % validIds.length];
+                    const a = moscow2026Data.renderStations[aId] || map.stations[aId];
+                    const b = moscow2026Data.renderStations[bId] || map.stations[bId];
+                    if (!a || !b) return null;
+                    const segKey = `${aId}->${bId}`;
+                    const bends = wpMap[segKey] || [];
+                    const midX = (a.x + b.x) / 2;
+                    const midY = (a.y + b.y) / 2;
+
+                    return (
+                      <g key={`bend-seg-${segKey}`}>
+                        {/* Midpoint '+' handle when segment has no bend yet */}
+                        {bends.length === 0 && Math.hypot(b.x - a.x, b.y - a.y) >= 34 && (
+                          <g
+                            style={{ cursor: 'crosshair' }}
+                            onMouseDown={(e) => {
+                              e.stopPropagation();
+                              const nextMap = { ...wpMap, [segKey]: [{ x: Math.round(midX), y: Math.round(midY) }] };
+                              onUpdateLineWaypoints(selLine.id, nextMap, false);
+                              setDraggingBend({
+                                lineId: selLine.id,
+                                segKey,
+                                idx: 0,
+                                anchorA: { x: a.x, y: a.y },
+                                anchorB: { x: b.x, y: b.y },
+                              });
+                            }}
+                          >
+                            <circle
+                              cx={midX}
+                              cy={midY}
+                              r={7}
+                              fill="#FFFFFF"
+                              fillOpacity={0.9}
+                              stroke={selLine.color}
+                              strokeWidth={1.6}
+                              strokeDasharray="2 1.5"
+                            />
+                            <path
+                              d={`M ${midX - 3} ${midY} L ${midX + 3} ${midY} M ${midX} ${midY - 3} L ${midX} ${midY + 3}`}
+                              stroke={selLine.color}
+                              strokeWidth={1.5}
+                              strokeLinecap="round"
+                            />
+                          </g>
+                        )}
+                        {/* Existing draggable bend handles (double-click to delete) */}
+                        {bends.map((bp, bi) => (
+                          <g
+                            key={`bp-${segKey}-${bi}`}
+                            style={{ cursor: 'grab' }}
+                            onMouseDown={(e) => {
+                              e.stopPropagation();
+                              setDraggingBend({
+                                lineId: selLine.id,
+                                segKey,
+                                idx: bi,
+                                anchorA: { x: a.x, y: a.y },
+                                anchorB: { x: b.x, y: b.y },
+                              });
+                            }}
+                            onDoubleClick={(e) => {
+                              e.stopPropagation();
+                              const nextMap = { ...wpMap };
+                              const filtered = bends.filter((_, idx) => idx !== bi);
+                              if (filtered.length > 0) nextMap[segKey] = filtered;
+                              else delete nextMap[segKey];
+                              onUpdateLineWaypoints(selLine.id, nextMap, true);
+                            }}
+                          >
+                            <rect
+                              x={bp.x - 5.5}
+                              y={bp.y - 5.5}
+                              width={11}
+                              height={11}
+                              rx={2}
+                              transform={`rotate(45, ${bp.x}, ${bp.y})`}
+                              fill="#FFFFFF"
+                              stroke="#2563EB"
+                              strokeWidth={2}
+                            />
+                          </g>
+                        ))}
+                      </g>
+                    );
+                  })}
+                </g>
+              );
+            })()}
 
           {/* Terminal Line Badges */}
           {map.settings.showLineBadges && (
