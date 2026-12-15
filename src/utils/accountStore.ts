@@ -3,6 +3,33 @@ import { MetroTheme } from '../themes/themes';
 
 export const MAX_PROJECT_VERSIONS = 5;
 
+/**
+ * Strip official transit analytics (ridership, openedYear, etc.) and source links
+ * when saving a map into a user's personal projects, since it is now the user's own map.
+ */
+export function stripOfficialMetadataForUserMap(map: MetroMapData): MetroMapData {
+  const cleanStations: MetroMapData['stations'] = {};
+  for (const [id, st] of Object.entries(map.stations)) {
+    const {
+      dailyRidership: _dr,
+      annualRidership: _ar,
+      dailyIncoming: _di,
+      dailyOutgoing: _do,
+      ridershipYear: _ry,
+      ridershipSource: _rs,
+      openedYear: _oy,
+      ...rest
+    } = st;
+    cleanStations[id] = rest;
+  }
+  return {
+    ...map,
+    isOfficial: false,
+    sourcePresetId: undefined,
+    stations: cleanStations,
+  };
+}
+
 export interface ProjectVersion {
   id: string;
   savedAt: string;

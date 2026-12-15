@@ -128,6 +128,8 @@ interface InspectorPanelProps {
   onUpsertCustomStatus?: (def: CustomStationStatusDef) => void;
   onDeleteCustomStatus?: (id: string) => void;
   onAddPaletteSwatch?: (lineId: string) => void;
+  isUserSavedMap?: boolean;
+  onDeleteSavedMap?: () => void;
 }
 
 function upsertCssProp(css: string | undefined, prop: string, val: string): string | undefined {
@@ -251,6 +253,8 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
   onUpsertCustomStatus,
   onDeleteCustomStatus,
   onAddPaletteSwatch,
+  isUserSavedMap = false,
+  onDeleteSavedMap,
 }) => {
   const refUploadInput = useRef<HTMLInputElement>(null);
   const [dragLangIdx, setDragLangIdx] = useState<number | null>(null);
@@ -3241,7 +3245,7 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
           <div style={{ marginTop: 4 }}>{theme.description}</div>
         </div>
 
-        {citySources && (
+        {citySources && !isUserSavedMap && (
           <div style={{ marginTop: 14 }}>
             <button
               className="btn full-width"
@@ -3262,6 +3266,19 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
               >
                 {citySources.links.length} <ExternalLink size={12} />
               </span>
+            </button>
+          </div>
+        )}
+
+        {isUserSavedMap && onDeleteSavedMap && (
+          <div style={{ marginTop: 18, paddingTop: 14, borderTop: '1px solid var(--ui-border)' }}>
+            <button
+              type="button"
+              className="btn btn-danger full-width"
+              style={{ justifyContent: 'center', height: 34, fontSize: 12.5 }}
+              onClick={onDeleteSavedMap}
+            >
+              <Trash2 size={14} /> {uiLang === 'ru' ? 'Удалить карту' : 'Delete map'}
             </button>
           </div>
         )}

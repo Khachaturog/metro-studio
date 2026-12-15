@@ -372,6 +372,9 @@ export const DropdownSelect: React.FC<DropdownSelectProps> = ({
               zIndex: 9999,
               textTransform: 'none',
               letterSpacing: 0,
+              display: 'flex',
+              flexDirection: 'column',
+              gap: 2,
             }}
           >
             {options && options.map((opt) => renderItem(opt, false))}
@@ -384,8 +387,11 @@ export const DropdownSelect: React.FC<DropdownSelectProps> = ({
                     key={grp.label}
                     style={{
                       marginTop: gIdx > 0 ? 4 : 0,
-                      paddingTop: gIdx > 0 ? 4 : 0,
+                      paddingTop: gIdx > 0 ? 6 : 0,
                       borderTop: gIdx > 0 ? '1px solid #F1F5F9' : undefined,
+                      display: 'flex',
+                      flexDirection: 'column',
+                      gap: 2,
                     }}
                   >
                     <div

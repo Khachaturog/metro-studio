@@ -2,7 +2,6 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import {
   BookOpen,
   ChevronDown,
-  ChevronRight,
   Download,
   Eraser,
   ExternalLink,
@@ -12,7 +11,6 @@ import {
   GitBranch,
   Github,
   Image as ImageIcon,
-  Info,
   Layers,
   MessageCircle,
   MousePointer2,
@@ -88,6 +86,7 @@ import {
   saveUserCustomTheme,
   saveUserProfile,
   signOutAccount,
+  stripOfficialMetadataForUserMap,
   upsertProjectVersion,
   UserProfile,
   UserProject,
@@ -295,7 +294,6 @@ export function App() {
   const [sharingLink, setSharingLink] = useState(false);
   const [sharedThemeOverride, setSharedThemeOverride] = useState<MetroTheme | null>(null);
   const [profileMenuOpen, setProfileMenuOpen] = useState(false);
-  const [aboutSubmenuOpen, setAboutSubmenuOpen] = useState(true);
   const [authorModalOpen, setAuthorModalOpen] = useState(false);
   const [changelogOpen, setChangelogOpen] = useState(false);
   const [resetToken, setResetToken] = useState<string | null>(null);
@@ -1856,7 +1854,8 @@ export function App() {
       setAccountModalOpen(true);
       return;
     }
-    const mapToSave = maybeForkCustomStyleForMap(map, name);
+    const mapToSave = stripOfficialMetadataForUserMap(maybeForkCustomStyleForMap(map, name));
+    setMap(mapToSave);
     const { projects, savedProject } = upsertProjectVersion(userEmail, mapToSave, {
       name,
       note: note || 'v1',
@@ -1871,7 +1870,10 @@ export function App() {
     if (!userEmail) return;
     const existing = userProjects.find((p) => p.id === projectId);
     const hitLimit = Boolean(existing && existing.versions.length >= 5);
-    const mapToSave = maybeForkCustomStyleForMap(map, existing?.name || map.city);
+    const mapToSave = stripOfficialMetadataForUserMap(
+      maybeForkCustomStyleForMap(map, existing?.name || map.city)
+    );
+    setMap(mapToSave);
     const { projects, savedProject } = upsertProjectVersion(userEmail, mapToSave, {
       projectId,
       note,
@@ -2036,36 +2038,10 @@ export function App() {
       value: `project:${p.id}`,
       label: `★ ${p.name}`,
       badges: [`${p.linesCount} ${lnUnit}`, `${p.stationsCount} ${stUnit}`],
-      onDelete: () => {
-        setConfirmDialog({
-          title: uiLang === 'en' ? 'Delete map?' : 'Удалить карту?',
-          message:
-            uiLang === 'en'
-              ? `Map "${p.name}" and its saved versions will be permanently deleted.`
-              : `Карта «${p.name}» и все её версии будут удалены.`,
-          onConfirm: () => {
-            handleDeleteAccountProject(p.id);
-            setConfirmDialog(null);
-          },
-        });
-      },
     })),
     ...savedVersions.map((v) => ({
       value: `saved:${v.id}`,
       label: `★ ${v.label}`,
-      onDelete: () => {
-        setConfirmDialog({
-          title: uiLang === 'en' ? 'Delete map?' : 'Удалить карту?',
-          message:
-            uiLang === 'en'
-              ? `Saved copy "${v.label}" will be deleted.`
-              : `Сохранённая копия «${v.label}» будет удалена.`,
-          onConfirm: () => {
-            setSavedVersions((prev) => prev.filter((x) => x.id !== v.id));
-            setConfirmDialog(null);
-          },
-        });
-      },
     })),
   ];
 
@@ -2251,7 +2227,14 @@ export function App() {
                     cityLabel: map.city,
                   };
                   setCustomThemes(saveUserCustomTheme(userEmail, forkedTheme));
-                  mapToSave = { ...map, themeId: newThemeId, isOfficial: false };
+                  mapToSave = stripOfficialMetadataForUserMap({
+                    ...map,
+                    themeId: newThemeId,
+                    isOfficial: false,
+                  });
+                  setMap(mapToSave);
+                } else {
+                  mapToSave = stripOfficialMetadataForUserMap(map);
                   setMap(mapToSave);
                 }
                 const { projects, savedProject } = upsertProjectVersion(userEmail, mapToSave, {
@@ -2403,7 +2386,7 @@ export function App() {
               onClick={() => setIoMenuOpen((v) => !v)}
               title={t.importExport}
             >
-              <Download size={14} /> {t.importExport}
+              <Share2 size={14} /> {t.importExport}
             </button>
             {ioMenuOpen && (
               <div
@@ -2622,125 +2605,95 @@ export function App() {
 
                 <div style={{ height: 1, background: '#E2E8F0', margin: '4px 4px' }} />
 
-                <button
+                <a
+                  href="https://t.me/productorial"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="btn"
                   style={{
                     border: 'none',
                     justifyContent: 'space-between',
-                    height: 34,
+                    height: 32,
                     fontSize: 12.5,
-                    fontWeight: 500,
+                    textDecoration: 'none',
+                    color: '#0F172A',
                     width: '100%',
                     padding: '0 8px',
                   }}
-                  onClick={() => setAboutSubmenuOpen((v) => !v)}
+                  onClick={() => setProfileMenuOpen(false)}
                 >
                   <span style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}>
-                    <Info size={14} /> {t.aboutProject}
+                    <Send size={13} /> Telegram
                   </span>
-                  {aboutSubmenuOpen ? <ChevronDown size={13} /> : <ChevronRight size={13} />}
+                  <ExternalLink size={12} style={{ opacity: 0.45 }} />
+                </a>
+                <a
+                  href={
+                    typeof window !== 'undefined' &&
+                    window.location.hostname === 'khachatur.ru'
+                      ? 'https://khachatur.ru/metro/storybook/'
+                      : 'http://localhost:6006'
+                  }
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn"
+                  style={{
+                    border: 'none',
+                    justifyContent: 'space-between',
+                    height: 32,
+                    fontSize: 12.5,
+                    textDecoration: 'none',
+                    color: '#0F172A',
+                    width: '100%',
+                    padding: '0 8px',
+                  }}
+                  onClick={() => setProfileMenuOpen(false)}
+                >
+                  <span style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}>
+                    <BookOpen size={13} /> Storybook
+                  </span>
+                  <ExternalLink size={12} style={{ opacity: 0.45 }} />
+                </a>
+                <a
+                  href="https://github.com/Khachaturog/metro-studio"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn"
+                  style={{
+                    border: 'none',
+                    justifyContent: 'space-between',
+                    height: 32,
+                    fontSize: 12.5,
+                    textDecoration: 'none',
+                    color: '#0F172A',
+                    width: '100%',
+                    padding: '0 8px',
+                  }}
+                  onClick={() => setProfileMenuOpen(false)}
+                >
+                  <span style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}>
+                    <Github size={13} /> GitHub
+                  </span>
+                  <ExternalLink size={12} style={{ opacity: 0.45 }} />
+                </a>
+                <button
+                  className="btn"
+                  style={{
+                    border: 'none',
+                    justifyContent: 'flex-start',
+                    gap: 8,
+                    height: 32,
+                    fontSize: 12.5,
+                    width: '100%',
+                    padding: '0 8px',
+                  }}
+                  onClick={() => {
+                    setProfileMenuOpen(false);
+                    setAuthorModalOpen(true);
+                  }}
+                >
+                  <MessageCircle size={13} /> {t.aboutProject}
                 </button>
-
-                {aboutSubmenuOpen && (
-                  <div
-                    style={{
-                      display: 'flex',
-                      flexDirection: 'column',
-                      gap: 2,
-                      paddingLeft: 12,
-                    }}
-                  >
-                    <a
-                      href="https://t.me/productorial"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="btn"
-                      style={{
-                        border: 'none',
-                        justifyContent: 'space-between',
-                        height: 30,
-                        fontSize: 12,
-                        textDecoration: 'none',
-                        color: '#0F172A',
-                        width: '100%',
-                        padding: '0 8px',
-                      }}
-                      onClick={() => setProfileMenuOpen(false)}
-                    >
-                      <span style={{ display: 'inline-flex', alignItems: 'center', gap: 7 }}>
-                        <Send size={13} /> Telegram
-                      </span>
-                      <ExternalLink size={12} style={{ opacity: 0.45 }} />
-                    </a>
-                    <a
-                      href={
-                        typeof window !== 'undefined' &&
-                        window.location.hostname === 'khachatur.ru'
-                          ? 'https://khachatur.ru/metro/storybook/'
-                          : 'http://localhost:6006'
-                      }
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="btn"
-                      style={{
-                        border: 'none',
-                        justifyContent: 'space-between',
-                        height: 30,
-                        fontSize: 12,
-                        textDecoration: 'none',
-                        color: '#0F172A',
-                        width: '100%',
-                        padding: '0 8px',
-                      }}
-                      onClick={() => setProfileMenuOpen(false)}
-                    >
-                      <span style={{ display: 'inline-flex', alignItems: 'center', gap: 7 }}>
-                        <BookOpen size={13} /> Storybook
-                      </span>
-                      <ExternalLink size={12} style={{ opacity: 0.45 }} />
-                    </a>
-                    <a
-                      href="https://github.com/Khachaturog/metro-studio"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="btn"
-                      style={{
-                        border: 'none',
-                        justifyContent: 'space-between',
-                        height: 30,
-                        fontSize: 12,
-                        textDecoration: 'none',
-                        color: '#0F172A',
-                        width: '100%',
-                        padding: '0 8px',
-                      }}
-                      onClick={() => setProfileMenuOpen(false)}
-                    >
-                      <span style={{ display: 'inline-flex', alignItems: 'center', gap: 7 }}>
-                        <Github size={13} /> GitHub
-                      </span>
-                      <ExternalLink size={12} style={{ opacity: 0.45 }} />
-                    </a>
-                    <button
-                      className="btn"
-                      style={{
-                        border: 'none',
-                        justifyContent: 'flex-start',
-                        gap: 7,
-                        height: 30,
-                        fontSize: 12,
-                        width: '100%',
-                        padding: '0 8px',
-                      }}
-                      onClick={() => {
-                        setProfileMenuOpen(false);
-                        setAuthorModalOpen(true);
-                      }}
-                    >
-                      <MessageCircle size={13} /> {t.aboutProject}
-                    </button>
-                  </div>
-                )}
 
                 <div style={{ height: 1, background: '#E2E8F0', margin: '4px 4px' }} />
                 <button
@@ -3070,6 +3023,26 @@ export function App() {
           onUpsertCustomStatus={handleUpsertCustomStatus}
           onDeleteCustomStatus={handleDeleteCustomStatus}
           onAddPaletteSwatch={handleAddPaletteSwatch}
+          isUserSavedMap={Boolean(activeProjectId)}
+          onDeleteSavedMap={
+            activeProjectId
+              ? () => {
+                  const proj = userProjects.find((p) => p.id === activeProjectId);
+                  setConfirmDialog({
+                    title: uiLang === 'en' ? 'Delete map?' : 'Удалить карту?',
+                    message:
+                      uiLang === 'en'
+                        ? `Map "${proj?.name || map.title}" and its saved versions will be permanently deleted.`
+                        : `Карта «${proj?.name || map.title}» и все её версии будут удалены.`,
+                    onConfirm: () => {
+                      handleDeleteAccountProject(activeProjectId);
+                      setConfirmDialog(null);
+                      handleLoadPreset('moscow-full');
+                    },
+                  });
+                }
+              : undefined
+          }
         />
       </div>
 
