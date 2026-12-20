@@ -509,7 +509,7 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
     const mouseY = e.clientY - rect.top;
 
     const factor = e.deltaY < 0 ? 1.12 : 0.89;
-    const nextZoom = Math.min(5.0, Math.max(0.2, zoom * factor));
+    const nextZoom = Math.min(50.0, Math.max(0.15, zoom * factor));
     const ratio = nextZoom / zoom;
 
     setPan({
@@ -1186,7 +1186,10 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
     <div
       ref={containerRef}
       className="canvas-viewport"
-      style={{ background: theme.canvasSurface, cursor: cursorStyle }}
+      style={{
+        background: theme.isDark ? theme.canvasSurface : 'var(--ui-bg)',
+        cursor: cursorStyle,
+      }}
       onWheel={handleWheel}
       onMouseDown={handleMouseDown}
       onMouseMove={handleMouseMove}
@@ -3604,7 +3607,14 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
         <button
           className="btn btn-icon"
           title={t.zoomIn}
-          onClick={() => setZoom((z) => Math.min(5.0, +(z + (z >= 1.5 ? 0.25 : 0.15)).toFixed(2)))}
+          onClick={() =>
+            setZoom((z) =>
+              Math.min(
+                50.0,
+                +(z >= 10 ? z * 1.25 : z >= 2 ? z + 0.5 : z + 0.2).toFixed(2)
+              )
+            )
+          }
         >
           <Plus size={14} />
         </button>

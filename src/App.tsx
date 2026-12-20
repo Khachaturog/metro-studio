@@ -1168,7 +1168,26 @@ export function App() {
   const handleUpdateMapMeta = (
     patch: Partial<Pick<MetroMapData, 'title' | 'subtitle' | 'city' | 'referenceImage' | 'emoji' | 'gridSize'>>
   ) => {
-    commitChange((prev) => ({ ...prev, ...patch }));
+    commitChange((prev) => {
+      if (patch.gridSize !== undefined && patch.gridSize > 0 && prev.settings.snapToGrid) {
+        const g = patch.gridSize;
+        const snap = (v: number) => Math.round(v / g) * g;
+        const nextStations: MetroMapData['stations'] = {};
+        for (const [sid, st] of Object.entries(prev.stations)) {
+          nextStations[sid] = { ...st, x: snap(st.x), y: snap(st.y) };
+        }
+        const nextLines = prev.lines.map((ln) => {
+          if (!ln.segmentWaypoints) return ln;
+          const nextWps: Record<string, Point[]> = {};
+          for (const [k, pts] of Object.entries(ln.segmentWaypoints)) {
+            nextWps[k] = pts.map((p) => ({ x: snap(p.x), y: snap(p.y) }));
+          }
+          return { ...ln, segmentWaypoints: nextWps };
+        });
+        return { ...prev, ...patch, stations: nextStations, lines: nextLines };
+      }
+      return { ...prev, ...patch };
+    });
   };
 
   const handleUpdateSettings = (patch: Partial<MapSettings>) => {
