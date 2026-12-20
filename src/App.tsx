@@ -1166,7 +1166,7 @@ export function App() {
   };
 
   const handleUpdateMapMeta = (
-    patch: Partial<Pick<MetroMapData, 'title' | 'subtitle' | 'city' | 'referenceImage'>>
+    patch: Partial<Pick<MetroMapData, 'title' | 'subtitle' | 'city' | 'referenceImage' | 'emoji' | 'gridSize'>>
   ) => {
     commitChange((prev) => ({ ...prev, ...patch }));
   };
@@ -1265,18 +1265,39 @@ export function App() {
     }
 
     if (presetKey === 'empty') {
+      const baseEmpty = createEmptyMapPreset(map.themeId);
+      const nextNum = userProjects.length + 1;
+      const newTitle = uiLang === 'ru' ? `Новая схема ${nextNum}` : `New Map ${nextNum}`;
       const next: MetroMapData = {
-        ...createEmptyMapPreset(map.themeId),
+        ...baseEmpty,
+        title: newTitle,
+        city: newTitle,
+        emoji: '🚇',
         isOfficial: false,
         sourcePresetId: undefined,
       };
-      setActiveProjectId(null);
-      setHasUnsavedChanges(false);
       commitChange(() => next, false);
       setActiveLineId(next.lines[0]?.id ?? null);
       setSelection(null);
       setMultiSelection([]);
       setTool('draw');
+      if (userEmail) {
+        const { projects, savedProject } = upsertProjectVersion(userEmail, next, {
+          name: newTitle,
+          note: 'v1',
+        });
+        setUserProjects(projects);
+        setActiveProjectId(savedProject.id);
+        setHasUnsavedChanges(false);
+        showToast(
+          uiLang === 'ru'
+            ? `Создана и сохранена в «Мои»: ${savedProject.name}`
+            : `Created and saved to My: ${savedProject.name}`
+        );
+      } else {
+        setActiveProjectId(null);
+        setHasUnsavedChanges(false);
+      }
       return;
     }
 
@@ -2091,7 +2112,7 @@ export function App() {
   const mySavedOptions = [
     ...userProjects.map((p) => ({
       value: `project:${p.id}`,
-      label: `★ ${p.name}`,
+      label: `${p.emoji || '🚇'} ${p.name}`,
       badges: [`${p.linesCount} ${lnUnit}`, `${p.stationsCount} ${stUnit}`],
     })),
     ...savedVersions.map((v) => ({
@@ -2240,7 +2261,7 @@ export function App() {
               loadingPreset
                 ? '…'
                 : activeProjectId
-                ? `★ ${userProjects.find((p) => p.id === activeProjectId)?.name || map.city}`
+                ? `${map.emoji || userProjects.find((p) => p.id === activeProjectId)?.emoji || '🚇'} ${userProjects.find((p) => p.id === activeProjectId)?.name || map.city}`
                 : `${map.sourcePresetId === 'showcase' ? '✨' : getCityFlag(map.sourcePresetId)} ${map.city}`
             }
             groups={cityDropdownGroups}
@@ -2531,7 +2552,7 @@ export function App() {
                       svgRef.current,
                       map.canvasWidth,
                       map.canvasHeight,
-                      theme.background,
+                      map.settings.canvasBg || theme.background,
                       `${map.id || 'metro'}.png`,
                       2
                     );

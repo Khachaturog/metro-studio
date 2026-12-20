@@ -43,6 +43,7 @@ export interface UserProject {
   id: string;
   name: string;
   city: string;
+  emoji?: string;
   themeId: string;
   createdAt: string;
   updatedAt: string;
@@ -360,6 +361,7 @@ export function upsertProjectVersion(
       ...existing,
       name: opts.name?.trim() || existing.name,
       city: snapshot.city,
+      emoji: snapshot.emoji ?? existing.emoji,
       themeId: snapshot.themeId,
       updatedAt: now,
       linesCount,
@@ -386,6 +388,7 @@ export function upsertProjectVersion(
     id: `proj-${Date.now()}`,
     name: projectName,
     city: snapshot.city,
+    emoji: snapshot.emoji || '🚇',
     themeId: snapshot.themeId,
     createdAt: now,
     updatedAt: now,
@@ -437,6 +440,7 @@ export function autosaveCurrentProjectVersion(
   const updated: UserProject = {
     ...existing,
     city: snapshot.city,
+    emoji: snapshot.emoji ?? existing.emoji,
     themeId: snapshot.themeId,
     updatedAt: now,
     linesCount,

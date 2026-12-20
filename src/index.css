@@ -553,6 +553,28 @@ body,
   margin-bottom: 10px;
 }
 
+.panel-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px 4px 4px;
+  margin: -4px 0 -4px -4px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-transform: inherit;
+  letter-spacing: inherit;
+  cursor: pointer;
+  transition: background 0.12s ease, color 0.12s ease;
+}
+
+.panel-back-btn:hover {
+  background: var(--ui-hover);
+  color: var(--ui-text);
+}
+
 /* Tools Grid */
 .tools-grid {
   display: grid;

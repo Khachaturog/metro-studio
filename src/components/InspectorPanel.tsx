@@ -1,4 +1,5 @@
-import React, { useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
+import EmojiPicker, { Theme as EmojiTheme } from 'emoji-picker-react';
 import {
   BadgeStyle,
   LabelLanguagePref,
@@ -101,7 +102,7 @@ interface InspectorPanelProps {
   onRemoveStationFromLine: (lineId: string, stationId: string) => void;
   onDeleteTransfer: (transferId: string) => void;
   onUpdateMapMeta: (
-    patch: Partial<Pick<MetroMapData, 'title' | 'subtitle' | 'city' | 'referenceImage'>>
+    patch: Partial<Pick<MetroMapData, 'title' | 'subtitle' | 'city' | 'referenceImage' | 'emoji' | 'gridSize'>>
   ) => void;
   onUpdateSettings: (patch: Partial<MapSettings>) => void;
   onSelect: (sel: Selection) => void;
@@ -257,7 +258,27 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
   onDeleteSavedMap,
 }) => {
   const refUploadInput = useRef<HTMLInputElement>(null);
+  const emojiPopoverRef = useRef<HTMLDivElement>(null);
+  const [emojiPickerOpen, setEmojiPickerOpen] = useState(false);
   const [dragLangIdx, setDragLangIdx] = useState<number | null>(null);
+
+  useEffect(() => {
+    if (!emojiPickerOpen) return;
+    const onDown = (e: MouseEvent) => {
+      if (emojiPopoverRef.current && !emojiPopoverRef.current.contains(e.target as Node)) {
+        setEmojiPickerOpen(false);
+      }
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setEmojiPickerOpen(false);
+    };
+    window.addEventListener('mousedown', onDown);
+    window.addEventListener('keydown', onKey);
+    return () => {
+      window.removeEventListener('mousedown', onDown);
+      window.removeEventListener('keydown', onKey);
+    };
+  }, [emojiPickerOpen]);
   const [entityModal, setEntityModal] = useState<{
     req: EntityModalRequest;
     lineId?: string;
@@ -319,19 +340,19 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
         )}
         <div className="panel-section">
           <div className="panel-heading">
-            <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
-              {connectedLines[0] && (
-                <button
-                  type="button"
-                  className="icon-mini-btn"
-                  title={t.backToLine}
-                  onClick={() => onSelect({ type: 'line', id: connectedLines[0].id })}
-                >
-                  <ArrowLeft size={14} />
-                </button>
-              )}
+            {connectedLines[0] ? (
+              <button
+                type="button"
+                className="panel-back-btn"
+                title={t.backToLine}
+                onClick={() => onSelect({ type: 'line', id: connectedLines[0].id })}
+              >
+                <ArrowLeft size={14} />
+                <span>{t.station}</span>
+              </button>
+            ) : (
               <span>{t.station}</span>
-            </span>
+            )}
             {!readOnly && (
               <button
                 className="btn btn-danger btn-icon"
@@ -940,17 +961,15 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
         )}
         <div className="panel-section">
           <div className="panel-heading">
-            <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
-              <button
-                type="button"
-                className="icon-mini-btn"
-                title={t.backToMap}
-                onClick={() => onSelect(null)}
-              >
-                <ArrowLeft size={14} />
-              </button>
+            <button
+              type="button"
+              className="panel-back-btn"
+              title={t.backToMap}
+              onClick={() => onSelect(null)}
+            >
+              <ArrowLeft size={14} />
               <span>{t.lineSettings}</span>
-            </span>
+            </button>
           </div>
           <fieldset
             disabled={readOnly}
@@ -2115,16 +2134,15 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
         <aside className="sidebar sidebar-right">
           <div className="panel-section">
             <div className="panel-heading">
-              <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-                <button
-                  className="icon-mini-btn"
-                  title={t.backToMap}
-                  onClick={() => onSelect(null)}
-                >
-                  <ArrowLeft size={14} />
-                </button>
+              <button
+                type="button"
+                className="panel-back-btn"
+                title={t.backToMap}
+                onClick={() => onSelect(null)}
+              >
+                <ArrowLeft size={14} />
                 <span>{uiLang === 'ru' ? 'SVG-объект' : 'SVG Object'}</span>
-              </div>
+              </button>
               <button
                 className="btn btn-icon btn-danger"
                 style={{ width: 26, height: 26 }}
@@ -2279,20 +2297,19 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
       <aside className="sidebar sidebar-right">
         <div className="panel-section">
           <div className="panel-heading">
-            <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-              <button
-                className="icon-mini-btn"
-                title={t.backToMap}
-                onClick={() => onClearMultiSelection?.()}
-              >
-                <ArrowLeft size={14} />
-              </button>
+            <button
+              type="button"
+              className="panel-back-btn"
+              title={t.backToMap}
+              onClick={() => onClearMultiSelection?.()}
+            >
+              <ArrowLeft size={14} />
               <span>
                 {uiLang === 'ru'
                   ? `Выбрано: ${multiSelection.length}`
                   : `Selected: ${multiSelection.length}`}
               </span>
-            </div>
+            </button>
           </div>
 
           <div className="field">
@@ -2410,16 +2427,15 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
             style={{ flex: 1, display: 'flex', flexDirection: 'column', borderBottom: 'none', minHeight: 0 }}
           >
             <div className="panel-heading">
-              <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-                <button
-                  className="icon-mini-btn"
-                  title={t.backToMap}
-                  onClick={() => onSelect(null)}
-                >
-                  <ArrowLeft size={14} />
-                </button>
+              <button
+                type="button"
+                className="panel-back-btn"
+                title={t.backToMap}
+                onClick={() => onSelect(null)}
+              >
+                <ArrowLeft size={14} />
                 <span>{uiLang === 'ru' ? 'Контур (Перо)' : 'Shape (Pen)'}</span>
-              </div>
+              </button>
               <button
                 className="btn btn-icon btn-danger"
                 style={{ width: 26, height: 26 }}
@@ -2834,11 +2850,55 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
         <div className="panel-heading">{t.mapSettings}</div>
         <div className="field">
           <label className="field-label">{t.title}</label>
-          <input
-            className="text-input full-width"
-            value={map.title}
-            onChange={(e) => onUpdateMapMeta({ title: e.target.value })}
-          />
+          <div style={{ display: 'flex', alignItems: 'center', gap: 6, position: 'relative' }}>
+            {isUserSavedMap && (
+              <div ref={emojiPopoverRef} style={{ position: 'relative', flexShrink: 0 }}>
+                <button
+                  type="button"
+                  className="btn btn-icon"
+                  style={{ width: 32, height: 32, fontSize: 16, padding: 0 }}
+                  title={uiLang === 'ru' ? 'Выбрать эмодзи карты' : 'Choose map emoji'}
+                  onClick={() => setEmojiPickerOpen((v) => !v)}
+                >
+                  {map.emoji || '🚇'}
+                </button>
+                {emojiPickerOpen && (
+                  <div
+                    style={{
+                      position: 'fixed',
+                      top: 96,
+                      right: 316,
+                      zIndex: 1200,
+                      boxShadow: '0 18px 48px rgba(15, 23, 42, 0.28)',
+                      borderRadius: 12,
+                      overflow: 'hidden',
+                    }}
+                  >
+                    <EmojiPicker
+                      theme={
+                        typeof document !== 'undefined' &&
+                        document.documentElement.dataset.uiTheme === 'dark'
+                          ? EmojiTheme.DARK
+                          : EmojiTheme.LIGHT
+                      }
+                      width={320}
+                      height={380}
+                      lazyLoadEmojis
+                      onEmojiClick={(emojiData) => {
+                        onUpdateMapMeta({ emoji: emojiData.emoji });
+                        setEmojiPickerOpen(false);
+                      }}
+                    />
+                  </div>
+                )}
+              </div>
+            )}
+            <input
+              className="text-input full-width"
+              value={map.title}
+              onChange={(e) => onUpdateMapMeta({ title: e.target.value })}
+            />
+          </div>
         </div>
         <div className="field">
           <label className="field-label">{t.description}</label>
@@ -3182,6 +3242,35 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
             onChange={(e) => onUpdateSettings({ snapToGrid: e.target.checked })}
           />
         </label>
+        <div className="field" style={{ marginTop: 6, marginBottom: 10 }}>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 4 }}>
+            <label className="field-label" style={{ marginBottom: 0 }}>
+              {uiLang === 'ru' ? 'Размер клетки' : 'Grid cell size'} ({map.gridSize}px)
+            </label>
+            <div style={{ display: 'inline-flex', gap: 3 }}>
+              {[4, 8, 12, 20].map((sz) => (
+                <button
+                  key={sz}
+                  type="button"
+                  className={`chip ${map.gridSize === sz ? 'active' : ''}`}
+                  style={{ padding: '1px 6px', fontSize: 12, lineHeight: 1.4 }}
+                  onClick={() => onUpdateMapMeta({ gridSize: sz })}
+                >
+                  {sz}
+                </button>
+              ))}
+            </div>
+          </div>
+          <input
+            type="range"
+            min={4}
+            max={40}
+            step={2}
+            value={map.gridSize}
+            onChange={(e) => onUpdateMapMeta({ gridSize: Number(e.target.value) })}
+            className="full-width"
+          />
+        </div>
         {isMoscowCity && (
           <label className="toggle-row">
             <span>{t.showRiver}</span>
@@ -3208,6 +3297,42 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
             onChange={(e) => onUpdateSettings({ showLineBadges: e.target.checked })}
           />
         </label>
+
+        <div className="field" style={{ marginTop: 12 }}>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 4 }}>
+            <label className="field-label" style={{ marginBottom: 0 }}>
+              {uiLang === 'ru' ? 'Цвет фона холста' : 'Canvas background'}
+            </label>
+            {map.settings.canvasBg && (
+              <button
+                type="button"
+                className="icon-mini-btn"
+                title={uiLang === 'ru' ? 'Сбросить к цвету стиля' : 'Reset to theme background'}
+                onClick={() => onUpdateSettings({ canvasBg: undefined })}
+              >
+                <RotateCcw size={12} />
+              </button>
+            )}
+          </div>
+          <div className="color-input-row">
+            <div
+              className="color-picker-swatch"
+              style={{ background: map.settings.canvasBg || theme.background }}
+            >
+              <input
+                type="color"
+                value={map.settings.canvasBg || theme.background}
+                onChange={(e) => onUpdateSettings({ canvasBg: e.target.value.toUpperCase() })}
+              />
+            </div>
+            <input
+              className="text-input full-width"
+              style={{ fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace', fontSize: 12 }}
+              value={map.settings.canvasBg || theme.background}
+              onChange={(e) => onUpdateSettings({ canvasBg: e.target.value })}
+            />
+          </div>
+        </div>
 
         <div className="field" style={{ marginTop: 14 }}>
           <label className="field-label">

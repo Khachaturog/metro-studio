@@ -213,6 +213,8 @@ export interface MapSettings {
   cornerRadiusScale: number;
   showReferenceOverlay?: boolean;
   referenceOpacity?: number;
+  /** Optional override for canvas artboard background color (falls back to theme.background) */
+  canvasBg?: string;
 }
 
 export interface MetroMapData {
@@ -220,6 +222,8 @@ export interface MetroMapData {
   title: string;
   subtitle: string;
   city: string;
+  /** Optional custom emoji icon for user-saved maps */
+  emoji?: string;
   themeId: string;
   /** True for canonical built-in real-city presets (deprecated lock, kept for compatibility) */
   isOfficial?: boolean;

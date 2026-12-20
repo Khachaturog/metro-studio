@@ -342,6 +342,7 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
   } | null>(null);
 
   const lineWidth = theme.lineWidth * map.settings.lineWidthScale;
+  const canvasBg = map.settings.canvasBg || theme.background;
   const cornerRadius = theme.cornerRadius * map.settings.cornerRadiusScale;
 
   // Map stationId -> visible lines passing through it
@@ -1264,7 +1265,7 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
           width={map.canvasWidth}
           height={map.canvasHeight}
           viewBox={`0 0 ${map.canvasWidth} ${map.canvasHeight}`}
-          style={{ display: 'block', background: theme.background }}
+          style={{ display: 'block', background: canvasBg }}
         >
           <defs>
             <pattern
@@ -1325,7 +1326,7 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
             y={0}
             width={map.canvasWidth}
             height={map.canvasHeight}
-            fill={theme.background}
+            fill={canvasBg}
             onDoubleClick={() => {
               if (editingShapeId) {
                 setEditingShapeId(null);
@@ -2155,7 +2156,7 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
                           <path
                             d={d}
                             fill="none"
-                            stroke={parsedLineCss.innerStripeStroke || theme.background}
+                            stroke={parsedLineCss.innerStripeStroke || canvasBg}
                             strokeWidth={parsedLineCss.innerStripeWidth ?? railInnerWidth}
                             strokeLinecap={!line.isLoop ? 'butt' : 'round'}
                             strokeLinejoin="round"
@@ -2273,7 +2274,7 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
                           width={22}
                           height={15}
                           rx={4}
-                          fill={theme.background}
+                          fill={canvasBg}
                           stroke="#6B8EAE"
                           strokeWidth={1}
                         />
@@ -2540,7 +2541,7 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
                           y1={a.y}
                           x2={b.x}
                           y2={b.y}
-                          stroke={theme.background}
+                          stroke={canvasBg}
                           strokeWidth={lineWidth + 7}
                           strokeLinecap="round"
                         />
@@ -2558,7 +2559,7 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
                           y1={a.y}
                           x2={b.x}
                           y2={b.y}
-                          stroke={theme.background}
+                          stroke={canvasBg}
                           strokeWidth={lineWidth - 2.5}
                           strokeLinecap="round"
                         />
@@ -2618,7 +2619,7 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
                       cx={ring.x}
                       cy={ring.y}
                       r={radius}
-                      fill={theme.background}
+                      fill={canvasBg}
                       stroke={ring.colors.length === 1 ? ring.colors[0] : `url(#${gradId})`}
                       strokeWidth={4.4}
                     />
@@ -2777,7 +2778,7 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
                           cx={rs.x}
                           cy={rs.y}
                           r={6.8}
-                          fill={theme.background}
+                          fill={canvasBg}
                           stroke={primaryLine.color}
                           strokeWidth={3.6}
                           strokeDasharray={isDashed ? '3 2' : undefined}
@@ -2839,7 +2840,7 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
                           width={11}
                           height={11}
                           rx={3.5}
-                          fill={theme.background}
+                          fill={canvasBg}
                           stroke={primaryLine.color}
                           strokeWidth={2.8}
                           strokeDasharray={isDashed ? '3 2' : undefined}
@@ -2853,7 +2854,7 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
                         cx={rs.x}
                         cy={rs.y}
                         r={5.2}
-                        fill={theme.background}
+                        fill={canvasBg}
                         stroke={primaryLine.color}
                         strokeWidth={2.8}
                         strokeDasharray={isDashed ? '3 2' : undefined}
@@ -3028,7 +3029,7 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
                               fontSize={isPrimary ? theme.labelSize : theme.labelEnSize}
                               fontWeight={isSpbTheme ? (isPrimary ? 700 : 500) : labelFontWeight}
                               fill={spbFill}
-                              stroke={theme.background}
+                              stroke={canvasBg}
                               strokeWidth={isPrimary ? 3.5 : 2.8}
                               paintOrder="stroke"
                               strokeLinejoin="round"
@@ -3082,46 +3083,55 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
                     if (!a || !b) return null;
                     const segKey = `${aId}->${bId}`;
                     const bends = wpMap[segKey] || [];
-                    const midX = (a.x + b.x) / 2;
-                    const midY = (a.y + b.y) / 2;
+                    const chain: Point[] = [{ x: a.x, y: a.y }, ...bends, { x: b.x, y: b.y }];
 
                     return (
                       <g key={`bend-seg-${segKey}`}>
-                        {/* Midpoint '+' handle when segment has no bend yet */}
-                        {bends.length === 0 && Math.hypot(b.x - a.x, b.y - a.y) >= 34 && (
-                          <g
-                            style={{ cursor: 'crosshair' }}
-                            onMouseDown={(e) => {
-                              e.stopPropagation();
-                              const nextMap = { ...wpMap, [segKey]: [{ x: Math.round(midX), y: Math.round(midY) }] };
-                              onUpdateLineWaypoints(selLine.id, nextMap, false);
-                              setDraggingBend({
-                                lineId: selLine.id,
-                                segKey,
-                                idx: 0,
-                                anchorA: { x: a.x, y: a.y },
-                                anchorB: { x: b.x, y: b.y },
-                              });
-                            }}
-                          >
-                            <circle
-                              cx={midX}
-                              cy={midY}
-                              r={7}
-                              fill="#FFFFFF"
-                              fillOpacity={0.9}
-                              stroke={selLine.color}
-                              strokeWidth={1.6}
-                              strokeDasharray="2 1.5"
-                            />
-                            <path
-                              d={`M ${midX - 3} ${midY} L ${midX + 3} ${midY} M ${midX} ${midY - 3} L ${midX} ${midY + 3}`}
-                              stroke={selLine.color}
-                              strokeWidth={1.5}
-                              strokeLinecap="round"
-                            />
-                          </g>
-                        )}
+                        {/* Midpoint '+' handles on EVERY sub-segment (station↔bend, bend↔bend, station↔station) */}
+                        {bends.length < 12 &&
+                          chain.slice(0, -1).map((p1, ci) => {
+                            const p2 = chain[ci + 1];
+                            if (Math.hypot(p2.x - p1.x, p2.y - p1.y) < 28) return null;
+                            const mx = (p1.x + p2.x) / 2;
+                            const my = (p1.y + p2.y) / 2;
+                            return (
+                              <g
+                                key={`add-bp-${segKey}-${ci}`}
+                                style={{ cursor: 'crosshair' }}
+                                onMouseDown={(e) => {
+                                  e.stopPropagation();
+                                  const nextBends = [...bends];
+                                  nextBends.splice(ci, 0, { x: Math.round(mx), y: Math.round(my) });
+                                  const nextMap = { ...wpMap, [segKey]: nextBends };
+                                  onUpdateLineWaypoints(selLine.id, nextMap, false);
+                                  setDraggingBend({
+                                    lineId: selLine.id,
+                                    segKey,
+                                    idx: ci,
+                                    anchorA: p1,
+                                    anchorB: p2,
+                                  });
+                                }}
+                              >
+                                <circle
+                                  cx={mx}
+                                  cy={my}
+                                  r={7}
+                                  fill="#FFFFFF"
+                                  fillOpacity={0.92}
+                                  stroke={selLine.color}
+                                  strokeWidth={1.6}
+                                  strokeDasharray="2 1.5"
+                                />
+                                <path
+                                  d={`M ${mx - 3} ${my} L ${mx + 3} ${my} M ${mx} ${my - 3} L ${mx} ${my + 3}`}
+                                  stroke={selLine.color}
+                                  strokeWidth={1.5}
+                                  strokeLinecap="round"
+                                />
+                              </g>
+                            );
+                          })}
                         {/* Existing draggable bend handles (double-click to delete) */}
                         {bends.map((bp, bi) => (
                           <g
@@ -3133,8 +3143,8 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
                                 lineId: selLine.id,
                                 segKey,
                                 idx: bi,
-                                anchorA: { x: a.x, y: a.y },
-                                anchorB: { x: b.x, y: b.y },
+                                anchorA: chain[bi],
+                                anchorB: chain[bi + 2],
                               });
                             }}
                             onDoubleClick={(e) => {
