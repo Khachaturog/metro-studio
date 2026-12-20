@@ -509,7 +509,7 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
     const mouseY = e.clientY - rect.top;
 
     const factor = e.deltaY < 0 ? 1.12 : 0.89;
-    const nextZoom = Math.min(50.0, Math.max(0.15, zoom * factor));
+    const nextZoom = Math.min(20.0, Math.max(0.15, zoom * factor));
     const ratio = nextZoom / zoom;
 
     setPan({
@@ -3610,7 +3610,7 @@ export const MetroCanvas: React.FC<MetroCanvasProps> = ({
           onClick={() =>
             setZoom((z) =>
               Math.min(
-                50.0,
+                20.0,
                 +(z >= 10 ? z * 1.25 : z >= 2 ? z + 0.5 : z + 0.2).toFixed(2)
               )
             )
